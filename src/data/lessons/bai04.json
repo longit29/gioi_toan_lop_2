@@ -1,0 +1,44 @@
+{
+  "id": "bai04",
+  "title": "Làm quen phép nhân",
+  "icon": "✖️",
+  "color": "#6BCB77",
+  "levels": {
+    "easy": [
+      { "id": "b04e001", "type": "multiple_choice", "question": "2 + 2 + 2 = 2 × ?", "options": ["2", "3", "4", "6"], "answer": "3", "hint": "Có 3 số 2 cộng lại → 2 × 3" },
+      { "id": "b04e002", "type": "fill_blank", "question": "3 + 3 + 3 + 3 = 3 × __", "answer": "4", "hint": "Đếm số lần xuất hiện số 3" },
+      { "id": "b04e003", "type": "multiple_choice", "question": "5 × 2 = ?", "options": ["7", "10", "25", "52"], "answer": "10", "hint": "5 lấy 2 lần: 5+5=10" },
+      { "id": "b04e004", "type": "true_false", "question": "4 × 3 = 4 + 4 + 4", "answer": "true", "hint": "4 lấy 3 lần = 4+4+4 = 12" },
+      { "id": "b04e005", "type": "fill_blank", "question": "2 × 6 = __", "answer": "12", "hint": "2 lấy 6 lần: 2+2+2+2+2+2=12" },
+      { "id": "b04e006", "type": "multiple_choice", "question": "Có 3 rổ, mỗi rổ 4 quả cam. Tổng cộng bao nhiêu quả?", "options": ["7", "12", "34", "43"], "answer": "12", "hint": "3 rổ × 4 quả = 12 quả" },
+      { "id": "b04e007", "type": "true_false", "question": "2 × 5 = 5 × 2", "answer": "true", "hint": "Phép nhân có tính chất giao hoán" },
+      { "id": "b04e008", "type": "fill_blank", "question": "6 × 1 = __", "answer": "6", "hint": "Số nào nhân với 1 cũng bằng chính nó" },
+      { "id": "b04e009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 2×3, 3×3, 2×2, 4×2", "items": ["4", "6", "8", "9"], "answer": ["4", "6", "8", "9"], "hint": "2×2=4, 2×3=6, 4×2=8, 3×3=9" },
+      { "id": "b04e010", "type": "multiple_choice", "question": "Phép tính nào sau đây đúng?", "options": ["3×4=16", "3×4=12", "3×4=7", "3×4=34"], "answer": "3×4=12", "hint": "3 lấy 4 lần = 3+3+3+3 = 12" }
+    ],
+    "medium": [
+      { "id": "b04m001", "type": "multiple_choice", "question": "Viết phép nhân tương ứng: 5 + 5 + 5 = ?", "options": ["5×3", "3×5", "5+3", "Cả 5×3 và 3×5"], "answer": "Cả 5×3 và 3×5", "hint": "Phép nhân giao hoán: 5×3 = 3×5" },
+      { "id": "b04m002", "type": "fill_blank", "question": "4 × __ = 16", "answer": "4", "hint": "4 × 4 = 16" },
+      { "id": "b04m003", "type": "multiple_choice", "question": "__ × 3 = 15", "options": ["4", "5", "6", "3"], "answer": "5", "hint": "5 × 3 = 15" },
+      { "id": "b04m004", "type": "true_false", "question": "7 × 0 = 7", "answer": "false", "hint": "Bất kỳ số nào nhân với 0 cũng bằng 0" },
+      { "id": "b04m005", "type": "fill_blank", "question": "3 × 6 = __", "answer": "18", "hint": "3 lấy 6 lần = 3+3+3+3+3+3=18" },
+      { "id": "b04m006", "type": "multiple_choice", "question": "Có 4 hàng ghế, mỗi hàng 6 ghế. Tổng cộng bao nhiêu ghế?", "options": ["10", "24", "20", "46"], "answer": "24", "hint": "4 × 6 = 24" },
+      { "id": "b04m007", "type": "true_false", "question": "8 × 1 = 8", "answer": "true", "hint": "Số nào nhân với 1 cũng bằng chính nó" },
+      { "id": "b04m008", "type": "fill_blank", "question": "__ × 4 = 20", "answer": "5", "hint": "5 × 4 = 20" },
+      { "id": "b04m009", "type": "drag_drop", "question": "Nối đúng: 2×8, 4×4, 3×5, 2×9 với kết quả", "items": ["15", "16", "18", "16"], "answer": ["16", "16", "15", "18"], "hint": "2×8=16, 4×4=16, 3×5=15, 2×9=18" },
+      { "id": "b04m010", "type": "multiple_choice", "question": "Mỗi hộp có 5 bút. Có 6 hộp. Tổng cộng bao nhiêu bút?", "options": ["11", "30", "25", "56"], "answer": "30", "hint": "6 × 5 = 30" }
+    ],
+    "hard": [
+      { "id": "b04h001", "type": "multiple_choice", "question": "Tìm X: X × 4 = 28", "options": ["6", "7", "8", "9"], "answer": "7", "hint": "7 × 4 = 28" },
+      { "id": "b04h002", "type": "fill_blank", "question": "3 × 7 = __", "answer": "21", "hint": "3+3+3+3+3+3+3 = 21" },
+      { "id": "b04h003", "type": "true_false", "question": "6 × 4 = 4 × 6 = 24", "answer": "true", "hint": "Phép nhân giao hoán và 6×4=24" },
+      { "id": "b04h004", "type": "multiple_choice", "question": "Kết quả của 5 × 8 = ?", "options": ["35", "40", "45", "58"], "answer": "40", "hint": "5 × 8 = 40" },
+      { "id": "b04h005", "type": "fill_blank", "question": "7 × 3 = __ × 7", "answer": "3", "hint": "Tính chất giao hoán: a×b = b×a" },
+      { "id": "b04h006", "type": "multiple_choice", "question": "Có bao nhiêu cách viết phép nhân cho 4+4+4+4+4?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "4×5 và 5×4" },
+      { "id": "b04h007", "type": "true_false", "question": "2 × 9 > 3 × 6", "answer": "false", "hint": "2×9=18, 3×6=18, bằng nhau" },
+      { "id": "b04h008", "type": "fill_blank", "question": "Nếu A × 5 = 35, thì A = __", "answer": "7", "hint": "7 × 5 = 35" },
+      { "id": "b04h009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 3×8, 4×7, 5×5, 6×4", "items": ["24", "24", "25", "28"], "answer": ["24", "24", "25", "28"], "hint": "3×8=24, 6×4=24, 5×5=25, 4×7=28" },
+      { "id": "b04h010", "type": "multiple_choice", "question": "Lớp học có 6 tổ, mỗi tổ 5 bạn. Bao nhiêu bạn tất cả?", "options": ["11", "30", "36", "56"], "answer": "30", "hint": "6 × 5 = 30" }
+    ]
+  }
+}

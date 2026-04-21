@@ -1,0 +1,44 @@
+{
+  "id": "bai05",
+  "title": "Bảng nhân 2, 3",
+  "icon": "🌟",
+  "color": "#4ECDC4",
+  "levels": {
+    "easy": [
+      { "id": "b05e001", "type": "multiple_choice", "question": "2 × 1 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "2 lấy 1 lần = 2" },
+      { "id": "b05e002", "type": "fill_blank", "question": "2 × 4 = __", "answer": "8", "hint": "2+2+2+2 = 8" },
+      { "id": "b05e003", "type": "multiple_choice", "question": "2 × 7 = ?", "options": ["12", "14", "16", "27"], "answer": "14", "hint": "Bảng nhân 2: 2×7=14" },
+      { "id": "b05e004", "type": "true_false", "question": "3 × 3 = 9", "answer": "true", "hint": "3+3+3 = 9" },
+      { "id": "b05e005", "type": "fill_blank", "question": "3 × 5 = __", "answer": "15", "hint": "3+3+3+3+3 = 15" },
+      { "id": "b05e006", "type": "multiple_choice", "question": "2 × 10 = ?", "options": ["12", "20", "210", "22"], "answer": "20", "hint": "2 × 10 = 20" },
+      { "id": "b05e007", "type": "true_false", "question": "3 × 6 = 18", "answer": "true", "hint": "3×6 = 3+3+3+3+3+3 = 18" },
+      { "id": "b05e008", "type": "fill_blank", "question": "2 × 9 = __", "answer": "18", "hint": "2×9 = 18 (nhớ bảng nhân 2)" },
+      { "id": "b05e009", "type": "drag_drop", "question": "Sắp xếp kết quả bảng nhân 2 theo thứ tự: 2×3, 2×5, 2×1, 2×4", "items": ["2", "6", "8", "10"], "answer": ["2", "6", "8", "10"], "hint": "2×1=2, 2×3=6, 2×4=8, 2×5=10" },
+      { "id": "b05e010", "type": "multiple_choice", "question": "3 × 2 = ?", "options": ["5", "6", "7", "32"], "answer": "6", "hint": "3+3 = 6" }
+    ],
+    "medium": [
+      { "id": "b05m001", "type": "multiple_choice", "question": "2 × 8 = ?", "options": ["14", "16", "18", "28"], "answer": "16", "hint": "2×8 = 16" },
+      { "id": "b05m002", "type": "fill_blank", "question": "3 × 7 = __", "answer": "21", "hint": "3×7 = 21" },
+      { "id": "b05m003", "type": "multiple_choice", "question": "__ × 2 = 18", "options": ["7", "8", "9", "10"], "answer": "9", "hint": "9 × 2 = 18" },
+      { "id": "b05m004", "type": "true_false", "question": "3 × 9 = 27", "answer": "true", "hint": "3×9 = 27" },
+      { "id": "b05m005", "type": "fill_blank", "question": "3 × __ = 24", "answer": "8", "hint": "3×8 = 24" },
+      { "id": "b05m006", "type": "multiple_choice", "question": "Số nào không phải bội của 2?", "options": ["8", "12", "15", "20"], "answer": "15", "hint": "15 lẻ, không chia hết cho 2" },
+      { "id": "b05m007", "type": "true_false", "question": "2 × 6 = 3 × 4", "answer": "true", "hint": "2×6=12 và 3×4=12" },
+      { "id": "b05m008", "type": "fill_blank", "question": "2 × 3 × 2 = __", "answer": "12", "hint": "2×3=6, 6×2=12" },
+      { "id": "b05m009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 3×4, 2×6, 3×5, 2×8", "items": ["12", "12", "15", "16"], "answer": ["12", "12", "15", "16"], "hint": "3×4=12, 2×6=12, 3×5=15, 2×8=16" },
+      { "id": "b05m010", "type": "multiple_choice", "question": "Có 8 nhóm học sinh, mỗi nhóm 3 bạn. Tổng cộng bao nhiêu bạn?", "options": ["11", "24", "30", "83"], "answer": "24", "hint": "8 × 3 = 24" }
+    ],
+    "hard": [
+      { "id": "b05h001", "type": "multiple_choice", "question": "3 × 10 = ?", "options": ["13", "30", "31", "300"], "answer": "30", "hint": "3 × 10 = 30" },
+      { "id": "b05h002", "type": "fill_blank", "question": "2 × __ = 3 × 4", "answer": "6", "hint": "3×4=12, nên 2×?=12, ? = 6" },
+      { "id": "b05h003", "type": "true_false", "question": "2 × 5 + 2 × 3 = 2 × 8", "answer": "true", "hint": "10+6=16 và 2×8=16" },
+      { "id": "b05h004", "type": "multiple_choice", "question": "Tổng các số trong bảng nhân 2 từ 2×1 đến 2×5 là:", "options": ["25", "30", "35", "40"], "answer": "30", "hint": "2+4+6+8+10 = 30" },
+      { "id": "b05h005", "type": "fill_blank", "question": "3 × 4 + 3 × 5 = 3 × __", "answer": "9", "hint": "12+15=27 = 3×9" },
+      { "id": "b05h006", "type": "multiple_choice", "question": "Số nào vừa là bội của 2, vừa là bội của 3?", "options": ["8", "9", "12", "14"], "answer": "12", "hint": "12 = 2×6 = 3×4" },
+      { "id": "b05h007", "type": "true_false", "question": "Tổng tất cả các kết quả trong bảng nhân 3 (3×1 đến 3×10) là 165", "answer": "true", "hint": "3+6+9+...+30 = 3×(1+2+...+10) = 3×55 = 165" },
+      { "id": "b05h008", "type": "fill_blank", "question": "Nếu A × 2 = B × 3 và A = 9, thì B = __", "answer": "6", "hint": "9 × 2 = 18, B = 18/3 = 6" },
+      { "id": "b05h009", "type": "drag_drop", "question": "Sắp xếp đúng bảng nhân 3: ×7, ×8, ×9, ×10", "items": ["30", "21", "24", "27"], "answer": ["21", "24", "27", "30"], "hint": "3×7=21, 3×8=24, 3×9=27, 3×10=30" },
+      { "id": "b05h010", "type": "multiple_choice", "question": "Mỗi tuần An đọc 3 cuốn sách. Sau 9 tuần An đọc bao nhiêu cuốn?", "options": ["27", "12", "30", "33"], "answer": "27", "hint": "9 × 3 = 27" }
+    ]
+  }
+}

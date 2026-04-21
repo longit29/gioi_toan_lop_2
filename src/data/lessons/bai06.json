@@ -1,0 +1,44 @@
+{
+  "id": "bai06",
+  "title": "Bảng nhân 4, 5",
+  "icon": "🚀",
+  "color": "#45B7D1",
+  "levels": {
+    "easy": [
+      { "id": "b06e001", "type": "multiple_choice", "question": "4 × 2 = ?", "options": ["6", "8", "10", "42"], "answer": "8", "hint": "4+4 = 8" },
+      { "id": "b06e002", "type": "fill_blank", "question": "4 × 3 = __", "answer": "12", "hint": "4+4+4 = 12" },
+      { "id": "b06e003", "type": "multiple_choice", "question": "5 × 4 = ?", "options": ["9", "20", "25", "54"], "answer": "20", "hint": "5 lấy 4 lần = 5+5+5+5 = 20" },
+      { "id": "b06e004", "type": "true_false", "question": "4 × 5 = 20", "answer": "true", "hint": "4×5 = 20" },
+      { "id": "b06e005", "type": "fill_blank", "question": "5 × 6 = __", "answer": "30", "hint": "5×6 = 30" },
+      { "id": "b06e006", "type": "multiple_choice", "question": "4 × 7 = ?", "options": ["26", "28", "30", "47"], "answer": "28", "hint": "4×7 = 28" },
+      { "id": "b06e007", "type": "true_false", "question": "5 × 8 = 45", "answer": "false", "hint": "5×8 = 40, không phải 45" },
+      { "id": "b06e008", "type": "fill_blank", "question": "4 × 9 = __", "answer": "36", "hint": "4×9 = 36" },
+      { "id": "b06e009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 4×4, 5×3, 4×3, 5×4", "items": ["12", "15", "16", "20"], "answer": ["12", "15", "16", "20"], "hint": "4×3=12, 5×3=15, 4×4=16, 5×4=20" },
+      { "id": "b06e010", "type": "multiple_choice", "question": "5 × 10 = ?", "options": ["15", "50", "510", "55"], "answer": "50", "hint": "5×10 = 50" }
+    ],
+    "medium": [
+      { "id": "b06m001", "type": "multiple_choice", "question": "__ × 4 = 32", "options": ["7", "8", "9", "6"], "answer": "8", "hint": "8 × 4 = 32" },
+      { "id": "b06m002", "type": "fill_blank", "question": "5 × 7 = __", "answer": "35", "hint": "5×7 = 35" },
+      { "id": "b06m003", "type": "multiple_choice", "question": "4 × __ = 40", "options": ["8", "9", "10", "11"], "answer": "10", "hint": "4 × 10 = 40" },
+      { "id": "b06m004", "type": "true_false", "question": "4 × 6 = 5 × 5 - 1", "answer": "true", "hint": "4×6=24, 5×5=25, 25-1=24" },
+      { "id": "b06m005", "type": "fill_blank", "question": "5 × 9 = __", "answer": "45", "hint": "5×9 = 45" },
+      { "id": "b06m006", "type": "multiple_choice", "question": "Số nào là bội của cả 4 và 5?", "options": ["12", "15", "20", "24"], "answer": "20", "hint": "20 = 4×5 = 5×4" },
+      { "id": "b06m007", "type": "true_false", "question": "5 × 4 = 4 × 5 = 20", "answer": "true", "hint": "Tính chất giao hoán" },
+      { "id": "b06m008", "type": "fill_blank", "question": "4 × 6 + 4 × 4 = 4 × __", "answer": "10", "hint": "24+16=40 = 4×10" },
+      { "id": "b06m009", "type": "drag_drop", "question": "Sắp xếp: 5×5, 4×7, 5×6, 4×8", "items": ["25", "28", "30", "32"], "answer": ["25", "28", "30", "32"], "hint": "5×5=25, 4×7=28, 5×6=30, 4×8=32" },
+      { "id": "b06m010", "type": "multiple_choice", "question": "Có 9 túi kẹo, mỗi túi 5 cái. Bao nhiêu cái kẹo?", "options": ["14", "45", "54", "50"], "answer": "45", "hint": "9 × 5 = 45" }
+    ],
+    "hard": [
+      { "id": "b06h001", "type": "multiple_choice", "question": "4 × 8 + 5 × 6 = ?", "options": ["60", "62", "64", "58"], "answer": "62", "hint": "32 + 30 = 62" },
+      { "id": "b06h002", "type": "fill_blank", "question": "Nếu A × 5 = 45, thì A × 4 = __", "answer": "36", "hint": "A=9, nên A×4 = 9×4 = 36" },
+      { "id": "b06h003", "type": "true_false", "question": "4 × 9 < 5 × 8", "answer": "true", "hint": "4×9=36, 5×8=40, 36 < 40" },
+      { "id": "b06h004", "type": "multiple_choice", "question": "Tổng bảng nhân 5 từ 5×1 đến 5×10 là:", "options": ["250", "275", "300", "225"], "answer": "275", "hint": "5+10+...+50 = 5×(1+2+...+10) = 5×55 = 275" },
+      { "id": "b06h005", "type": "fill_blank", "question": "5 × 4 × 2 = __", "answer": "40", "hint": "5×4=20, 20×2=40" },
+      { "id": "b06h006", "type": "multiple_choice", "question": "Lớp có 5 tổ, mỗi tổ có 8 bạn. Trường có 4 lớp như vậy. Bao nhiêu bạn?", "options": ["160", "180", "200", "140"], "answer": "160", "hint": "5×8=40 bạn/lớp, 40×4=160" },
+      { "id": "b06h007", "type": "true_false", "question": "Tổng bảng nhân 4 từ 4×1 đến 4×5 là 60", "answer": "true", "hint": "4+8+12+16+20 = 60" },
+      { "id": "b06h008", "type": "fill_blank", "question": "__ × 5 = 4 × 10", "answer": "8", "hint": "4×10=40, 40/5=8" },
+      { "id": "b06h009", "type": "drag_drop", "question": "Sắp xếp từ lớn đến nhỏ: 4×10, 5×8, 4×9, 5×7", "items": ["40", "40", "36", "35"], "answer": ["40", "40", "36", "35"], "hint": "4×10=40, 5×8=40, 4×9=36, 5×7=35" },
+      { "id": "b06h010", "type": "multiple_choice", "question": "X × 4 = Y × 5 và Y = 8. Tìm X:", "options": ["9", "10", "11", "12"], "answer": "10", "hint": "Y×5 = 8×5 = 40, X = 40/4 = 10" }
+    ]
+  }
+}

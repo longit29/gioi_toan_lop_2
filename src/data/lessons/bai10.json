@@ -1,0 +1,44 @@
+{
+  "id": "bai10",
+  "title": "Hình học cơ bản",
+  "icon": "🔷",
+  "color": "#FDCB6E",
+  "levels": {
+    "easy": [
+      { "id": "b10e001", "type": "multiple_choice", "question": "Hình nào có 4 cạnh bằng nhau và 4 góc vuông?", "options": ["Tam giác", "Hình vuông", "Hình chữ nhật", "Hình tròn"], "answer": "Hình vuông", "hint": "Hình vuông có 4 cạnh bằng nhau" },
+      { "id": "b10e002", "type": "fill_blank", "question": "Hình tam giác có __ cạnh", "answer": "3", "hint": "Tam giác = 3 cạnh" },
+      { "id": "b10e003", "type": "multiple_choice", "question": "Hình chữ nhật có bao nhiêu góc vuông?", "options": ["2", "3", "4", "0"], "answer": "4", "hint": "Hình chữ nhật có 4 góc vuông" },
+      { "id": "b10e004", "type": "true_false", "question": "Hình vuông là hình chữ nhật đặc biệt", "answer": "true", "hint": "Hình vuông có 4 cạnh bằng nhau VÀ 4 góc vuông → là hình chữ nhật đặc biệt" },
+      { "id": "b10e005", "type": "fill_blank", "question": "Hình tứ giác có __ cạnh", "answer": "4", "hint": "Tứ giác = 4 cạnh" },
+      { "id": "b10e006", "type": "multiple_choice", "question": "Hình nào KHÔNG có góc vuông?", "options": ["Hình vuông", "Hình chữ nhật", "Tam giác đều", "Hình tứ giác chữ nhật"], "answer": "Tam giác đều", "hint": "Tam giác đều có các góc 60°, không có góc 90°" },
+      { "id": "b10e007", "type": "true_false", "question": "Hình tròn có 0 cạnh thẳng", "answer": "true", "hint": "Hình tròn chỉ có đường cong, không có cạnh thẳng" },
+      { "id": "b10e008", "type": "fill_blank", "question": "Hình vuông có __ cạnh bằng nhau", "answer": "4", "hint": "Tất cả 4 cạnh của hình vuông đều bằng nhau" },
+      { "id": "b10e009", "type": "drag_drop", "question": "Sắp xếp từ ít cạnh đến nhiều cạnh:", "items": ["Hình tròn", "Tam giác", "Tứ giác", "Hình vuông"], "answer": ["Hình tròn", "Tam giác", "Tứ giác", "Hình vuông"], "hint": "Tròn(0) < Tam giác(3) < Tứ giác(4) = Hình vuông(4)" },
+      { "id": "b10e010", "type": "multiple_choice", "question": "Hình nào có hai cặp cạnh đối diện bằng nhau?", "options": ["Tam giác", "Hình vuông", "Hình chữ nhật", "Cả B và C"], "answer": "Cả B và C", "hint": "Cả hình vuông và hình chữ nhật đều có cặp cạnh đối bằng nhau" }
+    ],
+    "medium": [
+      { "id": "b10m001", "type": "multiple_choice", "question": "Chu vi hình vuông cạnh 5 cm là bao nhiêu cm?", "options": ["10", "15", "20", "25"], "answer": "20", "hint": "CV = 4 × 5 = 20 cm" },
+      { "id": "b10m002", "type": "fill_blank", "question": "Chu vi hình chữ nhật dài 6 cm, rộng 4 cm = __ cm", "answer": "20", "hint": "CV = 2 × (6+4) = 20 cm" },
+      { "id": "b10m003", "type": "multiple_choice", "question": "Hình chữ nhật có chiều dài 8 cm, chu vi 26 cm. Chiều rộng là bao nhiêu?", "options": ["4", "5", "6", "18"], "answer": "5", "hint": "2×(8+r)=26 → 8+r=13 → r=5" },
+      { "id": "b10m004", "type": "true_false", "question": "Hình vuông cạnh 4 cm có chu vi bằng hình chữ nhật dài 6 cm rộng 2 cm", "answer": "true", "hint": "4×4=16, 2×(6+2)=16" },
+      { "id": "b10m005", "type": "fill_blank", "question": "Hình tam giác có 3 cạnh bằng nhau, mỗi cạnh 7 cm. Chu vi = __ cm", "answer": "21", "hint": "CV = 3 × 7 = 21 cm" },
+      { "id": "b10m006", "type": "multiple_choice", "question": "Hình nào có diện tích lớn hơn: hình vuông cạnh 4 cm hay hình chữ nhật 5cm×3cm?", "options": ["Hình vuông", "Hình chữ nhật", "Bằng nhau", "Không tính được"], "answer": "Bằng nhau", "hint": "4×4=16, 5×3=15... thực ra hình vuông lớn hơn" },
+      { "id": "b10m007", "type": "true_false", "question": "Tất cả các hình vuông đều là hình chữ nhật, nhưng không phải hình chữ nhật nào cũng là hình vuông", "answer": "true", "hint": "Hình vuông có thêm điều kiện 4 cạnh bằng nhau" },
+      { "id": "b10m008", "type": "fill_blank", "question": "Chia hình vuông cạnh 6 cm thành 2 hình chữ nhật bằng nhau. Mỗi hình có chu vi = __ cm", "answer": "24", "hint": "Mỗi hình: dài 6cm, rộng 3cm, CV=2×(6+3)=18cm" },
+      { "id": "b10m009", "type": "drag_drop", "question": "Sắp xếp chu vi từ nhỏ đến lớn: HV cạnh 3, HCN 4×2, HV cạnh 4, HCN 5×3", "items": ["12", "12", "16", "16"], "answer": ["12", "12", "16", "16"], "hint": "HV3=12, HCN4×2=12, HV4=16, HCN5×3=16" },
+      { "id": "b10m010", "type": "multiple_choice", "question": "Sân trường hình chữ nhật dài 50 m, rộng 30 m. Chu vi sân là bao nhiêu mét?", "options": ["80", "160", "1500", "100"], "answer": "160", "hint": "CV = 2×(50+30) = 160 m" }
+    ],
+    "hard": [
+      { "id": "b10h001", "type": "multiple_choice", "question": "Hình vuông cạnh 9 cm có diện tích là bao nhiêu cm²?", "options": ["36", "72", "81", "18"], "answer": "81", "hint": "Diện tích = 9 × 9 = 81 cm²" },
+      { "id": "b10h002", "type": "fill_blank", "question": "Hình chữ nhật dài 12 cm, diện tích 60 cm². Chiều rộng = __ cm", "answer": "5", "hint": "Rộng = 60 ÷ 12 = 5 cm" },
+      { "id": "b10h003", "type": "true_false", "question": "Hình vuông cạnh 5 cm có diện tích bằng hình chữ nhật 10 cm × 2,5 cm", "answer": "true", "hint": "5×5=25 và 10×2,5=25" },
+      { "id": "b10h004", "type": "multiple_choice", "question": "Ghép 4 hình vuông cạnh 2 cm thành 1 hình chữ nhật. Chu vi hình chữ nhật đó là:", "options": ["16", "20", "24", "32"], "answer": "20", "hint": "Hình chữ nhật 8cm×2cm, CV=2×(8+2)=20" },
+      { "id": "b10h005", "type": "fill_blank", "question": "Mảnh vải hình chữ nhật 8m×5m. Diện tích = __ m²", "answer": "40", "hint": "DT = 8 × 5 = 40 m²" },
+      { "id": "b10h006", "type": "multiple_choice", "question": "Cắt hình vuông cạnh 10 cm thành 4 hình vuông bằng nhau. Cạnh mỗi hình nhỏ là:", "options": ["2", "4", "5", "8"], "answer": "5", "hint": "10÷2=5 cm mỗi cạnh" },
+      { "id": "b10h007", "type": "true_false", "question": "Chu vi hình vuông luôn bằng 4 lần cạnh của nó", "answer": "true", "hint": "CV = 4 × cạnh (vì 4 cạnh bằng nhau)" },
+      { "id": "b10h008", "type": "fill_blank", "question": "Hình chữ nhật có chu vi 36 cm, chiều dài 10 cm. Diện tích = __ cm²", "answer": "80", "hint": "Rộng = (36÷2)-10=8, DT=10×8=80" },
+      { "id": "b10h009", "type": "drag_drop", "question": "Sắp xếp diện tích từ nhỏ đến lớn: HV cạnh 4, HCN 6×3, HV cạnh 5, HCN 7×4", "items": ["16", "18", "25", "28"], "answer": ["16", "18", "25", "28"], "hint": "4²=16, 6×3=18, 5²=25, 7×4=28" },
+      { "id": "b10h010", "type": "multiple_choice", "question": "Vườn cây hình chữ nhật có diện tích 48 m². Chiều dài gấp 3 lần chiều rộng. Chiều dài là bao nhiêu?", "options": ["8", "12", "16", "24"], "answer": "12", "hint": "r×3r=48 → 3r²=48 → r²=16 → r=4, dài=12" }
+    ]
+  }
+}

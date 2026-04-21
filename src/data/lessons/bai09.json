@@ -1,0 +1,44 @@
+{
+  "id": "bai09",
+  "title": "Đo lường",
+  "icon": "📏",
+  "color": "#FD79A8",
+  "levels": {
+    "easy": [
+      { "id": "b09e001", "type": "multiple_choice", "question": "1 dm = ? cm", "options": ["1", "5", "10", "100"], "answer": "10", "hint": "1 dm = 10 cm" },
+      { "id": "b09e002", "type": "fill_blank", "question": "1 m = __ dm", "answer": "10", "hint": "1 mét = 10 đề-xi-mét" },
+      { "id": "b09e003", "type": "multiple_choice", "question": "Cái bút chì dài 15 cm. Cái thước dài 30 cm. Cái thước dài hơn bao nhiêu cm?", "options": ["10", "15", "20", "45"], "answer": "15", "hint": "30 - 15 = 15 cm" },
+      { "id": "b09e004", "type": "true_false", "question": "1 kg > 1 g", "answer": "true", "hint": "1 kg = 1000 g" },
+      { "id": "b09e005", "type": "fill_blank", "question": "2 dm = __ cm", "answer": "20", "hint": "1 dm = 10 cm, nên 2 dm = 20 cm" },
+      { "id": "b09e006", "type": "multiple_choice", "question": "Đơn vị nào đo chiều dài ngắn nhất?", "options": ["m", "dm", "cm", "km"], "answer": "cm", "hint": "cm nhỏ hơn dm và m" },
+      { "id": "b09e007", "type": "true_false", "question": "5 dm = 50 cm", "answer": "true", "hint": "5 × 10 = 50 cm" },
+      { "id": "b09e008", "type": "fill_blank", "question": "Chai nước 1 lít, đã dùng 500 mL. Còn lại __ mL", "answer": "500", "hint": "1000 - 500 = 500 mL" },
+      { "id": "b09e009", "type": "drag_drop", "question": "Sắp xếp từ ngắn đến dài: 3 dm, 25 cm, 1 m, 8 cm", "items": ["8 cm", "25 cm", "3 dm", "1 m"], "answer": ["8 cm", "25 cm", "3 dm", "1 m"], "hint": "8cm < 25cm < 30cm(3dm) < 100cm(1m)" },
+      { "id": "b09e010", "type": "multiple_choice", "question": "Cân nặng nào lớn hơn: 500 g hay 1 kg?", "options": ["500 g", "1 kg", "Bằng nhau", "Không so được"], "answer": "1 kg", "hint": "1 kg = 1000 g > 500 g" }
+    ],
+    "medium": [
+      { "id": "b09m001", "type": "multiple_choice", "question": "3 m = ? cm", "options": ["3", "30", "300", "3000"], "answer": "300", "hint": "1 m = 100 cm, 3 m = 300 cm" },
+      { "id": "b09m002", "type": "fill_blank", "question": "150 cm = __ m __ cm", "answer": "1", "hint": "150 cm = 1 m 50 cm (viết phần mét: 1)" },
+      { "id": "b09m003", "type": "multiple_choice", "question": "Bé Lan cao 110 cm, Bé Nam cao 1 m 15 cm. Ai cao hơn?", "options": ["Bé Lan", "Bé Nam", "Bằng nhau", "Không so được"], "answer": "Bé Nam", "hint": "1m15cm = 115cm > 110cm" },
+      { "id": "b09m004", "type": "true_false", "question": "2 kg 500 g = 2500 g", "answer": "true", "hint": "2 kg = 2000 g, cộng 500 g = 2500 g" },
+      { "id": "b09m005", "type": "fill_blank", "question": "4 dm 5 cm = __ cm", "answer": "45", "hint": "4 dm = 40 cm, 40 + 5 = 45 cm" },
+      { "id": "b09m006", "type": "multiple_choice", "question": "Mua 3 kg gạo, đã nấu 1 kg 200 g. Còn lại bao nhiêu gam?", "options": ["1800 g", "1900 g", "2000 g", "1700 g"], "answer": "1800 g", "hint": "3000 - 1200 = 1800 g" },
+      { "id": "b09m007", "type": "true_false", "question": "2 lít 500 mL = 2500 mL", "answer": "true", "hint": "2 lít = 2000 mL, 2000 + 500 = 2500 mL" },
+      { "id": "b09m008", "type": "fill_blank", "question": "Sợi dây dài 2 m, cắt đi 45 cm. Còn lại __ cm", "answer": "155", "hint": "2m = 200 cm, 200 - 45 = 155 cm" },
+      { "id": "b09m009", "type": "drag_drop", "question": "Sắp xếp từ nhẹ đến nặng: 1 kg, 800 g, 1 kg 200 g, 500 g", "items": ["500 g", "800 g", "1 kg", "1 kg 200 g"], "answer": ["500 g", "800 g", "1 kg", "1 kg 200 g"], "hint": "500g < 800g < 1000g < 1200g" },
+      { "id": "b09m010", "type": "multiple_choice", "question": "Thùng chứa 5 lít nước. Rót ra 3 lần, mỗi lần 500 mL. Còn lại bao nhiêu lít?", "options": ["3", "3.5", "4", "2.5"], "answer": "3.5", "hint": "3×500mL = 1500mL = 1,5L. 5-1,5=3,5L" }
+    ],
+    "hard": [
+      { "id": "b09h001", "type": "multiple_choice", "question": "Tổng chu vi hình chữ nhật dài 4 dm, rộng 3 dm là bao nhiêu cm?", "options": ["140", "120", "24", "100"], "answer": "140", "hint": "CV = 2×(4+3) = 14 dm = 140 cm" },
+      { "id": "b09h002", "type": "fill_blank", "question": "5 m 3 dm = __ dm", "answer": "53", "hint": "5m = 50 dm, 50+3=53 dm" },
+      { "id": "b09h003", "type": "true_false", "question": "1 tấn = 1000 kg", "answer": "true", "hint": "1 tấn = 1000 kg" },
+      { "id": "b09h004", "type": "multiple_choice", "question": "Bình A chứa 2 lít 400 mL. Bình B chứa 2400 mL. Bình nào nhiều hơn?", "options": ["Bình A", "Bình B", "Bằng nhau", "Không so được"], "answer": "Bằng nhau", "hint": "2L400mL = 2400mL, bằng nhau" },
+      { "id": "b09h005", "type": "fill_blank", "question": "Con đường dài 2 km 500 m = __ m", "answer": "2500", "hint": "2 km = 2000 m, 2000+500=2500 m" },
+      { "id": "b09h006", "type": "multiple_choice", "question": "Cắt sợi dây 3 m thành các đoạn 25 cm. Được bao nhiêu đoạn?", "options": ["10", "12", "15", "20"], "answer": "12", "hint": "3m = 300 cm, 300÷25=12" },
+      { "id": "b09h007", "type": "true_false", "question": "3 dm 5 cm > 40 cm", "answer": "false", "hint": "3dm5cm = 35cm < 40cm" },
+      { "id": "b09h008", "type": "fill_blank", "question": "Hộp A nặng 1 kg 250 g, hộp B nặng 875 g. Tổng cộng nặng __ g", "answer": "2125", "hint": "1250 + 875 = 2125 g" },
+      { "id": "b09h009", "type": "drag_drop", "question": "Sắp xếp từ ít đến nhiều: 2L500mL, 3000mL, 1L800mL, 2L200mL", "items": ["1L800mL", "2L200mL", "2L500mL", "3000mL"], "answer": ["1L800mL", "2L200mL", "2L500mL", "3000mL"], "hint": "1800 < 2200 < 2500 < 3000 mL" },
+      { "id": "b09h010", "type": "multiple_choice", "question": "An đi bộ 2 km 400 m. Bình đi 3 km. Bình đi nhiều hơn An bao nhiêu mét?", "options": ["400", "500", "600", "700"], "answer": "600", "hint": "3000 - 2400 = 600 m" }
+    ]
+  }
+}

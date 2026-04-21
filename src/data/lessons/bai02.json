@@ -1,0 +1,44 @@
+{
+  "id": "bai02",
+  "title": "Cộng trong phạm vi 1000",
+  "icon": "➕",
+  "color": "#FF8E53",
+  "levels": {
+    "easy": [
+      { "id": "b02e001", "type": "multiple_choice", "question": "23 + 14 = ?", "options": ["36", "37", "38", "27"], "answer": "37", "hint": "Cộng hàng đơn vị: 3+4=7, hàng chục: 2+1=3" },
+      { "id": "b02e002", "type": "fill_blank", "question": "45 + 32 = __", "answer": "77", "hint": "Cộng từng hàng: 5+2=7, 4+3=7" },
+      { "id": "b02e003", "type": "multiple_choice", "question": "100 + 200 = ?", "options": ["200", "300", "400", "120"], "answer": "300", "hint": "1 trăm + 2 trăm = 3 trăm" },
+      { "id": "b02e004", "type": "true_false", "question": "52 + 43 = 95", "answer": "true", "hint": "Cộng: 52+43 = 50+40+2+3 = 90+5 = 95" },
+      { "id": "b02e005", "type": "fill_blank", "question": "200 + 300 = __", "answer": "500", "hint": "2 trăm + 3 trăm = 5 trăm" },
+      { "id": "b02e006", "type": "multiple_choice", "question": "61 + 28 = ?", "options": ["89", "79", "99", "89"], "answer": "89", "hint": "1+8=9, 6+2=8 → 89" },
+      { "id": "b02e007", "type": "true_false", "question": "40 + 50 = 80", "answer": "false", "hint": "40 + 50 = 90, không phải 80" },
+      { "id": "b02e008", "type": "fill_blank", "question": "130 + 250 = __", "answer": "380", "hint": "100+200=300, 30+50=80 → 380" },
+      { "id": "b02e009", "type": "drag_drop", "question": "Sắp xếp để được phép cộng đúng: 200 + 400 = ?", "items": ["600", "500", "700", "800"], "answer": ["600"], "hint": "2+4=6 trăm = 600" },
+      { "id": "b02e010", "type": "multiple_choice", "question": "Có 34 con bướm và 25 con ong. Tổng cộng có bao nhiêu con?", "options": ["59", "49", "69", "58"], "answer": "59", "hint": "34 + 25 = 59" }
+    ],
+    "medium": [
+      { "id": "b02m001", "type": "multiple_choice", "question": "135 + 247 = ?", "options": ["372", "382", "362", "392"], "answer": "382", "hint": "5+7=12 (viết 2 nhớ 1), 3+4+1=8, 1+2=3 → 382" },
+      { "id": "b02m002", "type": "fill_blank", "question": "456 + 123 = __", "answer": "579", "hint": "6+3=9, 5+2=7, 4+1=5 → 579" },
+      { "id": "b02m003", "type": "multiple_choice", "question": "Tìm số còn thiếu: __ + 234 = 500", "options": ["266", "276", "256", "246"], "answer": "266", "hint": "500 - 234 = 266" },
+      { "id": "b02m004", "type": "true_false", "question": "347 + 253 = 600", "answer": "true", "hint": "7+3=10 (nhớ 1), 4+5+1=10 (nhớ 1), 3+2+1=6 → 600" },
+      { "id": "b02m005", "type": "fill_blank", "question": "364 + 218 = __", "answer": "582", "hint": "4+8=12 (nhớ 1), 6+1+1=8, 3+2=5 → 582" },
+      { "id": "b02m006", "type": "multiple_choice", "question": "275 + 325 = ?", "options": ["590", "600", "610", "580"], "answer": "600", "hint": "5+5=10 (nhớ 1), 7+2+1=10 (nhớ 1), 2+3+1=6 → 600" },
+      { "id": "b02m007", "type": "true_false", "question": "199 + 1 = 200", "answer": "true", "hint": "9+1=10 (nhớ 1), 9+0+1=10 (nhớ 1), 1+0+1=2 → 200" },
+      { "id": "b02m008", "type": "fill_blank", "question": "428 + 365 = __", "answer": "793", "hint": "8+5=13 (nhớ 1), 2+6+1=9, 4+3=7 → 793" },
+      { "id": "b02m009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 100+200, 300+100, 50+50, 400+200", "items": ["100", "400", "600", "500"], "answer": ["100", "400", "500", "600"], "hint": "100 < 400 < 500 < 600" },
+      { "id": "b02m010", "type": "multiple_choice", "question": "Lớp A có 245 học sinh, lớp B có 318 học sinh. Cả hai lớp có bao nhiêu học sinh?", "options": ["553", "563", "543", "573"], "answer": "563", "hint": "245 + 318 = 563" }
+    ],
+    "hard": [
+      { "id": "b02h001", "type": "multiple_choice", "question": "468 + 375 = ?", "options": ["833", "843", "823", "853"], "answer": "843", "hint": "8+5=13 (nhớ 1), 6+7+1=14 (nhớ 1), 4+3+1=8 → 843" },
+      { "id": "b02h002", "type": "fill_blank", "question": "__ + 487 = 800", "answer": "313", "hint": "800 - 487 = 313" },
+      { "id": "b02h003", "type": "true_false", "question": "567 + 433 = 1000", "answer": "true", "hint": "7+3=10, 6+3+1=10, 5+4+1=10 → 1000" },
+      { "id": "b02h004", "type": "multiple_choice", "question": "Tổng của số lớn nhất có 2 chữ số và số nhỏ nhất có 3 chữ số là:", "options": ["199", "200", "201", "198"], "answer": "199", "hint": "99 + 100 = 199" },
+      { "id": "b02h005", "type": "fill_blank", "question": "Số có 3 chữ số mà khi cộng với 256 bằng 700 là __", "answer": "444", "hint": "700 - 256 = 444" },
+      { "id": "b02h006", "type": "multiple_choice", "question": "385 + 249 + 116 = ?", "options": ["750", "740", "760", "730"], "answer": "750", "hint": "385+249=634, 634+116=750" },
+      { "id": "b02h007", "type": "true_false", "question": "Tổng của 3 số liên tiếp 98, 99, 100 là 297", "answer": "true", "hint": "98+99+100 = 297" },
+      { "id": "b02h008", "type": "fill_blank", "question": "Nếu A + 358 = 721 thì A = __", "answer": "363", "hint": "A = 721 - 358 = 363" },
+      { "id": "b02h009", "type": "drag_drop", "question": "Sắp xếp: 123+456, 200+350, 111+222, 400+400", "items": ["333", "550", "579", "800"], "answer": ["333", "550", "579", "800"], "hint": "111+222=333, 200+350=550, 123+456=579, 400+400=800" },
+      { "id": "b02h010", "type": "multiple_choice", "question": "Tìm hai số có tổng bằng 500, biết một số là 278:", "options": ["222", "232", "212", "242"], "answer": "222", "hint": "500 - 278 = 222" }
+    ]
+  }
+}

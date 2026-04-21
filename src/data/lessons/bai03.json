@@ -1,0 +1,44 @@
+{
+  "id": "bai03",
+  "title": "Trừ trong phạm vi 1000",
+  "icon": "➖",
+  "color": "#FFD93D",
+  "levels": {
+    "easy": [
+      { "id": "b03e001", "type": "multiple_choice", "question": "56 - 23 = ?", "options": ["33", "43", "23", "34"], "answer": "33", "hint": "6-3=3, 5-2=3 → 33" },
+      { "id": "b03e002", "type": "fill_blank", "question": "78 - 45 = __", "answer": "33", "hint": "8-5=3, 7-4=3 → 33" },
+      { "id": "b03e003", "type": "multiple_choice", "question": "500 - 200 = ?", "options": ["300", "200", "400", "700"], "answer": "300", "hint": "5 trăm - 2 trăm = 3 trăm" },
+      { "id": "b03e004", "type": "true_false", "question": "90 - 40 = 60", "answer": "false", "hint": "90 - 40 = 50, không phải 60" },
+      { "id": "b03e005", "type": "fill_blank", "question": "800 - 300 = __", "answer": "500", "hint": "8 trăm - 3 trăm = 5 trăm" },
+      { "id": "b03e006", "type": "multiple_choice", "question": "Hà có 65 nhãn vở, đã dán 32 cái. Còn lại bao nhiêu cái?", "options": ["33", "23", "43", "97"], "answer": "33", "hint": "65 - 32 = 33" },
+      { "id": "b03e007", "type": "true_false", "question": "68 - 68 = 0", "answer": "true", "hint": "Số nào trừ chính nó cũng bằng 0" },
+      { "id": "b03e008", "type": "fill_blank", "question": "450 - 230 = __", "answer": "220", "hint": "0-0=0, 5-3=2, 4-2=2 → 220" },
+      { "id": "b03e009", "type": "drag_drop", "question": "Sắp xếp kết quả từ nhỏ đến lớn: 50-20, 80-30, 70-40, 90-50", "items": ["40", "30", "50", "30"], "answer": ["30", "30", "40", "50"], "hint": "50-20=30, 80-30=50, 70-40=30, 90-50=40" },
+      { "id": "b03e010", "type": "multiple_choice", "question": "100 - 1 = ?", "options": ["98", "99", "100", "101"], "answer": "99", "hint": "Số liền trước 100" }
+    ],
+    "medium": [
+      { "id": "b03m001", "type": "multiple_choice", "question": "354 - 123 = ?", "options": ["221", "231", "241", "211"], "answer": "231", "hint": "4-3=1, 5-2=3, 3-1=2 → 231" },
+      { "id": "b03m002", "type": "fill_blank", "question": "700 - 258 = __", "answer": "442", "hint": "Mượn hàng: 10-8=2, 9-5=4, 6-2=4 → 442" },
+      { "id": "b03m003", "type": "multiple_choice", "question": "Tìm số còn thiếu: 600 - __ = 254", "options": ["346", "356", "336", "366"], "answer": "346", "hint": "600 - 254 = 346" },
+      { "id": "b03m004", "type": "true_false", "question": "523 - 316 = 207", "answer": "true", "hint": "3-6 (mượn): 13-6=7, 1-1+1=1, 5-3=2 → 207" },
+      { "id": "b03m005", "type": "fill_blank", "question": "845 - 327 = __", "answer": "518", "hint": "5-7 (mượn): 15-7=8, 3-2+1=... → 518" },
+      { "id": "b03m006", "type": "multiple_choice", "question": "671 - 248 = ?", "options": ["423", "433", "413", "443"], "answer": "423", "hint": "1-8 mượn: 11-8=3, 6-4+1=... → 423" },
+      { "id": "b03m007", "type": "true_false", "question": "1000 - 999 = 1", "answer": "true", "hint": "1000 - 999: đây là hai số liên tiếp nhau" },
+      { "id": "b03m008", "type": "fill_blank", "question": "903 - 456 = __", "answer": "447", "hint": "Mượn hàng: 903-456 = 447" },
+      { "id": "b03m009", "type": "drag_drop", "question": "Sắp xếp từ lớn đến nhỏ: 700-200, 500-100, 800-400, 600-300", "items": ["500", "400", "300", "400"], "answer": ["500", "400", "400", "300"], "hint": "700-200=500, 500-100=400, 800-400=400, 600-300=300" },
+      { "id": "b03m010", "type": "multiple_choice", "question": "Trường có 482 học sinh, nghỉ hè còn 237 bé. Bao nhiêu bé đã về?", "options": ["245", "255", "235", "265"], "answer": "245", "hint": "482 - 237 = 245" }
+    ],
+    "hard": [
+      { "id": "b03h001", "type": "multiple_choice", "question": "803 - 547 = ?", "options": ["256", "246", "266", "276"], "answer": "256", "hint": "3-7 mượn: 13-7=6, 9-4+1=... → 256" },
+      { "id": "b03h002", "type": "fill_blank", "question": "1000 - 368 = __", "answer": "632", "hint": "1000-368: mượn liên tiếp → 632" },
+      { "id": "b03h003", "type": "true_false", "question": "Hiệu của 900 và 456 bằng 444", "answer": "true", "hint": "900 - 456 = 444" },
+      { "id": "b03h004", "type": "multiple_choice", "question": "Nếu A - 289 = 467, thì A = ?", "options": ["756", "766", "746", "776"], "answer": "756", "hint": "A = 467 + 289 = 756" },
+      { "id": "b03h005", "type": "fill_blank", "question": "Số bị trừ là 750, hiệu là 324. Số trừ là __", "answer": "426", "hint": "Số trừ = 750 - 324 = 426" },
+      { "id": "b03h006", "type": "multiple_choice", "question": "Hiệu của số lớn nhất có 3 chữ số và số nhỏ nhất có 3 chữ số là:", "options": ["899", "900", "800", "998"], "answer": "899", "hint": "999 - 100 = 899" },
+      { "id": "b03h007", "type": "true_false", "question": "600 - 300 - 200 = 100", "answer": "true", "hint": "600-300=300, 300-200=100" },
+      { "id": "b03h008", "type": "fill_blank", "question": "357 + __ - 189 = 400", "answer": "232", "hint": "357 + x = 400 + 189 = 589, x = 589-357 = 232" },
+      { "id": "b03h009", "type": "drag_drop", "question": "Ghép phép trừ với kết quả: 500-234=?, 700-356=?", "items": ["266", "344", "266", "344"], "answer": ["266", "344"], "hint": "500-234=266, 700-356=344" },
+      { "id": "b03h010", "type": "multiple_choice", "question": "Kho có 823 kg gạo, bán đi 456 kg. Còn lại bao nhiêu kg?", "options": ["367", "357", "377", "347"], "answer": "367", "hint": "823 - 456 = 367" }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bai08",
+  "title": "Bảng chia 2, 3, 4, 5",
+  "icon": "🏆",
+  "color": "#A29BFE",
+  "levels": {
+    "easy": [
+      { "id": "b08e001", "type": "multiple_choice", "question": "4 ÷ 2 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "4=2×2" },
+      { "id": "b08e002", "type": "fill_blank", "question": "6 ÷ 3 = __", "answer": "2", "hint": "6=3×2" },
+      { "id": "b08e003", "type": "multiple_choice", "question": "8 ÷ 4 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "8=4×2" },
+      { "id": "b08e004", "type": "true_false", "question": "10 ÷ 5 = 2", "answer": "true", "hint": "10=5×2" },
+      { "id": "b08e005", "type": "fill_blank", "question": "14 ÷ 2 = __", "answer": "7", "hint": "14=2×7" },
+      { "id": "b08e006", "type": "multiple_choice", "question": "9 ÷ 3 = ?", "options": ["2", "3", "4", "5"], "answer": "3", "hint": "9=3×3" },
+      { "id": "b08e007", "type": "true_false", "question": "20 ÷ 4 = 5", "answer": "true", "hint": "20=4×5" },
+      { "id": "b08e008", "type": "fill_blank", "question": "25 ÷ 5 = __", "answer": "5", "hint": "25=5×5" },
+      { "id": "b08e009", "type": "drag_drop", "question": "Sắp xếp: 10÷2, 9÷3, 8÷4, 5÷5", "items": ["1", "2", "3", "5"], "answer": ["1", "2", "3", "5"], "hint": "5÷5=1, 8÷4=2, 9÷3=3, 10÷2=5" },
+      { "id": "b08e010", "type": "multiple_choice", "question": "18 ÷ 2 = ?", "options": ["7", "8", "9", "10"], "answer": "9", "hint": "18=2×9" }
+    ],
+    "medium": [
+      { "id": "b08m001", "type": "multiple_choice", "question": "21 ÷ 3 = ?", "options": ["6", "7", "8", "9"], "answer": "7", "hint": "21=3×7" },
+      { "id": "b08m002", "type": "fill_blank", "question": "32 ÷ 4 = __", "answer": "8", "hint": "32=4×8" },
+      { "id": "b08m003", "type": "multiple_choice", "question": "40 ÷ 5 = ?", "options": ["7", "8", "9", "10"], "answer": "8", "hint": "40=5×8" },
+      { "id": "b08m004", "type": "true_false", "question": "30 ÷ 3 = 10", "answer": "true", "hint": "30=3×10" },
+      { "id": "b08m005", "type": "fill_blank", "question": "36 ÷ 4 = __", "answer": "9", "hint": "36=4×9" },
+      { "id": "b08m006", "type": "multiple_choice", "question": "Số nào chia 3 dư 0?", "options": ["11", "13", "15", "17"], "answer": "15", "hint": "15=3×5, không dư" },
+      { "id": "b08m007", "type": "true_false", "question": "27 ÷ 3 = 9", "answer": "true", "hint": "27=3×9" },
+      { "id": "b08m008", "type": "fill_blank", "question": "45 ÷ 5 = __", "answer": "9", "hint": "45=5×9" },
+      { "id": "b08m009", "type": "drag_drop", "question": "Sắp xếp từ nhỏ đến lớn: 24÷4, 15÷3, 16÷2, 35÷5", "items": ["5", "6", "7", "8"], "answer": ["5", "6", "7", "8"], "hint": "15÷3=5, 24÷4=6, 35÷5=7, 16÷2=8" },
+      { "id": "b08m010", "type": "multiple_choice", "question": "Mẹ có 40 cái kẹo chia đều cho 5 bạn nhỏ. Mỗi bạn được bao nhiêu cái?", "options": ["7", "8", "9", "10"], "answer": "8", "hint": "40 ÷ 5 = 8" }
+    ],
+    "hard": [
+      { "id": "b08h001", "type": "multiple_choice", "question": "Phép tính nào có kết quả lớn nhất?", "options": ["30÷3", "28÷4", "45÷5", "18÷2"], "answer": "18÷2", "hint": "18÷2=9, 30÷3=10, 28÷4=7, 45÷5=9 → 30÷3=10 lớn nhất" },
+      { "id": "b08h002", "type": "fill_blank", "question": "Nếu A ÷ 4 = 8, thì A ÷ 2 = __", "answer": "16", "hint": "A=32, 32÷2=16" },
+      { "id": "b08h003", "type": "true_false", "question": "48 ÷ 4 = 36 ÷ 3", "answer": "true", "hint": "48÷4=12 và 36÷3=12" },
+      { "id": "b08h004", "type": "multiple_choice", "question": "Tổng (10÷2) + (12÷3) + (20÷4) + (25÷5) = ?", "options": ["18", "19", "20", "21"], "answer": "19", "hint": "5+4+5+5=19" },
+      { "id": "b08h005", "type": "fill_blank", "question": "(36 ÷ 4) × 2 = __", "answer": "18", "hint": "36÷4=9, 9×2=18" },
+      { "id": "b08h006", "type": "multiple_choice", "question": "Có 24 viên bi chia đều vào các túi, mỗi túi 4 viên. Cần bao nhiêu túi?", "options": ["4", "5", "6", "7"], "answer": "6", "hint": "24 ÷ 4 = 6" },
+      { "id": "b08h007", "type": "true_false", "question": "50 ÷ 5 > 18 ÷ 2", "answer": "true", "hint": "50÷5=10 > 18÷2=9" },
+      { "id": "b08h008", "type": "fill_blank", "question": "__ ÷ 3 = 4 × 2", "answer": "24", "hint": "4×2=8, ?÷3=8, ?=24" },
+      { "id": "b08h009", "type": "drag_drop", "question": "Sắp xếp từ lớn đến nhỏ: 40÷4, 50÷5, 30÷3, 20÷2", "items": ["10", "10", "10", "10"], "answer": ["10", "10", "10", "10"], "hint": "Tất cả đều bằng 10!" },
+      { "id": "b08h010", "type": "multiple_choice", "question": "Học sinh xếp thành 5 hàng, mỗi hàng 8 bạn. Nếu chia lại thành hàng 4 bạn, được bao nhiêu hàng?", "options": ["8", "9", "10", "12"], "answer": "10", "hint": "5×8=40, 40÷4=10" }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "bai01",
+  "title": "Số trong phạm vi 1000",
+  "icon": "🔢",
+  "color": "#FF6B6B",
+  "levels": {
+    "easy": [
+      {
+        "id": "b01e001",
+        "type": "multiple_choice",
+        "question": "Số nào đứng sau số 99?",
+        "options": ["98", "100", "101", "999"],
+        "answer": "100",
+        "hint": "Đếm thêm 1 từ 99"
+      },
+      {
+        "id": "b01e002",
+        "type": "multiple_choice",
+        "question": "Số 345 được đọc là gì?",
+        "options": ["Ba trăm bốn mươi lăm", "Ba bốn năm", "Ba mươi bốn trăm lăm", "Ba trăm bốn lăm"],
+        "answer": "Ba trăm bốn mươi lăm",
+        "hint": "Hàng trăm: 3, hàng chục: 4, hàng đơn vị: 5"
+      },
+      {
+        "id": "b01e003",
+        "type": "fill_blank",
+        "question": "Điền số còn thiếu: 100, 200, 300, __, 500",
+        "answer": "400",
+        "hint": "Mỗi số tăng thêm 100"
+      },
+      {
+        "id": "b01e004",
+        "type": "true_false",
+        "question": "Số 500 lớn hơn số 499",
+        "answer": "true",
+        "hint": "So sánh hàng trăm trước"
+      },
+      {
+        "id": "b01e005",
+        "type": "multiple_choice",
+        "question": "Số nào lớn nhất?",
+        "options": ["389", "398", "893", "839"],
+        "answer": "893",
+        "hint": "So sánh hàng trăm trước"
+      },
+      {
+        "id": "b01e006",
+        "type": "fill_blank",
+        "question": "Số 'bảy trăm hai mươi sáu' viết là:",
+        "answer": "726",
+        "hint": "7 hàng trăm, 2 hàng chục, 6 đơn vị"
+      },
+      {
+        "id": "b01e007",
+        "type": "true_false",
+        "question": "Số 1000 có 4 chữ số",
+        "answer": "true",
+        "hint": "Đếm các chữ số: 1, 0, 0, 0"
+      },
+      {
+        "id": "b01e008",
+        "type": "multiple_choice",
+        "question": "Số liền trước của 600 là:",
+        "options": ["601", "599", "700", "500"],
+        "answer": "599",
+        "hint": "Số liền trước nhỏ hơn 1 đơn vị"
+      },
+      {
+        "id": "b01e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp các số từ nhỏ đến lớn:",
+        "items": ["500", "250", "750", "100"],
+        "answer": ["100", "250", "500", "750"],
+        "hint": "So sánh từ hàng trăm"
+      },
+      {
+        "id": "b01e010",
+        "type": "multiple_choice",
+        "question": "Số 703 có bao nhiêu chục?",
+        "options": ["7", "0", "3", "70"],
+        "answer": "0",
+        "hint": "Nhìn vào hàng chục của số 703"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b01m001",
+        "type": "multiple_choice",
+        "question": "Số nào bằng 4 trăm + 5 chục + 3 đơn vị?",
+        "options": ["435", "453", "354", "534"],
+        "answer": "453",
+        "hint": "4 hàng trăm = 400, 5 hàng chục = 50, 3 đơn vị = 3"
+      },
+      {
+        "id": "b01m002",
+        "type": "fill_blank",
+        "question": "Trong số 678: chữ số hàng chục là __",
+        "answer": "7",
+        "hint": "Hàng chục là chữ số thứ 2 từ phải sang"
+      },
+      {
+        "id": "b01m003",
+        "type": "true_false",
+        "question": "Số 100 = 10 chục",
+        "answer": "true",
+        "hint": "10 × 10 = 100"
+      },
+      {
+        "id": "b01m004",
+        "type": "multiple_choice",
+        "question": "Số nào nhỏ hơn 500 mà lớn hơn 490?",
+        "options": ["489", "501", "495", "500"],
+        "answer": "495",
+        "hint": "Tìm số nằm giữa 490 và 500"
+      },
+      {
+        "id": "b01m005",
+        "type": "fill_blank",
+        "question": "500 + 60 + 7 = __",
+        "answer": "567",
+        "hint": "Cộng hàng trăm, hàng chục, hàng đơn vị"
+      },
+      {
+        "id": "b01m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["312", "213", "321", "123"],
+        "answer": ["321", "312", "213", "123"],
+        "hint": "So sánh hàng trăm trước"
+      },
+      {
+        "id": "b01m007",
+        "type": "multiple_choice",
+        "question": "Số có 3 chữ số lớn nhất là:",
+        "options": ["899", "989", "998", "999"],
+        "answer": "999",
+        "hint": "Số lớn nhất gồm toàn chữ số 9"
+      },
+      {
+        "id": "b01m008",
+        "type": "true_false",
+        "question": "Số 850 lớn hơn số 805",
+        "answer": "true",
+        "hint": "Hàng trăm bằng nhau, so sánh hàng chục: 5 > 0"
+      },
+      {
+        "id": "b01m009",
+        "type": "fill_blank",
+        "question": "Số liền sau của 999 là __",
+        "answer": "1000",
+        "hint": "Số liền sau lớn hơn 1 đơn vị"
+      },
+      {
+        "id": "b01m010",
+        "type": "multiple_choice",
+        "question": "Giá trị của chữ số 4 trong số 243 là:",
+        "options": ["4", "40", "400", "2"],
+        "answer": "40",
+        "hint": "Chữ số 4 ở hàng chục, giá trị = 4 × 10"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b01h001",
+        "type": "multiple_choice",
+        "question": "Có bao nhiêu số có 3 chữ số mà tổng các chữ số bằng 3?",
+        "options": ["3", "4", "6", "2"],
+        "answer": "3",
+        "hint": "Thử: 111, 120, 201, 210, 300... chú ý số có 3 chữ số"
+      },
+      {
+        "id": "b01h002",
+        "type": "fill_blank",
+        "question": "Số lớn nhất có 3 chữ số khác nhau, hàng trăm là 7 là __",
+        "answer": "798",
+        "hint": "Hàng trăm = 7, hàng chục lớn nhất còn lại = 9, đơn vị = 8"
+      },
+      {
+        "id": "b01h003",
+        "type": "true_false",
+        "question": "Có đúng 900 số có 3 chữ số (từ 100 đến 999)",
+        "answer": "true",
+        "hint": "999 - 100 + 1 = 900"
+      },
+      {
+        "id": "b01h004",
+        "type": "multiple_choice",
+        "question": "Số nào có chữ số hàng chục gấp đôi chữ số hàng đơn vị?",
+        "options": ["246", "123", "362", "481"],
+        "answer": "246",
+        "hint": "Hàng chục = 4, hàng đơn vị = 2, 4 = 2 × 2"
+      },
+      {
+        "id": "b01h005",
+        "type": "fill_blank",
+        "question": "Giá trị của chữ số 5 trong số 572 là __",
+        "answer": "500",
+        "hint": "Chữ số 5 ở hàng trăm: 5 × 100 = 500"
+      },
+      {
+        "id": "b01h006",
+        "type": "drag_drop",
+        "question": "Ghép đúng số với cách đọc:",
+        "items": ["301", "Ba trăm linh một"],
+        "answer": ["301", "Ba trăm linh một"],
+        "hint": "301: ba trăm, không chục, một đơn vị = ba trăm linh một"
+      },
+      {
+        "id": "b01h007",
+        "type": "multiple_choice",
+        "question": "Số nào có tổng các chữ số bằng 15?",
+        "options": ["555", "456", "789", "699"],
+        "answer": "555",
+        "hint": "5+5+5 = 15"
+      },
+      {
+        "id": "b01h008",
+        "type": "true_false",
+        "question": "Đổi chỗ 2 chữ số hàng trăm và hàng đơn vị của 374 ta được 473",
+        "answer": "true",
+        "hint": "374 → đổi 3 và 4 → 473"
+      },
+      {
+        "id": "b01h009",
+        "type": "fill_blank",
+        "question": "Số nhỏ nhất có 3 chữ số mà tất cả chữ số giống nhau là __",
+        "answer": "111",
+        "hint": "Ba chữ số giống nhau nhỏ nhất: 1-1-1"
+      },
+      {
+        "id": "b01h010",
+        "type": "multiple_choice",
+        "question": "Nếu thêm 1 vào hàng chục của số 346 ta được:",
+        "options": ["347", "356", "446", "346"],
+        "answer": "356",
+        "hint": "Hàng chục của 346 là 4, tăng thêm 1 thành 5 → 356"
+      }
+    ]
+  }
+}
