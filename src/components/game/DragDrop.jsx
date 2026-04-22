@@ -27,13 +27,16 @@ export default function DragDrop({ question, onAnswer, showFeedback, selectedAns
     const displaced = nextSlots[slotIndex] // item currently in target slot
 
     nextSlots[slotIndex] = item
-    if (typeof from === 'number' && from !== slotIndex) {
-      nextSlots[from] = null
-    }
 
     let nextRemaining = remaining.filter(i => i !== item)
-    if (from === 'pool' && displaced) nextRemaining = [...nextRemaining, displaced]
-    if (typeof from === 'number' && displaced) nextRemaining = [...nextRemaining, displaced]
+
+    if (typeof from === 'number' && from !== slotIndex) {
+      // Slot-to-slot: swap displaced into source slot
+      nextSlots[from] = displaced ?? null
+    } else if (from === 'pool' && displaced) {
+      // Pool-to-filled-slot: displaced goes back to pool
+      nextRemaining = [...nextRemaining, displaced]
+    }
 
     setSlots(nextSlots)
     setRemaining(nextRemaining)
