@@ -1,5 +1,37 @@
 # Changelog
 
+## [2.0.0] — 2026-04-22 🎓 Multi-Grade Release
+
+### Tổng quan
+Mở rộng từ **Giỏi Lớp 2** thành **Giỏi Tiểu Học** — hỗ trợ lớp 2 và lớp 3 (lớp 4, 5 sắp ra mắt).
+
+### Tính năng mới
+- **GradeSelect screen** — màn hình chọn lớp học (Lớp 2, 3, 4, 5)
+- **Lớp 3 Toán:** 14 bài × 30 câu = 420 câu
+- **Lớp 3 Tiếng Việt:** 14 bài × 30 câu = 420 câu
+- **Routing mới:** `/lopN/subject`, `/lopN/level/:id`, `/lopN/game/:id/:level`
+- **Dexie.js (IndexedDB)** thay thế localStorage — bền vững hơn, không giới hạn dung lượng
+- **Central registry** (`src/data/registry.js`) — ánh xạ grade+subject → data
+- **Per-grade progress** — tiến độ theo từng lớp, không lẫn nhau
+- **Lớp 4, 5** hiển thị "Sắp ra mắt" trong GradeSelect
+
+### Breaking changes
+- URL cũ `/toan`, `/tiengviet` → URL mới `/lop2/toan`, `/lop2/tiengviet`
+- localStorage progress không chuyển sang IndexedDB (chấp nhận được)
+
+### Hạ tầng
+- Tổng: 56 bài (28 lớp 2 + 28 lớp 3), 1680 câu hỏi
+
+### Pre-launch checklist
+- ✅ 108/108 unit tests pass
+- ✅ Build clean (500 KB JS, 156 KB gzip)
+- ✅ 0 npm audit vulnerabilities
+- ✅ 0 console.log / TODO trong source
+- ✅ Accessibility: aria-label đầy đủ cho icon-only buttons
+- ✅ SEO meta tags cập nhật (lớp 2–5)
+
+---
+
 ## [1.0.0] — 2026-04-22 🚀 Initial Release
 
 ### Tổng quan
