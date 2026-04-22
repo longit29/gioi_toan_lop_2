@@ -14,18 +14,19 @@ vi.mock('../utils/progressStore', () => ({
   getTotalCoins: () => 0,
 }))
 
-function renderLevel(lessonId) {
+// Route now includes /:grade param
+function renderLevel(lessonId, grade = 'lop2') {
   return render(
-    <MemoryRouter initialEntries={[`/level/${lessonId}`]}>
+    <MemoryRouter initialEntries={[`/${grade}/level/${lessonId}`]}>
       <Routes>
-        <Route path="/level/:lessonId" element={<LevelSelect />} />
+        <Route path="/:grade/level/:lessonId" element={<LevelSelect />} />
       </Routes>
     </MemoryRouter>
   )
 }
 
 describe('LevelSelect — breadcrumbs', () => {
-  beforeEach(() => localStorage.clear())
+  beforeEach(() => {})
 
   it('TV: breadcrumb hiển thị "Lớp 2 › Tiếng Việt › <tên bài>"', () => {
     renderLevel('tv01')
@@ -45,8 +46,6 @@ describe('LevelSelect — breadcrumbs', () => {
 })
 
 describe('LevelSelect — mô tả cấp độ Khó', () => {
-  beforeEach(() => localStorage.clear())
-
   it('môn Toán: hiển thị "siêu nhân toán" ở cấp Khó', () => {
     renderLevel('bai01')
     expect(screen.getByText(/siêu nhân toán/i)).toBeTruthy()

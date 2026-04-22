@@ -1,0 +1,65 @@
+// Central registry: grade + subject → { meta, loadLesson }
+// Add new grades here as they become available (Slices 14–19)
+import { LESSONS_META as TOAN_LOP2_META, loadLesson as loadToanLop2 } from './lessons/index'
+import { LESSONS_META as TV_LOP2_META, loadLesson as loadTVLop2 } from './tiengviet/index'
+
+export const REGISTRY = {
+  lop2: {
+    toan: { meta: TOAN_LOP2_META, loadLesson: loadToanLop2 },
+    tiengviet: { meta: TV_LOP2_META, loadLesson: loadTVLop2 },
+  },
+  // lop3 added in Slice 14–15
+  // lop4 added in Slice 16–17
+  // lop5 added in Slice 18–19
+}
+
+export const GRADES = [
+  {
+    id: 'lop2',
+    label: 'Lớp 2',
+    emoji: '🐰',
+    desc: 'Toán & Tiếng Việt lớp 2',
+    gradient: 'from-blue-400 to-indigo-500',
+    available: true,
+  },
+  {
+    id: 'lop3',
+    label: 'Lớp 3',
+    emoji: '🦊',
+    desc: 'Toán & Tiếng Việt lớp 3',
+    gradient: 'from-orange-400 to-amber-500',
+    available: false,
+  },
+  {
+    id: 'lop4',
+    label: 'Lớp 4',
+    emoji: '🐻',
+    desc: 'Toán & Tiếng Việt lớp 4',
+    gradient: 'from-purple-400 to-violet-500',
+    available: false,
+  },
+  {
+    id: 'lop5',
+    label: 'Lớp 5',
+    emoji: '🦁',
+    desc: 'Toán & Tiếng Việt lớp 5',
+    gradient: 'from-red-400 to-rose-500',
+    available: false,
+  },
+]
+
+export const GRADE_LABELS = {
+  lop2: 'Lớp 2',
+  lop3: 'Lớp 3',
+  lop4: 'Lớp 4',
+  lop5: 'Lớp 5',
+}
+
+export const SUBJECT_LABELS = {
+  toan: 'Toán',
+  tiengviet: 'Tiếng Việt',
+}
+
+export function getSubjectData(grade, subject) {
+  return REGISTRY[grade]?.[subject] ?? null
+}

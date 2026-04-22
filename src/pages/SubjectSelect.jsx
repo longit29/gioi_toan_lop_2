@@ -1,49 +1,47 @@
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { getBestStars } from '../utils/progressStore'
-import { LESSONS_META as TOAN_META } from '../data/lessons/index'
-import { LESSONS_META as TV_META } from '../data/tiengviet/index'
+import { getTotalStars } from '../utils/progressStore'
+import { REGISTRY, GRADE_LABELS } from '../data/registry'
 import { useSound } from '../hooks/useSound'
 import Header from '../components/layout/Header'
 import Mascot from '../components/mascot/Mascot'
 
-function totalStars(meta) {
-  return meta.reduce((sum, lesson) => sum + getBestStars(lesson.id), 0)
-}
-
 const SUBJECTS = [
   {
     id: 'toan',
-    route: '/toan',
     label: 'Toán',
     emoji: '🔢',
     desc: '14 bài — Số, Cộng, Trừ, Nhân, Chia, Đo lường...',
     gradient: 'from-purple-500 to-indigo-500',
     border: 'border-purple-300',
-    meta: TOAN_META,
   },
   {
     id: 'tiengviet',
-    route: '/tiengviet',
     label: 'Tiếng Việt',
     emoji: '📚',
     desc: '14 bài — Chính tả, Từ vựng, Ngữ pháp, Đọc hiểu...',
     gradient: 'from-pink-500 to-rose-500',
     border: 'border-pink-300',
-    meta: TV_META,
   },
 ]
 
 export default function SubjectSelect() {
+  const { grade } = useParams()
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
+  const gradeLabel = GRADE_LABELS[grade] ?? grade
 
   return (
     <div
       className="min-h-screen font-nunito"
       style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}
     >
-      <Header breadcrumbs={['Lớp 2']} muted={muted} onToggleMute={toggleMute} />
+      <Header
+        breadcrumbs={[gradeLabel]}
+        showBack
+        muted={muted}
+        onToggleMute={toggleMute}
+      />
 
       <div className="flex flex-col items-center pt-4 pb-10 px-4">
         <motion.div
@@ -73,8 +71,10 @@ export default function SubjectSelect() {
 
         <div className="w-full max-w-md space-y-4">
           {SUBJECTS.map((subject, i) => {
-            const stars = totalStars(subject.meta)
-            const maxStars = subject.meta.length * 3
+            const subjectData = REGISTRY[grade]?.[subject.id]
+            const meta = subjectData?.meta ?? []
+            const stars = getTotalStars(grade, subject.id)
+            const maxStars = meta.length * 3
 
             return (
               <motion.button
@@ -82,7 +82,7 @@ export default function SubjectSelect() {
                 initial={{ opacity: 0, x: i % 2 === 0 ? -40 : 40 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.3 + i * 0.15, type: 'spring', stiffness: 180 }}
-                onClick={() => { play('click'); navigate(subject.route) }}
+                onClick={() => { play('click'); navigate(`/${grade}/${subject.id}`) }}
                 className={`w-full rounded-3xl p-6 text-left bg-white/10 backdrop-blur border-2
                   ${subject.border} hover:bg-white/20 transition-all duration-200
                   hover:scale-[1.02] active:scale-[0.98] shadow-xl`}
