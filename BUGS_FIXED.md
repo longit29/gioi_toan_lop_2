@@ -134,6 +134,31 @@ const levels = LEVELS.map(l =>
 
 ---
 
+---
+
+## [2026-04-22] fill_blank phân biệt hoa thường — mobile auto-capitalize
+
+### Lỗi 7 — So sánh đáp án fill_blank phân biệt hoa thường
+
+**File:** `src/hooks/useGame.js` (dòng 26) + `src/components/game/FillBlank.jsx` (dòng 31)
+
+**Triệu chứng:** Câu hỏi chính tả yêu cầu điền "s", nhưng bàn phím mobile tự viết hoa thành "S" → bị tính sai, hiển thị đỏ dù thực ra đúng.
+
+**Nguyên nhân:** Cả 2 điểm so sánh dùng `===` thuần, không normalize hoa/thường.
+
+**Fix:** Thêm `.toLowerCase()` vào cả hai điểm so sánh fill_blank:
+```js
+// useGame.js
+String(userAnswer).trim().toLowerCase() === String(question.answer).trim().toLowerCase()
+
+// FillBlank.jsx
+String(selectedAnswer).trim().toLowerCase() === String(question.answer).trim().toLowerCase()
+```
+
+**Bài học:** Bất kỳ câu hỏi nhập chữ nào cần so sánh case-insensitive. Số không bị ảnh hưởng (`"60".toLowerCase() === "60"`).
+
+---
+
 ## Checklist khi thêm môn mới / lớp mới
 
 Trước khi ship, kiểm tra các điểm sau:

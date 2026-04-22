@@ -87,6 +87,27 @@ describe('useGame hook', () => {
     expect(result.current.stars).toBe(0)
   })
 
+  it('fill_blank chữ: "S" và "s" được tính là đúng (case-insensitive)', () => {
+    const textQ = [{ id: 'tv1', type: 'fill_blank', question: 'Điền s/x: ___ách', answer: 's' }]
+    const { result } = renderHook(() => useGame(textQ))
+    act(() => { result.current.submitAnswer('S') }) // mobile auto-capitalize
+    expect(result.current.answers[0].correct).toBe(true)
+  })
+
+  it('fill_blank chữ: "X" và "x" được tính là đúng (case-insensitive)', () => {
+    const textQ = [{ id: 'tv2', type: 'fill_blank', question: 'Điền s/x: ___e', answer: 'x' }]
+    const { result } = renderHook(() => useGame(textQ))
+    act(() => { result.current.submitAnswer('X') })
+    expect(result.current.answers[0].correct).toBe(true)
+  })
+
+  it('fill_blank số: vẫn hoạt động đúng sau khi fix case-insensitive', () => {
+    const numQ = [{ id: 'n1', type: 'fill_blank', question: '5 + 3 = __', answer: '8' }]
+    const { result } = renderHook(() => useGame(numQ))
+    act(() => { result.current.submitAnswer('8') })
+    expect(result.current.answers[0].correct).toBe(true)
+  })
+
   it('drag_drop so sánh mảng đúng', () => {
     const dragQ = [{ id: 'dq1', type: 'drag_drop', question: 'Sort', items: ['B','A'], answer: ['A','B'] }]
     const { result } = renderHook(() => useGame(dragQ))

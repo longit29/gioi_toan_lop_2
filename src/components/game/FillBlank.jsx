@@ -28,7 +28,7 @@ export default function FillBlank({ question, onAnswer, showFeedback, selectedAn
     if (e.key === 'Enter') handleSubmit()
   }
 
-  const isCorrect = showFeedback && String(selectedAnswer).trim() === String(question.answer).trim()
+  const isCorrect = showFeedback && String(selectedAnswer).trim().toLowerCase() === String(question.answer).trim().toLowerCase()
   const isWrong = showFeedback && !isCorrect
 
   // During feedback, show what the user typed (always controlled by local state)

@@ -30,6 +30,34 @@ describe('FillBlank — numeric question', () => {
   })
 })
 
+describe('FillBlank — case-insensitive feedback', () => {
+  const textQ = { id: 'tv01e001', type: 'fill_blank', question: 'Điền s/x: ___ách', answer: 's', hint: '' }
+
+  it('trả lời "S" khi đáp án "s" → hiển thị ĐÚNG (border green)', () => {
+    const { container } = render(
+      <FillBlank question={textQ} onAnswer={() => {}} showFeedback={true} selectedAnswer="S" />
+    )
+    const input = container.querySelector('input')
+    expect(input.className).toMatch(/green/)
+  })
+
+  it('trả lời "s" khi đáp án "s" → hiển thị ĐÚNG', () => {
+    const { container } = render(
+      <FillBlank question={textQ} onAnswer={() => {}} showFeedback={true} selectedAnswer="s" />
+    )
+    const input = container.querySelector('input')
+    expect(input.className).toMatch(/green/)
+  })
+
+  it('trả lời "x" khi đáp án "s" → hiển thị SAI (border red)', () => {
+    const { container } = render(
+      <FillBlank question={textQ} onAnswer={() => {}} showFeedback={true} selectedAnswer="x" />
+    )
+    const input = container.querySelector('input')
+    expect(input.className).toMatch(/red/)
+  })
+})
+
 describe('FillBlank — text/Vietnamese question', () => {
   it('shows "Nhập chữ..." placeholder', () => {
     render(<FillBlank question={textQuestion} onAnswer={() => {}} showFeedback={false} selectedAnswer={null} />)

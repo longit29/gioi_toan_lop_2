@@ -23,7 +23,7 @@ export function useGame(questions) {
     } else if (question.type === 'true_false') {
       correct = String(userAnswer) === String(question.answer)
     } else {
-      correct = String(userAnswer).trim() === String(question.answer).trim()
+      correct = String(userAnswer).trim().toLowerCase() === String(question.answer).trim().toLowerCase()
     }
 
     setSelectedAnswer(userAnswer)
