@@ -10,6 +10,8 @@ export default function Home({ lessons = DEFAULT_META }) {
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
 
+  const isTiengViet = lessons.length > 0 && lessons[0].id.startsWith('tv')
+
   function handleLessonClick(lesson) {
     if (!isLessonUnlocked(lesson.id)) return
     play('click')
@@ -26,7 +28,7 @@ export default function Home({ lessons = DEFAULT_META }) {
         <h2 className="text-white font-extrabold text-2xl mt-2 text-center drop-shadow">
           Chọn bài học nào bé ơi! 🌟
         </h2>
-        <p className="text-white/80 text-sm mt-1">Cùng nhau học toán thật vui nào!</p>
+        <p className="text-white/80 text-sm mt-1">Cùng nhau học {isTiengViet ? 'Tiếng Việt' : 'Toán'} thật vui nào!</p>
       </div>
 
       {/* Lesson Grid */}

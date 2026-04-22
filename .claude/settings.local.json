@@ -8,7 +8,8 @@
       "Bash(npm test:*)",
       "Bash(npm audit:*)",
       "Bash(node -e \":*)",
-      "Bash(ls D:/workspace/ClaudeKit/vibe_plugin1/gioi_toan_lop_2/*.md)"
+      "Bash(ls D:/workspace/ClaudeKit/vibe_plugin1/gioi_toan_lop_2/*.md)",
+      "mcp__code-review-graph__detect_changes_tool"
     ]
   }
 }
