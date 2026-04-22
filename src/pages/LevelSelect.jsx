@@ -49,6 +49,13 @@ export default function LevelSelect() {
 
   if (!lesson) return <div className="p-8 text-center">Bài không tồn tại</div>
 
+  const isTiengViet = lessonId.startsWith('tv')
+  const levels = LEVELS.map(l =>
+    l.id === 'hard'
+      ? { ...l, desc: isTiengViet ? 'Dành cho siêu nhân Tiếng Việt!' : 'Dành cho siêu nhân toán!' }
+      : l
+  )
+
   function handleLevel(level) {
     play('click')
     navigate(`/game/${lessonId}/${level}`)
@@ -68,7 +75,7 @@ export default function LevelSelect() {
 
         {/* Level cards */}
         <div className="space-y-4">
-          {LEVELS.map(level => {
+          {levels.map(level => {
             const stars = getLessonStars(lessonId, level.id)
             return (
               <button
