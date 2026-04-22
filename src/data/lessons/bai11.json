@@ -1,0 +1,240 @@
+{
+  "id": "bai11",
+  "title": "Thời gian",
+  "icon": "⏰",
+  "color": "#E17055",
+  "levels": {
+    "easy": [
+      {
+        "id": "b11e001",
+        "type": "multiple_choice",
+        "question": "Đồng hồ chỉ 3 giờ đúng. Kim phút chỉ vào số mấy?",
+        "options": ["3", "6", "9", "12"],
+        "answer": "12",
+        "hint": "Khi đúng giờ, kim phút luôn chỉ vào số 12"
+      },
+      {
+        "id": "b11e002",
+        "type": "multiple_choice",
+        "question": "Một ngày có bao nhiêu giờ?",
+        "options": ["12 giờ", "24 giờ", "60 giờ", "30 giờ"],
+        "answer": "24 giờ",
+        "hint": "Một ngày = 24 giờ (12 giờ ban ngày + 12 giờ ban đêm)"
+      },
+      {
+        "id": "b11e003",
+        "type": "fill_blank",
+        "question": "1 giờ = __ phút",
+        "answer": "60",
+        "hint": "Đếm từ 1 đến 60 vòng tròn đồng hồ"
+      },
+      {
+        "id": "b11e004",
+        "type": "true_false",
+        "question": "Một tuần có 7 ngày",
+        "answer": "true",
+        "hint": "Thứ Hai, Ba, Tư, Năm, Sáu, Bảy, Chủ Nhật = 7 ngày"
+      },
+      {
+        "id": "b11e005",
+        "type": "multiple_choice",
+        "question": "Thứ mấy đứng sau thứ Tư?",
+        "options": ["Thứ Ba", "Thứ Năm", "Thứ Sáu", "Thứ Hai"],
+        "answer": "Thứ Năm",
+        "hint": "Thứ Hai → Ba → Tư → Năm → Sáu → Bảy → CN"
+      },
+      {
+        "id": "b11e006",
+        "type": "fill_blank",
+        "question": "1 năm có __ tháng",
+        "answer": "12",
+        "hint": "Đếm tháng từ tháng 1 đến tháng 12"
+      },
+      {
+        "id": "b11e007",
+        "type": "true_false",
+        "question": "Tháng 2 luôn có 30 ngày",
+        "answer": "false",
+        "hint": "Tháng 2 có 28 hoặc 29 ngày (năm nhuận)"
+      },
+      {
+        "id": "b11e008",
+        "type": "multiple_choice",
+        "question": "Đồng hồ chỉ 7 giờ đúng. Bây giờ là mấy giờ?",
+        "options": ["6 giờ", "7 giờ", "8 giờ", "7 giờ 30"],
+        "answer": "7 giờ",
+        "hint": "Kim giờ chỉ 7, kim phút chỉ 12 → 7 giờ đúng"
+      },
+      {
+        "id": "b11e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp các ngày trong tuần theo thứ tự:",
+        "items": ["Thứ Tư", "Thứ Hai", "Thứ Sáu", "Thứ Bảy"],
+        "answer": ["Thứ Hai", "Thứ Tư", "Thứ Sáu", "Thứ Bảy"],
+        "hint": "Hai → Ba → Tư → Năm → Sáu → Bảy → CN"
+      },
+      {
+        "id": "b11e010",
+        "type": "multiple_choice",
+        "question": "Ngày 1 tháng 6 là ngày gì đặc biệt ở Việt Nam?",
+        "options": ["Tết Trung Thu", "Ngày Quốc tế Thiếu nhi", "Ngày 20/11", "Ngày 8/3"],
+        "answer": "Ngày Quốc tế Thiếu nhi",
+        "hint": "1/6 là ngày của các bạn nhỏ toàn thế giới"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b11m001",
+        "type": "multiple_choice",
+        "question": "Đồng hồ chỉ 8 giờ 30 phút. Kim phút chỉ vào số mấy?",
+        "options": ["3", "6", "8", "12"],
+        "answer": "6",
+        "hint": "30 phút = nửa vòng, kim phút chỉ số 6"
+      },
+      {
+        "id": "b11m002",
+        "type": "fill_blank",
+        "question": "2 giờ = __ phút",
+        "answer": "120",
+        "hint": "1 giờ = 60 phút, 2 giờ = 2 × 60"
+      },
+      {
+        "id": "b11m003",
+        "type": "true_false",
+        "question": "Tháng 4 có 30 ngày",
+        "answer": "true",
+        "hint": "Tháng 4, 6, 9, 11 có 30 ngày"
+      },
+      {
+        "id": "b11m004",
+        "type": "multiple_choice",
+        "question": "Lan đi học lúc 7 giờ sáng, tan học lúc 11 giờ trưa. Lan học bao nhiêu giờ?",
+        "options": ["3 giờ", "4 giờ", "5 giờ", "2 giờ"],
+        "answer": "4 giờ",
+        "hint": "11 - 7 = 4 giờ"
+      },
+      {
+        "id": "b11m005",
+        "type": "fill_blank",
+        "question": "30 phút + 30 phút = __ giờ",
+        "answer": "1",
+        "hint": "30 + 30 = 60 phút = 1 giờ"
+      },
+      {
+        "id": "b11m006",
+        "type": "multiple_choice",
+        "question": "Tháng nào có ít ngày nhất?",
+        "options": ["Tháng 1", "Tháng 2", "Tháng 3", "Tháng 4"],
+        "answer": "Tháng 2",
+        "hint": "Tháng 2 có 28 hoặc 29 ngày — ít nhất"
+      },
+      {
+        "id": "b11m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp theo thứ tự thời gian trong ngày:",
+        "items": ["Buổi tối", "Buổi sáng", "Buổi chiều", "Buổi trưa"],
+        "answer": ["Buổi sáng", "Buổi trưa", "Buổi chiều", "Buổi tối"],
+        "hint": "Sáng → Trưa → Chiều → Tối"
+      },
+      {
+        "id": "b11m008",
+        "type": "true_false",
+        "question": "Tháng 7 có 31 ngày",
+        "answer": "true",
+        "hint": "Tháng 1,3,5,7,8,10,12 đều có 31 ngày"
+      },
+      {
+        "id": "b11m009",
+        "type": "fill_blank",
+        "question": "1 tuần = __ ngày",
+        "answer": "7",
+        "hint": "Thứ Hai đến Chủ Nhật = 7 ngày"
+      },
+      {
+        "id": "b11m010",
+        "type": "multiple_choice",
+        "question": "Bây giờ là 9 giờ sáng. 3 tiếng nữa là mấy giờ?",
+        "options": ["11 giờ", "12 giờ", "13 giờ", "6 giờ"],
+        "answer": "12 giờ",
+        "hint": "9 + 3 = 12 giờ trưa"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b11h001",
+        "type": "multiple_choice",
+        "question": "Minh học từ 7 giờ 30 đến 11 giờ 30. Minh học bao nhiêu tiếng?",
+        "options": ["3 tiếng", "4 tiếng", "5 tiếng", "3 tiếng 30 phút"],
+        "answer": "4 tiếng",
+        "hint": "Từ 7:30 đến 11:30 = 4 tiếng"
+      },
+      {
+        "id": "b11h002",
+        "type": "fill_blank",
+        "question": "Hôm nay là thứ Sáu ngày 14. Thứ Sáu tuần sau là ngày __",
+        "answer": "21",
+        "hint": "14 + 7 = 21 (cộng thêm 7 ngày = 1 tuần)"
+      },
+      {
+        "id": "b11h003",
+        "type": "true_false",
+        "question": "Từ ngày 1 tháng 3 đến ngày 1 tháng 4 là 31 ngày",
+        "answer": "true",
+        "hint": "Tháng 3 có 31 ngày"
+      },
+      {
+        "id": "b11h004",
+        "type": "multiple_choice",
+        "question": "Một năm có bao nhiêu tuần (xấp xỉ)?",
+        "options": ["48 tuần", "52 tuần", "56 tuần", "60 tuần"],
+        "answer": "52 tuần",
+        "hint": "365 ÷ 7 ≈ 52 tuần"
+      },
+      {
+        "id": "b11h005",
+        "type": "fill_blank",
+        "question": "90 phút = __ giờ __ phút",
+        "answer": "1 giờ 30 phút",
+        "hint": "60 phút = 1 giờ, còn 30 phút"
+      },
+      {
+        "id": "b11h006",
+        "type": "multiple_choice",
+        "question": "Ngày 28 tháng 2, ngày hôm sau là ngày mấy (không phải năm nhuận)?",
+        "options": ["29 tháng 2", "1 tháng 3", "28 tháng 3", "1 tháng 2"],
+        "answer": "1 tháng 3",
+        "hint": "Tháng 2 thường có 28 ngày, sau đó qua tháng 3"
+      },
+      {
+        "id": "b11h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các tháng theo thứ tự:",
+        "items": ["Tháng 9", "Tháng 3", "Tháng 12", "Tháng 6"],
+        "answer": ["Tháng 3", "Tháng 6", "Tháng 9", "Tháng 12"],
+        "hint": "3 → 6 → 9 → 12"
+      },
+      {
+        "id": "b11h008",
+        "type": "true_false",
+        "question": "Từ 8 giờ sáng đến 8 giờ tối là 12 tiếng",
+        "answer": "true",
+        "hint": "Đếm từ 8 sáng: 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 = 12 tiếng"
+      },
+      {
+        "id": "b11h009",
+        "type": "fill_blank",
+        "question": "Ngày 31 tháng 1, ngày hôm sau là ngày __ tháng __",
+        "answer": "1 tháng 2",
+        "hint": "Tháng 1 có 31 ngày, sau đó là ngày 1 tháng 2"
+      },
+      {
+        "id": "b11h010",
+        "type": "multiple_choice",
+        "question": "Hải sinh ngày 10/5. Sinh nhật Hải cách ngày 20/5 bao nhiêu ngày?",
+        "options": ["5 ngày", "10 ngày", "15 ngày", "20 ngày"],
+        "answer": "10 ngày",
+        "hint": "20 - 10 = 10 ngày"
+      }
+    ]
+  }
+}

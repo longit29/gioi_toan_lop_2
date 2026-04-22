@@ -1,0 +1,241 @@
+{
+  "id": "bai13",
+  "title": "Giải toán có lời văn",
+  "icon": "📝",
+  "color": "#6C5CE7",
+  "levels": {
+    "easy": [
+      {
+        "id": "b13e001",
+        "type": "multiple_choice",
+        "question": "Trong vườn có 15 con gà và 8 con vịt. Hỏi trong vườn có tất cả bao nhiêu con?",
+        "options": ["21 con", "23 con", "24 con", "25 con"],
+        "answer": "23 con",
+        "hint": "Bài toán hỏi tất cả → cộng: 15 + 8 = ?"
+      },
+      {
+        "id": "b13e002",
+        "type": "fill_blank",
+        "question": "Trên cành có 20 con chim, bay đi 7 con. Còn lại __ con",
+        "answer": "13",
+        "hint": "Bay đi → bớt đi: 20 - 7 = ?"
+      },
+      {
+        "id": "b13e003",
+        "type": "multiple_choice",
+        "question": "Hộp có 12 viên bi xanh và 9 viên bi đỏ. Có tất cả bao nhiêu viên bi?",
+        "options": ["19 viên", "20 viên", "21 viên", "22 viên"],
+        "answer": "21 viên",
+        "hint": "12 + 9 = ?"
+      },
+      {
+        "id": "b13e004",
+        "type": "true_false",
+        "question": "Lan có 30 nhãn vở. Lan cho bạn 12 nhãn. Lan còn 18 nhãn.",
+        "answer": "true",
+        "hint": "30 - 12 = 18 ✓"
+      },
+      {
+        "id": "b13e005",
+        "type": "multiple_choice",
+        "question": "Mẹ mua 24 quả cam, đã ăn 9 quả. Còn bao nhiêu quả?",
+        "options": ["13 quả", "14 quả", "15 quả", "16 quả"],
+        "answer": "15 quả",
+        "hint": "24 - 9 = ?"
+      },
+      {
+        "id": "b13e006",
+        "type": "fill_blank",
+        "question": "Lớp 2A có 18 học sinh nữ và 17 học sinh nam. Cả lớp có __ học sinh",
+        "answer": "35",
+        "hint": "18 + 17 = ?"
+      },
+      {
+        "id": "b13e007",
+        "type": "multiple_choice",
+        "question": "Thùng có 45 lít nước, dùng hết 18 lít. Còn bao nhiêu lít?",
+        "options": ["25 lít", "27 lít", "28 lít", "30 lít"],
+        "answer": "27 lít",
+        "hint": "45 - 18 = ?"
+      },
+      {
+        "id": "b13e008",
+        "type": "true_false",
+        "question": "Bình có 35 tờ giấy màu, An có 28 tờ. Bình nhiều hơn An 7 tờ.",
+        "answer": "true",
+        "hint": "35 - 28 = 7 ✓"
+      },
+      {
+        "id": "b13e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước giải bài toán:",
+        "items": ["Viết đáp số", "Đọc đề bài", "Tính kết quả", "Xác định phép tính"],
+        "answer": ["Đọc đề bài", "Xác định phép tính", "Tính kết quả", "Viết đáp số"],
+        "hint": "Đọc → Xác định phép tính → Tính → Đáp số"
+      },
+      {
+        "id": "b13e010",
+        "type": "multiple_choice",
+        "question": "Cửa hàng có 50 quyển sách, bán đi 23 quyển. Còn bao nhiêu quyển?",
+        "options": ["25 quyển", "27 quyển", "28 quyển", "30 quyển"],
+        "answer": "27 quyển",
+        "hint": "50 - 23 = ?"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b13m001",
+        "type": "multiple_choice",
+        "question": "Mỗi hộp có 6 quả trứng. 4 hộp có bao nhiêu quả trứng?",
+        "options": ["20 quả", "22 quả", "24 quả", "26 quả"],
+        "answer": "24 quả",
+        "hint": "Mỗi hộp 6 quả, 4 hộp → nhân: 6 × 4 = ?"
+      },
+      {
+        "id": "b13m002",
+        "type": "fill_blank",
+        "question": "Có 20 cái bánh chia đều cho 4 bạn. Mỗi bạn được __ cái",
+        "answer": "5",
+        "hint": "Chia đều → phép chia: 20 ÷ 4 = ?"
+      },
+      {
+        "id": "b13m003",
+        "type": "multiple_choice",
+        "question": "Lan mua 3 gói kẹo, mỗi gói 8 cái. Lan có tất cả bao nhiêu cái kẹo?",
+        "options": ["20 cái", "22 cái", "24 cái", "26 cái"],
+        "answer": "24 cái",
+        "hint": "3 gói × 8 cái = ?"
+      },
+      {
+        "id": "b13m004",
+        "type": "true_false",
+        "question": "15 học sinh xếp thành 3 hàng bằng nhau. Mỗi hàng có 5 học sinh.",
+        "answer": "true",
+        "hint": "15 ÷ 3 = 5 ✓"
+      },
+      {
+        "id": "b13m005",
+        "type": "fill_blank",
+        "question": "Vườn có 5 hàng cây, mỗi hàng 7 cây. Tổng cộng __ cây",
+        "answer": "35",
+        "hint": "5 hàng × 7 cây = ?"
+      },
+      {
+        "id": "b13m006",
+        "type": "multiple_choice",
+        "question": "Có 36 viên bi chia đều vào 4 túi. Mỗi túi có bao nhiêu viên?",
+        "options": ["7 viên", "8 viên", "9 viên", "10 viên"],
+        "answer": "9 viên",
+        "hint": "36 ÷ 4 = ?"
+      },
+      {
+        "id": "b13m007",
+        "type": "multiple_choice",
+        "question": "Bà mua 4 cân cam, mỗi cân 5.000 đồng. Bà trả bao nhiêu tiền?",
+        "options": ["15.000 đồng", "20.000 đồng", "25.000 đồng", "30.000 đồng"],
+        "answer": "20.000 đồng",
+        "hint": "4 × 5.000 = ?"
+      },
+      {
+        "id": "b13m008",
+        "type": "drag_drop",
+        "question": "Ghép câu hỏi với phép tính đúng:",
+        "items": ["Tất cả là bao nhiêu?", "Phép cộng"],
+        "answer": ["Tất cả là bao nhiêu?", "Phép cộng"],
+        "hint": "'Tất cả' thường dùng phép cộng hoặc nhân"
+      },
+      {
+        "id": "b13m009",
+        "type": "fill_blank",
+        "question": "Đội có 24 bạn xếp thành 3 nhóm bằng nhau. Mỗi nhóm __ bạn",
+        "answer": "8",
+        "hint": "24 ÷ 3 = ?"
+      },
+      {
+        "id": "b13m010",
+        "type": "multiple_choice",
+        "question": "Sách có 80 trang. Đã đọc 35 trang. Còn bao nhiêu trang chưa đọc?",
+        "options": ["40 trang", "43 trang", "45 trang", "47 trang"],
+        "answer": "45 trang",
+        "hint": "80 - 35 = ?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b13h001",
+        "type": "multiple_choice",
+        "question": "Lớp có 35 học sinh. Hôm nay vắng 4 bạn. Số bạn đi học nhiều hơn số bạn vắng bao nhiêu?",
+        "options": ["25 bạn", "27 bạn", "29 bạn", "31 bạn"],
+        "answer": "27 bạn",
+        "hint": "Đi học: 35-4=31; Nhiều hơn: 31-4=27"
+      },
+      {
+        "id": "b13h002",
+        "type": "fill_blank",
+        "question": "Mẹ mua 3 kg táo và 2 kg cam. Táo 8.000đ/kg, cam 6.000đ/kg. Trả tất cả __ đồng",
+        "answer": "36000",
+        "hint": "3×8.000 + 2×6.000 = 24.000 + 12.000 = 36.000"
+      },
+      {
+        "id": "b13h003",
+        "type": "true_false",
+        "question": "Có 48 cái kẹo, xếp vào hộp mỗi hộp 6 cái. Cần 8 hộp.",
+        "answer": "true",
+        "hint": "48 ÷ 6 = 8 hộp ✓"
+      },
+      {
+        "id": "b13h004",
+        "type": "multiple_choice",
+        "question": "An đọc mỗi ngày 15 trang. Sau 4 ngày đọc được bao nhiêu trang? Sách 100 trang, còn lại bao nhiêu trang?",
+        "options": ["35 trang", "40 trang", "45 trang", "50 trang"],
+        "answer": "40 trang",
+        "hint": "Đọc: 15×4=60; còn lại: 100-60=40"
+      },
+      {
+        "id": "b13h005",
+        "type": "fill_blank",
+        "question": "Vườn trồng 5 hàng cây cam, mỗi hàng 8 cây. Hái được 18 quả mỗi cây. Tổng quả hái __ quả",
+        "answer": "720",
+        "hint": "Số cây: 5×8=40; số quả: 40×18=720"
+      },
+      {
+        "id": "b13h006",
+        "type": "multiple_choice",
+        "question": "Hộp A có 24 viên bi, hộp B có ít hơn hộp A 8 viên. Tổng hai hộp có bao nhiêu viên?",
+        "options": ["38 viên", "40 viên", "42 viên", "44 viên"],
+        "answer": "40 viên",
+        "hint": "B = 24-8 = 16; Tổng = 24+16 = 40"
+      },
+      {
+        "id": "b13h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp phép tính theo kết quả từ nhỏ đến lớn:",
+        "items": ["3 × 8", "40 ÷ 5", "12 + 15", "50 - 10"],
+        "answer": ["40 ÷ 5", "3 × 8", "12 + 15", "50 - 10"],
+        "hint": "8 < 24 < 27 < 40"
+      },
+      {
+        "id": "b13h008",
+        "type": "true_false",
+        "question": "Mua 5 quyển sách 8.000đ/quyển và 3 cây bút 3.000đ/cây, tổng cộng 49.000 đồng.",
+        "answer": "true",
+        "hint": "5×8.000 + 3×3.000 = 40.000 + 9.000 = 49.000 ✓"
+      },
+      {
+        "id": "b13h009",
+        "type": "fill_blank",
+        "question": "Cửa hàng có 120 cái áo, bán đi 45 cái buổi sáng và 38 cái buổi chiều. Còn __ cái",
+        "answer": "37",
+        "hint": "120 - 45 - 38 = 37"
+      },
+      {
+        "id": "b13h010",
+        "type": "multiple_choice",
+        "question": "Bể cá có 4 hàng, mỗi hàng 9 con. Chết 6 con. Còn bao nhiêu con cá?",
+        "options": ["28 con", "30 con", "32 con", "36 con"],
+        "answer": "30 con",
+        "hint": "4×9 = 36; 36-6 = 30 con"
+      }
+    ]
+  }
+}

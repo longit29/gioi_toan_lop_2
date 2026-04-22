@@ -139,8 +139,8 @@ Không build theo layer ngang (không làm tất cả components trước rồi 
 
 ---
 
-### Slice 6: Toàn bộ 9 Bài Còn Lại (2.5h)
-**Mục tiêu:** 300 câu hỏi đầy đủ
+### Slice 6: Toàn bộ 9 Bài Còn Lại — Bài 2–10 (2.5h)
+**Mục tiêu:** 300 câu hỏi đầy đủ (bài 1–10)
 
 **Việc cần làm:**
 1. `bai02.json` — Cộng trong phạm vi 1000 (30 câu, 4 loại)
@@ -157,6 +157,26 @@ Không build theo layer ngang (không làm tất cả components trước rồi 
 - Tất cả 10 bài có đủ 30 câu (10/mức)
 - Đáp án đều đúng (verify 5 câu ngẫu nhiên mỗi bài)
 - Câu hỏi phù hợp chương trình Chân Trời Sáng Tạo lớp 2
+
+---
+
+### Slice 8: 4 Bài Mới — Bài 11–14 [THÊM MỚI] (2h)
+**Mục tiêu:** 420 câu hỏi đầy đủ, LessonMap hỗ trợ 14 bài
+
+**Việc cần làm:**
+1. `bai11.json` — Thời gian: đọc đồng hồ (giờ đúng, giờ rưỡi, giờ kém), ngày/tháng
+2. `bai12.json` — Tiền Việt Nam: nhận biết 200đ–500.000đ, cộng/trừ tiền đơn giản
+3. `bai13.json` — Giải toán có lời văn: bài toán 1–2 bước với 4 phép tính
+4. `bai14.json` — Ôn tập: mix câu từ các chủ đề bài 1–10, tăng độ khó dần
+5. Kiểm tra `LessonMap.jsx` — render dynamic theo số bài thực tế (không hardcode 10)
+
+**Acceptance criteria:**
+- 4 file JSON đủ 30 câu/file (120 câu mới)
+- Đáp án verify 5 câu ngẫu nhiên mỗi bài
+- LessonMap hiển thị đủ 14 đảo không vỡ layout
+- Tổng 420 câu hỏi
+
+**Dependencies:** Slice 6 phải xong trước
 
 ---
 
@@ -178,7 +198,7 @@ Không build theo layer ngang (không làm tất cả components trước rồi 
 - Không có JS error trong console
 
 **CHECKPOINT 2 — Cuối ngày 2:**
-- [ ] Tất cả 10 bài chơi được
+- [ ] Tất cả 14 bài chơi được
 - [ ] Âm thanh + mascot + confetti hoạt động
 - [ ] Bản đồ lock/unlock đúng
 - [ ] Responsive OK trên mobile
@@ -202,4 +222,4 @@ Không build theo layer ngang (không làm tất cả components trước rồi 
 
 ---
 
-*Plan version: 1.0 — 2026-04-20*
+*Plan version: 1.1 — 2026-04-22 (thêm Slice 8: bài 11–14)*

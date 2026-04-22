@@ -10,7 +10,7 @@ Mục tiêu: bé **thích học** hơn là bị ép học — giao diện, âm t
 
 ---
 
-## 2. Phạm vi MVP (10 Bài — 2 Ngày)
+## 2. Phạm vi MVP (14 Bài)
 
 ### Chủ đề theo Chân Trời Sáng Tạo:
 | # | Chủ đề | Nội dung |
@@ -25,6 +25,10 @@ Mục tiêu: bé **thích học** hơn là bị ép học — giao diện, âm t
 | 8 | Bảng chia 2, 3, 4, 5 | Ghi nhớ và áp dụng |
 | 9 | Đo lường | cm, dm, m, kg, lít — đọc và so sánh |
 | 10 | Hình học cơ bản | Nhận dạng hình vuông, chữ nhật, tam giác, tứ giác |
+| 11 | Thời gian | Đọc giờ, phút; ngày, tháng trong năm — [THÊM MỚI] |
+| 12 | Tiền Việt Nam | Nhận biết mệnh giá, tính tiền đơn giản — [THÊM MỚI] |
+| 13 | Giải toán có lời văn | Bài toán cộng, trừ, nhân, chia có lời văn — [THÊM MỚI] |
+| 14 | Ôn tập tổng hợp | Ôn lại toàn bộ chương trình lớp 2 — [THÊM MỚI] |
 
 ### Mỗi bài có:
 - 3 mức độ: **Dễ / Trung bình / Khó**
@@ -205,7 +209,7 @@ Bài chưa mở: khóa (cần ≥1 sao bài trước). Ngoại lệ: bài 1 luô
 
 ## 11. Acceptance Criteria
 
-- [ ] 10 bài, mỗi bài 3 mức, mỗi mức 10 câu → tổng 300 câu hỏi
+- [ ] 14 bài, mỗi bài 3 mức, mỗi mức 10 câu → tổng 420 câu hỏi
 - [ ] 4 dạng câu hỏi đều hoạt động đúng
 - [ ] Hệ thống sao + xu + huy hiệu hoạt động
 - [ ] Âm thanh SFX chạy khi đúng/sai
@@ -216,5 +220,5 @@ Bài chưa mở: khóa (cần ≥1 sao bài trước). Ngoại lệ: bài 1 luô
 
 ---
 
-*Spec version: 1.0 — 2026-04-20*
+*Spec version: 1.1 — 2026-04-22 (thêm bài 11–14)*
 *Stack: React 18 + Vite + Tailwind + Framer Motion + Howler.js*

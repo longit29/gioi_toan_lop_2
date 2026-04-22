@@ -9,6 +9,10 @@ export const LESSONS_META = [
   { id: 'bai08', title: 'Bảng chia 2, 3, 4, 5', icon: '🏆', color: '#A29BFE', bgColor: '#ECEAFF' },
   { id: 'bai09', title: 'Đo lường', icon: '📏', color: '#FD79A8', bgColor: '#FFE0EE' },
   { id: 'bai10', title: 'Hình học cơ bản', icon: '🔷', color: '#FDCB6E', bgColor: '#FFF5D8' },
+  { id: 'bai11', title: 'Thời gian', icon: '⏰', color: '#E17055', bgColor: '#FFE8E0' },
+  { id: 'bai12', title: 'Tiền Việt Nam', icon: '💰', color: '#00B894', bgColor: '#D8F5EE' },
+  { id: 'bai13', title: 'Giải toán có lời văn', icon: '📝', color: '#6C5CE7', bgColor: '#EDE9FF' },
+  { id: 'bai14', title: 'Ôn tập tổng hợp', icon: '🏆', color: '#FDCB6E', bgColor: '#FFF8E0' },
 ]
 
 // Static imports for all lessons (required for Vite bundling)
@@ -22,8 +26,12 @@ import bai07 from './bai07.json'
 import bai08 from './bai08.json'
 import bai09 from './bai09.json'
 import bai10 from './bai10.json'
+import bai11 from './bai11.json'
+import bai12 from './bai12.json'
+import bai13 from './bai13.json'
+import bai14 from './bai14.json'
 
-const LESSON_MAP = { bai01, bai02, bai03, bai04, bai05, bai06, bai07, bai08, bai09, bai10 }
+const LESSON_MAP = { bai01, bai02, bai03, bai04, bai05, bai06, bai07, bai08, bai09, bai10, bai11, bai12, bai13, bai14 }
 
 export function loadLesson(lessonId) {
   return Promise.resolve(LESSON_MAP[lessonId] || null)

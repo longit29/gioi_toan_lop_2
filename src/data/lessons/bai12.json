@@ -1,0 +1,240 @@
+{
+  "id": "bai12",
+  "title": "Tiền Việt Nam",
+  "icon": "💰",
+  "color": "#00B894",
+  "levels": {
+    "easy": [
+      {
+        "id": "b12e001",
+        "type": "multiple_choice",
+        "question": "Tờ tiền nào có giá trị lớn nhất?",
+        "options": ["1.000 đồng", "2.000 đồng", "5.000 đồng", "500 đồng"],
+        "answer": "5.000 đồng",
+        "hint": "So sánh các số: 500 < 1.000 < 2.000 < 5.000"
+      },
+      {
+        "id": "b12e002",
+        "type": "multiple_choice",
+        "question": "An có 2 tờ 1.000 đồng. An có tất cả bao nhiêu tiền?",
+        "options": ["1.000 đồng", "2.000 đồng", "3.000 đồng", "4.000 đồng"],
+        "answer": "2.000 đồng",
+        "hint": "1.000 + 1.000 = 2.000 đồng"
+      },
+      {
+        "id": "b12e003",
+        "type": "fill_blank",
+        "question": "1 tờ 5.000 đồng = __ tờ 1.000 đồng",
+        "answer": "5",
+        "hint": "5.000 ÷ 1.000 = 5"
+      },
+      {
+        "id": "b12e004",
+        "type": "true_false",
+        "question": "2.000 đồng lớn hơn 1.500 đồng",
+        "answer": "true",
+        "hint": "2.000 > 1.500"
+      },
+      {
+        "id": "b12e005",
+        "type": "multiple_choice",
+        "question": "Mua 1 cây bút giá 3.000 đồng, bạn đưa tờ 5.000 đồng. Được trả lại bao nhiêu?",
+        "options": ["1.000 đồng", "2.000 đồng", "3.000 đồng", "5.000 đồng"],
+        "answer": "2.000 đồng",
+        "hint": "5.000 - 3.000 = 2.000 đồng"
+      },
+      {
+        "id": "b12e006",
+        "type": "fill_blank",
+        "question": "2 tờ 2.000 đồng + 1 tờ 1.000 đồng = __ đồng",
+        "answer": "5000",
+        "hint": "2.000 + 2.000 + 1.000 = 5.000"
+      },
+      {
+        "id": "b12e007",
+        "type": "true_false",
+        "question": "5 tờ 1.000 đồng bằng 1 tờ 5.000 đồng",
+        "answer": "true",
+        "hint": "5 × 1.000 = 5.000 đồng"
+      },
+      {
+        "id": "b12e008",
+        "type": "multiple_choice",
+        "question": "Nam có 3.000 đồng, mẹ cho thêm 2.000 đồng. Nam có tất cả bao nhiêu?",
+        "options": ["4.000 đồng", "5.000 đồng", "6.000 đồng", "7.000 đồng"],
+        "answer": "5.000 đồng",
+        "hint": "3.000 + 2.000 = 5.000 đồng"
+      },
+      {
+        "id": "b12e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["5.000đ", "500đ", "2.000đ", "1.000đ"],
+        "answer": ["500đ", "1.000đ", "2.000đ", "5.000đ"],
+        "hint": "So sánh giá trị các mệnh giá"
+      },
+      {
+        "id": "b12e010",
+        "type": "multiple_choice",
+        "question": "Hoa có 4.000 đồng, mua kẹo hết 1.500 đồng. Còn lại bao nhiêu?",
+        "options": ["2.000 đồng", "2.500 đồng", "3.000 đồng", "3.500 đồng"],
+        "answer": "2.500 đồng",
+        "hint": "4.000 - 1.500 = 2.500 đồng"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b12m001",
+        "type": "multiple_choice",
+        "question": "Mua vở 8.000 đồng và bút 4.000 đồng. Tổng cộng bao nhiêu?",
+        "options": ["10.000 đồng", "11.000 đồng", "12.000 đồng", "13.000 đồng"],
+        "answer": "12.000 đồng",
+        "hint": "8.000 + 4.000 = 12.000 đồng"
+      },
+      {
+        "id": "b12m002",
+        "type": "fill_blank",
+        "question": "Có 10.000 đồng, mua đồ chơi 6.500 đồng. Còn lại __ đồng",
+        "answer": "3500",
+        "hint": "10.000 - 6.500 = 3.500 đồng"
+      },
+      {
+        "id": "b12m003",
+        "type": "true_false",
+        "question": "2 tờ 5.000 đồng bằng 1 tờ 10.000 đồng",
+        "answer": "true",
+        "hint": "5.000 × 2 = 10.000 đồng"
+      },
+      {
+        "id": "b12m004",
+        "type": "multiple_choice",
+        "question": "Bánh giá 7.000 đồng, kẹo giá 3.000 đồng. Đưa tờ 20.000 đồng, trả lại bao nhiêu?",
+        "options": ["8.000 đồng", "10.000 đồng", "12.000 đồng", "14.000 đồng"],
+        "answer": "10.000 đồng",
+        "hint": "7.000 + 3.000 = 10.000, trả lại 20.000 - 10.000 = 10.000"
+      },
+      {
+        "id": "b12m005",
+        "type": "fill_blank",
+        "question": "3 tờ 5.000 đồng = __ đồng",
+        "answer": "15000",
+        "hint": "3 × 5.000 = 15.000 đồng"
+      },
+      {
+        "id": "b12m006",
+        "type": "multiple_choice",
+        "question": "Mỗi ngày tiết kiệm 2.000 đồng. Sau 5 ngày có bao nhiêu tiền?",
+        "options": ["7.000 đồng", "8.000 đồng", "10.000 đồng", "12.000 đồng"],
+        "answer": "10.000 đồng",
+        "hint": "2.000 × 5 = 10.000 đồng"
+      },
+      {
+        "id": "b12m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["10.000đ", "500đ", "50.000đ", "5.000đ"],
+        "answer": ["50.000đ", "10.000đ", "5.000đ", "500đ"],
+        "hint": "50.000 > 10.000 > 5.000 > 500"
+      },
+      {
+        "id": "b12m008",
+        "type": "true_false",
+        "question": "4 tờ 2.000 đồng nhiều hơn 1 tờ 10.000 đồng",
+        "answer": "false",
+        "hint": "4 × 2.000 = 8.000 < 10.000"
+      },
+      {
+        "id": "b12m009",
+        "type": "fill_blank",
+        "question": "Mua 3 cái bánh, mỗi cái 4.000 đồng. Tổng __ đồng",
+        "answer": "12000",
+        "hint": "3 × 4.000 = 12.000 đồng"
+      },
+      {
+        "id": "b12m010",
+        "type": "multiple_choice",
+        "question": "Lan có 15.000 đồng, mua sách hết 9.000 đồng. Còn bao nhiêu?",
+        "options": ["5.000 đồng", "6.000 đồng", "7.000 đồng", "8.000 đồng"],
+        "answer": "6.000 đồng",
+        "hint": "15.000 - 9.000 = 6.000 đồng"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b12h001",
+        "type": "multiple_choice",
+        "question": "Mua 4 quyển vở, mỗi quyển 5.000 đồng và 2 cây bút 3.000 đồng/cây. Đưa 50.000 đồng, trả lại?",
+        "options": ["18.000 đồng", "24.000 đồng", "28.000 đồng", "32.000 đồng"],
+        "answer": "24.000 đồng",
+        "hint": "4×5.000 + 2×3.000 = 20.000 + 6.000 = 26.000; trả lại 50.000 - 26.000 = 24.000"
+      },
+      {
+        "id": "b12h002",
+        "type": "fill_blank",
+        "question": "Mỗi tuần tiết kiệm 5.000 đồng. Sau 4 tuần có __ đồng",
+        "answer": "20000",
+        "hint": "5.000 × 4 = 20.000 đồng"
+      },
+      {
+        "id": "b12h003",
+        "type": "true_false",
+        "question": "5 tờ 10.000 đồng = 2 tờ 20.000 đồng + 1 tờ 10.000 đồng",
+        "answer": "true",
+        "hint": "50.000 = 40.000 + 10.000 = 50.000 ✓"
+      },
+      {
+        "id": "b12h004",
+        "type": "multiple_choice",
+        "question": "Hộp bút sáp 12.000 đồng, giảm giá 2.000 đồng. Phải trả bao nhiêu?",
+        "options": ["8.000 đồng", "10.000 đồng", "12.000 đồng", "14.000 đồng"],
+        "answer": "10.000 đồng",
+        "hint": "12.000 - 2.000 = 10.000 đồng"
+      },
+      {
+        "id": "b12h005",
+        "type": "fill_blank",
+        "question": "Chia đều 18.000 đồng cho 3 bạn. Mỗi bạn được __ đồng",
+        "answer": "6000",
+        "hint": "18.000 ÷ 3 = 6.000 đồng"
+      },
+      {
+        "id": "b12h006",
+        "type": "multiple_choice",
+        "question": "Ba mua cam 15.000 đồng, táo 12.000 đồng, ổi 8.000 đồng. Tổng cộng bao nhiêu?",
+        "options": ["33.000 đồng", "35.000 đồng", "37.000 đồng", "38.000 đồng"],
+        "answer": "35.000 đồng",
+        "hint": "15.000 + 12.000 + 8.000 = 35.000 đồng"
+      },
+      {
+        "id": "b12h007",
+        "type": "drag_drop",
+        "question": "Ghép các tờ tiền để được đúng 30.000 đồng:",
+        "items": ["20.000đ", "10.000đ", "15.000đ + 15.000đ", "3 tờ 10.000đ"],
+        "answer": ["20.000đ", "10.000đ"],
+        "hint": "20.000 + 10.000 = 30.000 đồng"
+      },
+      {
+        "id": "b12h008",
+        "type": "true_false",
+        "question": "Mua 5 gói kẹo 2.000 đồng/gói, đưa 20.000 đồng, trả lại 10.000 đồng",
+        "answer": "true",
+        "hint": "5×2.000 = 10.000; trả lại 20.000 - 10.000 = 10.000 ✓"
+      },
+      {
+        "id": "b12h009",
+        "type": "fill_blank",
+        "question": "Có 40.000 đồng, mua sách 25.000 đồng và bút 8.000 đồng. Còn lại __ đồng",
+        "answer": "7000",
+        "hint": "40.000 - 25.000 - 8.000 = 7.000 đồng"
+      },
+      {
+        "id": "b12h010",
+        "type": "multiple_choice",
+        "question": "Giá 1 cốc nước 4.000 đồng. Mua 4 cốc đưa tờ 20.000 đồng, trả lại?",
+        "options": ["2.000 đồng", "4.000 đồng", "6.000 đồng", "8.000 đồng"],
+        "answer": "4.000 đồng",
+        "hint": "4×4.000 = 16.000; trả lại 20.000 - 16.000 = 4.000"
+      }
+    ]
+  }
+}

@@ -55,7 +55,7 @@
 - [ ] Tích hợp badge check vào `Result.jsx`
 - [ ] Verify: ban đầu chỉ bài 1 mở; đạt sao → bài tiếp mở; huy hiệu xuất hiện
 
-### Slice 6: 9 Bài Còn Lại (2.5h)
+### Slice 6: 9 Bài Còn Lại — Bài 2–10 (2.5h)
 - [ ] `bai02.json` — Cộng trong phạm vi 1000 (30 câu, 4 loại)
 - [ ] `bai03.json` — Trừ trong phạm vi 1000
 - [ ] `bai04.json` — Làm quen phép nhân
@@ -66,6 +66,15 @@
 - [ ] `bai09.json` — Đo lường (cm, dm, m, kg, lít)
 - [ ] `bai10.json` — Hình học (hình vuông, chữ nhật, tam giác, tứ giác)
 - [ ] Verify đáp án: 5 câu random mỗi bài
+
+### Slice 8: 4 Bài Mới — Bài 11–14 [THÊM MỚI] (2h)
+- [ ] `bai11.json` — Thời gian (giờ, phút, ngày, tháng — 30 câu, 4 loại)
+- [ ] `bai12.json` — Tiền Việt Nam (mệnh giá, tính tiền — 30 câu, 4 loại)
+- [ ] `bai13.json` — Giải toán có lời văn (cộng/trừ/nhân/chia — 30 câu, 4 loại)
+- [ ] `bai14.json` — Ôn tập tổng hợp (mix toàn bộ chủ đề lớp 2 — 30 câu, 4 loại)
+- [ ] Kiểm tra `LessonMap.jsx` — đảm bảo render được 14 đảo (không hardcode 10)
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài mới
+- [ ] Acceptance: 420 câu hỏi tổng cộng
 
 ### Slice 7: Framer Motion + TTS + Responsive (2h)
 - [ ] `AnimatePresence` + `motion.div` cho page transitions (slide)
@@ -80,7 +89,7 @@
 ---
 
 ## Acceptance Criteria Cuối Cùng
-- [ ] 300 câu hỏi (10 bài × 3 mức × 10 câu)
+- [ ] 420 câu hỏi (14 bài × 3 mức × 10 câu)
 - [ ] 4 dạng câu hỏi hoạt động đúng
 - [ ] Stars + coins + badges hoạt động
 - [ ] SFX phát không crash

@@ -1,0 +1,239 @@
+{
+  "id": "bai14",
+  "title": "Ôn tập tổng hợp",
+  "icon": "🏆",
+  "color": "#FDCB6E",
+  "levels": {
+    "easy": [
+      {
+        "id": "b14e001",
+        "type": "multiple_choice",
+        "question": "Số nào đứng giữa 498 và 500?",
+        "options": ["497", "499", "501", "498"],
+        "answer": "499",
+        "hint": "Đếm: 498, 499, 500"
+      },
+      {
+        "id": "b14e002",
+        "type": "fill_blank",
+        "question": "245 + 135 = __",
+        "answer": "380",
+        "hint": "Cộng hàng đơn vị, hàng chục, hàng trăm"
+      },
+      {
+        "id": "b14e003",
+        "type": "multiple_choice",
+        "question": "1 tuần = bao nhiêu ngày?",
+        "options": ["5 ngày", "6 ngày", "7 ngày", "8 ngày"],
+        "answer": "7 ngày",
+        "hint": "Thứ Hai đến Chủ Nhật = 7 ngày"
+      },
+      {
+        "id": "b14e004",
+        "type": "true_false",
+        "question": "5 × 4 = 4 × 5",
+        "answer": "true",
+        "hint": "Phép nhân có tính chất giao hoán: a × b = b × a"
+      },
+      {
+        "id": "b14e005",
+        "type": "fill_blank",
+        "question": "30 ÷ 5 = __",
+        "answer": "6",
+        "hint": "5 × ? = 30"
+      },
+      {
+        "id": "b14e006",
+        "type": "multiple_choice",
+        "question": "Hình nào có 4 cạnh bằng nhau?",
+        "options": ["Tam giác", "Hình chữ nhật", "Hình vuông", "Hình tròn"],
+        "answer": "Hình vuông",
+        "hint": "Hình vuông có 4 cạnh đều bằng nhau"
+      },
+      {
+        "id": "b14e007",
+        "type": "multiple_choice",
+        "question": "800 - 250 = ?",
+        "options": ["450", "550", "600", "650"],
+        "answer": "550",
+        "hint": "800 - 250: trừ hàng chục trước, rồi hàng trăm"
+      },
+      {
+        "id": "b14e008",
+        "type": "true_false",
+        "question": "10 dm = 1 m",
+        "answer": "true",
+        "hint": "1 m = 10 dm"
+      },
+      {
+        "id": "b14e009",
+        "type": "fill_blank",
+        "question": "3 × 7 = __",
+        "answer": "21",
+        "hint": "Bảng nhân 3: 3×7 = 21"
+      },
+      {
+        "id": "b14e010",
+        "type": "multiple_choice",
+        "question": "Có 8 bông hoa mỗi bình, có 3 bình. Tất cả bao nhiêu bông hoa?",
+        "options": ["20 bông", "22 bông", "24 bông", "26 bông"],
+        "answer": "24 bông",
+        "hint": "8 × 3 = 24"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b14m001",
+        "type": "multiple_choice",
+        "question": "Số có 3 chữ số, hàng trăm là 6, hàng chục là 0, hàng đơn vị là 9. Đó là số nào?",
+        "options": ["609", "690", "906", "069"],
+        "answer": "609",
+        "hint": "6 hàng trăm + 0 hàng chục + 9 đơn vị = 609"
+      },
+      {
+        "id": "b14m002",
+        "type": "fill_blank",
+        "question": "456 + 278 = __",
+        "answer": "734",
+        "hint": "6+8=14 (nhớ 1), 5+7+1=13 (nhớ 1), 4+2+1=7"
+      },
+      {
+        "id": "b14m003",
+        "type": "multiple_choice",
+        "question": "Đồng hồ chỉ 10 giờ 30 phút. Sau 1 giờ 30 phút là mấy giờ?",
+        "options": ["11 giờ", "11 giờ 30", "12 giờ", "12 giờ 30"],
+        "answer": "12 giờ",
+        "hint": "10:30 + 1:30 = 12:00"
+      },
+      {
+        "id": "b14m004",
+        "type": "fill_blank",
+        "question": "4 × 8 = __",
+        "answer": "32",
+        "hint": "Bảng nhân 4: 4×8 = 32"
+      },
+      {
+        "id": "b14m005",
+        "type": "true_false",
+        "question": "Tam giác có 3 cạnh và 3 góc",
+        "answer": "true",
+        "hint": "Tam giác = 3 cạnh, 3 đỉnh, 3 góc"
+      },
+      {
+        "id": "b14m006",
+        "type": "multiple_choice",
+        "question": "Mua 5 gói bim bim 3.000đ/gói và 2 chai nước 4.000đ/chai. Tổng cộng?",
+        "options": ["20.000 đồng", "22.000 đồng", "23.000 đồng", "25.000 đồng"],
+        "answer": "23.000 đồng",
+        "hint": "5×3.000 + 2×4.000 = 15.000 + 8.000 = 23.000"
+      },
+      {
+        "id": "b14m007",
+        "type": "fill_blank",
+        "question": "45 ÷ 5 = __",
+        "answer": "9",
+        "hint": "5 × 9 = 45"
+      },
+      {
+        "id": "b14m008",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["5×6", "100÷4", "18+9", "40-8"],
+        "answer": ["18+9", "100÷4", "5×6", "40-8"],
+        "hint": "27 < 25 < 30 < 32 — sai, hãy tính: 27, 25, 30, 32 → 25 < 27 < 30 < 32"
+      },
+      {
+        "id": "b14m009",
+        "type": "multiple_choice",
+        "question": "1 m = ? cm",
+        "options": ["10 cm", "100 cm", "1000 cm", "50 cm"],
+        "answer": "100 cm",
+        "hint": "1 m = 100 cm"
+      },
+      {
+        "id": "b14m010",
+        "type": "true_false",
+        "question": "Số lớn nhất có 3 chữ số là 999",
+        "answer": "true",
+        "hint": "Sau 999 là 1000, đã là số có 4 chữ số"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b14h001",
+        "type": "multiple_choice",
+        "question": "Trường có 4 lớp, mỗi lớp 35 học sinh. Tổng số học sinh là bao nhiêu?",
+        "options": ["120", "130", "140", "150"],
+        "answer": "140",
+        "hint": "4 × 35 = 140"
+      },
+      {
+        "id": "b14h002",
+        "type": "fill_blank",
+        "question": "735 - 468 = __",
+        "answer": "267",
+        "hint": "Mượn hàng chục và hàng trăm khi cần"
+      },
+      {
+        "id": "b14h003",
+        "type": "multiple_choice",
+        "question": "Tiết kiệm mỗi tuần 15.000 đồng. Sau 6 tuần tiết kiệm được bao nhiêu?",
+        "options": ["80.000 đồng", "90.000 đồng", "95.000 đồng", "100.000 đồng"],
+        "answer": "90.000 đồng",
+        "hint": "15.000 × 6 = 90.000"
+      },
+      {
+        "id": "b14h004",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật dài 8 cm, rộng 5 cm. Chu vi = __ cm",
+        "answer": "26",
+        "hint": "Chu vi = (dài + rộng) × 2 = (8+5) × 2 = 26"
+      },
+      {
+        "id": "b14h005",
+        "type": "true_false",
+        "question": "Hôm nay thứ Ba ngày 15 tháng 4. Một tuần sau là thứ Ba ngày 22 tháng 4.",
+        "answer": "true",
+        "hint": "15 + 7 = 22, cùng thứ Ba ✓"
+      },
+      {
+        "id": "b14h006",
+        "type": "multiple_choice",
+        "question": "Có 72 học sinh chia đều thành các nhóm 8 người. Có bao nhiêu nhóm?",
+        "options": ["7 nhóm", "8 nhóm", "9 nhóm", "10 nhóm"],
+        "answer": "9 nhóm",
+        "hint": "72 ÷ 8 = 9"
+      },
+      {
+        "id": "b14h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["3×9", "100-73", "48÷4", "15+13"],
+        "answer": ["3×9", "15+13", "100-73", "48÷4"],
+        "hint": "27 > 28? Tính: 27, 27, 12, 28 → 28 > 27 = 27 > 12"
+      },
+      {
+        "id": "b14h008",
+        "type": "fill_blank",
+        "question": "Cửa hàng có 200 quyển sách. Bán đi 3 ngày, mỗi ngày 25 quyển. Còn __ quyển",
+        "answer": "125",
+        "hint": "3 × 25 = 75; 200 - 75 = 125"
+      },
+      {
+        "id": "b14h009",
+        "type": "multiple_choice",
+        "question": "Bể nước dung tích 500 lít. Đã có 235 lít. Cần thêm bao nhiêu lít nữa để đầy?",
+        "options": ["255 lít", "265 lít", "275 lít", "285 lít"],
+        "answer": "265 lít",
+        "hint": "500 - 235 = 265 lít"
+      },
+      {
+        "id": "b14h010",
+        "type": "true_false",
+        "question": "Hình vuông có cạnh 6 cm thì chu vi bằng 24 cm",
+        "answer": "true",
+        "hint": "Chu vi hình vuông = 4 × cạnh = 4 × 6 = 24 cm ✓"
+      }
+    ]
+  }
+}
