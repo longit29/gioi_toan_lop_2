@@ -20,7 +20,11 @@ export default function Home({ lessons = DEFAULT_META }) {
 
   return (
     <div className="min-h-screen font-nunito" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
-      <Header muted={muted} onToggleMute={toggleMute} />
+      <Header
+        title={isTiengViet ? '📚 Giỏi Tiếng Việt Lớp 2' : '🐰 Giỏi Toán Lớp 2'}
+        muted={muted}
+        onToggleMute={toggleMute}
+      />
 
       {/* Hero */}
       <div className="flex flex-col items-center pt-6 pb-4 px-4">

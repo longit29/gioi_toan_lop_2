@@ -25,6 +25,28 @@ function renderHome(lessons) {
   )
 }
 
+describe('Home Header banner theo môn học', () => {
+  beforeEach(() => localStorage.clear())
+
+  it('Header hiển thị "Giỏi Toán" khi môn Toán', () => {
+    renderHome(toanLessons)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Toán/i)
+  })
+
+  it('Header hiển thị "Tiếng Việt" khi môn Tiếng Việt', () => {
+    renderHome(tiengVietLessons)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Tiếng Việt/i)
+  })
+
+  it('Header không hiển thị "Toán" khi môn Tiếng Việt', () => {
+    renderHome(tiengVietLessons)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).not.toMatch(/Toán/)
+  })
+})
+
 describe('Home subtitle theo môn học', () => {
   beforeEach(() => localStorage.clear())
 
