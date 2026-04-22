@@ -9,7 +9,9 @@
       "Bash(npm audit:*)",
       "Bash(node -e \":*)",
       "Bash(ls D:/workspace/ClaudeKit/vibe_plugin1/gioi_toan_lop_2/*.md)",
-      "mcp__code-review-graph__detect_changes_tool"
+      "mcp__code-review-graph__detect_changes_tool",
+      "mcp__code-review-graph__semantic_search_nodes_tool",
+      "Bash(grep -n \"fill_blank\" D:/workspace/ClaudeKit/vibe_plugin1/gioi_toan_lop_2/src/data/lessons/bai*.json)"
     ]
   }
 }

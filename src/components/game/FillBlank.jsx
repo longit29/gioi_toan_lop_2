@@ -4,6 +4,8 @@ export default function FillBlank({ question, onAnswer, showFeedback, selectedAn
   const [value, setValue] = useState('')
   const inputRef = useRef(null)
 
+  const isNumeric = /^\d+$/.test(String(question.answer).trim())
+
   // Reset when question changes or feedback clears
   useEffect(() => {
     setValue('')
@@ -38,15 +40,15 @@ export default function FillBlank({ question, onAnswer, showFeedback, selectedAn
         <input
           ref={inputRef}
           type="text"
-          inputMode="numeric"
+          inputMode={isNumeric ? 'numeric' : 'text'}
           value={displayValue}
           onChange={e => {
             if (showFeedback) return
-            setValue(e.target.value.replace(/[^0-9]/g, ''))
+            setValue(isNumeric ? e.target.value.replace(/[^0-9]/g, '') : e.target.value)
           }}
           onKeyDown={handleKey}
           disabled={showFeedback}
-          placeholder="Nhập số..."
+          placeholder={isNumeric ? 'Nhập số...' : 'Nhập chữ...'}
           className={`flex-1 text-center text-2xl font-extrabold rounded-2xl border-4 p-4 outline-none transition-all ${
             showFeedback
               ? isCorrect
