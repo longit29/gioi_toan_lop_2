@@ -1,0 +1,45 @@
+{
+  "id": "bai11",
+  "title": "Thống kê biểu đồ tranh",
+  "icon": "📊",
+  "color": "#00B894",
+  "bgColor": "#D8F5EE",
+  "levels": {
+    "easy": [
+      {"id": "b11e001", "type": "multiple_choice", "question": "Biểu đồ tranh cho thấy: Táo 🍎🍎🍎, Cam 🍊🍊, Chuối 🍌🍌🍌🍌. Loại quả nào nhiều nhất?", "options": ["Táo", "Cam", "Chuối", "Bằng nhau"], "answer": "Chuối", "hint": "Chuối có 4 hình = nhiều nhất"},
+      {"id": "b11e002", "type": "multiple_choice", "question": "Biểu đồ: Mèo 🐱🐱🐱🐱, Chó 🐶🐶🐶, Thỏ 🐰🐰. Có bao nhiêu con mèo?", "options": ["2 con", "3 con", "4 con", "5 con"], "answer": "4 con", "hint": "Đếm số hình mèo: 4 con"},
+      {"id": "b11e003", "type": "multiple_choice", "question": "Biểu đồ: Đỏ ❤❤❤, Vàng 💛💛💛💛💛, Xanh 💙💙. Màu nào ít nhất?", "options": ["Đỏ", "Vàng", "Xanh", "Bằng nhau"], "answer": "Xanh", "hint": "Xanh chỉ có 2 hình = ít nhất"},
+      {"id": "b11e004", "type": "multiple_choice", "question": "Biểu đồ số sách đọc trong tuần: Thứ 2: 📚📚📚, Thứ 3: 📚📚, Thứ 4: 📚📚📚📚. Tổng sách đọc cả 3 ngày là bao nhiêu?", "options": ["7 quyển", "8 quyển", "9 quyển", "10 quyển"], "answer": "9 quyển", "hint": "3 + 2 + 4 = 9 quyển"},
+      {"id": "b11e005", "type": "multiple_choice", "question": "Biểu đồ: Lớp 3A: ⭐⭐⭐⭐⭐, Lớp 3B: ⭐⭐⭐. Lớp 3A nhiều hơn lớp 3B bao nhiêu?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "5 - 3 = 2"},
+      {"id": "b11e006", "type": "fill_blank", "question": "Biểu đồ: Bóng đỏ 🔴🔴🔴🔴, Bóng xanh 🔵🔵🔵. Tổng số bóng là ?", "answer": "7", "hint": "4 + 3 = 7 quả bóng"},
+      {"id": "b11e007", "type": "fill_blank", "question": "Biểu đồ: Gà 🐔🐔🐔🐔🐔, Vịt 🦆🦆🦆. Gà nhiều hơn vịt ? con", "answer": "2", "hint": "5 - 3 = 2 con"},
+      {"id": "b11e008", "type": "fill_blank", "question": "Biểu đồ điểm 10: Nam 🌟🌟🌟🌟, Nữ 🌟🌟🌟🌟🌟🌟. Tổng điểm 10 là ?", "answer": "10", "hint": "4 + 6 = 10"},
+      {"id": "b11e009", "type": "true_false", "question": "Nếu biểu đồ tranh 1 hình = 2 con, và có 3 hình, thì tổng là 6 con.", "answer": "true", "hint": "3 hình × 2 con/hình = 6 con"},
+      {"id": "b11e010", "type": "drag_drop", "question": "Xếp các loại quả theo số lượng tăng dần (Táo: 5, Cam: 3, Xoài: 7, Bưởi: 2):", "items": ["Táo (5)", "Cam (3)", "Xoài (7)", "Bưởi (2)"], "answer": ["Bưởi (2)", "Cam (3)", "Táo (5)", "Xoài (7)"], "hint": "2 < 3 < 5 < 7"}
+    ],
+    "medium": [
+      {"id": "b11m001", "type": "multiple_choice", "question": "Biểu đồ số học sinh giỏi: 3A: 8 em, 3B: 6 em, 3C: 10 em. Lớp nào nhiều học sinh giỏi nhất?", "options": ["3A", "3B", "3C", "Bằng nhau"], "answer": "3C", "hint": "3C có 10 em = nhiều nhất"},
+      {"id": "b11m002", "type": "multiple_choice", "question": "Biểu đồ: 1 hình = 5 quả. Cây A có 3 hình, cây B có 4 hình. Cây B có bao nhiêu quả?", "options": ["4 quả", "9 quả", "15 quả", "20 quả"], "answer": "20 quả", "hint": "Cây B: 4 hình × 5 quả = 20 quả"},
+      {"id": "b11m003", "type": "multiple_choice", "question": "Biểu đồ số sách: T2: 6, T3: 4, T4: 8, T5: 5. Trung bình mỗi ngày đọc bao nhiêu quyển?", "options": ["5 quyển", "5,75 quyển", "6 quyển", "23 quyển"], "answer": "5,75 quyển", "hint": "Tổng: 6+4+8+5=23; Trung bình: 23÷4 ≈ 5,75"},
+      {"id": "b11m004", "type": "multiple_choice", "question": "Biểu đồ: 1 hình = 3 học sinh. Lớp A có 4 hình, lớp B có 6 hình. Tổng học sinh hai lớp?", "options": ["10 em", "24 em", "30 em", "36 em"], "answer": "30 em", "hint": "A: 4×3=12; B: 6×3=18; Tổng = 30 em"},
+      {"id": "b11m005", "type": "multiple_choice", "question": "Biểu đồ sản xuất cam: Tháng 1: 50 kg, Tháng 2: 70 kg, Tháng 3: 60 kg. Tháng nào sản xuất nhiều nhất?", "options": ["Tháng 1", "Tháng 2", "Tháng 3", "Bằng nhau"], "answer": "Tháng 2", "hint": "70 kg > 60 kg > 50 kg → Tháng 2 nhiều nhất"},
+      {"id": "b11m006", "type": "fill_blank", "question": "Biểu đồ: 1 hình = 4 con. Có 5 hình. Tổng số con = ?", "answer": "20", "hint": "5 × 4 = 20 con"},
+      {"id": "b11m007", "type": "fill_blank", "question": "Biểu đồ học sinh thích môn: Toán: 15, Văn: 12, Anh: 8. Tổng học sinh = ?", "answer": "35", "hint": "15 + 12 + 8 = 35 học sinh"},
+      {"id": "b11m008", "type": "fill_blank", "question": "1 hình = 10 sản phẩm. Công nhân A làm 4 hình, công nhân B làm 3 hình. A làm nhiều hơn B ? sản phẩm", "answer": "10", "hint": "A: 40, B: 30; 40 - 30 = 10 sản phẩm"},
+      {"id": "b11m009", "type": "true_false", "question": "Nếu biểu đồ có 1 hình = 5 con vật, thì 7 hình = 35 con vật.", "answer": "true", "hint": "7 × 5 = 35 con vật"},
+      {"id": "b11m010", "type": "drag_drop", "question": "Xếp các lớp theo số học sinh giỏi giảm dần (3A: 12, 3B: 9, 3C: 15, 3D: 6):", "items": ["3A (12)", "3B (9)", "3C (15)", "3D (6)"], "answer": ["3C (15)", "3A (12)", "3B (9)", "3D (6)"], "hint": "15 > 12 > 9 > 6"}
+    ],
+    "hard": [
+      {"id": "b11h001", "type": "multiple_choice", "question": "Biểu đồ bán hàng: T1: 120, T2: 90, T3: 150, T4: 110. Tháng nào bán ít hơn trung bình?", "options": ["T1 và T2", "T2 và T4", "T1 và T4", "Chỉ T2"], "answer": "T2 và T4", "hint": "Trung bình = (120+90+150+110)÷4 = 117,5; T2=90 và T4=110 đều < 117,5"},
+      {"id": "b11h002", "type": "multiple_choice", "question": "Biểu đồ: 1 hình = 6 kg. Tháng 1: 4 hình, Tháng 2: 3 hình, Tháng 3: 5 hình. Tổng 3 tháng là bao nhiêu kg?", "options": ["12 kg", "36 kg", "72 kg", "48 kg"], "answer": "72 kg", "hint": "(4+3+5)×6 = 12×6 = 72 kg"},
+      {"id": "b11h003", "type": "multiple_choice", "question": "Biểu đồ số hoa bán được: Hồng: 45, Cúc: 30, Lan: 60. Tỉ lệ hoa Hồng so với tổng?", "options": ["1/3", "1/4", "3/9", "45/135"], "answer": "1/3", "hint": "Tổng = 45+30+60 = 135; 45/135 = 1/3"},
+      {"id": "b11h004", "type": "multiple_choice", "question": "Biểu đồ điểm kiểm tra: Loại Giỏi: 15 em, Khá: 10 em, TB: 5 em. Phần trăm học sinh giỏi là bao nhiêu?", "options": ["25%", "50%", "75%", "60%"], "answer": "50%", "hint": "Tổng = 30 em; Giỏi = 15/30 = 50%"},
+      {"id": "b11h005", "type": "multiple_choice", "question": "Biểu đồ: 1 hình = 8 sản phẩm. Tuần 1: 6 hình, Tuần 2 nhiều hơn tuần 1 là 2 hình. Tuần 2 có bao nhiêu sản phẩm?", "options": ["48", "56", "64", "16"], "answer": "64", "hint": "Tuần 2: 6+2=8 hình; 8×8=64 sản phẩm"},
+      {"id": "b11h006", "type": "fill_blank", "question": "Biểu đồ: 1 hình = 12 học sinh. Có 4 hình. Tổng học sinh = ?", "answer": "48", "hint": "4 × 12 = 48 học sinh"},
+      {"id": "b11h007", "type": "fill_blank", "question": "Biểu đồ bán cam: T1: 80 kg, T2: 120 kg, T3: 100 kg. Trung bình mỗi tháng = ? kg", "answer": "100", "hint": "(80 + 120 + 100) ÷ 3 = 300 ÷ 3 = 100 kg"},
+      {"id": "b11h008", "type": "fill_blank", "question": "Biểu đồ: Lớp A: 24 học sinh, Lớp B: 18 học sinh. 1 hình = 6 học sinh. Lớp A cần vẽ ? hình", "answer": "4", "hint": "24 ÷ 6 = 4 hình"},
+      {"id": "b11h009", "type": "true_false", "question": "Biểu đồ có T1: 60 kg, T2: 90 kg, T3: 75 kg. Trung bình 3 tháng là 75 kg.", "answer": "true", "hint": "(60 + 90 + 75) ÷ 3 = 225 ÷ 3 = 75 kg"},
+      {"id": "b11h010", "type": "drag_drop", "question": "Xếp các tháng theo sản lượng tăng dần (T1: 48, T2: 72, T3: 36, T4: 60):", "items": ["T1 (48)", "T2 (72)", "T3 (36)", "T4 (60)"], "answer": ["T3 (36)", "T1 (48)", "T4 (60)", "T2 (72)"], "hint": "36 < 48 < 60 < 72"}
+    ]
+  }
+}

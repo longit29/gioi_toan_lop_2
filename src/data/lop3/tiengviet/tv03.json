@@ -1,0 +1,45 @@
+{
+  "id": "tv03",
+  "title": "Chính tả vần khó oai/oay",
+  "icon": "🔤",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      { "id": "tv03e001", "type": "multiple_choice", "question": "Từ nào có vần \"oai\"?", "options": ["quả", "ngoại", "quét", "quà"], "answer": "ngoại", "hint": "ngoại = ng + oai = ngoại" },
+      { "id": "tv03e002", "type": "fill_blank", "question": "Điền vần đúng: ng___ ài (có nghĩa là bên ngoài)", "answer": "oại", "hint": "ngoài = ng + oài" },
+      { "id": "tv03e003", "type": "multiple_choice", "question": "Từ nào viết đúng chính tả?", "options": ["xoài", "soài", "xwài", "swoài"], "answer": "xoài", "hint": "xoài = x + oài" },
+      { "id": "tv03e004", "type": "true_false", "question": "Từ \"ngoại ô\" viết đúng chính tả.", "answer": "true", "hint": "ngoại = ng + oại, ô là nguyên âm" },
+      { "id": "tv03e005", "type": "multiple_choice", "question": "Từ nào có vần \"oay\"?", "options": ["xoáy", "xái", "xoá", "xoắn"], "answer": "xoáy", "hint": "xoáy = x + oáy" },
+      { "id": "tv03e006", "type": "fill_blank", "question": "Điền vần: qu___ (có nghĩa là xoay tròn)", "answer": "oay", "hint": "quoay = qu + oay" },
+      { "id": "tv03e007", "type": "true_false", "question": "\"Hình xoáy\" viết đúng chính tả.", "answer": "true", "hint": "xoáy = x + oáy, có dấu sắc" },
+      { "id": "tv03e008", "type": "multiple_choice", "question": "Chọn từ điền vào: Bông hoa ___ tròn theo gió.", "options": ["quoay", "xoay", "soay", "loay"], "answer": "xoay", "hint": "xoay có nghĩa là quay tròn" },
+      { "id": "tv03e009", "type": "fill_blank", "question": "Điền từ đúng: Hải ___ là vùng biển rộng lớn", "answer": "ngoại", "hint": "Hải ngoại = bên ngoài biển" },
+      { "id": "tv03e010", "type": "multiple_choice", "question": "Từ nào KHÔNG có vần \"oai\"?", "options": ["ngoài", "ngoại", "xoài", "soai"], "answer": "soai", "hint": "soai không phải từ tiếng Việt có nghĩa" }
+    ],
+    "medium": [
+      { "id": "tv03m001", "type": "multiple_choice", "question": "Điền từ thích hợp: Cô ấy ___ chiếc nhẫn trên ngón tay.", "options": ["xoay", "xoáy", "quoay", "loay"], "answer": "xoay", "hint": "xoay = xoay vòng, đặt vào" },
+      { "id": "tv03m002", "type": "fill_blank", "question": "Viết từ có vần \"oai\" chỉ người thân: bà ___ (phía bên ngoài)", "answer": "ngoại", "hint": "bà ngoại = mẹ của mẹ" },
+      { "id": "tv03m003", "type": "multiple_choice", "question": "Câu nào dùng từ \"ngoại\" đúng nghĩa?", "options": ["Ông ngoại tôi rất hiền.", "Con mèo ngoại đang ngủ.", "Bông hoa ngoại đẹp.", "Cái bàn ngoại to."], "answer": "Ông ngoại tôi rất hiền.", "hint": "ông ngoại = ông phía bên mẹ" },
+      { "id": "tv03m004", "type": "true_false", "question": "\"Quả xoài\" và \"xoáy nước\" đều có vần oài/oáy.", "answer": "true", "hint": "xoài=oài, xoáy=oáy — cùng nhóm vần oai/oay" },
+      { "id": "tv03m005", "type": "fill_blank", "question": "Điền từ: Nước chảy tạo thành ___ xoáy tròn.", "answer": "vòng", "hint": "vòng xoáy = hình tròn xoay" },
+      { "id": "tv03m006", "type": "multiple_choice", "question": "Từ nào đồng nghĩa với \"xoay\"?", "options": ["quay", "thẳng", "đứng", "cong"], "answer": "quay", "hint": "xoay = quay = chuyển động tròn" },
+      { "id": "tv03m007", "type": "fill_blank", "question": "Điền chính tả: \"Xe máy ___ vòng qua khúc quanh.\" (xoay/soay)", "answer": "xoay", "hint": "xoay = x + oay, không phải soay" },
+      { "id": "tv03m008", "type": "multiple_choice", "question": "Câu nào viết đúng chính tả?", "options": ["Bà ngoại tôi ở quê.", "Bà nwoại tôi ở quê.", "Bà nngoại tôi ở quê.", "Bà ngwoại tôi ở quê."], "answer": "Bà ngoại tôi ở quê.", "hint": "ngoại = ng + oại" },
+      { "id": "tv03m009", "type": "true_false", "question": "\"Hải ngoại\" có nghĩa là bên ngoài lãnh thổ, ở nước ngoài.", "answer": "true", "hint": "hải ngoại = ngoài biển = ở nước ngoài" },
+      { "id": "tv03m010", "type": "fill_blank", "question": "Điền vần \"oai\" hay \"oay\": qu___ (xoay chiều)", "answer": "oay", "hint": "quoay = qu + oay (xoay chuyển hướng)" }
+    ],
+    "hard": [
+      { "id": "tv03h001", "type": "multiple_choice", "question": "Câu nào dùng từ có vần \"oai/oay\" đúng và hay nhất?", "options": ["Con sông xoáy quanh co.", "Con sông xoay tròn mãi.", "Dòng nước xoáy cuộn mạnh qua ghềnh đá.", "Nước xoài chảy nhanh."], "answer": "Dòng nước xoáy cuộn mạnh qua ghềnh đá.", "hint": "xoáy cuộn = vòng xoáy mạnh, hình ảnh sinh động nhất" },
+      { "id": "tv03h002", "type": "fill_blank", "question": "Điền từ có vần oai/oay vào chỗ trống: Đứa trẻ ___ hoài không làm được bài toán khó.", "answer": "loay", "hint": "loay hoay = cố làm nhưng không được" },
+      { "id": "tv03h003", "type": "multiple_choice", "question": "Từ \"loay hoay\" có nghĩa là gì?", "options": ["Làm việc nhanh và giỏi", "Cố sức làm nhưng lúng túng, không ra kết quả", "Đứng im không làm gì", "Vui chơi thoải mái"], "answer": "Cố sức làm nhưng lúng túng, không ra kết quả", "hint": "loay hoay = cố làm nhưng lúng túng, không đạt kết quả" },
+      { "id": "tv03h004", "type": "true_false", "question": "Cả \"xoài\" và \"xoáy\" đều bắt đầu bằng x và có vần oài/oáy.", "answer": "true", "hint": "xoài=x+oài, xoáy=x+oáy, cùng phụ âm đầu" },
+      { "id": "tv03h005", "type": "fill_blank", "question": "Đặt câu với từ \"ngoại ô\": Gia đình tôi sống ở ___.", "answer": "ngoại ô", "hint": "ngoại ô = vùng bên ngoài thành phố" },
+      { "id": "tv03h006", "type": "multiple_choice", "question": "Điền từ đúng: \"Chiếc chong chóng ___ trong gió.\" (xoay/xoáy/loay)", "options": ["xoay", "xoáy", "loay", "quoay"], "answer": "xoay", "hint": "xoay = chuyển động tròn nhẹ nhàng" },
+      { "id": "tv03h007", "type": "fill_blank", "question": "Điền chính tả vào câu: \"Em ___ người ra xem cánh đồng rộng lớn.\" (ngoảnh/ngwảnh)", "answer": "ngoảnh", "hint": "ngoảnh = ng + oảnh, quay đầu lại" },
+      { "id": "tv03h008", "type": "multiple_choice", "question": "Từ nào có vần \"oai\" nhưng nghĩa tiêu cực?", "options": ["ngoại", "xoài", "thoái", "hoài"], "answer": "thoái", "hint": "thoái lui = lùi lại, không tiến lên" },
+      { "id": "tv03h009", "type": "drag_drop", "question": "Sắp xếp từ để tạo câu đúng:", "items": ["tròn", "xoáy", "Nước", "thành", "vòng"], "answer": ["Nước", "xoáy", "thành", "vòng", "tròn"], "hint": "Nước xoáy thành vòng tròn." },
+      { "id": "tv03h010", "type": "fill_blank", "question": "Viết một câu có dùng từ \"xoay xở\" (tự lo liệu trong khó khăn):", "answer": "xoay xở", "hint": "xoay xở = tìm cách tự giải quyết, ví dụ: Mẹ xoay xở để lo cho cả nhà." }
+    ]
+  }
+}

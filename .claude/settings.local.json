@@ -19,7 +19,8 @@
       "Bash(mkdir -p src/data/lop2/toan src/data/lop2/tiengviet)",
       "Bash(cp src/data/lessons/*.json src/data/lop2/toan/)",
       "Bash(cp src/data/tiengviet/tv*.json src/data/lop2/tiengviet/)",
-      "Bash(cd:*)"
+      "Bash(cd:*)",
+      "Bash(ls \"D:\\\\workspace\\\\ClaudeKit\\\\vibe_plugin1\\\\gioi_toan_lop_2\\\\src\\\\data\\\\lop3\\\\toan\"\" 2>/dev/null && ls \"D:workspaceClaudeKitvibe_plugin1gioi_toan_lop_2srcdatalop3tiengviet\"\")"
     ]
   }
 }

@@ -2,13 +2,18 @@
 // Add new grades here as they become available (Slices 14–19)
 import { LESSONS_META as TOAN_LOP2_META, loadLesson as loadToanLop2 } from './lop2/toan/index'
 import { LESSONS_META as TV_LOP2_META, loadLesson as loadTVLop2 } from './lop2/tiengviet/index'
+import { LESSONS_META as TOAN_LOP3_META, loadLesson as loadToanLop3 } from './lop3/toan/index'
+import { LESSONS_META as TV_LOP3_META, loadLesson as loadTVLop3 } from './lop3/tiengviet/index'
 
 export const REGISTRY = {
   lop2: {
     toan: { meta: TOAN_LOP2_META, loadLesson: loadToanLop2 },
     tiengviet: { meta: TV_LOP2_META, loadLesson: loadTVLop2 },
   },
-  // lop3 added in Slice 14–15
+  lop3: {
+    toan: { meta: TOAN_LOP3_META, loadLesson: loadToanLop3 },
+    tiengviet: { meta: TV_LOP3_META, loadLesson: loadTVLop3 },
+  },
   // lop4 added in Slice 16–17
   // lop5 added in Slice 18–19
 }
@@ -28,7 +33,7 @@ export const GRADES = [
     emoji: '🦊',
     desc: 'Toán & Tiếng Việt lớp 3',
     gradient: 'from-orange-400 to-amber-500',
-    available: false,
+    available: true,
   },
   {
     id: 'lop4',

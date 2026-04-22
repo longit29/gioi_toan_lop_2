@@ -1,0 +1,243 @@
+{
+  "id": "bai03",
+  "title": "Bảng nhân 6, 7",
+  "icon": "✖️",
+  "color": "#6BCB77",
+  "bgColor": "#E0F7E3",
+  "levels": {
+    "easy": [
+      {
+        "id": "b03e001",
+        "type": "multiple_choice",
+        "question": "6 × 1 = ?",
+        "options": ["1", "6", "7", "12"],
+        "answer": "6",
+        "hint": "Số nào nhân với 1 cũng bằng chính nó: 6 × 1 = 6"
+      },
+      {
+        "id": "b03e002",
+        "type": "fill_blank",
+        "question": "6 × 2 = ?",
+        "answer": "12",
+        "hint": "6 + 6 = 12"
+      },
+      {
+        "id": "b03e003",
+        "type": "multiple_choice",
+        "question": "6 × 5 = ?",
+        "options": ["24", "30", "36", "42"],
+        "answer": "30",
+        "hint": "6 × 5 = 30 (đếm 6 bước 5 lần)"
+      },
+      {
+        "id": "b03e004",
+        "type": "true_false",
+        "question": "7 × 3 = 21",
+        "answer": "true",
+        "hint": "7 + 7 + 7 = 21"
+      },
+      {
+        "id": "b03e005",
+        "type": "multiple_choice",
+        "question": "7 × 2 = ?",
+        "options": ["12", "14", "16", "21"],
+        "answer": "14",
+        "hint": "7 + 7 = 14"
+      },
+      {
+        "id": "b03e006",
+        "type": "fill_blank",
+        "question": "6 × 3 = ?",
+        "answer": "18",
+        "hint": "6 + 6 + 6 = 18"
+      },
+      {
+        "id": "b03e007",
+        "type": "multiple_choice",
+        "question": "7 × 1 = ?",
+        "options": ["1", "7", "8", "14"],
+        "answer": "7",
+        "hint": "Số nào nhân với 1 cũng bằng chính nó: 7 × 1 = 7"
+      },
+      {
+        "id": "b03e008",
+        "type": "multiple_choice",
+        "question": "6 × 4 = ?",
+        "options": ["20", "24", "28", "30"],
+        "answer": "24",
+        "hint": "6 × 4 = 24 (6+6+6+6)"
+      },
+      {
+        "id": "b03e009",
+        "type": "drag_drop",
+        "question": "Ghép phép tính với kết quả đúng (sắp xếp kết quả theo thứ tự phép tính):",
+        "items": ["7×4", "6×6", "7×5"],
+        "answer": ["28", "36", "35"],
+        "hint": "7×4=28, 6×6=36, 7×5=35"
+      },
+      {
+        "id": "b03e010",
+        "type": "fill_blank",
+        "question": "7 × 4 = ?",
+        "answer": "28",
+        "hint": "7 × 4 = 7+7+7+7 = 28"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b03m001",
+        "type": "multiple_choice",
+        "question": "6 × 7 = ?",
+        "options": ["36", "42", "48", "54"],
+        "answer": "42",
+        "hint": "6 × 7 = 42 (bảng nhân 6)"
+      },
+      {
+        "id": "b03m002",
+        "type": "fill_blank",
+        "question": "7 × 8 = ?",
+        "answer": "56",
+        "hint": "7 × 8 = 56 (bảng nhân 7)"
+      },
+      {
+        "id": "b03m003",
+        "type": "multiple_choice",
+        "question": "6 × 9 = ?",
+        "options": ["48", "54", "60", "42"],
+        "answer": "54",
+        "hint": "6 × 9 = 54 (bảng nhân 6)"
+      },
+      {
+        "id": "b03m004",
+        "type": "true_false",
+        "question": "7 × 6 = 6 × 7",
+        "answer": "true",
+        "hint": "Tính chất giao hoán của phép nhân: a × b = b × a"
+      },
+      {
+        "id": "b03m005",
+        "type": "multiple_choice",
+        "question": "Mỗi bàn có 6 học sinh. 7 bàn có bao nhiêu học sinh?",
+        "options": ["36", "42", "48", "13"],
+        "answer": "42",
+        "hint": "7 bàn × 6 học sinh = 7 × 6 = 42 học sinh"
+      },
+      {
+        "id": "b03m006",
+        "type": "fill_blank",
+        "question": "7 × 9 = ?",
+        "answer": "63",
+        "hint": "7 × 9 = 63 (bảng nhân 7)"
+      },
+      {
+        "id": "b03m007",
+        "type": "multiple_choice",
+        "question": "6 × 8 = ?",
+        "options": ["42", "48", "54", "56"],
+        "answer": "48",
+        "hint": "6 × 8 = 48 (bảng nhân 6)"
+      },
+      {
+        "id": "b03m008",
+        "type": "multiple_choice",
+        "question": "Tìm x: x × 7 = 49",
+        "options": ["6", "7", "8", "9"],
+        "answer": "7",
+        "hint": "7 × 7 = 49"
+      },
+      {
+        "id": "b03m009",
+        "type": "drag_drop",
+        "question": "Sắp xếp kết quả từ nhỏ đến lớn:",
+        "items": ["7×7", "6×8", "7×6"],
+        "answer": ["7×6", "6×8", "7×7"],
+        "hint": "7×6=42, 6×8=48, 7×7=49"
+      },
+      {
+        "id": "b03m010",
+        "type": "fill_blank",
+        "question": "6 × 10 = ?",
+        "answer": "60",
+        "hint": "6 × 10 = 60 (thêm một chữ số 0)"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b03h001",
+        "type": "multiple_choice",
+        "question": "7 × 10 = ?",
+        "options": ["63", "70", "77", "17"],
+        "answer": "70",
+        "hint": "7 × 10 = 70 (thêm một chữ số 0)"
+      },
+      {
+        "id": "b03h002",
+        "type": "fill_blank",
+        "question": "Một tuần có 7 ngày. 6 tuần có bao nhiêu ngày?",
+        "answer": "42",
+        "hint": "6 tuần × 7 ngày = 6 × 7 = 42 ngày"
+      },
+      {
+        "id": "b03h003",
+        "type": "multiple_choice",
+        "question": "Tìm x: 6 × x = 54",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9",
+        "hint": "6 × 9 = 54"
+      },
+      {
+        "id": "b03h004",
+        "type": "true_false",
+        "question": "6 × 7 + 6 = 6 × 8",
+        "answer": "true",
+        "hint": "6×7+6=42+6=48, và 6×8=48"
+      },
+      {
+        "id": "b03h005",
+        "type": "multiple_choice",
+        "question": "Có 8 hộp bút, mỗi hộp có 6 cây. Tổng số bút là:",
+        "options": ["42", "48", "54", "56"],
+        "answer": "48",
+        "hint": "8 hộp × 6 cây = 8 × 6 = 48 cây"
+      },
+      {
+        "id": "b03h006",
+        "type": "fill_blank",
+        "question": "7 × 6 + 7 = 7 × ? = ?",
+        "answer": "49",
+        "hint": "7×6=42, 42+7=49=7×7"
+      },
+      {
+        "id": "b03h007",
+        "type": "multiple_choice",
+        "question": "Kết quả nào không phải là tích trong bảng nhân 6?",
+        "options": ["24", "42", "45", "54"],
+        "answer": "45",
+        "hint": "Bảng nhân 6: 6,12,18,24,30,36,42,48,54,60 — 45 không có trong danh sách"
+      },
+      {
+        "id": "b03h008",
+        "type": "multiple_choice",
+        "question": "Tổng của tất cả các tích trong bảng nhân 7 (7×1 đến 7×5) là:",
+        "options": ["105", "175", "245", "35"],
+        "answer": "105",
+        "hint": "7+14+21+28+35=105"
+      },
+      {
+        "id": "b03h009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["7×9", "6×10", "7×8"],
+        "answer": ["6×10", "7×8", "7×9"],
+        "hint": "6×10=60, 7×8=56, 7×9=63 → sắp xếp: 56, 60, 63"
+      },
+      {
+        "id": "b03h010",
+        "type": "fill_blank",
+        "question": "Một lớp có 6 hàng ghế, mỗi hàng 7 ghế. Bao nhiêu ghế tất cả?",
+        "answer": "42",
+        "hint": "6 × 7 = 42 ghế"
+      }
+    ]
+  }
+}

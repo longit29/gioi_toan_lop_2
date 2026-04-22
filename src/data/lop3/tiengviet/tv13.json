@@ -1,0 +1,45 @@
+{
+  "id": "tv13",
+  "title": "Dấu câu nâng cao",
+  "icon": "🖋️",
+  "color": "#636E72",
+  "bgColor": "#F0F0F0",
+  "levels": {
+    "easy": [
+      { "id": "tv13e001", "type": "multiple_choice", "question": "Dấu chấm lửng (…) dùng khi nào?", "options": ["Kết thúc câu kể", "Diễn đạt ý còn bỏ lửng, chưa nói hết", "Hỏi một điều gì đó", "Bày tỏ cảm xúc mạnh"], "answer": "Diễn đạt ý còn bỏ lửng, chưa nói hết", "hint": "Dấu … = ý còn dang dở, bỏ ngỏ" },
+      { "id": "tv13e002", "type": "true_false", "question": "Dấu hai chấm (:) dùng để giới thiệu, giải thích hoặc liệt kê.", "answer": "true", "hint": "VD: Em thích 3 màu: đỏ, vàng, xanh." },
+      { "id": "tv13e003", "type": "multiple_choice", "question": "Câu nào dùng dấu ngoặc kép đúng?", "options": ["Em nói: \"Tôi hiểu rồi.\"", "Em \"nói\" tôi hiểu.", "\"Em\" nói tôi hiểu.", "Em nói tôi \"hiểu\" rồi."], "answer": "Em nói: \"Tôi hiểu rồi.\"", "hint": "Dấu ngoặc kép đặt quanh lời nói trực tiếp" },
+      { "id": "tv13e004", "type": "fill_blank", "question": "Điền dấu câu: Mẹ hỏi___ \"Con ăn cơm chưa___\"", "answer": ":", "hint": "Dấu hai chấm (:) trước lời nói trực tiếp" },
+      { "id": "tv13e005", "type": "multiple_choice", "question": "Dấu gạch ngang (—) dùng để làm gì?", "options": ["Kết thúc câu", "Đánh dấu lời đối thoại hoặc phần chú thích", "Hỏi", "Liệt kê"], "answer": "Đánh dấu lời đối thoại hoặc phần chú thích", "hint": "— Bé nói: Mẹ ơi! // hoặc trong phần giải thích" },
+      { "id": "tv13e006", "type": "true_false", "question": "Dấu phẩy (,) dùng để ngăn cách các thành phần trong câu.", "answer": "true", "hint": "Dấu phẩy: ngăn cách liệt kê, trạng ngữ, mệnh đề phụ" },
+      { "id": "tv13e007", "type": "fill_blank", "question": "Câu cảm thán cần dùng dấu ___.", "answer": "chấm than", "hint": "Câu cảm thán = Ôi! Chà! Tuyệt vời! — kết thúc bằng !" },
+      { "id": "tv13e008", "type": "multiple_choice", "question": "Điền dấu câu đúng: \"Hôm nay trời đẹp___ em đi chơi.\" (câu kể thông thường)", "options": ["!", "?", ".", "…"], "answer": ".", "hint": "Câu kể = dấu chấm cuối câu" },
+      { "id": "tv13e009", "type": "true_false", "question": "Dấu hỏi (?) dùng ở cuối câu hỏi.", "answer": "true", "hint": "Câu hỏi luôn kết thúc bằng dấu hỏi" },
+      { "id": "tv13e010", "type": "multiple_choice", "question": "Câu nào dùng dấu câu sai?", "options": ["Hôm nay trời mưa.", "Bạn tên gì?", "Ôi, đẹp quá!", "Con mèo ngủ?"], "answer": "Con mèo ngủ?", "hint": "Con mèo ngủ là câu kể, phải dùng dấu chấm, không phải dấu hỏi" }
+    ],
+    "medium": [
+      { "id": "tv13m001", "type": "multiple_choice", "question": "Câu nào dùng dấu hai chấm đúng?", "options": ["Em có nhiều đồ chơi: búp bê, xe hơi, xếp hình.", "Em: có nhiều đồ chơi.", "Em có: nhiều đồ chơi.", "Em có nhiều: đồ chơi."], "answer": "Em có nhiều đồ chơi: búp bê, xe hơi, xếp hình.", "hint": "Hai chấm trước danh sách liệt kê" },
+      { "id": "tv13m002", "type": "fill_blank", "question": "Điền dấu câu: Bà nói___ \"Con ơi___ ăn cơm đi con___\"", "answer": ":", "hint": "Bà nói: (hai chấm) \"Con ơi, ăn cơm đi con!\"" },
+      { "id": "tv13m003", "type": "multiple_choice", "question": "Dấu chấm phẩy (;) dùng để làm gì?", "options": ["Kết thúc câu", "Ngăn cách 2 mệnh đề độc lập có liên quan", "Hỏi", "Cảm thán"], "answer": "Ngăn cách 2 mệnh đề độc lập có liên quan", "hint": "VD: Trời mưa to; mọi người vội trú vào nhà." },
+      { "id": "tv13m004", "type": "true_false", "question": "\"Anh ấy nói rằng anh ấy rất mệt...\" — Dấu ... thể hiện ý còn muốn nói thêm.", "answer": "true", "hint": "Dấu chấm lửng = ý bỏ ngỏ, còn nhiều điều chưa nói" },
+      { "id": "tv13m005", "type": "fill_blank", "question": "Điền dấu câu vào đoạn hội thoại: — Bạn đi đâu vậy___\n— Mình đi học về___", "answer": "?", "hint": "Câu hỏi (?) và câu trả lời (.)" },
+      { "id": "tv13m006", "type": "multiple_choice", "question": "Câu nào dùng dấu ngoặc đơn () đúng?", "options": ["Hà Nội (thủ đô Việt Nam) có nhiều hồ đẹp.", "Hà (Nội) có hồ đẹp.", "(Hà Nội) có hồ đẹp.", "Hà Nội có (hồ) đẹp."], "answer": "Hà Nội (thủ đô Việt Nam) có nhiều hồ đẹp.", "hint": "() = chú thích, giải thích thêm" },
+      { "id": "tv13m007", "type": "fill_blank", "question": "Sửa dấu câu: \"Hôm nay trời đẹp! em ra ngoài chơi!\" → \"Hôm nay trời đẹp___ em ra ngoài chơi.\"", "answer": ",", "hint": "Dấu phẩy ngăn trạng ngữ thời gian với phần còn lại" },
+      { "id": "tv13m008", "type": "multiple_choice", "question": "Đoạn văn nào dùng dấu câu đúng nhất?", "options": ["Mẹ về. Mang theo: cam, xoài bưởi. Em vui lắm?", "Mẹ về, mang theo cam, xoài và bưởi. Em rất vui!", "Mẹ về mang theo cam xoài bưởi em vui lắm.", "Mẹ về! Mang: theo cam, xoài, bưởi? Em vui!"], "answer": "Mẹ về, mang theo cam, xoài và bưởi. Em rất vui!", "hint": "Dấu phẩy đúng chỗ, kết câu đúng, cảm thán đúng" },
+      { "id": "tv13m009", "type": "true_false", "question": "Dấu gạch ngang trong hội thoại đặt ở đầu mỗi lượt lời của người nói.", "answer": "true", "hint": "— (gạch ngang) + lời thoại = cách viết đối thoại trong văn xuôi" },
+      { "id": "tv13m010", "type": "fill_blank", "question": "Điền dấu câu: \"Ôi___ đẹp quá___ Bầu trời hôm nay trong xanh và nắng vàng rực rỡ___\"", "answer": "!", "hint": "Ôi! đẹp quá! (cảm thán) + câu kể (dấu chấm)" }
+    ],
+    "hard": [
+      { "id": "tv13h001", "type": "multiple_choice", "question": "Đoạn hội thoại nào viết đúng quy cách?", "options": ["Bé hỏi: tại sao trời lại có mưa? Mẹ giải thích vì nước bốc hơi.", "— Tại sao trời lại có mưa? — bé hỏi.\n— Vì nước bốc hơi, lên cao gặp lạnh thành mây, rồi rơi xuống thành mưa — mẹ giải thích.", "\"Tại sao mưa\" bé hỏi. Mẹ: \"vì nước bốc hơi\".", "Bé \"hỏi\" tại sao có mưa. Mẹ \"trả lời\" vì nước bốc hơi."], "answer": "— Tại sao trời lại có mưa? — bé hỏi.\n— Vì nước bốc hơi, lên cao gặp lạnh thành mây, rồi rơi xuống thành mưa — mẹ giải thích.", "hint": "Hội thoại đúng: gạch ngang + lời thoại + từ chỉ người nói" },
+      { "id": "tv13h002", "type": "fill_blank", "question": "Điền tất cả dấu câu còn thiếu: \"Mẹ kể___ Ngày xưa có cô bé tên Tấm___ cô ấy rất hiền lành và chăm chỉ___\"", "answer": ":", "hint": "Mẹ kể: (hai chấm) Ngày xưa có cô bé tên Tấm, cô ấy rất hiền lành và chăm chỉ." },
+      { "id": "tv13h003", "type": "multiple_choice", "question": "Câu nào dùng dấu chấm phẩy đúng?", "options": ["Mùa xuân đến; hoa nở rộ và chim hót vui vẻ.", "Mùa xuân đến hoa; nở rộ và chim; hót vui vẻ.", "Mùa xuân; đến hoa nở rộ và chim hót vui vẻ.", "Mùa xuân đến hoa nở; rộ và chim hót; vui vẻ."], "answer": "Mùa xuân đến; hoa nở rộ và chim hót vui vẻ.", "hint": "Chấm phẩy ngăn cách 2 mệnh đề độc lập" },
+      { "id": "tv13h004", "type": "true_false", "question": "Có thể dùng dấu chấm lửng để tạo kịch tính hoặc hồi hộp trong câu chuyện.", "answer": "true", "hint": "Dấu ... tạo cảm giác chờ đợi, hồi hộp" },
+      { "id": "tv13h005", "type": "fill_blank", "question": "Sửa lỗi dấu câu trong đoạn văn: \"Trời ơi tôi quên mất đây là bài kiểm tra quan trọng nhất trong năm tôi phải làm ngay bây giờ\" → Thêm các dấu câu cần thiết.", "answer": "Trời ơi! Tôi quên mất. Đây là bài kiểm tra quan trọng nhất trong năm. Tôi phải làm ngay bây giờ!", "hint": "Câu cảm thán (!), câu kể (.), cuối cùng cũng có thể (!)." },
+      { "id": "tv13h006", "type": "multiple_choice", "question": "Dấu câu nào không có trong tiếng Việt phổ thông?", "options": ["Dấu chấm (.)", "Dấu hỏi (?)", "Dấu gạch chân (_) trong văn xuôi", "Dấu phẩy (,)"], "answer": "Dấu gạch chân (_) trong văn xuôi", "hint": "Gạch chân thường dùng để nhấn mạnh hoặc in liên kết, không phải dấu câu" },
+      { "id": "tv13h007", "type": "fill_blank", "question": "Đặt dấu câu đúng cho đoạn hội thoại: ___ Con có khỏe không___ mẹ hỏi. ___ Dạ___ con khỏe ạ___ bé trả lời.", "answer": "—", "hint": "— Con có khỏe không? — mẹ hỏi. — Dạ, con khỏe ạ! — bé trả lời." },
+      { "id": "tv13h008", "type": "multiple_choice", "question": "Đoạn văn nào sử dụng dấu câu phong phú và hiệu quả nhất?", "options": ["Trời mưa. Đường ướt. Mọi người về.", "Trời mưa to; mọi người vội vã trú vào hiên nhà. \"Nhanh lên!\" có người la lớn. Đứa trẻ nhỏ — đứa con của bà hàng xóm — vẫn đứng giữa trời...", "Trời mưa, đường ướt, mọi người về.", "Trời mưa! Đường ướt? Mọi người về!"], "answer": "Trời mưa to; mọi người vội vã trú vào hiên nhà. \"Nhanh lên!\" có người la lớn. Đứa trẻ nhỏ — đứa con của bà hàng xóm — vẫn đứng giữa trời...", "hint": "Dùng nhiều loại dấu câu khác nhau, tạo hiệu quả văn học" },
+      { "id": "tv13h009", "type": "drag_drop", "question": "Ghép dấu câu với chức năng đúng:", "items": ["Dấu chấm (.)", "Dấu hai chấm (:)", "Dấu ngoặc kép (\"\")", "Dấu chấm lửng (...)"], "answer": ["Dấu chấm (.)", "Dấu hai chấm (:)", "Dấu ngoặc kép (\"\")", "Dấu chấm lửng (...)"], "hint": "Chấm=kết câu kể; Hai chấm=giới thiệu; Ngoặc kép=lời thoại; Lửng=bỏ ngỏ" },
+      { "id": "tv13h010", "type": "fill_blank", "question": "Viết đoạn hội thoại ngắn giữa mẹ và con, dùng đúng dấu gạch ngang và dấu hỏi: ___ Mẹ___ con có thể đi chơi không___", "answer": "—", "hint": "— Mẹ ơi, con có thể đi chơi không? — bé hỏi. — Được, nhưng phải về trước 6 giờ nhé! — mẹ đáp." }
+    ]
+  }
+}

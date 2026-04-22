@@ -1,0 +1,45 @@
+{
+  "id": "bai12",
+  "title": "Giải toán có lời văn (2 bước)",
+  "icon": "📝",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      { "id": "b12e001", "type": "multiple_choice", "question": "An có 15 viên bi. Bình có nhiều hơn An 8 viên. Hỏi Bình có bao nhiêu viên bi?", "options": ["20", "23", "25", "28"], "answer": "23", "hint": "Bình = 15 + 8 = 23 viên" },
+      { "id": "b12e002", "type": "fill_blank", "question": "Một cửa hàng có 30 táo. Buổi sáng bán 12 quả, buổi chiều bán 8 quả. Còn lại bao nhiêu quả?", "answer": "10", "hint": "30 - 12 - 8 = 10 quả" },
+      { "id": "b12e003", "type": "multiple_choice", "question": "Một lớp có 18 học sinh nữ và 16 học sinh nam. Hỏi cả lớp có bao nhiêu học sinh?", "options": ["32", "34", "36", "38"], "answer": "34", "hint": "18 + 16 = 34 học sinh" },
+      { "id": "b12e004", "type": "true_false", "question": "Mẹ mua 20 quả cam. Mẹ cho hàng xóm 7 quả rồi ăn 3 quả. Còn lại 10 quả.", "answer": "true", "hint": "20 - 7 - 3 = 10 quả" },
+      { "id": "b12e005", "type": "fill_blank", "question": "Vườn có 25 cây xoài và 15 cây nhãn. Hỏi vườn có tất cả bao nhiêu cây?", "answer": "40", "hint": "25 + 15 = 40 cây" },
+      { "id": "b12e006", "type": "multiple_choice", "question": "Bé có 12 cái kẹo. Chị cho thêm 8 cái. Bé ăn 5 cái. Bé còn mấy cái?", "options": ["13", "15", "17", "19"], "answer": "15", "hint": "12 + 8 - 5 = 15 cái" },
+      { "id": "b12e007", "type": "fill_blank", "question": "Đội có 24 người, chia thành 3 tổ đều nhau. Mỗi tổ có mấy người?", "answer": "8", "hint": "24 ÷ 3 = 8 người" },
+      { "id": "b12e008", "type": "multiple_choice", "question": "Mỗi giỏ đựng 6 cam. Hỏi 5 giỏ đựng được bao nhiêu quả cam?", "options": ["24", "30", "36", "42"], "answer": "30", "hint": "6 × 5 = 30 quả" },
+      { "id": "b12e009", "type": "true_false", "question": "Lan có 40 nghìn đồng, mua 2 quyển vở hết 16 nghìn. Lan còn 24 nghìn đồng.", "answer": "true", "hint": "40 - 16 = 24 nghìn đồng" },
+      { "id": "b12e010", "type": "fill_blank", "question": "Mỗi hộp có 8 bút. Hỏi 4 hộp có bao nhiêu bút?", "answer": "32", "hint": "8 × 4 = 32 bút" }
+    ],
+    "medium": [
+      { "id": "b12m001", "type": "multiple_choice", "question": "Một trại có 45 con gà và 28 con vịt. Mỗi ngày cần cho ăn 3 kg thức ăn. Hỏi cả trại có bao nhiêu con gia cầm?", "options": ["63", "73", "75", "83"], "answer": "73", "hint": "45 + 28 = 73 con" },
+      { "id": "b12m002", "type": "fill_blank", "question": "Lớp có 36 học sinh. Có 4 bạn nghỉ học, số còn lại chia thành 4 nhóm. Mỗi nhóm có bao nhiêu bạn?", "answer": "8", "hint": "(36 - 4) ÷ 4 = 32 ÷ 4 = 8 bạn" },
+      { "id": "b12m003", "type": "multiple_choice", "question": "An mua 3 quyển vở giá 5000đ/quyển và 2 cái bút giá 3000đ/cái. Hỏi An tiêu hết bao nhiêu tiền?", "options": ["18000đ", "21000đ", "24000đ", "27000đ"], "answer": "21000đ", "hint": "3×5000 + 2×3000 = 15000 + 6000 = 21000đ" },
+      { "id": "b12m004", "type": "fill_blank", "question": "Có 56 cái bánh xếp vào các hộp, mỗi hộp 7 cái. Hỏi cần bao nhiêu hộp?", "answer": "8", "hint": "56 ÷ 7 = 8 hộp" },
+      { "id": "b12m005", "type": "multiple_choice", "question": "Bình có 64 viên bi, nhiều hơn An 16 viên. Hỏi An có bao nhiêu viên?", "options": ["40", "48", "50", "52"], "answer": "48", "hint": "An = 64 - 16 = 48 viên" },
+      { "id": "b12m006", "type": "fill_blank", "question": "Mỗi bàn có 4 học sinh. Có 8 bàn. Thêm 6 học sinh chuyển đến. Tổng cộng có bao nhiêu học sinh?", "answer": "38", "hint": "4×8 + 6 = 32 + 6 = 38 học sinh" },
+      { "id": "b12m007", "type": "true_false", "question": "Một vườn có 5 hàng cây, mỗi hàng 9 cây. Trồng thêm 7 cây nữa thì có 52 cây.", "answer": "true", "hint": "5×9 + 7 = 45 + 7 = 52 cây" },
+      { "id": "b12m008", "type": "fill_blank", "question": "Một người đi xe máy 3 ngày, mỗi ngày đi 45 km. Hỏi đi được bao nhiêu km?", "answer": "135", "hint": "45 × 3 = 135 km" },
+      { "id": "b12m009", "type": "multiple_choice", "question": "Cửa hàng có 90 quyển sách, bán được 3/9 số sách. Hỏi còn lại bao nhiêu quyển?", "options": ["50", "55", "60", "65"], "answer": "60", "hint": "90 ÷ 9 × 3 = 30 đã bán; 90 - 30 = 60 còn lại" },
+      { "id": "b12m010", "type": "fill_blank", "question": "Mỗi bao gạo nặng 8 kg. Mua 6 bao. Đã dùng 18 kg. Còn lại bao nhiêu kg?", "answer": "30", "hint": "8×6 - 18 = 48 - 18 = 30 kg" }
+    ],
+    "hard": [
+      { "id": "b12h001", "type": "multiple_choice", "question": "Lớp 3A có 35 học sinh, lớp 3B có ít hơn 7 học sinh. Cả hai lớp có bao nhiêu học sinh?", "options": ["60", "63", "65", "68"], "answer": "63", "hint": "3B = 35-7=28; 35+28=63 học sinh" },
+      { "id": "b12h002", "type": "fill_blank", "question": "Một cửa hàng tuần 1 bán 126 kg gạo, tuần 2 bán gấp đôi. Hỏi 2 tuần bán được bao nhiêu kg?", "answer": "378", "hint": "126 + 126×2 = 126 + 252 = 378 kg" },
+      { "id": "b12h003", "type": "multiple_choice", "question": "An có 48 nhãn vở, chia đều cho 6 bạn. Còn lại 12 nhãn. Hỏi An có tất cả bao nhiêu nhãn lúc đầu?", "options": ["56", "60", "64", "68"], "answer": "60", "hint": "Số cho đi = 48, còn 12, tổng = 48 + 12 = 60" },
+      { "id": "b12h004", "type": "fill_blank", "question": "Mỗi xe chở được 8 thùng hàng. Cần chở 72 thùng. Hỏi cần bao nhiêu chuyến xe?", "answer": "9", "hint": "72 ÷ 8 = 9 chuyến" },
+      { "id": "b12h005", "type": "multiple_choice", "question": "Nam tiết kiệm mỗi tuần 15000đ. Sau 8 tuần, Nam mua sách hết 60000đ. Còn lại bao nhiêu?", "options": ["50000đ", "55000đ", "60000đ", "65000đ"], "answer": "60000đ", "hint": "15000×8 = 120000; 120000-60000=60000đ" },
+      { "id": "b12h006", "type": "fill_blank", "question": "Bể có 200 lít nước. Bơm vào 135 lít, lấy ra 98 lít. Hỏi bể còn bao nhiêu lít?", "answer": "237", "hint": "200 + 135 - 98 = 237 lít" },
+      { "id": "b12h007", "type": "multiple_choice", "question": "Một đoàn tàu có 9 toa, mỗi toa chở 45 người. Khi đến ga có 37 người xuống. Còn lại bao nhiêu người?", "options": ["368", "378", "388", "398"], "answer": "368", "hint": "9×45 = 405; 405-37 = 368 người" },
+      { "id": "b12h008", "type": "fill_blank", "question": "Vườn trái cây trồng được 7 hàng bưởi, mỗi hàng 12 cây và 4 hàng cam, mỗi hàng 15 cây. Hỏi cả vườn có bao nhiêu cây?", "answer": "144", "hint": "7×12 + 4×15 = 84 + 60 = 144 cây" },
+      { "id": "b12h009", "type": "drag_drop", "question": "Sắp xếp các bước giải bài toán theo thứ tự đúng:", "items": ["Viết đáp số", "Tính tổng số học sinh", "Đọc đề bài", "Tính số học sinh mỗi nhóm"], "answer": ["Đọc đề bài", "Tính tổng số học sinh", "Tính số học sinh mỗi nhóm", "Viết đáp số"], "hint": "Quy trình: đọc đề → tính tổng → chia nhóm → đáp số" },
+      { "id": "b12h010", "type": "fill_blank", "question": "Một cửa hàng có 5 giá sách, mỗi giá 8 ngăn, mỗi ngăn 9 quyển. Hỏi cửa hàng có bao nhiêu quyển sách?", "answer": "360", "hint": "5 × 8 × 9 = 360 quyển" }
+    ]
+  }
+}

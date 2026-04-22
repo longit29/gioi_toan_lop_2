@@ -1,0 +1,45 @@
+{
+  "id": "bai08",
+  "title": "Đo lường nâng cao",
+  "icon": "📏",
+  "color": "#FD79A8",
+  "bgColor": "#FFE0EE",
+  "levels": {
+    "easy": [
+      {"id": "b08e001", "type": "multiple_choice", "question": "1 cm bằng bao nhiêu mm?", "options": ["5 mm", "10 mm", "100 mm", "1000 mm"], "answer": "10 mm", "hint": "1 cm = 10 mm"},
+      {"id": "b08e002", "type": "multiple_choice", "question": "1 dm bằng bao nhiêu cm?", "options": ["10 cm", "100 cm", "1000 cm", "5 cm"], "answer": "10 cm", "hint": "1 dm = 10 cm"},
+      {"id": "b08e003", "type": "multiple_choice", "question": "1 m bằng bao nhiêu dm?", "options": ["10 dm", "100 dm", "1000 dm", "5 dm"], "answer": "10 dm", "hint": "1 m = 10 dm"},
+      {"id": "b08e004", "type": "multiple_choice", "question": "1 km bằng bao nhiêu m?", "options": ["10 m", "100 m", "1000 m", "500 m"], "answer": "1000 m", "hint": "1 km = 1000 m"},
+      {"id": "b08e005", "type": "multiple_choice", "question": "1 kg bằng bao nhiêu g?", "options": ["10 g", "100 g", "1000 g", "500 g"], "answer": "1000 g", "hint": "1 kg = 1000 g"},
+      {"id": "b08e006", "type": "fill_blank", "question": "1 m = ? cm", "answer": "100", "hint": "1 m = 10 dm = 100 cm"},
+      {"id": "b08e007", "type": "fill_blank", "question": "5 cm = ? mm", "answer": "50", "hint": "1 cm = 10 mm, vậy 5 cm = 5 × 10 = 50 mm"},
+      {"id": "b08e008", "type": "fill_blank", "question": "2 lít = ? ml", "answer": "2000", "hint": "1 lít = 1000 ml"},
+      {"id": "b08e009", "type": "true_false", "question": "1 dm = 100 mm", "answer": "true", "hint": "1 dm = 10 cm = 100 mm"},
+      {"id": "b08e010", "type": "drag_drop", "question": "Sắp xếp các đơn vị từ nhỏ đến lớn:", "items": ["dm", "mm", "km", "cm", "m"], "answer": ["mm", "cm", "dm", "m", "km"], "hint": "mm < cm < dm < m < km"}
+    ],
+    "medium": [
+      {"id": "b08m001", "type": "multiple_choice", "question": "3 m = ? cm", "options": ["30 cm", "300 cm", "3000 cm", "3 cm"], "answer": "300 cm", "hint": "1 m = 100 cm, vậy 3 m = 3 × 100 = 300 cm"},
+      {"id": "b08m002", "type": "multiple_choice", "question": "50 mm = ? cm", "options": ["5 cm", "50 cm", "500 cm", "0,5 cm"], "answer": "5 cm", "hint": "10 mm = 1 cm, vậy 50 mm = 50 ÷ 10 = 5 cm"},
+      {"id": "b08m003", "type": "multiple_choice", "question": "2 kg 500 g = ? g", "options": ["2500 g", "250 g", "25000 g", "200500 g"], "answer": "2500 g", "hint": "2 kg = 2000 g, cộng thêm 500 g = 2500 g"},
+      {"id": "b08m004", "type": "multiple_choice", "question": "3500 m = ? km ? m", "options": ["3 km 500 m", "35 km", "350 km", "3 km 50 m"], "answer": "3 km 500 m", "hint": "3500 m = 3000 m + 500 m = 3 km 500 m"},
+      {"id": "b08m005", "type": "multiple_choice", "question": "1 lít 500 ml = ? ml", "options": ["1500 ml", "150 ml", "15000 ml", "1050 ml"], "answer": "1500 ml", "hint": "1 lít = 1000 ml, cộng thêm 500 ml = 1500 ml"},
+      {"id": "b08m006", "type": "fill_blank", "question": "4 dm = ? cm", "answer": "40", "hint": "1 dm = 10 cm, vậy 4 dm = 4 × 10 = 40 cm"},
+      {"id": "b08m007", "type": "fill_blank", "question": "3 kg = ? g", "answer": "3000", "hint": "1 kg = 1000 g, vậy 3 kg = 3 × 1000 = 3000 g"},
+      {"id": "b08m008", "type": "fill_blank", "question": "200 cm = ? m", "answer": "2", "hint": "100 cm = 1 m, vậy 200 cm = 200 ÷ 100 = 2 m"},
+      {"id": "b08m009", "type": "true_false", "question": "2 km = 2000 m", "answer": "true", "hint": "1 km = 1000 m, vậy 2 km = 2 × 1000 = 2000 m"},
+      {"id": "b08m010", "type": "drag_drop", "question": "Sắp xếp theo thứ tự từ bé đến lớn:", "items": ["1 m", "50 cm", "2 dm", "150 cm"], "answer": ["2 dm", "50 cm", "1 m", "150 cm"], "hint": "2 dm = 20 cm; 50 cm; 1 m = 100 cm; 150 cm"}
+    ],
+    "hard": [
+      {"id": "b08h001", "type": "multiple_choice", "question": "Một sợi dây dài 2 m 5 cm. Hỏi sợi dây dài bao nhiêu cm?", "options": ["205 cm", "25 cm", "250 cm", "2005 cm"], "answer": "205 cm", "hint": "2 m = 200 cm, cộng 5 cm = 205 cm"},
+      {"id": "b08h002", "type": "multiple_choice", "question": "Bình A chứa 1 lít 250 ml nước, bình B chứa 750 ml nước. Tổng cả hai bình là bao nhiêu ml?", "options": ["2000 ml", "1750 ml", "2000 ml", "2250 ml"], "answer": "2000 ml", "hint": "1 lít 250 ml = 1250 ml; 1250 + 750 = 2000 ml"},
+      {"id": "b08h003", "type": "multiple_choice", "question": "3 km 400 m = ? m", "options": ["3400 m", "340 m", "34000 m", "3040 m"], "answer": "3400 m", "hint": "3 km = 3000 m, cộng 400 m = 3400 m"},
+      {"id": "b08h004", "type": "multiple_choice", "question": "Túi gạo nặng 2 kg 300 g. Túi đường nặng 1 kg 700 g. Tổng cả hai túi là bao nhiêu kg?", "options": ["4 kg", "3 kg", "5 kg", "4 kg 500 g"], "answer": "4 kg", "hint": "2 kg 300 g + 1 kg 700 g = 3 kg 1000 g = 4 kg"},
+      {"id": "b08h005", "type": "multiple_choice", "question": "Quãng đường từ nhà đến trường là 2 km 500 m. Đi và về hết bao nhiêu m?", "options": ["5000 m", "2500 m", "4000 m", "5500 m"], "answer": "5000 m", "hint": "2 km 500 m = 2500 m; đi và về = 2 × 2500 = 5000 m"},
+      {"id": "b08h006", "type": "fill_blank", "question": "1 m 35 cm = ? cm", "answer": "135", "hint": "1 m = 100 cm, cộng 35 cm = 135 cm"},
+      {"id": "b08h007", "type": "fill_blank", "question": "2 km 750 m = ? m", "answer": "2750", "hint": "2 km = 2000 m, cộng 750 m = 2750 m"},
+      {"id": "b08h008", "type": "fill_blank", "question": "4500 g = ? kg ? g", "answer": "4 kg 500 g", "hint": "4500 g = 4000 g + 500 g = 4 kg 500 g"},
+      {"id": "b08h009", "type": "true_false", "question": "3 m 20 cm = 320 cm", "answer": "true", "hint": "3 m = 300 cm, cộng 20 cm = 320 cm"},
+      {"id": "b08h010", "type": "drag_drop", "question": "Sắp xếp từ lớn đến nhỏ:", "items": ["2 km", "500 m", "1 km 800 m", "3000 m"], "answer": ["3000 m", "2 km", "1 km 800 m", "500 m"], "hint": "3000 m = 3 km; 2 km; 1 km 800 m = 1800 m; 500 m"}
+    ]
+  }
+}

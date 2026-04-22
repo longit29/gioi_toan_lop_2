@@ -1,0 +1,45 @@
+{
+  "id": "tv10",
+  "title": "Đọc hiểu văn bản văn học",
+  "icon": "📚",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      { "id": "tv10e001", "type": "multiple_choice", "question": "Văn bản văn học khác văn bản thông tin ở điểm nào?", "options": ["Không có chữ", "Dùng hình ảnh, cảm xúc, có thể hư cấu", "Chỉ có số liệu", "Không thú vị"], "answer": "Dùng hình ảnh, cảm xúc, có thể hư cấu", "hint": "Văn học dùng ngôn từ nghệ thuật, tạo cảm xúc" },
+      { "id": "tv10e002", "type": "true_false", "question": "Truyện cổ tích là ví dụ của văn bản văn học.", "answer": "true", "hint": "Truyện cổ tích = văn học dân gian" },
+      { "id": "tv10e003", "type": "multiple_choice", "question": "Đọc: \"Cô bé Lọ Lem ngồi bên bếp lửa, nước mắt rơi trên má.\" — Câu này tả gì?", "options": ["Sự kiện", "Cảm xúc buồn của nhân vật", "Thời tiết", "Nơi chốn"], "answer": "Cảm xúc buồn của nhân vật", "hint": "Nước mắt rơi = biểu hiện cảm xúc buồn" },
+      { "id": "tv10e004", "type": "fill_blank", "question": "Nhân vật chính trong truyện Tấm Cám là ___.", "answer": "Tấm", "hint": "Tấm là nhân vật hiền lành, tốt bụng trong truyện" },
+      { "id": "tv10e005", "type": "multiple_choice", "question": "Trong câu chuyện, \"xung đột\" là gì?", "options": ["Vấn đề hoặc mâu thuẫn mà nhân vật phải vượt qua", "Bữa ăn của nhân vật", "Màu sắc trong truyện", "Nơi câu chuyện diễn ra"], "answer": "Vấn đề hoặc mâu thuẫn mà nhân vật phải vượt qua", "hint": "Xung đột tạo ra tình tiết và sự căng thẳng trong truyện" },
+      { "id": "tv10e006", "type": "true_false", "question": "Thơ là một loại văn bản văn học.", "answer": "true", "hint": "Thơ, truyện ngắn, kịch đều là văn bản văn học" },
+      { "id": "tv10e007", "type": "multiple_choice", "question": "Đọc thơ: \"Hoa cúc vàng như ánh mặt trời.\" — Đây là biện pháp nghệ thuật gì?", "options": ["So sánh", "Nhân hóa", "Điệp từ", "Liệt kê"], "answer": "So sánh", "hint": "Như = từ so sánh, so sánh hoa cúc với mặt trời" },
+      { "id": "tv10e008", "type": "fill_blank", "question": "\"Con thuyền lướt sóng\" là hình ảnh được dùng trong văn bản ___ (văn học/thông tin)", "answer": "văn học", "hint": "Hình ảnh đẹp, gợi cảm = văn học" },
+      { "id": "tv10e009", "type": "multiple_choice", "question": "Kết thúc truyện thường cho thấy điều gì?", "options": ["Nhân vật ăn gì", "Bài học hoặc thông điệp của câu chuyện", "Thời tiết trong truyện", "Tên tác giả"], "answer": "Bài học hoặc thông điệp của câu chuyện", "hint": "Kết truyện thường mang ý nghĩa, bài học đạo lý" },
+      { "id": "tv10e010", "type": "true_false", "question": "\"Con thỏ và con rùa\" là truyện ngụ ngôn dạy bài học về sự kiên trì.", "answer": "true", "hint": "Rùa chậm nhưng kiên trì đã thắng thỏ nhanh nhưng chủ quan" }
+    ],
+    "medium": [
+      { "id": "tv10m001", "type": "multiple_choice", "question": "Đọc: \"Cây sồi già đứng sừng sững giữa cánh đồng.\" — Từ \"sừng sững\" cho thấy điều gì?", "options": ["Cây nhỏ và yếu", "Cây cao, mạnh mẽ, vững chãi", "Cây đang ngã", "Cây trơ trụi lá"], "answer": "Cây cao, mạnh mẽ, vững chãi", "hint": "Sừng sững = cao, vững, không lay chuyển" },
+      { "id": "tv10m002", "type": "fill_blank", "question": "Câu thơ: \"Tre xanh xanh tự bao giờ / Chuyện ngày xưa đã có bờ tre xanh.\" — Tre tượng trưng cho ___.", "answer": "dân tộc Việt Nam", "hint": "Tre trong thơ Nguyễn Duy tượng trưng cho sức sống và bản sắc Việt" },
+      { "id": "tv10m003", "type": "multiple_choice", "question": "\"Nhân hóa\" trong văn học là gì?", "options": ["Tả người thật", "Gán tính chất của người cho vật hoặc hiện tượng", "So sánh hai vật", "Lặp từ nhiều lần"], "answer": "Gán tính chất của người cho vật hoặc hiện tượng", "hint": "VD: Con chim ca hát vui mừng — chim được nhân hóa như người" },
+      { "id": "tv10m004", "type": "true_false", "question": "\"Mặt trời thức dậy\" dùng biện pháp nhân hóa.", "answer": "true", "hint": "Thức dậy = hành động của người, gán cho mặt trời" },
+      { "id": "tv10m005", "type": "fill_blank", "question": "Đọc: \"Em bé ngủ say, miệng mỉm cười như đang mơ thấy điều gì đẹp lắm.\" — Từ 'như' trong câu này dùng biện pháp ___.", "answer": "so sánh", "hint": "Như = từ so sánh" },
+      { "id": "tv10m006", "type": "multiple_choice", "question": "Trong truyện cổ tích, nhân vật phản diện thường:", "options": ["Tốt bụng và giúp đỡ mọi người", "Gây khó dễ, cản trở nhân vật chính", "Không xuất hiện", "Thông minh hơn nhân vật chính"], "answer": "Gây khó dễ, cản trở nhân vật chính", "hint": "Phản diện = kẻ ác, đối lập với nhân vật tốt" },
+      { "id": "tv10m007", "type": "fill_blank", "question": "Bài học của truyện \"Sơn Tinh Thủy Tinh\" là: Người Việt kiên cường chống lại ___.", "answer": "thiên tai", "hint": "Sơn Tinh = núi, đất; Thủy Tinh = nước, lũ lụt" },
+      { "id": "tv10m008", "type": "multiple_choice", "question": "Điệp từ trong thơ là gì?", "options": ["Sai ngữ pháp", "Lặp từ hoặc cụm từ để nhấn mạnh, tạo nhịp điệu", "Dùng từ lạ", "Viết tắt"], "answer": "Lặp từ hoặc cụm từ để nhấn mạnh, tạo nhịp điệu", "hint": "VD: Lá rụng, lá rụng, lá rụng — điệp từ 'lá rụng'" },
+      { "id": "tv10m009", "type": "true_false", "question": "Khi đọc thơ, ta cần chú ý đến vần và nhịp để cảm nhận âm điệu.", "answer": "true", "hint": "Vần và nhịp tạo nên âm nhạc đặc trưng của thơ" },
+      { "id": "tv10m010", "type": "fill_blank", "question": "Đọc: \"Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn.\" — Thông điệp là: ___.", "answer": "đoàn kết", "hint": "Bầu và bí dù khác nhau vẫn sống chung — biểu trưng đoàn kết dân tộc" }
+    ],
+    "hard": [
+      { "id": "tv10h001", "type": "multiple_choice", "question": "Đọc đoạn thơ: \"Quê hương là chùm khế ngọt / Cho con trèo hái mỗi ngày.\" — Quê hương được ví như gì?", "options": ["Cánh đồng lúa", "Chùm khế ngọt — vừa cụ thể vừa ngọt ngào thân thiết", "Bầu trời rộng lớn", "Con đường dài"], "answer": "Chùm khế ngọt — vừa cụ thể vừa ngọt ngào thân thiết", "hint": "Khế ngọt = tuổi thơ, tình cảm gần gũi, ngọt ngào" },
+      { "id": "tv10h002", "type": "fill_blank", "question": "Biện pháp nghệ thuật trong câu: \"Gió hát, mây ca, nắng nhảy múa trên đồng.\" là ___.", "answer": "nhân hóa", "hint": "Gió hát, mây ca, nắng nhảy = gán hoạt động của người cho thiên nhiên" },
+      { "id": "tv10h003", "type": "multiple_choice", "question": "Câu văn nào thể hiện tình cảm sâu sắc nhất?", "options": ["Bà nội tôi già rồi.", "Bàn tay nhăn nheo của bà nội ấm áp như mặt trời mùa đông.", "Bà nội tôi sống ở quê.", "Bà nội hay kể chuyện."], "answer": "Bàn tay nhăn nheo của bà nội ấm áp như mặt trời mùa đông.", "hint": "So sánh + hình ảnh cụ thể tạo cảm xúc sâu sắc" },
+      { "id": "tv10h004", "type": "true_false", "question": "Chủ đề của một tác phẩm văn học là ý nghĩa trung tâm hoặc thông điệp mà tác giả muốn truyền đạt.", "answer": "true", "hint": "Chủ đề = ý chính, tư tưởng cốt lõi của tác phẩm" },
+      { "id": "tv10h005", "type": "fill_blank", "question": "Đọc: \"Mẹ như mặt trăng, con như ánh sáng được mặt trăng tỏa ra.\" — Tình cảm được biểu đạt là ___.", "answer": "tình mẫu tử", "hint": "Mẹ - con = tình mẫu tử thiêng liêng" },
+      { "id": "tv10h006", "type": "multiple_choice", "question": "Để viết đoạn văn cảm nhận về một bài thơ, ta cần:", "options": ["Chép lại toàn bộ bài thơ", "Nêu cảm xúc, phân tích hình ảnh, biện pháp nghệ thuật và ý nghĩa", "Chỉ nói tên tác giả", "Dịch sang tiếng Anh"], "answer": "Nêu cảm xúc, phân tích hình ảnh, biện pháp nghệ thuật và ý nghĩa", "hint": "Cảm nhận = cảm xúc + phân tích + ý nghĩa" },
+      { "id": "tv10h007", "type": "fill_blank", "question": "Đọc: \"Tiếng chim hót rộn ràng, tiếng suối chảy róc rách, tiếng lá xào xạc.\" — Biện pháp liệt kê tạo hiệu quả ___.", "answer": "phong phú, sinh động", "hint": "Liệt kê nhiều âm thanh = bức tranh thiên nhiên sống động" },
+      { "id": "tv10h008", "type": "multiple_choice", "question": "Câu chuyện \"Sự tích hồ Hoàn Kiếm\" nhằm giải thích điều gì?", "options": ["Tại sao hồ có tên Hoàn Kiếm", "Nguồn gốc của gươm thần", "Lịch sử chiến tranh", "Lý Thái Tổ là ai"], "answer": "Tại sao hồ có tên Hoàn Kiếm", "hint": "Hoàn Kiếm = trả gươm, sự tích giải thích tên hồ" },
+      { "id": "tv10h009", "type": "drag_drop", "question": "Sắp xếp các yếu tố của một câu chuyện theo thứ tự:", "items": ["Giải quyết xung đột", "Mở đầu giới thiệu nhân vật", "Kết thúc và bài học", "Xung đột xuất hiện"], "answer": ["Mở đầu giới thiệu nhân vật", "Xung đột xuất hiện", "Giải quyết xung đột", "Kết thúc và bài học"], "hint": "Cấu trúc truyện: giới thiệu → xung đột → giải quyết → kết" },
+      { "id": "tv10h010", "type": "fill_blank", "question": "Viết câu cảm nhận về câu thơ: \"Quê hương nếu ai không nhớ / Sẽ không lớn nổi thành người.\" Câu thơ muốn nói: tình yêu quê hương ___.", "answer": "là điều thiết yếu để trưởng thành", "hint": "Không nhớ quê hương = không thành người = quê hương rất quan trọng" }
+    ]
+  }
+}

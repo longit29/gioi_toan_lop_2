@@ -1,0 +1,244 @@
+{
+  "id": "bai01",
+  "title": "Số trong phạm vi 10000",
+  "icon": "🔢",
+  "color": "#FF6B6B",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b01e001",
+        "type": "multiple_choice",
+        "question": "Số 1000 đọc là gì?",
+        "options": ["Một trăm", "Một nghìn", "Mười nghìn", "Một vạn"],
+        "answer": "Một nghìn",
+        "hint": "1000 = mười trăm = một nghìn"
+      },
+      {
+        "id": "b01e002",
+        "type": "multiple_choice",
+        "question": "Số nào có bốn chữ số?",
+        "options": ["999", "1000", "100", "99"],
+        "answer": "1000",
+        "hint": "Số có bốn chữ số bắt đầu từ 1000"
+      },
+      {
+        "id": "b01e003",
+        "type": "fill_blank",
+        "question": "Viết số: Hai nghìn ba trăm = ?",
+        "answer": "2300",
+        "hint": "2 nghìn = 2000, 3 trăm = 300, cộng lại là 2300"
+      },
+      {
+        "id": "b01e004",
+        "type": "multiple_choice",
+        "question": "Số 3456 gồm mấy nghìn?",
+        "options": ["2 nghìn", "3 nghìn", "4 nghìn", "5 nghìn"],
+        "answer": "3 nghìn",
+        "hint": "Chữ số hàng nghìn của 3456 là 3"
+      },
+      {
+        "id": "b01e005",
+        "type": "true_false",
+        "question": "Số 5000 lớn hơn số 4999.",
+        "answer": "true",
+        "hint": "5000 > 4999 vì 5000 ở hàng nghìn là 5, còn 4999 là 4"
+      },
+      {
+        "id": "b01e006",
+        "type": "multiple_choice",
+        "question": "Số liền sau của 2999 là số nào?",
+        "options": ["2998", "3000", "2990", "3001"],
+        "answer": "3000",
+        "hint": "Số liền sau = số đó cộng thêm 1"
+      },
+      {
+        "id": "b01e007",
+        "type": "fill_blank",
+        "question": "Số 4000 + 500 + 20 + 7 = ?",
+        "answer": "4527",
+        "hint": "Ghép các hàng: nghìn=4, trăm=5, chục=2, đơn vị=7"
+      },
+      {
+        "id": "b01e008",
+        "type": "multiple_choice",
+        "question": "Trong các số 1234, 4321, 2143, số lớn nhất là:",
+        "options": ["1234", "2143", "4321", "3214"],
+        "answer": "4321",
+        "hint": "So sánh chữ số hàng nghìn trước: 4 > 2 > 1"
+      },
+      {
+        "id": "b01e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["3000", "1500", "2750"],
+        "answer": ["1500", "2750", "3000"],
+        "hint": "So sánh hàng nghìn: 1 < 2 < 3"
+      },
+      {
+        "id": "b01e010",
+        "type": "multiple_choice",
+        "question": "Số 6789 có chữ số hàng trăm là:",
+        "options": ["6", "7", "8", "9"],
+        "answer": "7",
+        "hint": "Hàng trăm là chữ số thứ ba từ phải sang: 6|7|8|9"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b01m001",
+        "type": "multiple_choice",
+        "question": "Số 5 nghìn 4 trăm 3 chục 2 đơn vị được viết là:",
+        "options": ["5043", "5432", "5342", "5423"],
+        "answer": "5432",
+        "hint": "5 nghìn=5000, 4 trăm=400, 3 chục=30, 2 đơn vị=2 → 5432"
+      },
+      {
+        "id": "b01m002",
+        "type": "fill_blank",
+        "question": "Số liền trước của 7000 là ?",
+        "answer": "6999",
+        "hint": "Số liền trước = số đó trừ đi 1"
+      },
+      {
+        "id": "b01m003",
+        "type": "multiple_choice",
+        "question": "Số nào đứng giữa 4998 và 5000?",
+        "options": ["4997", "4999", "5001", "5002"],
+        "answer": "4999",
+        "hint": "Giữa 4998 và 5000 là 4999"
+      },
+      {
+        "id": "b01m004",
+        "type": "true_false",
+        "question": "Số có bốn chữ số lớn nhất là 9999.",
+        "answer": "true",
+        "hint": "9999 là số lớn nhất trong phạm vi bốn chữ số"
+      },
+      {
+        "id": "b01m005",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["2468", "8642", "4826"],
+        "answer": ["8642", "4826", "2468"],
+        "hint": "So sánh hàng nghìn: 8 > 4 > 2"
+      },
+      {
+        "id": "b01m006",
+        "type": "multiple_choice",
+        "question": "Số 8030 đọc là:",
+        "options": ["Tám trăm ba mươi", "Tám nghìn ba mươi", "Tám nghìn không trăm ba mươi", "Tám nghìn ba"],
+        "answer": "Tám nghìn không trăm ba mươi",
+        "hint": "8030 = 8 nghìn + 0 trăm + 3 chục + 0 đơn vị"
+      },
+      {
+        "id": "b01m007",
+        "type": "fill_blank",
+        "question": "Điền số còn thiếu: 3_75 = 3 nghìn 8 trăm 7 chục 5 đơn vị. Chữ số hàng trăm là ?",
+        "answer": "8",
+        "hint": "3875: hàng nghìn=3, hàng trăm=8, hàng chục=7, đơn vị=5"
+      },
+      {
+        "id": "b01m008",
+        "type": "multiple_choice",
+        "question": "Có bao nhiêu số có bốn chữ số?",
+        "options": ["8999", "9000", "9999", "10000"],
+        "answer": "9000",
+        "hint": "Từ 1000 đến 9999, đếm được 9999 - 1000 + 1 = 9000 số"
+      },
+      {
+        "id": "b01m009",
+        "type": "fill_blank",
+        "question": "9000 + 900 + 90 + 9 = ?",
+        "answer": "9999",
+        "hint": "Ghép hàng nghìn=9, trăm=9, chục=9, đơn vị=9"
+      },
+      {
+        "id": "b01m010",
+        "type": "multiple_choice",
+        "question": "Số nào lớn hơn 6500 và nhỏ hơn 6502?",
+        "options": ["6499", "6500", "6501", "6503"],
+        "answer": "6501",
+        "hint": "6500 < 6501 < 6502"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b01h001",
+        "type": "multiple_choice",
+        "question": "Chữ số 4 trong số 3478 có giá trị là:",
+        "options": ["4", "40", "400", "4000"],
+        "answer": "400",
+        "hint": "Trong 3478, chữ số 4 ở hàng trăm, có giá trị 4×100=400"
+      },
+      {
+        "id": "b01h002",
+        "type": "fill_blank",
+        "question": "Số có bốn chữ số nhỏ nhất mà tất cả các chữ số đều khác nhau là ?",
+        "answer": "1023",
+        "hint": "Nhỏ nhất: hàng nghìn=1, hàng trăm=0, hàng chục=2, đơn vị=3"
+      },
+      {
+        "id": "b01h003",
+        "type": "multiple_choice",
+        "question": "Tổng giá trị các chữ số của số 2345 là:",
+        "options": ["14", "2345", "2000+300+40+5", "2+3+4+5"],
+        "answer": "2+3+4+5",
+        "hint": "Tổng các chữ số: 2+3+4+5=14, nhưng câu hỏi hỏi tổng các chữ số"
+      },
+      {
+        "id": "b01h004",
+        "type": "true_false",
+        "question": "Nếu đổi chỗ chữ số hàng nghìn và hàng đơn vị của 3005, ta được số 5003.",
+        "answer": "true",
+        "hint": "3005: đổi 3 và 5 ta được 5003"
+      },
+      {
+        "id": "b01h005",
+        "type": "multiple_choice",
+        "question": "Số 7070 có giá trị bằng:",
+        "options": ["7000+70", "7000+700", "7000+7", "700+70"],
+        "answer": "7000+70",
+        "hint": "7070 = 7 nghìn + 0 trăm + 7 chục = 7000 + 70"
+      },
+      {
+        "id": "b01h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["9001", "9010", "9100", "9000"],
+        "answer": ["9000", "9001", "9010", "9100"],
+        "hint": "So sánh từ hàng nghìn qua hàng trăm, chục, đơn vị"
+      },
+      {
+        "id": "b01h007",
+        "type": "fill_blank",
+        "question": "Tìm số x: x = số lớn nhất có ba chữ số + 1 = ?",
+        "answer": "1000",
+        "hint": "Số lớn nhất có ba chữ số là 999, 999+1=1000"
+      },
+      {
+        "id": "b01h008",
+        "type": "multiple_choice",
+        "question": "Có bao nhiêu số tròn trăm từ 1000 đến 9000?",
+        "options": ["81", "90", "80", "9"],
+        "answer": "81",
+        "hint": "Từ 1000 đến 9000 bước 100: 1000,1100,...,9000 → (9000-1000)/100+1=81 số"
+      },
+      {
+        "id": "b01h009",
+        "type": "multiple_choice",
+        "question": "Số 4004 nhỏ hơn số nào dưới đây?",
+        "options": ["3999", "4000", "4003", "4005"],
+        "answer": "4005",
+        "hint": "4004 < 4005 vì 4005 = 4004 + 1"
+      },
+      {
+        "id": "b01h010",
+        "type": "fill_blank",
+        "question": "Số lớn nhất có bốn chữ số khác nhau được tạo từ các chữ số 1, 3, 5, 7 là ?",
+        "answer": "7531",
+        "hint": "Xếp chữ số lớn nhất ở hàng nghìn: 7, rồi 5, 3, 1"
+      }
+    ]
+  }
+}

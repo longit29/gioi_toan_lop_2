@@ -1,0 +1,45 @@
+{
+  "id": "tv06",
+  "title": "Câu đơn và câu ghép",
+  "icon": "📜",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF8E0",
+  "levels": {
+    "easy": [
+      { "id": "tv06e001", "type": "multiple_choice", "question": "Câu nào là câu đơn?", "options": ["Mặt trời mọc và chim hót.", "Em học bài.", "Trời mưa nhưng em vẫn đến trường.", "Vì trời nắng nên em mặc áo mỏng."], "answer": "Em học bài.", "hint": "Câu đơn chỉ có 1 cụm chủ-vị" },
+      { "id": "tv06e002", "type": "true_false", "question": "\"Con mèo ngủ\" là câu đơn.", "answer": "true", "hint": "Con mèo (CN) - ngủ (VN) — chỉ có 1 cụm chủ-vị" },
+      { "id": "tv06e003", "type": "multiple_choice", "question": "Câu ghép thường có dấu hiệu gì?", "options": ["Không có gì đặc biệt", "Có từ nối như: và, nhưng, vì, nên, còn", "Chỉ có một chủ ngữ", "Rất ngắn"], "answer": "Có từ nối như: và, nhưng, vì, nên, còn", "hint": "Câu ghép nối 2 mệnh đề bằng các từ liên kết" },
+      { "id": "tv06e004", "type": "fill_blank", "question": "Đây là câu đơn hay câu ghép? \"Bé vui vẻ và bé chơi đùa.\": câu ___", "answer": "ghép", "hint": "Có 2 cụm CN-VN nối bằng 'và'" },
+      { "id": "tv06e005", "type": "multiple_choice", "question": "\"Trời mưa to\" là câu gì?", "options": ["Câu đơn", "Câu ghép", "Câu phức", "Câu đặc biệt"], "answer": "Câu đơn", "hint": "Trời (CN) - mưa to (VN), chỉ 1 cụm chủ-vị" },
+      { "id": "tv06e006", "type": "true_false", "question": "\"Mẹ nấu cơm còn bố đọc báo\" là câu ghép.", "answer": "true", "hint": "2 mệnh đề: Mẹ nấu cơm / bố đọc báo — nối bằng 'còn'" },
+      { "id": "tv06e007", "type": "fill_blank", "question": "Điền từ nối thích hợp: \"Nam chăm học ___ Nam đạt điểm cao.\" (nên/nhưng)", "answer": "nên", "hint": "Vì Nam chăm học NÊN đạt điểm cao — quan hệ nhân quả" },
+      { "id": "tv06e008", "type": "multiple_choice", "question": "Tìm câu ghép trong các câu sau:", "options": ["Con chó sủa.", "Trời sáng rồi.", "Em ăn sáng rồi em đi học.", "Hoa hồng rất đẹp."], "answer": "Em ăn sáng rồi em đi học.", "hint": "2 hành động nối tiếp bằng 'rồi'" },
+      { "id": "tv06e009", "type": "fill_blank", "question": "Câu đơn có ___ cụm chủ-vị.", "answer": "một", "hint": "Câu đơn = 1 chủ ngữ + 1 vị ngữ" },
+      { "id": "tv06e010", "type": "true_false", "question": "\"Vì trời mưa nên đường ướt\" là câu ghép chỉ nguyên nhân - kết quả.", "answer": "true", "hint": "Vì...nên = cấu trúc câu ghép nguyên nhân-kết quả" }
+    ],
+    "medium": [
+      { "id": "tv06m001", "type": "multiple_choice", "question": "Câu ghép nào dùng quan hệ tương phản?", "options": ["Vì trời nắng nên em đội mũ.", "Em học giỏi nhưng em khiêm tốn.", "Em ăn xong rồi em ngủ.", "Trời mưa và gió thổi."], "answer": "Em học giỏi nhưng em khiêm tốn.", "hint": "Nhưng = tương phản, đối lập" },
+      { "id": "tv06m002", "type": "fill_blank", "question": "Điền từ nối: \"Lan hát ___ Mai múa trong buổi văn nghệ.\"", "answer": "còn", "hint": "Lan hát CÒN Mai múa — 2 người làm 2 việc khác nhau" },
+      { "id": "tv06m003", "type": "multiple_choice", "question": "Cặp từ nối nào thể hiện quan hệ nguyên nhân - kết quả?", "options": ["và...và", "vừa...vừa", "vì...nên", "nhưng...mà"], "answer": "vì...nên", "hint": "Vì...nên = nguyên nhân → kết quả" },
+      { "id": "tv06m004", "type": "true_false", "question": "\"Tuy nghèo nhưng bà cụ luôn vui vẻ\" là câu ghép tương phản.", "answer": "true", "hint": "Tuy...nhưng = tương phản (nghèo nhưng vẫn vui)" },
+      { "id": "tv06m005", "type": "fill_blank", "question": "Biến câu đơn thành câu ghép: \"Trời mưa.\" → \"Trời mưa ___ đường ngập.\"", "answer": "nên", "hint": "Thêm kết quả: Trời mưa NÊN đường ngập" },
+      { "id": "tv06m006", "type": "multiple_choice", "question": "Câu nào là câu ghép đẳng lập (2 ý ngang nhau)?", "options": ["Vì mệt nên anh ngủ sớm.", "Tuy nhỏ nhưng anh rất mạnh.", "Anh hát và em múa.", "Nếu chăm thì giỏi."], "answer": "Anh hát và em múa.", "hint": "Và = đẳng lập, 2 ý ngang bằng nhau" },
+      { "id": "tv06m007", "type": "fill_blank", "question": "Điền từ nối thích hợp: \"___ nỗ lực, bạn ấy vẫn chưa thành công.\"", "answer": "Tuy", "hint": "Tuy nỗ lực nhưng... = tương phản" },
+      { "id": "tv06m008", "type": "multiple_choice", "question": "Câu ghép điều kiện dùng cặp từ nào?", "options": ["và...và", "nếu...thì", "vì...nên", "tuy...nhưng"], "answer": "nếu...thì", "hint": "Nếu...thì = điều kiện - kết quả" },
+      { "id": "tv06m009", "type": "true_false", "question": "\"Nếu em chăm học thì em sẽ đạt điểm cao\" là câu ghép điều kiện.", "answer": "true", "hint": "Nếu...thì = điều kiện (nếu chăm) → kết quả (sẽ giỏi)" },
+      { "id": "tv06m010", "type": "fill_blank", "question": "Tách câu ghép thành 2 câu đơn: \"Mặt trời mọc và chim hót\" → 1. Mặt trời ___. 2. Chim ___.", "answer": "mọc", "hint": "Câu 1: Mặt trời mọc. Câu 2: Chim hót." }
+    ],
+    "hard": [
+      { "id": "tv06h001", "type": "multiple_choice", "question": "Câu nào là câu ghép phức (có nhiều mệnh đề)?", "options": ["Em học bài.", "Vì trời mưa nên đường ngập và xe không đi được.", "Bé ngủ ngon.", "Hoa nở đẹp."], "answer": "Vì trời mưa nên đường ngập và xe không đi được.", "hint": "3 mệnh đề: mưa → ngập → xe không đi" },
+      { "id": "tv06h002", "type": "fill_blank", "question": "Ghép 2 câu đơn thành 1 câu ghép tương phản: \"Trời nóng. Anh không bật quạt.\" → Tuy ___ nhưng ___.", "answer": "trời nóng", "hint": "Tuy trời nóng nhưng anh không bật quạt" },
+      { "id": "tv06h003", "type": "multiple_choice", "question": "Câu ghép nào hay nhất về mặt văn học?", "options": ["Vì học giỏi nên em được thưởng.", "Tuy hoàn cảnh khó khăn nhưng em vẫn nuôi dưỡng ước mơ.", "Em học bài và em ăn cơm.", "Trời mưa nên đường ướt."], "answer": "Tuy hoàn cảnh khó khăn nhưng em vẫn nuôi dưỡng ước mơ.", "hint": "Câu này có hình ảnh sinh động và ý nghĩa sâu sắc" },
+      { "id": "tv06h004", "type": "true_false", "question": "Câu ghép bao giờ cũng phải có từ nối giữa hai mệnh đề.", "answer": "false", "hint": "Câu ghép có thể không có từ nối: 'Mưa rơi, gió thổi, lá bay'" },
+      { "id": "tv06h005", "type": "fill_blank", "question": "Câu ghép không từ nối: \"Trời tối, ___ thắp đèn.\" (điền chủ vị vào chỗ trống)", "answer": "em", "hint": "Trời tối, em thắp đèn — 2 mệnh đề không từ nối" },
+      { "id": "tv06h006", "type": "multiple_choice", "question": "Câu \"Mưa rơi, gió thổi, lá bay khắp nơi\" là câu ghép loại nào?", "options": ["Có từ nối", "Không từ nối", "Câu đơn", "Câu sai ngữ pháp"], "answer": "Không từ nối", "hint": "3 mệnh đề liệt kê không dùng từ nối, chỉ dùng dấu phẩy" },
+      { "id": "tv06h007", "type": "fill_blank", "question": "Đặt câu ghép điều kiện về việc học: Nếu em ___ thì em sẽ ___.", "answer": "chăm học", "hint": "Nếu em chăm học thì em sẽ đạt kết quả tốt" },
+      { "id": "tv06h008", "type": "multiple_choice", "question": "Đoạn văn nào dùng câu ghép hay và đúng?", "options": ["Mùa xuân đến. Hoa đua nở. Chim về.", "Vì mùa xuân đến nên hoa đua nở và chim từng đàn kéo về làm tổ.", "Mùa xuân và hoa và chim.", "Mùa xuân đến nên và hoa và chim."], "answer": "Vì mùa xuân đến nên hoa đua nở và chim từng đàn kéo về làm tổ.", "hint": "Câu ghép chỉ nguyên nhân-kết quả, hình ảnh đẹp" },
+      { "id": "tv06h009", "type": "drag_drop", "question": "Sắp xếp để tạo câu ghép đúng:", "items": ["chăm học", "Em", "điểm cao", "nên đạt", "vì"], "answer": ["Em", "vì", "chăm học", "nên đạt", "điểm cao"], "hint": "Em vì chăm học nên đạt điểm cao." },
+      { "id": "tv06h010", "type": "fill_blank", "question": "Viết câu ghép có 3 mệnh đề về mùa hè: ___, ___ và ___.", "answer": "Mùa hè đến", "hint": "VD: Mùa hè đến, nắng vàng rực rỡ và ve kêu râm ran." }
+    ]
+  }
+}
