@@ -15,7 +15,11 @@
       "Bash(ls -lh dist/assets/*.js)",
       "Bash(grep -v \"^\\\\.$\")",
       "Bash(grep -v \"^\\\\.\\\\.$\")",
-      "Bash(npx vite:*)"
+      "Bash(npx vite:*)",
+      "Bash(mkdir -p src/data/lop2/toan src/data/lop2/tiengviet)",
+      "Bash(cp src/data/lessons/*.json src/data/lop2/toan/)",
+      "Bash(cp src/data/tiengviet/tv*.json src/data/lop2/tiengviet/)",
+      "Bash(cd:*)"
     ]
   }
 }

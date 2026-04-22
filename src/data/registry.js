@@ -1,7 +1,7 @@
 // Central registry: grade + subject → { meta, loadLesson }
 // Add new grades here as they become available (Slices 14–19)
-import { LESSONS_META as TOAN_LOP2_META, loadLesson as loadToanLop2 } from './lessons/index'
-import { LESSONS_META as TV_LOP2_META, loadLesson as loadTVLop2 } from './tiengviet/index'
+import { LESSONS_META as TOAN_LOP2_META, loadLesson as loadToanLop2 } from './lop2/toan/index'
+import { LESSONS_META as TV_LOP2_META, loadLesson as loadTVLop2 } from './lop2/tiengviet/index'
 
 export const REGISTRY = {
   lop2: {
