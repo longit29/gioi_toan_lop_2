@@ -1,131 +1,234 @@
-# TODO — Giỏi Toán Lớp 2
+# TODO — Giỏi Lớp 2–5
 
 ## NGÀY 1
 
-### Slice 1: Project Skeleton (2h)
-- [ ] Khởi tạo Vite + React 18 (`npm create vite@latest`)
-- [ ] Cài deps: tailwindcss, framer-motion, howler, react-icons, react-router-dom
-- [ ] Cấu hình Tailwind + font Nunito (Google Fonts)
-- [ ] Tạo cấu trúc thư mục đầy đủ theo SPEC
-- [ ] `progressStore.js` — getProgress, saveProgress, getTotalCoins, saveBadge
-- [ ] `App.jsx` — BrowserRouter + Routes (Home, LevelSelect, Game, Result)
-- [ ] `Home.jsx` placeholder — grid 10 bài
-- [ ] Verify: `npm run dev` chạy, thấy Home screen
-
-### Slice 2: End-to-End Bài 1 Multiple Choice (3h)
-- [ ] `bai01.json` — 30 câu multiple_choice (Số trong phạm vi 1000)
-- [ ] `questionEngine.js` — getQuestions(lessonId, level, count), shuffleArray, calcStars
-- [ ] `LevelSelect.jsx` — 3 nút Dễ/Trung bình/Khó với mô tả
-- [ ] `useGame.js` — currentIndex, score, answers, isComplete
-- [ ] `MultipleChoice.jsx` — 4 options, onClick → đúng/sai feedback, disabled sau khi chọn
-- [ ] `Game.jsx` — load questions, render QuestionCard + component đúng loại, next button
-- [ ] `Result.jsx` — hiển thị score, sao (1-3), nút Chơi Lại / Về Home
-- [ ] Lưu tiến độ vào localStorage khi kết thúc bài
-- [ ] Verify: chơi bài 1 từ đầu đến cuối không lỗi
-
-### Slice 3: 3 Dạng Câu Hỏi Còn Lại (2h)
-- [ ] `FillBlank.jsx` — input number, Enter/OK submit, validate
-- [ ] `TrueFalse.jsx` — 2 nút Đúng/Sai, style flash-card
-- [ ] `DragDrop.jsx` — kéo thả item vào slot, HTML5 DnD + touch support
-- [ ] Cập nhật `bai01.json` — mix đủ 4 loại (7 MC + 1 FB + 1 TF + 1 DD mỗi mức)
-- [ ] `Game.jsx` — switch/case render đúng component theo `type`
-- [ ] Verify: bài 1 chạy đủ 4 loại câu hỏi
+### Slice 1: Project Skeleton (2h) ✅ DONE
+### Slice 2: End-to-End Bài 1 Multiple Choice ✅ DONE
+### Slice 3: 3 Dạng Câu Hỏi Còn Lại ✅ DONE
 
 ---
 
 ## NGÀY 2
 
-### Slice 4: Âm Thanh + Mascot + Reward (2h)
-- [ ] Chuẩn bị/tải 5 file âm thanh: correct, wrong, levelup, coin, bgm
-- [ ] `useSound.js` — init Howler, play(name), toggle mute, fallback im lặng
-- [ ] `Mascot.jsx` — SVG thỏ đơn giản, prop `mood`: idle/happy/sad, CSS keyframe
-- [ ] `CoinCounter.jsx` — hiển thị xu, animated +N popup
-- [ ] `ProgressBar.jsx` — 10 dots hoặc bar, fill theo currentIndex
-- [ ] Tích hợp vào `Game.jsx`: SFX khi đúng/sai, mascot đổi mood, coins +
-- [ ] Nút mute trên Header (icon loa)
-- [ ] `Confetti.jsx` — rain confetti 2s khi hoàn thành bài
-- [ ] Verify: chơi bài có tiếng, mascot động, confetti nổ
-
-### Slice 5: Bản Đồ + Huy Hiệu (1.5h)
-- [ ] `LessonMap.jsx` — 10 đảo dạng path curve, mỗi đảo: icon + tên + sao
-- [ ] Lock overlay (SVG khóa) cho bài chưa đạt điều kiện mở
-- [ ] Logic unlock: bài N mở khi bài N-1 có ≥1 sao
-- [ ] `badges.json` — 5 huy hiệu với điều kiện mở khóa
-- [ ] `Badge.jsx` — component hiển thị, animation khi mới nhận
-- [ ] Tích hợp badge check vào `Result.jsx`
-- [ ] Verify: ban đầu chỉ bài 1 mở; đạt sao → bài tiếp mở; huy hiệu xuất hiện
-
-### Slice 6: 9 Bài Còn Lại — Bài 2–10 (2.5h)
-- [ ] `bai02.json` — Cộng trong phạm vi 1000 (30 câu, 4 loại)
-- [ ] `bai03.json` — Trừ trong phạm vi 1000
-- [ ] `bai04.json` — Làm quen phép nhân
-- [ ] `bai05.json` — Bảng nhân 2, 3
-- [ ] `bai06.json` — Bảng nhân 4, 5
-- [ ] `bai07.json` — Làm quen phép chia
-- [ ] `bai08.json` — Bảng chia 2, 3, 4, 5
-- [ ] `bai09.json` — Đo lường (cm, dm, m, kg, lít)
-- [ ] `bai10.json` — Hình học (hình vuông, chữ nhật, tam giác, tứ giác)
-- [ ] Verify đáp án: 5 câu random mỗi bài
-
-### Slice 8: 4 Bài Mới — Bài 11–14 [THÊM MỚI] (2h)
-- [ ] `bai11.json` — Thời gian (giờ, phút, ngày, tháng — 30 câu, 4 loại)
-- [ ] `bai12.json` — Tiền Việt Nam (mệnh giá, tính tiền — 30 câu, 4 loại)
-- [ ] `bai13.json` — Giải toán có lời văn (cộng/trừ/nhân/chia — 30 câu, 4 loại)
-- [ ] `bai14.json` — Ôn tập tổng hợp (mix toàn bộ chủ đề lớp 2 — 30 câu, 4 loại)
-- [ ] Kiểm tra `LessonMap.jsx` — đảm bảo render được 14 đảo (không hardcode 10)
-- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài mới
-- [ ] Acceptance: 420 câu hỏi tổng cộng
-
-### Slice 7: Framer Motion + TTS + Responsive (2h)
-- [ ] `AnimatePresence` + `motion.div` cho page transitions (slide)
-- [ ] Card entry animation: spring từ dưới lên khi câu mới xuất hiện
-- [ ] Answer feedback: shake animation khi sai (CSS), pulse khi đúng
-- [ ] TTS: nút loa nhỏ gọi `window.speechSynthesis.speak()` đọc đề bài
-- [ ] Responsive audit: fix layout 375px (iPhone SE)
-- [ ] Responsive audit: fix layout 768px (iPad)
-- [ ] Test toàn bộ 10 bài không lỗi console
-- [ ] Verify: transitions mượt, TTS đọc được, mobile OK
+### Slice 4: Âm Thanh + Mascot + Reward ✅ DONE
+### Slice 5: Bản Đồ + Huy Hiệu ✅ DONE
+### Slice 6: 9 Bài Còn Lại — Bài 2–10 ✅ DONE
+### Slice 7: Framer Motion + TTS + Responsive ✅ DONE
+### Slice 8: 4 Bài Mới — Bài 11–14 ✅ DONE
 
 ---
 
-## TIẾNG VIỆT [THÊM MỚI v1.2]
+## TIẾNG VIỆT
 
-### Slice 9: Infrastructure Tiếng Việt (2h)
-- [ ] `SubjectSelect.jsx` — màn hình chọn môn (2 thẻ lớn Toán/TV, hiển thị tổng sao)
-- [ ] `App.jsx` — thêm route `/` → SubjectSelect, `/toan` → Home Toán, `/tiengviet` → Home TV
-- [ ] `progressStore.js` — thêm subject namespace (`toan_bai01`, `tv_tv01`)
-- [ ] `WordMatch.jsx` — kéo thả nối từ theo cặp, hiệu ứng snap + highlight
-- [ ] `SentenceArrange.jsx` — kéo sắp xếp từ thành câu, word chips draggable
-- [ ] `Game.jsx` — thêm 2 case: `word_match`, `sentence_arrange`
-- [ ] `src/data/tiengviet/index.js` — LESSONS_META + loadLesson cho TV
-- [ ] Verify: `npm test` pass, chọn môn → vào Home Toán/TV đúng
-
-### Slice 10: 14 Bài Tiếng Việt JSON (3h)
-- [ ] `tv01.json` — Chính tả s/x (30 câu, mix 6 loại)
-- [ ] `tv02.json` — Chính tả d/gi/r
-- [ ] `tv03.json` — Chính tả c/k/q
-- [ ] `tv04.json` — Chính tả n/ng/nh
-- [ ] `tv05.json` — Từ đơn và từ ghép
-- [ ] `tv06.json` — Từ láy
-- [ ] `tv07.json` — Từ trái nghĩa (nhiều word_match)
-- [ ] `tv08.json` — Từ đồng nghĩa
-- [ ] `tv09.json` — Đọc hiểu đoạn văn
-- [ ] `tv10.json` — Câu kể và câu hỏi (nhiều sentence_arrange)
-- [ ] `tv11.json` — Câu cảm và câu khiến
-- [ ] `tv12.json` — Viết hoa đúng chỗ
-- [ ] `tv13.json` — Dấu câu
-- [ ] `tv14.json` — Ôn tập tổng hợp TV
-- [ ] Verify đáp án: 5 câu random mỗi bài
+### Slice 9: Infrastructure Tiếng Việt ✅ DONE
+### Slice 10: 14 Bài Tiếng Việt JSON ✅ DONE
 
 ---
 
-## Acceptance Criteria Cuối Cùng
-- [ ] 420 câu Toán + 420 câu Tiếng Việt = 840 câu tổng
-- [ ] 6 dạng câu hỏi hoạt động đúng (kể cả word_match, sentence_arrange)
-- [ ] SubjectSelect hiển thị đúng tổng sao 2 môn
-- [ ] Stars + coins + badges hoạt động cho cả 2 môn
-- [ ] SFX phát không crash
-- [ ] localStorage tách biệt 2 môn: reload vẫn còn tiến độ
+## v2.0 — LỚP 3, 4, 5 [v2.0]
+
+### Slice 11: Dexie.js Migration (storage layer)
+**Mục tiêu:** Thay localStorage bằng Dexie.js (IndexedDB), rewrite progressStore
+
+- [ ] Cài Dexie.js: `npm install dexie`
+- [ ] Rewrite `src/utils/progressStore.js` — schema: progress, badges, settings
+  - `getProgress(grade, subject, lessonId, level)` → async
+  - `saveProgress(grade, subject, lessonId, level, { stars, coins })` → async
+  - `getLessonStars(grade, subject, lessonId)` → max stars across levels
+  - `getTotalStars(grade, subject)` → tổng sao môn
+  - `getTotalCoins(grade)` → tổng xu cả lớp
+  - `isLessonUnlocked(grade, subject, lessonId, lessons)` → boolean
+  - `saveBadge(grade, badgeId)`, `hasBadge(grade, badgeId)` → async
+  - `saveSetting(key, value)`, `getSetting(key)` → async
+- [ ] Rewrite `src/utils/badgeEngine.js` — nhận `grade` param, load badges/grade
+- [ ] Rewrite `src/hooks/useProgress.js` — dùng async Dexie, expose loading state
+- [ ] **Rewrite tests:** `src/test/progressStore.test.js` — mock Dexie, test async API
+- [ ] `npm test` pass
+
+**Acceptance criteria:**
+- progressStore API async hoạt động (save/read không mất data)
+- Badge engine nhận `grade` và trả đúng điều kiện mở khóa
+- Tests pass cho API mới
+
+**Dependencies:** —
+
+---
+
+### Slice 12: GradeSelect + Routing Refactor
+**Mục tiêu:** Màn đầu tiên là chọn lớp; routes đổi sang `/lopN/subject`
+
+- [ ] `src/pages/GradeSelect.jsx` — 4 thẻ lớn (Lớp 2/3/4/5), màu sắc riêng
+  - Lấy tổng sao từng lớp qua Dexie (async, skeleton loading)
+  - Navigate → `/lopN`
+- [ ] `src/App.jsx` — cập nhật routes:
+  - `/` → GradeSelect
+  - `/lop2` → SubjectSelect (grade="lop2")
+  - `/lop2/toan` → Home (grade="lop2", subject="toan")
+  - `/lop2/tiengviet` → Home (grade="lop2", subject="tiengviet")
+  - Tương tự `/lop3`, `/lop4`, `/lop5`
+- [ ] `src/pages/SubjectSelect.jsx` — nhận `grade` param từ URL, hiển thị sao theo grade
+- [ ] `src/pages/Home.jsx` — nhận `grade` param, breadcrumbs: `Lớp N › Môn`
+- [ ] `src/pages/LevelSelect.jsx` — nhận `grade` param, breadcrumbs: `Lớp N › Môn › Bài`
+- [ ] `src/pages/Game.jsx` — nhận `grade` param, pass vào progressStore
+- [ ] `src/pages/Result.jsx` — nhận `grade` param, badge check với `grade`
+- [ ] `src/components/layout/Header.jsx` — breadcrumbs đã hỗ trợ (không đổi)
+- [ ] `npm test` pass
+- [ ] Verify: navigate `/` → `/lop2` → `/lop2/toan` → lesson → game → result không lỗi
+
+**Acceptance criteria:**
+- GradeSelect hiển thị 4 lớp, click navigate đúng
+- Tất cả route `/lopN/subject` hoạt động
+- Breadcrumbs hiển thị đúng `Lớp N`
+- Tiến độ lưu/đọc theo `grade` đúng
+
+**Dependencies:** Slice 11
+
+---
+
+### Slice 13: Reorganize Lớp 2 Data Directories
+**Mục tiêu:** Di chuyển data lớp 2 vào cấu trúc mới `src/data/lop2/`
+
+- [ ] Tạo `src/data/lop2/toan/` — copy toàn bộ `src/data/lessons/bai*.json` vào
+- [ ] Tạo `src/data/lop2/tiengviet/` — copy toàn bộ `src/data/tiengviet/tv*.json` vào
+- [ ] Tạo `src/data/lop2/toan/index.js` — LESSONS_META + loadLesson (pattern từ lop2/toan)
+- [ ] Tạo `src/data/lop2/tiengviet/index.js` — LESSONS_META + loadLesson
+- [ ] Cập nhật `src/App.jsx` — import từ `lop2/toan` và `lop2/tiengviet`
+- [ ] Xóa `src/data/lessons/` (sau khi verify)
+- [ ] Xóa `src/data/tiengviet/` (sau khi verify)
+- [ ] `npm run build` không lỗi
+- [ ] `npm test` pass
+- [ ] Verify: lớp 2 chơi được end-to-end sau khi di chuyển
+
+**Acceptance criteria:**
+- Build clean, không còn import từ `data/lessons/` hay `data/tiengviet/`
+- Lớp 2 chơi được bình thường với cấu trúc mới
+
+**Dependencies:** Slice 12
+
+---
+
+### Slice 14: Lớp 3 Toán JSON (14 bài)
+**Mục tiêu:** 420 câu Toán lớp 3, chơi được end-to-end
+
+- [ ] `src/data/lop3/toan/index.js` — LESSONS_META 14 bài + loadLesson
+- [ ] `src/data/lop3/toan/bai01.json` — Số trong phạm vi 10000 (30 câu, mix 4 loại)
+- [ ] `src/data/lop3/toan/bai02.json` — Cộng, trừ trong phạm vi 10000
+- [ ] `src/data/lop3/toan/bai03.json` — Bảng nhân 6, 7
+- [ ] `src/data/lop3/toan/bai04.json` — Bảng nhân 8, 9
+- [ ] `src/data/lop3/toan/bai05.json` — Bảng chia 6, 7, 8, 9
+- [ ] `src/data/lop3/toan/bai06.json` — Nhân số 2 chữ số × 1 chữ số
+- [ ] `src/data/lop3/toan/bai07.json` — Chia số 2 chữ số ÷ 1 chữ số
+- [ ] `src/data/lop3/toan/bai08.json` — Đo lường nâng cao
+- [ ] `src/data/lop3/toan/bai09.json` — Hình học: góc và chu vi
+- [ ] `src/data/lop3/toan/bai10.json` — Phân số (nhận biết)
+- [ ] `src/data/lop3/toan/bai11.json` — Thống kê: biểu đồ tranh
+- [ ] `src/data/lop3/toan/bai12.json` — Giải toán có lời văn (2 bước)
+- [ ] `src/data/lop3/toan/bai13.json` — Tiền Việt Nam nâng cao
+- [ ] `src/data/lop3/toan/bai14.json` — Ôn tập tổng hợp lớp 3
+- [ ] `src/App.jsx` — thêm route `/lop3/toan`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài (14 × 5 = 70 câu verify)
+
+**Acceptance criteria:**
+- 14 bài × 30 câu = 420 câu Toán lớp 3
+- Chơi `/lop3/toan` end-to-end không lỗi console
+
+**Dependencies:** Slice 13
+
+---
+
+### Slice 15: Lớp 3 Tiếng Việt JSON (14 bài)
+**Mục tiêu:** 420 câu Tiếng Việt lớp 3
+
+- [ ] `src/data/lop3/tiengviet/index.js` — LESSONS_META 14 bài + loadLesson
+- [ ] `src/data/lop3/tiengviet/tv01.json` — Chính tả ch/tr (30 câu, mix 6 loại)
+- [ ] `src/data/lop3/tiengviet/tv02.json` — Chính tả l/n
+- [ ] `src/data/lop3/tiengviet/tv03.json` — Chính tả vần khó oai/oay
+- [ ] `src/data/lop3/tiengviet/tv04.json` — Từ nhiều nghĩa
+- [ ] `src/data/lop3/tiengviet/tv05.json` — Từ đồng âm
+- [ ] `src/data/lop3/tiengviet/tv06.json` — Câu đơn và câu ghép
+- [ ] `src/data/lop3/tiengviet/tv07.json` — Trạng ngữ chỉ nơi chốn
+- [ ] `src/data/lop3/tiengviet/tv08.json` — Trạng ngữ chỉ thời gian
+- [ ] `src/data/lop3/tiengviet/tv09.json` — Đọc hiểu văn bản thông tin
+- [ ] `src/data/lop3/tiengviet/tv10.json` — Đọc hiểu văn bản văn học
+- [ ] `src/data/lop3/tiengviet/tv11.json` — Viết đoạn văn ngắn
+- [ ] `src/data/lop3/tiengviet/tv12.json` — Tóm tắt văn bản
+- [ ] `src/data/lop3/tiengviet/tv13.json` — Dấu câu nâng cao
+- [ ] `src/data/lop3/tiengviet/tv14.json` — Ôn tập tổng hợp lớp 3
+- [ ] `src/App.jsx` — thêm route `/lop3/tiengviet`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài
+
+**Acceptance criteria:**
+- 420 câu Tiếng Việt lớp 3
+- Chơi `/lop3/tiengviet` end-to-end không lỗi
+
+**Dependencies:** Slice 14
+
+---
+
+### Slice 16: Lớp 4 Toán JSON (14 bài)
+**Mục tiêu:** 420 câu Toán lớp 4
+
+- [ ] `src/data/lop4/toan/index.js`
+- [ ] `bai01.json`–`bai14.json` — theo bảng SPEC Section 2 (Lớp 4 Toán)
+- [ ] `src/App.jsx` — thêm route `/lop4/toan`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài
+
+**Dependencies:** Slice 15
+
+---
+
+### Slice 17: Lớp 4 Tiếng Việt JSON (14 bài)
+**Mục tiêu:** 420 câu Tiếng Việt lớp 4
+
+- [ ] `src/data/lop4/tiengviet/index.js`
+- [ ] `tv01.json`–`tv14.json` — theo bảng SPEC Section 2 (Lớp 4 Tiếng Việt)
+- [ ] `src/App.jsx` — thêm route `/lop4/tiengviet`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài
+
+**Dependencies:** Slice 16
+
+---
+
+### Slice 18: Lớp 5 Toán JSON (14 bài)
+**Mục tiêu:** 420 câu Toán lớp 5
+
+- [ ] `src/data/lop5/toan/index.js`
+- [ ] `bai01.json`–`bai14.json` — theo bảng SPEC Section 2 (Lớp 5 Toán)
+- [ ] `src/App.jsx` — thêm route `/lop5/toan`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài
+
+**Dependencies:** Slice 17
+
+---
+
+### Slice 19: Lớp 5 Tiếng Việt JSON (14 bài)
+**Mục tiêu:** 420 câu Tiếng Việt lớp 5 — hoàn thành toàn bộ content
+
+- [ ] `src/data/lop5/tiengviet/index.js`
+- [ ] `tv01.json`–`tv14.json` — theo bảng SPEC Section 2 (Lớp 5 Tiếng Việt)
+- [ ] `src/App.jsx` — thêm route `/lop5/tiengviet`
+- [ ] Verify đáp án: 5 câu ngẫu nhiên mỗi bài
+- [ ] **Final acceptance check:**
+  - [ ] `npm test` pass toàn bộ
+  - [ ] `npm run build` clean
+  - [ ] Tổng 3360 câu hỏi (4 lớp × 2 môn × 14 bài × 30 câu)
+  - [ ] GradeSelect → 4 lớp hoạt động
+  - [ ] Per-grade badges mở khóa đúng
+  - [ ] CHANGELOG.md cập nhật v2.0
+
+**Dependencies:** Slice 18
+
+---
+
+## Acceptance Criteria Cuối Cùng v2.0
+- [ ] 3360 câu hỏi (4 lớp × 2 môn × 14 bài × 30 câu)
+- [ ] GradeSelect màn hình đầu tiên, 4 lớp navigate đúng
+- [ ] Routes `/lopN/toan` + `/lopN/tiengviet` cho N=2,3,4,5
+- [ ] Dexie.js (IndexedDB) lưu/đọc tiến độ đúng theo lớp
+- [ ] Per-grade badges (4 bộ) mở khóa đúng điều kiện
+- [ ] 6 dạng câu hỏi hoạt động đúng
+- [ ] SFX không crash
 - [ ] Responsive 375px+
-- [ ] Bản đồ lock/unlock đúng ở cả 2 môn
-- [ ] 0 JS error trong console Chrome
+- [ ] `npm test` pass
+- [ ] `npm run build` clean
+- [ ] 0 JS error console Chrome
