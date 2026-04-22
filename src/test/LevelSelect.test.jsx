@@ -24,6 +24,26 @@ function renderLevel(lessonId) {
   )
 }
 
+describe('LevelSelect — breadcrumbs', () => {
+  beforeEach(() => localStorage.clear())
+
+  it('TV: breadcrumb hiển thị "Lớp 2 › Tiếng Việt › <tên bài>"', () => {
+    renderLevel('tv01')
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Lớp 2/)
+    expect(h1.textContent).toMatch(/Tiếng Việt/)
+    expect(h1.textContent).toMatch(/Chính tả s\/x/)
+  })
+
+  it('Toán: breadcrumb hiển thị "Lớp 2 › Toán › <tên bài>"', () => {
+    renderLevel('bai01')
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Lớp 2/)
+    expect(h1.textContent).toMatch(/Toán/)
+    expect(h1.textContent).toMatch(/Số trong phạm vi 1000/)
+  })
+})
+
 describe('LevelSelect — mô tả cấp độ Khó', () => {
   beforeEach(() => localStorage.clear())
 

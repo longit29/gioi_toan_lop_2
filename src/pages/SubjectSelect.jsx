@@ -43,7 +43,7 @@ export default function SubjectSelect() {
       className="min-h-screen font-nunito"
       style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}
     >
-      <Header muted={muted} onToggleMute={toggleMute} />
+      <Header breadcrumbs={['Lớp 2']} muted={muted} onToggleMute={toggleMute} />
 
       <div className="flex flex-col items-center pt-4 pb-10 px-4">
         <motion.div

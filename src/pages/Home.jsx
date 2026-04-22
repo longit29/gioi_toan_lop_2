@@ -21,7 +21,7 @@ export default function Home({ lessons = DEFAULT_META }) {
   return (
     <div className="min-h-screen font-nunito" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
       <Header
-        title={isTiengViet ? '📚 Giỏi Tiếng Việt Lớp 2' : '🐰 Giỏi Toán Lớp 2'}
+        breadcrumbs={['Lớp 2', isTiengViet ? 'Tiếng Việt' : 'Toán']}
         muted={muted}
         onToggleMute={toggleMute}
       />

@@ -2,7 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import CoinCounter from '../ui/CoinCounter'
 import { getTotalCoins } from '../../utils/progressStore'
 
-export default function Header({ title, showBack = false, showCoins = true, muted, onToggleMute }) {
+export default function Header({ title, breadcrumbs, showBack = false, showCoins = true, muted, onToggleMute }) {
   const navigate = useNavigate()
   const coins = getTotalCoins()
 
@@ -18,8 +18,21 @@ export default function Header({ title, showBack = false, showCoins = true, mute
             ←
           </button>
         )}
-        <h1 className="font-extrabold text-lg text-gray-800 truncate max-w-[180px]">
-          {title || '🐰 Giỏi Toán Lớp 2'}
+        <h1 className="font-extrabold text-gray-800 leading-tight max-w-[220px]">
+          {breadcrumbs && breadcrumbs.length > 0 ? (
+            <span className="flex flex-col">
+              {breadcrumbs.length > 1 && (
+                <span className="text-[10px] font-normal text-gray-400 truncate">
+                  {breadcrumbs.slice(0, -1).join(' › ')}
+                </span>
+              )}
+              <span className="text-sm font-extrabold truncate">
+                {breadcrumbs[breadcrumbs.length - 1]}
+              </span>
+            </span>
+          ) : (
+            <span className="text-lg truncate">{title || '🐰 Giỏi Toán Lớp 2'}</span>
+          )}
         </h1>
       </div>
 

@@ -63,7 +63,12 @@ export default function LevelSelect() {
 
   return (
     <div className="min-h-screen font-nunito bg-gradient-to-b from-purple-50 to-blue-50">
-      <Header title={lesson.title} showBack muted={muted} onToggleMute={toggleMute} />
+      <Header
+        breadcrumbs={['Lớp 2', isTiengViet ? 'Tiếng Việt' : 'Toán', lesson.title]}
+        showBack
+        muted={muted}
+        onToggleMute={toggleMute}
+      />
 
       <div className="max-w-md mx-auto px-4 pt-8">
         {/* Lesson header */}

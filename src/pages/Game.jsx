@@ -17,6 +17,7 @@ import WordMatch from '../components/game/WordMatch'
 import SentenceArrange from '../components/game/SentenceArrange'
 
 const LEVEL_LABELS = { easy: 'Dễ 😊', medium: 'Trung bình 😎', hard: 'Khó 🔥' }
+const LEVEL_SHORT = { easy: 'Dễ', medium: 'Trung bình', hard: 'Khó' }
 
 export default function Game() {
   const { lessonId, level } = useParams()
@@ -110,7 +111,7 @@ export default function Game() {
   return (
     <div className="min-h-screen font-nunito bg-gradient-to-b from-purple-50 to-blue-50">
       <Header
-        title={`${lessonMeta.title} — ${LEVEL_LABELS[level]}`}
+        breadcrumbs={['Lớp 2', lessonId.startsWith('tv') ? 'Tiếng Việt' : 'Toán', lessonMeta.title, LEVEL_SHORT[level]]}
         showBack
         muted={muted}
         onToggleMute={toggleMute}

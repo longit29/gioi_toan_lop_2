@@ -60,7 +60,13 @@ export default function Result() {
   return (
     <div className="min-h-screen font-nunito bg-gradient-to-b from-purple-100 to-blue-100">
       <Confetti active={showConfetti} />
-      <Header title="Kết quả" showBack muted={muted} onToggleMute={toggleMute} showCoins={false} />
+      <Header
+        breadcrumbs={['Lớp 2', lessonId.startsWith('tv') ? 'Tiếng Việt' : 'Toán', LEVEL_LABELS[level], 'Kết quả']}
+        showBack
+        muted={muted}
+        onToggleMute={toggleMute}
+        showCoins={false}
+      />
 
       <div className="max-w-md mx-auto px-4 py-8 flex flex-col items-center gap-6">
         {/* Mascot */}

@@ -47,6 +47,24 @@ describe('Home Header banner theo môn học', () => {
   })
 })
 
+describe('Home Header breadcrumbs', () => {
+  beforeEach(() => localStorage.clear())
+
+  it('breadcrumb Toán: hiển thị "Lớp 2" và "Toán"', () => {
+    renderHome(toanLessons)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Lớp 2/)
+    expect(h1.textContent).toMatch(/Toán/)
+  })
+
+  it('breadcrumb Tiếng Việt: hiển thị "Lớp 2" và "Tiếng Việt"', () => {
+    renderHome(tiengVietLessons)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1.textContent).toMatch(/Lớp 2/)
+    expect(h1.textContent).toMatch(/Tiếng Việt/)
+  })
+})
+
 describe('Home subtitle theo môn học', () => {
   beforeEach(() => localStorage.clear())
 
