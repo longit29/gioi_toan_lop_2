@@ -1,0 +1,276 @@
+{
+  "id": "tv04",
+  "title": "Chính tả n/ng/nh",
+  "icon": "🔠",
+  "color": "#0984E3",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv04e001",
+        "type": "multiple_choice",
+        "question": "Từ nào kết thúc bằng âm 'nh'?",
+        "options": ["bán", "bàn", "bánh", "bạn"],
+        "answer": "bánh",
+        "hint": "Bánh — bá + nh = bánh (kết thúc bằng NH)"
+      },
+      {
+        "id": "tv04e002",
+        "type": "fill_blank",
+        "question": "Điền n, ng hoặc nh: bó___g hoa tươi thắm",
+        "answer": "n",
+        "hint": "Bông hoa — bô + ng = bông (kết thúc NG)"
+      },
+      {
+        "id": "tv04e003",
+        "type": "multiple_choice",
+        "question": "Từ nào kết thúc bằng âm 'n'?",
+        "options": ["cánh", "cành", "cáng", "cần"],
+        "answer": "cần",
+        "hint": "Cần — cầ + n = cần (kết thúc N)"
+      },
+      {
+        "id": "tv04e004",
+        "type": "true_false",
+        "question": "'Nhanh nhẹn' kết thúc bằng âm NH",
+        "answer": "true",
+        "hint": "Nhah + nh = nhanh; nhẹ + n = nhẹn — cả hai kết thúc NH và N"
+      },
+      {
+        "id": "tv04e005",
+        "type": "multiple_choice",
+        "question": "Từ nào kết thúc bằng âm 'ng'?",
+        "options": ["sân", "sành", "sáng", "sắn"],
+        "answer": "sáng",
+        "hint": "Sáng — sá + ng = sáng (kết thúc NG)"
+      },
+      {
+        "id": "tv04e006",
+        "type": "fill_blank",
+        "question": "Điền n, ng hoặc nh: bầu trời xa___h",
+        "answer": "nh",
+        "hint": "Xanh — xa + nh = xanh (kết thúc NH)"
+      },
+      {
+        "id": "tv04e007",
+        "type": "true_false",
+        "question": "'Bàn tay' kết thúc bằng âm N",
+        "answer": "true",
+        "hint": "Bàn — bà + n = bàn (kết thúc N)"
+      },
+      {
+        "id": "tv04e008",
+        "type": "multiple_choice",
+        "question": "Điền âm cuối: hoa hồ___",
+        "options": ["n", "ng", "nh", "m"],
+        "answer": "ng",
+        "hint": "Hồng — hồ + ng = hồng (kết thúc NG)"
+      },
+      {
+        "id": "tv04e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành từ đúng: B - Á - N - H",
+        "items": ["B", "H", "Á", "N"],
+        "answer": ["B", "Á", "N", "H"],
+        "hint": "BÁNH — bá + nh"
+      },
+      {
+        "id": "tv04e010",
+        "type": "multiple_choice",
+        "question": "Từ nào kết thúc bằng N (không phải NG hay NH)?",
+        "options": ["xanh", "sáng", "cần", "cánh"],
+        "answer": "cần",
+        "hint": "Cần = cầ + N — kết thúc bằng N đơn"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv04m001",
+        "type": "word_match",
+        "question": "Nối từ với âm cuối đúng:",
+        "pairs": [
+          ["bán hàng", "N"],
+          ["bóng đèn", "NG"],
+          ["cánh chim", "NH"]
+        ],
+        "answer": ["N", "NG", "NH"],
+        "hint": "bán(N), bóng(NG), cánh(NH)"
+      },
+      {
+        "id": "tv04m002",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng?",
+        "options": [
+          "Cành cây xanh tươi trong nắng sáng.",
+          "Cánh cây xanh tươi trong nắng sáng.",
+          "Cảnh cây xanh tươi trong nắng sáng.",
+          "Căng cây xanh tươi trong nắng sáng."
+        ],
+        "answer": "Cành cây xanh tươi trong nắng sáng.",
+        "hint": "Cành(NH) = nhánh cây; xanh(NH); nắng(NG); sáng(NG)"
+      },
+      {
+        "id": "tv04m003",
+        "type": "fill_blank",
+        "question": "Điền âm cuối: Bé ăn bá___ ngọt lịm.",
+        "answer": "nh",
+        "hint": "Bánh — bá + nh = bánh (kết thúc NH)"
+      },
+      {
+        "id": "tv04m004",
+        "type": "true_false",
+        "question": "'Nhanh nhẹn' và 'lanh lợi' đều có âm NH",
+        "answer": "true",
+        "hint": "Nhanh(NH), nhẹn(N); lanh(NH), lợi — nhanh và lanh đều có NH"
+      },
+      {
+        "id": "tv04m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["xanh", "Bầu", "trời", "sáng", "trong"],
+        "answer": ["Bầu", "trời", "xanh", "trong", "sáng"],
+        "hint": "Bầu trời + xanh trong + sáng"
+      },
+      {
+        "id": "tv04m006",
+        "type": "multiple_choice",
+        "question": "Từ nào có âm cuối NG?",
+        "options": ["xanh", "cần", "sóng", "cánh"],
+        "answer": "sóng",
+        "hint": "Sóng = só + ng — kết thúc NG"
+      },
+      {
+        "id": "tv04m007",
+        "type": "fill_blank",
+        "question": "Điền âm cuối: Ánh tră___ sáng tỏ.",
+        "answer": "ng",
+        "hint": "Trăng — tră + ng = trăng (kết thúc NG)"
+      },
+      {
+        "id": "tv04m008",
+        "type": "multiple_choice",
+        "question": "Dòng nào gồm toàn từ kết thúc bằng N?",
+        "options": [
+          "bán, cần, tàn, mùa",
+          "bán, cần, tàn, sân",
+          "bán, cần, tàng, sân",
+          "bán, căng, tàn, sân"
+        ],
+        "answer": "bán, cần, tàn, sân",
+        "hint": "bán(N), cần(N), tàn(N), sân(N) — đều kết thúc N"
+      },
+      {
+        "id": "tv04m009",
+        "type": "true_false",
+        "question": "'Anh ấy nhanh nhẹn và thông minh' — có 3 từ kết thúc bằng NH",
+        "answer": "true",
+        "hint": "Anh(NH), nhanh(NH), minh(NH) — ba từ kết thúc NH"
+      },
+      {
+        "id": "tv04m010",
+        "type": "multiple_choice",
+        "question": "Từ nào viết SAI?",
+        "options": ["nhanh", "xanh", "sánh", "bánn"],
+        "answer": "bánn",
+        "hint": "Đúng phải là 'bán' — chỉ một chữ N ở cuối"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv04h001",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng chính tả?",
+        "options": [
+          "Anh ấy nhanh nhẹn, thông minh và lanh lợi.",
+          "Anh ấy nhang nhẹn, thôn minh và lang lợi.",
+          "Anh ấy nhanh nhẹn, thôn minh và lanh lợi.",
+          "Anh ấy nhang nhẹn, thông minh và lang lợi."
+        ],
+        "answer": "Anh ấy nhanh nhẹn, thông minh và lanh lợi.",
+        "hint": "nhanh(NH), nhẹn(N), thông(NG), minh(NH), lanh(NH)"
+      },
+      {
+        "id": "tv04h002",
+        "type": "word_match",
+        "question": "Nối từ với âm cuối đúng (N / NG / NH):",
+        "pairs": [
+          ["sân trường", "N"],
+          ["bông hoa", "NG"],
+          ["cánh bướm", "NH"]
+        ],
+        "answer": ["N", "NG", "NH"],
+        "hint": "sân(N), bông(NG), cánh(NH)"
+      },
+      {
+        "id": "tv04h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["xanh", "nhanh", "chim", "cánh", "Đàn", "tươi"],
+        "answer": ["Đàn", "chim", "cánh", "xanh", "tươi", "nhanh"],
+        "hint": "Đàn chim + cánh xanh tươi + nhanh"
+      },
+      {
+        "id": "tv04h004",
+        "type": "fill_blank",
+        "question": "Điền âm cuối: Tră___ sao sá___g lấp lá___h.",
+        "answer": "ng-n-nh",
+        "hint": "Trăng(NG) sao sáng(NG) lấp lánh(NH)"
+      },
+      {
+        "id": "tv04h005",
+        "type": "true_false",
+        "question": "Câu 'Sân trường rộng rãi, thoáng mát' có 2 từ kết thúc bằng N",
+        "answer": "false",
+        "hint": "Sân(N), thoáng(NG) — chỉ có 'sân' kết thúc N; thoáng kết thúc NG"
+      },
+      {
+        "id": "tv04h006",
+        "type": "multiple_choice",
+        "question": "Điền đúng âm cuối: Bầu trời xa___h, nắ___g vàng, sâ___ trường vui.",
+        "options": [
+          "nh, ng, n",
+          "n, ng, nh",
+          "ng, n, nh",
+          "nh, n, ng"
+        ],
+        "answer": "nh, ng, n",
+        "hint": "xanh(NH), nắng(NG), sân(N)"
+      },
+      {
+        "id": "tv04h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ theo âm cuối: N, NG, NH",
+        "items": ["cần", "sáng", "xanh", "bán"],
+        "answer": ["cần", "bán", "sáng", "xanh"],
+        "hint": "Nhóm N: cần, bán — Nhóm NG: sáng — Nhóm NH: xanh"
+      },
+      {
+        "id": "tv04h008",
+        "type": "multiple_choice",
+        "question": "Câu nào có từ viết sai?",
+        "options": [
+          "Trăng sáng chiếu xuống cánh đồng xanh.",
+          "Trăn sáng chiếu xuống cánh đồng xanh.",
+          "Trăng sáng chiếu xuống cành đồng xanh.",
+          "Câu B và C đều sai."
+        ],
+        "answer": "Câu B và C đều sai.",
+        "hint": "Trăn(N) sai — phải là trăng(NG); cành(NH) sai — phải là cánh(NH)"
+      },
+      {
+        "id": "tv04h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["minh", "lanh", "thông", "Em", "lợi", "và"],
+        "answer": ["Em", "lanh", "lợi", "và", "thông", "minh"],
+        "hint": "Em + lanh lợi + và + thông minh"
+      },
+      {
+        "id": "tv04h010",
+        "type": "true_false",
+        "question": "Trong 'Trăng sáng rọi trên cánh đồng xanh', các âm cuối theo thứ tự là: NG, NG, I, N, NH, NG, NH",
+        "answer": "false",
+        "hint": "Trăng(NG), sáng(NG), rọi(I), trên(N), cánh(NH), đồng(NG), xanh(NH) — đúng là NG,NG,I,N,NH,NG,NH — nhưng câu hỏi sai thứ tự"
+      }
+    ]
+  }
+}

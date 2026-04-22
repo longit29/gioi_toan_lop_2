@@ -1,0 +1,271 @@
+{
+  "id": "tv02",
+  "title": "Chính tả d/gi/r",
+  "icon": "📖",
+  "color": "#D63031",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv02e001",
+        "type": "multiple_choice",
+        "question": "Chọn từ đúng: con ___ trên cành cây hót líu lo",
+        "options": ["rim", "dim", "gim", "chim"],
+        "answer": "chim",
+        "hint": "Con chim = loài chim — viết ch, không phải d/gi/r"
+      },
+      {
+        "id": "tv02e002",
+        "type": "fill_blank",
+        "question": "Điền d, gi hoặc r: ___ải rác trên sân có nhiều lá khô",
+        "answer": "r",
+        "hint": "Rải rác = rải ra nhiều nơi, viết bằng R"
+      },
+      {
+        "id": "tv02e003",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng: thầy ___áo dạy học",
+        "options": ["dao", "rao", "giao", "giáo"],
+        "answer": "giáo",
+        "hint": "Giáo viên, thầy giáo — viết GI + áo"
+      },
+      {
+        "id": "tv02e004",
+        "type": "true_false",
+        "question": "'Dạy học' là cách viết đúng",
+        "answer": "true",
+        "hint": "Dạy = truyền đạt kiến thức, viết D + ạy"
+      },
+      {
+        "id": "tv02e005",
+        "type": "multiple_choice",
+        "question": "Chọn từ đúng: bé ___ cùng bạn bè",
+        "options": ["rơi", "rui", "rui rơi", "vui"],
+        "answer": "vui",
+        "hint": "Vui = cảm thấy hạnh phúc — viết V, không phải r/d/gi"
+      },
+      {
+        "id": "tv02e006",
+        "type": "fill_blank",
+        "question": "Điền d, gi hoặc r: bông hoa ___ẻ rất thơm",
+        "answer": "r",
+        "hint": "Hoa rẻ quạt — r + ẻ = rẻ (loài hoa)"
+      },
+      {
+        "id": "tv02e007",
+        "type": "true_false",
+        "question": "'Giấy trắng' là cách viết đúng",
+        "answer": "true",
+        "hint": "Giấy = vật liệu để viết, viết GI + ấy"
+      },
+      {
+        "id": "tv02e008",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng: mưa ___ơi",
+        "options": ["roi", "doi", "gioi", "rơi"],
+        "answer": "rơi",
+        "hint": "Mưa rơi = mưa xuống, viết R + ơi"
+      },
+      {
+        "id": "tv02e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành từ đúng: GI - Ấ - Y",
+        "items": ["Ấ", "GI", "Y"],
+        "answer": ["GI", "Ấ", "Y"],
+        "hint": "GIẤY — vật liệu để viết"
+      },
+      {
+        "id": "tv02e010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG bắt đầu bằng R?",
+        "options": ["rừng", "rau", "rổ", "dừa"],
+        "answer": "dừa",
+        "hint": "Dừa = cây dừa, bắt đầu bằng D"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv02m001",
+        "type": "multiple_choice",
+        "question": "Chọn từ đúng điền vào: Bé ___ vở bài tập mỗi tối.",
+        "options": ["giao", "dao", "rao", "làm"],
+        "answer": "làm",
+        "hint": "Làm bài tập — viết L, không phải d/gi/r"
+      },
+      {
+        "id": "tv02m002",
+        "type": "word_match",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          ["rừng", "nhiều cây cối rậm rạp"],
+          ["giường", "nơi để nằm ngủ"],
+          ["dưa", "loại quả ăn được"]
+        ],
+        "answer": ["nhiều cây cối rậm rạp", "nơi để nằm ngủ", "loại quả ăn được"],
+        "hint": "Rừng(R), giường(GI), dưa(D) — khác nhau"
+      },
+      {
+        "id": "tv02m003",
+        "type": "fill_blank",
+        "question": "Điền d, gi hoặc r: Bố ___ẫn bé đến trường.",
+        "answer": "d",
+        "hint": "Dẫn = dắt, đưa đi, viết bằng D"
+      },
+      {
+        "id": "tv02m004",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng chính tả?",
+        "options": [
+          "Giáo viên dạy học rất giỏi.",
+          "Dáo viên giạy học rất riỏi.",
+          "Giáo viên dạy học rất diỏi.",
+          "Ráo viên dạy học rất giỏi."
+        ],
+        "answer": "Giáo viên dạy học rất giỏi.",
+        "hint": "Giáo viên(GI), dạy(D), giỏi(GI)"
+      },
+      {
+        "id": "tv02m005",
+        "type": "true_false",
+        "question": "'Ra đi' là cách viết đúng",
+        "answer": "true",
+        "hint": "Ra (R) + đi (Đ) — cả hai từ viết đúng"
+      },
+      {
+        "id": "tv02m006",
+        "type": "fill_blank",
+        "question": "Điền d, gi hoặc r: Mẹ ___ặn bé phải ngủ sớm.",
+        "answer": "d",
+        "hint": "Dặn = nhắc nhở, bảo bảo, viết bằng D"
+      },
+      {
+        "id": "tv02m007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["dạy", "giáo", "giỏi", "rất", "Thầy"],
+        "answer": ["Thầy", "giáo", "dạy", "rất", "giỏi"],
+        "hint": "Chủ ngữ (Thầy giáo) + vị ngữ (dạy rất giỏi)"
+      },
+      {
+        "id": "tv02m008",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng: trời ___ nắng",
+        "options": ["rắng", "dắng", "giắng", "rạng"],
+        "answer": "rạng",
+        "hint": "Trời rạng = sáng rỡ, viết R + ạng"
+      },
+      {
+        "id": "tv02m009",
+        "type": "true_false",
+        "question": "'Giặt giũ' là cách viết đúng (rửa quần áo)",
+        "answer": "true",
+        "hint": "Giặt giũ — cả hai tiếng đều viết GI"
+      },
+      {
+        "id": "tv02m010",
+        "type": "multiple_choice",
+        "question": "Dòng nào gồm toàn từ viết đúng với chữ D?",
+        "options": [
+          "dạy, dặn, dưa, dài",
+          "giạy, dặn, dưa, dài",
+          "dạy, dặn, giưa, dài",
+          "dạy, rặn, dưa, dài"
+        ],
+        "answer": "dạy, dặn, dưa, dài",
+        "hint": "Dạy(D), dặn(D), dưa(D), dài(D) — tất cả viết D"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv02h001",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng chính tả?",
+        "options": [
+          "Giọt sương rơi trên lá cây xanh rờn.",
+          "Dọt sương roi trên lá cây xanh rờn.",
+          "Giọt sương doi trên lá cây xanh rờn.",
+          "Riọt sương rơi trên lá cây sanh rờn."
+        ],
+        "answer": "Giọt sương rơi trên lá cây xanh rờn.",
+        "hint": "Giọt(GI), sương(S), rơi(R), xanh(X), rờn(R)"
+      },
+      {
+        "id": "tv02h002",
+        "type": "word_match",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          ["rừng rú", "nơi hoang dã, nhiều cây"],
+          ["giải thưởng", "phần thưởng được trao"],
+          ["dạo chơi", "đi chơi thong thả"]
+        ],
+        "answer": ["nơi hoang dã, nhiều cây", "phần thưởng được trao", "đi chơi thong thả"],
+        "hint": "Rừng rú(R), giải thưởng(GI), dạo chơi(D)"
+      },
+      {
+        "id": "tv02h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng chính tả:",
+        "words": ["giải", "rất", "dũng", "cảm", "Bạn", "Nam"],
+        "answer": ["Bạn", "Nam", "rất", "dũng", "cảm", "giải"],
+        "hint": "Chủ ngữ (Bạn Nam) + tính chất + giải (kết quả)"
+      },
+      {
+        "id": "tv02h004",
+        "type": "fill_blank",
+        "question": "Điền d, gi hoặc r: ___ậu biết ___ạy bảo con cái.",
+        "answer": "d-d",
+        "hint": "Dậu (sáng sớm) — D; dạy bảo — D"
+      },
+      {
+        "id": "tv02h005",
+        "type": "true_false",
+        "question": "'Rong ruổi' là cách viết đúng (lang thang đây đó)",
+        "answer": "true",
+        "hint": "Rong ruổi = đi đây đi đó — cả hai tiếng viết R"
+      },
+      {
+        "id": "tv02h006",
+        "type": "multiple_choice",
+        "question": "Chọn từ đúng: Bé ___ bài thơ cho cả lớp nghe.",
+        "options": ["doc", "đọc", "giọc", "rọc"],
+        "answer": "đọc",
+        "hint": "Đọc = đọc bài — viết Đ, không phải d/gi/r"
+      },
+      {
+        "id": "tv02h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ theo nhóm phụ âm đầu đúng: D, GI, R",
+        "items": ["dạy", "giường", "rừng", "dưa"],
+        "answer": ["dạy", "dưa", "giường", "rừng"],
+        "hint": "D: dạy, dưa — GI: giường — R: rừng"
+      },
+      {
+        "id": "tv02h008",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đúng từ 'dải'?",
+        "options": [
+          "Dải ngân hà trải dài trên bầu trời đêm.",
+          "Bé dải quần áo ra phơi.",
+          "Mưa dải xuống ướt hết sân.",
+          "Con sông dải rộng qua làng."
+        ],
+        "answer": "Dải ngân hà trải dài trên bầu trời đêm.",
+        "hint": "Dải = dải băng, dải màu — dùng khi chỉ vật kéo dài"
+      },
+      {
+        "id": "tv02h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["rừng", "Đàn", "giữa", "reo", "chim", "hót"],
+        "answer": ["Đàn", "chim", "hót", "reo", "giữa", "rừng"],
+        "hint": "Chủ ngữ (Đàn chim) + hành động + nơi chốn"
+      },
+      {
+        "id": "tv02h010",
+        "type": "true_false",
+        "question": "'Giải giá' là cách viết đúng (không đắt, bán rẻ)",
+        "answer": "false",
+        "hint": "Đúng phải viết là 'rẻ' hoặc 'hạ giá' — không có 'giải giá'"
+      }
+    ]
+  }
+}

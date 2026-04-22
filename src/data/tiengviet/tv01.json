@@ -1,0 +1,271 @@
+{
+  "id": "tv01",
+  "title": "Chính tả s/x",
+  "icon": "✏️",
+  "color": "#E17055",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv01e001",
+        "type": "multiple_choice",
+        "question": "Chọn từ viết đúng chính tả: màu ___ lá cây",
+        "options": ["sanh", "xanh", "shanh", "zanh"],
+        "answer": "xanh",
+        "hint": "Màu của lá cây là màu XANH (x + anh)"
+      },
+      {
+        "id": "tv01e002",
+        "type": "fill_blank",
+        "question": "Điền s hoặc x: ___ách vở bé mang đến trường",
+        "answer": "s",
+        "hint": "Sách vở — s đứng đầu: sách"
+      },
+      {
+        "id": "tv01e003",
+        "type": "multiple_choice",
+        "question": "Chọn từ viết đúng: con ___ đi trên đường",
+        "options": ["se", "xe", "sie", "xie"],
+        "answer": "xe",
+        "hint": "Xe đạp, xe máy — viết là XE"
+      },
+      {
+        "id": "tv01e004",
+        "type": "true_false",
+        "question": "'Sông' là từ viết đúng chính tả (nơi có nước chảy)",
+        "answer": "true",
+        "hint": "Sông — nơi nước chảy, viết với chữ S"
+      },
+      {
+        "id": "tv01e005",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng?",
+        "options": ["xách tay", "sách tay", "xác tay", "sác tay"],
+        "answer": "xách tay",
+        "hint": "Xách = cầm tay, viết với X"
+      },
+      {
+        "id": "tv01e006",
+        "type": "fill_blank",
+        "question": "Điền s hoặc x: buổi ___áng bé dậy sớm",
+        "answer": "s",
+        "hint": "Sáng sớm — s + áng = sáng"
+      },
+      {
+        "id": "tv01e007",
+        "type": "true_false",
+        "question": "'Xuân' là từ viết đúng chính tả (mùa đầu năm)",
+        "answer": "true",
+        "hint": "Xuân = mùa đầu năm, viết X + uân"
+      },
+      {
+        "id": "tv01e008",
+        "type": "multiple_choice",
+        "question": "Chọn từ viết đúng: bé đang ___ửa bài tập",
+        "options": ["sửa", "xửa", "sưa", "xưa"],
+        "answer": "sửa",
+        "hint": "Sửa bài = chữa lại, viết với S"
+      },
+      {
+        "id": "tv01e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành từ đúng: X - A - N - H",
+        "items": ["A", "X", "H", "N"],
+        "answer": ["X", "A", "N", "H"],
+        "hint": "XANH — màu của lá cây"
+      },
+      {
+        "id": "tv01e010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG bắt đầu bằng X?",
+        "options": ["xe", "xanh", "xuân", "sách"],
+        "answer": "sách",
+        "hint": "Sách bắt đầu bằng S, không phải X"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv01m001",
+        "type": "multiple_choice",
+        "question": "Chọn từ đúng điền vào: Con suối chảy ___ dưới thung lũng.",
+        "options": ["siết", "xiết", "sịt", "xịt"],
+        "answer": "xiết",
+        "hint": "Chảy xiết = chảy mạnh, nhanh, viết với X"
+      },
+      {
+        "id": "tv01m002",
+        "type": "fill_blank",
+        "question": "Điền s hoặc x: con ___ếu bay về phương Nam",
+        "answer": "s",
+        "hint": "Sếu = loài chim lớn, viết với S"
+      },
+      {
+        "id": "tv01m003",
+        "type": "true_false",
+        "question": "'Xơ xác' là từ viết đúng chính tả",
+        "answer": "true",
+        "hint": "Xơ xác = tiêu điều, tả tơi — cả hai chữ đều dùng X"
+      },
+      {
+        "id": "tv01m004",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng chính tả?",
+        "options": [
+          "Bé xách sách đi học.",
+          "Bé sách xách đi học.",
+          "Bé xác xách đi học.",
+          "Bé sác sánh đi học."
+        ],
+        "answer": "Bé xách sách đi học.",
+        "hint": "Xách (cầm tay) + sách (quyển sách) — đúng chính tả"
+      },
+      {
+        "id": "tv01m005",
+        "type": "word_match",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          ["sóng", "nước biển dâng lên"],
+          ["xóng", "không có nghĩa"],
+          ["sửa", "chữa lại cho đúng"]
+        ],
+        "answer": ["nước biển dâng lên", "không có nghĩa", "chữa lại cho đúng"],
+        "hint": "Sóng (s) có nghĩa; xóng không phải từ tiếng Việt"
+      },
+      {
+        "id": "tv01m006",
+        "type": "fill_blank",
+        "question": "Điền s hoặc x: ngôi ___ao trên bầu trời sáng lấp lánh",
+        "answer": "s",
+        "hint": "Sao = ngôi sao, viết với S"
+      },
+      {
+        "id": "tv01m007",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng chính tả?",
+        "options": ["xin xỏ", "sin xỏ", "xin sỏ", "sin sỏ"],
+        "answer": "xin xỏ",
+        "hint": "Xin + xỏ — cả hai đều bắt đầu bằng X"
+      },
+      {
+        "id": "tv01m008",
+        "type": "true_false",
+        "question": "'Sừng sững' là cách viết đúng (to lớn, đứng thẳng)",
+        "answer": "true",
+        "hint": "Sừng sững — cả hai tiếng đều dùng S"
+      },
+      {
+        "id": "tv01m009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["sách", "xanh", "Quyển", "bìa", "có"],
+        "answer": ["Quyển", "sách", "có", "bìa", "xanh"],
+        "hint": "Chủ ngữ (quyển sách) + vị ngữ (có bìa xanh)"
+      },
+      {
+        "id": "tv01m010",
+        "type": "multiple_choice",
+        "question": "Điền vào chỗ trống: Bé ___ xe đạp ra sân.",
+        "options": ["sắt", "xắt", "dắt", "giắt"],
+        "answer": "dắt",
+        "hint": "Dắt xe = đẩy xe đi bộ — đây là từ d, không phải s/x"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv01h001",
+        "type": "multiple_choice",
+        "question": "Câu nào có tất cả từ viết đúng chính tả?",
+        "options": [
+          "Suối xanh xào xạt bên sườn núi.",
+          "Xuối sanh xào xạt bên sườn núi.",
+          "Suối sanh sào sạt bên sườn núi.",
+          "Xuối xanh sào xạt bên xườn núi."
+        ],
+        "answer": "Suối xanh xào xạt bên sườn núi.",
+        "hint": "Suối(S), xanh(X), xào xạt(X), sườn(S) — đúng chính tả"
+      },
+      {
+        "id": "tv01h002",
+        "type": "fill_blank",
+        "question": "Điền s hoặc x: Mùa ___uân, hoa ___ao nở rộ khắp nơi.",
+        "answer": "x-s",
+        "hint": "Xuân (mùa) dùng X; sao (ngôi sao/hoa sao) dùng S"
+      },
+      {
+        "id": "tv01h003",
+        "type": "word_match",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          ["sắc bén", "nhọn, có thể cắt tốt"],
+          ["xắc miệng", "nói nhiều, nhảm nhí"],
+          ["sóng sánh", "chất lỏng đầy, dao động"]
+        ],
+        "answer": ["nhọn, có thể cắt tốt", "nói nhiều, nhảm nhí", "chất lỏng đầy, dao động"],
+        "hint": "Sắc(S) ≠ xắc(X); đọc kỹ từng nghĩa"
+      },
+      {
+        "id": "tv01h004",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["sáng", "trên", "xuồng", "sóng", "sông", "xanh", "lướt"],
+        "answer": ["Xuồng", "lướt", "trên", "sóng", "sông", "xanh", "sáng"],
+        "hint": "Chủ ngữ (Xuồng) + vị ngữ mô tả"
+      },
+      {
+        "id": "tv01h005",
+        "type": "true_false",
+        "question": "'Sắc xảo' là cách viết đúng (thông minh, khéo léo)",
+        "answer": "false",
+        "hint": "Đúng phải là 'sắc sảo' — cả hai tiếng đều dùng S"
+      },
+      {
+        "id": "tv01h006",
+        "type": "multiple_choice",
+        "question": "Chọn câu có từ 'xa xôi' được dùng đúng nghĩa:",
+        "options": [
+          "Quê bà nội ở xa xôi, phải đi tàu mới tới.",
+          "Cái bút này xa xôi quá, viết không ra mực.",
+          "Bé xa xôi khi làm bài toán khó.",
+          "Trời xa xôi nhiều mây đen."
+        ],
+        "answer": "Quê bà nội ở xa xôi, phải đi tàu mới tới.",
+        "hint": "Xa xôi = ở rất xa, dùng để chỉ khoảng cách"
+      },
+      {
+        "id": "tv01h007",
+        "type": "fill_blank",
+        "question": "Điền đúng: Bầu trời ___anh, gió ___ào ___ạt làm ___óng lúa rập rờn.",
+        "answer": "x-x-x-s",
+        "hint": "xanh(X), xào xạt(X-X), sóng(S)"
+      },
+      {
+        "id": "tv01h008",
+        "type": "multiple_choice",
+        "question": "Dòng nào gồm toàn từ viết đúng với chữ X?",
+        "options": [
+          "xe, xanh, xuân, xếu",
+          "xe, xanh, xuân, sếu",
+          "se, xanh, xuân, xếu",
+          "xe, sanh, xuân, xếu"
+        ],
+        "answer": "xe, xanh, xuân, xếu",
+        "hint": "Xe(X), xanh(X), xuân(X), xếu(X) — tất cả đều viết X"
+      },
+      {
+        "id": "tv01h009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ theo nhóm: S hoặc X",
+        "items": ["sóng", "xanh", "suối", "xuân"],
+        "answer": ["sóng", "suối", "xanh", "xuân"],
+        "hint": "Nhóm S: sóng, suối — Nhóm X: xanh, xuân"
+      },
+      {
+        "id": "tv01h010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng chính tả:",
+        "words": ["sóng", "Biển", "xanh", "xào", "xạt"],
+        "answer": ["Biển", "xanh", "sóng", "xào", "xạt"],
+        "hint": "Biển xanh + sóng xào xạt"
+      }
+    ]
+  }
+}

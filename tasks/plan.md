@@ -222,4 +222,55 @@ Không build theo layer ngang (không làm tất cả components trước rồi 
 
 ---
 
-*Plan version: 1.1 — 2026-04-22 (thêm Slice 8: bài 11–14)*
+---
+
+## TIẾNG VIỆT [THÊM MỚI v1.2]
+
+### Slice 9: Infrastructure Tiếng Việt (2h)
+**Mục tiêu:** App có màn chọn môn, 2 dạng câu hỏi mới hoạt động
+
+**Việc cần làm:**
+1. `SubjectSelect.jsx` — 2 thẻ lớn (Toán/TV), animation entrance, hiển thị tổng sao mỗi môn
+2. `App.jsx` — route: `/` → SubjectSelect, `/toan` → Home, `/tiengviet` → Home
+3. `progressStore.js` — thêm subject prefix vào localStorage key (`toan_`, `tv_`)
+4. `WordMatch.jsx` — drag từ cột trái thả vào slot cột phải (dạng bảng 2 cột), snap animation
+5. `SentenceArrange.jsx` — word chips nằm ngang, kéo thả sắp xếp thứ tự, highlight khi đúng
+6. `Game.jsx` — 2 case mới trong switch
+7. `src/data/tiengviet/index.js` — LESSONS_META 14 bài TV + loadLesson
+
+**Acceptance criteria:**
+- Vào `/` thấy 2 thẻ môn học
+- Chọn Toán → Home Toán, chọn TV → Home TV (chưa có bài nào)
+- word_match: kéo thả nối được, highlight đúng/sai
+- sentence_arrange: chips kéo được, kết quả validate đúng
+- `npm test` pass
+
+**Dependencies:** Slice 8 xong
+
+---
+
+### Slice 10: 14 Bài Tiếng Việt JSON (3h)
+**Mục tiêu:** 420 câu Tiếng Việt đầy đủ, chơi được end-to-end
+
+**Việc cần làm:**
+1–14. `tv01.json` → `tv14.json` — mỗi file 30 câu (10/mức), mix 6 loại câu hỏi
+
+**Phân bổ dạng câu hỏi gợi ý/bài:**
+- Chính tả (TV01–04): nhiều `multiple_choice` + `fill_blank` (chọn/điền âm đúng)
+- Từ vựng (TV05–08): `word_match` cho nối nghĩa, `drag_drop` phân loại
+- Đọc hiểu (TV09): `multiple_choice` + `true_false` về đoạn văn
+- Ngữ pháp (TV10–11): `sentence_arrange` + `true_false`
+- Dấu câu/viết hoa (TV12–13): `fill_blank` + `multiple_choice`
+- Ôn tập (TV14): mix đều 6 loại
+
+**Acceptance criteria:**
+- 14 file × 30 câu = 420 câu Tiếng Việt
+- Đáp án verify 5 câu ngẫu nhiên mỗi bài
+- Chơi end-to-end TV01 không lỗi console
+- Tổng 840 câu (420 Toán + 420 TV)
+
+**Dependencies:** Slice 9 xong
+
+---
+
+*Plan version: 1.2 — 2026-04-22 (thêm môn Tiếng Việt: Slice 9 infrastructure + Slice 10 data)*

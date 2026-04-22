@@ -1,0 +1,287 @@
+{
+  "id": "tv14",
+  "title": "Ôn tập Tiếng Việt",
+  "icon": "🏆",
+  "color": "#FDCB6E",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv14e001",
+        "type": "multiple_choice",
+        "question": "Từ 'lấp lánh' là loại từ gì?",
+        "options": ["Từ đơn", "Từ ghép", "Từ láy", "Từ trái nghĩa"],
+        "answer": "Từ láy",
+        "hint": "Lấp lánh — 2 tiếng có âm đầu L giống nhau → từ láy"
+      },
+      {
+        "id": "tv14e002",
+        "type": "true_false",
+        "question": "Câu 'Hôm nay trời đẹp quá!' là câu cảm.",
+        "answer": "true",
+        "hint": "Dấu (!) + bày tỏ cảm xúc → câu cảm"
+      },
+      {
+        "id": "tv14e003",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng chính tả?",
+        "options": ["xanh xao", "sanh xao", "xanh sao", "sanh sao"],
+        "answer": "xanh xao",
+        "hint": "Xanh xao — x đứng trước âm đầu nguyên âm"
+      },
+      {
+        "id": "tv14e004",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa với 'vui' là ___",
+        "answer": "buồn",
+        "hint": "Vui ↔ buồn"
+      },
+      {
+        "id": "tv14e005",
+        "type": "multiple_choice",
+        "question": "Câu 'Bé đi học.' kết thúc bằng dấu gì?",
+        "options": ["Dấu chấm hỏi", "Dấu chấm than", "Dấu chấm", "Dấu phẩy"],
+        "answer": "Dấu chấm",
+        "hint": "Câu kể → dấu chấm (.)"
+      },
+      {
+        "id": "tv14e006",
+        "type": "true_false",
+        "question": "Tên người 'Nguyễn Văn Nam' viết hoa đúng.",
+        "answer": "true",
+        "hint": "Mỗi tiếng trong tên riêng đều viết hoa chữ đầu"
+      },
+      {
+        "id": "tv14e007",
+        "type": "word_match",
+        "question": "Nối từ với từ đồng nghĩa:",
+        "pairs": [
+          ["vui", "hạnh phúc"],
+          ["nhanh", "lẹ"],
+          ["đẹp", "xinh"]
+        ],
+        "answer": ["hạnh phúc", "lẹ", "xinh"],
+        "hint": "Vui≈hạnh phúc, nhanh≈lẹ, đẹp≈xinh"
+      },
+      {
+        "id": "tv14e008",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu hỏi?",
+        "options": [
+          "Bé đi học mỗi ngày.",
+          "Hãy học bài đi!",
+          "Bạn tên là gì?",
+          "Ôi đẹp quá!"
+        ],
+        "answer": "Bạn tên là gì?",
+        "hint": "Câu hỏi → có từ hỏi + dấu (?)"
+      },
+      {
+        "id": "tv14e009",
+        "type": "fill_blank",
+        "question": "Từ ghép 'bàn ghế' gồm ___ tiếng",
+        "answer": "2",
+        "hint": "Bàn + ghế = 2 tiếng ghép lại"
+      },
+      {
+        "id": "tv14e010",
+        "type": "true_false",
+        "question": "'Sông' và 'sống' là 2 từ khác nhau vì khác dấu thanh.",
+        "answer": "true",
+        "hint": "Sông (không dấu) ≠ Sống (dấu sắc) — khác nghĩa hoàn toàn"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv14m001",
+        "type": "multiple_choice",
+        "question": "Câu nào có đầy đủ: câu kể, câu hỏi, câu cảm, câu khiến?",
+        "options": [
+          "Bé học. Bạn học không? Giỏi quá! Hãy học nào!",
+          "Bé học. Bé học. Bé học. Bé học.",
+          "Bạn đi đâu? Bạn làm gì? Bạn ở đâu? Bạn là ai?",
+          "Ôi đẹp! Ôi vui! Ôi ngon! Ôi hay!"
+        ],
+        "answer": "Bé học. Bạn học không? Giỏi quá! Hãy học nào!",
+        "hint": "Kể(.) + Hỏi(?) + Cảm(!) + Khiến(!)"
+      },
+      {
+        "id": "tv14m002",
+        "type": "word_match",
+        "question": "Nối từ với loại từ đúng:",
+        "pairs": [
+          ["lao xao", "Từ láy vần"],
+          ["thông minh", "Từ ghép"],
+          ["buồn bã", "Từ láy âm đầu"]
+        ],
+        "answer": ["Từ láy vần", "Từ ghép", "Từ láy âm đầu"],
+        "hint": "Lao xao=vần(ao), thông minh=ghép, buồn bã=âm B"
+      },
+      {
+        "id": "tv14m003",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa: 'Siêng năng ↔ ___'",
+        "answer": "lười biếng",
+        "hint": "Siêng năng ↔ lười biếng"
+      },
+      {
+        "id": "tv14m004",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu câu và viết hoa đúng hoàn toàn?",
+        "options": [
+          "bé Nam học giỏi, được thầy khen.",
+          "Bé Nam học giỏi được thầy khen.",
+          "Bé Nam học giỏi, được thầy khen.",
+          "bé nam học giỏi, được thầy khen."
+        ],
+        "answer": "Bé Nam học giỏi, được thầy khen.",
+        "hint": "Hoa đầu câu(Bé) + tên(Nam) + phẩy giữa 2 vế + chấm cuối"
+      },
+      {
+        "id": "tv14m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng về đọc hiểu:",
+        "words": ["sách", "đọc", "Bé", "chăm", "thích", "lắm"],
+        "answer": ["Bé", "thích", "đọc", "sách", "chăm", "lắm"],
+        "hint": "Bé thích đọc sách chăm lắm — chủ ngữ + vị ngữ + bổ ngữ"
+      },
+      {
+        "id": "tv14m006",
+        "type": "true_false",
+        "question": "Đọc: 'Mùa hè, bé được nghỉ học, đi tắm biển với gia đình.' — Bé đi tắm biển cùng gia đình vào mùa hè.",
+        "answer": "true",
+        "hint": "Câu văn nói rõ: mùa hè + đi tắm biển + với gia đình"
+      },
+      {
+        "id": "tv14m007",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng chính tả với âm 'gi'?",
+        "options": ["dia đình", "gia đình", "za đình", "dza đình"],
+        "answer": "gia đình",
+        "hint": "Gia đình — 'gia' viết với 'gi' + 'a'"
+      },
+      {
+        "id": "tv14m008",
+        "type": "word_match",
+        "question": "Nối câu với loại câu:",
+        "pairs": [
+          ["Hãy cố gắng lên!", "Câu khiến"],
+          ["Ôi tuyệt vời quá!", "Câu cảm"],
+          ["Bé học ở đâu?", "Câu hỏi"]
+        ],
+        "answer": ["Câu khiến", "Câu cảm", "Câu hỏi"],
+        "hint": "Hãy=khiến, Ôi=cảm, đâu/?=hỏi"
+      },
+      {
+        "id": "tv14m009",
+        "type": "fill_blank",
+        "question": "Tìm từ láy trong câu: 'Đêm trăng sáng, tiếng dế kêu ri rỉ' → ___",
+        "answer": "ri rỉ",
+        "hint": "Ri rỉ = từ láy âm đầu R"
+      },
+      {
+        "id": "tv14m010",
+        "type": "true_false",
+        "question": "Câu 'Bé thích vẽ tranh và đọc sách.' là câu kể đúng ngữ pháp.",
+        "answer": "true",
+        "hint": "Chủ ngữ(Bé) + vị ngữ(thích vẽ tranh và đọc sách) + chấm → câu kể đúng"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv14h001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào đúng về ngữ pháp, chính tả và dấu câu?",
+        "options": [
+          "bé lan và bé nam học lớp 2. Cả hai đều rất chăm chỉ.",
+          "Bé Lan và bé Nam học lớp 2. cả hai đều rất chăm chỉ.",
+          "Bé Lan và bé Nam học lớp 2. Cả hai đều rất chăm chỉ.",
+          "Bé lan và bé nam học lớp 2, Cả hai đều rất chăm chỉ."
+        ],
+        "answer": "Bé Lan và bé Nam học lớp 2. Cả hai đều rất chăm chỉ.",
+        "hint": "Hoa tên(Lan, Nam) + chấm kết câu + hoa đầu câu tiếp theo(Cả)"
+      },
+      {
+        "id": "tv14h002",
+        "type": "word_match",
+        "question": "Nối từ với nhóm phù hợp:",
+        "pairs": [
+          ["thì thầm, lao xao, ri rỉ", "Từ láy tả âm thanh"],
+          ["dũng cảm, can đảm, anh dũng", "Nhóm từ đồng nghĩa"],
+          ["giàu, nghèo / khỏe, ốm", "Cặp từ trái nghĩa"]
+        ],
+        "answer": ["Từ láy tả âm thanh", "Nhóm từ đồng nghĩa", "Cặp từ trái nghĩa"],
+        "hint": "Láy âm thanh, đồng nghĩa cùng nghĩa, trái nghĩa đối lập"
+      },
+      {
+        "id": "tv14h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu phức đúng ngữ pháp:",
+        "words": ["chăm", "Vì", "bé", "học", ",", "được", "điểm", "cao", "nên", "."],
+        "answer": ["Vì", "bé", "học", "chăm", ",", "nên", "được", "điểm", "cao", "."],
+        "hint": "Vì bé học chăm[,] nên được điểm cao[.] — câu nguyên nhân-kết quả"
+      },
+      {
+        "id": "tv14h004",
+        "type": "fill_blank",
+        "question": "Đọc và trả lời: 'Bé Nam thích Toán hơn Tiếng Việt. Nhưng bé vẫn học đều cả hai.' — Bé Nam thích môn gì hơn? ___",
+        "answer": "Toán",
+        "hint": "'Bé Nam thích Toán hơn Tiếng Việt' — nói rõ trong câu đầu"
+      },
+      {
+        "id": "tv14h005",
+        "type": "true_false",
+        "question": "Câu 'Con chim hót líu lo trên cành cây xanh mướt.' có 1 từ láy là 'líu lo' và 1 từ ghép là 'cành cây'.",
+        "answer": "true",
+        "hint": "Líu lo = từ láy; cành cây = từ ghép (cành+cây)"
+      },
+      {
+        "id": "tv14h006",
+        "type": "multiple_choice",
+        "question": "Đoạn văn: 'Bé Lan học rất giỏi. Mỗi ngày, bé đều đọc sách và làm bài tập. Nhờ vậy, bé luôn được thầy cô khen.' — Câu nào nêu nguyên nhân Lan được khen?",
+        "options": [
+          "Bé Lan học rất giỏi.",
+          "Mỗi ngày, bé đều đọc sách và làm bài tập.",
+          "Nhờ vậy, bé luôn được thầy cô khen.",
+          "Cả 3 câu đều nêu nguyên nhân."
+        ],
+        "answer": "Mỗi ngày, bé đều đọc sách và làm bài tập.",
+        "hint": "Câu 2 nêu hành động cụ thể → câu 3 'nhờ vậy' = kết quả của câu 2"
+      },
+      {
+        "id": "tv14h007",
+        "type": "multiple_choice",
+        "question": "Câu nào đúng về chính tả s/x?",
+        "options": [
+          "Mùa suân, hoa soan nở đầy.",
+          "Mùa xuân, hoa xoan nở đầy.",
+          "Mùa suân, hoa xoan nở đầy.",
+          "Mùa xuân, hoa xoan nở đầy."
+        ],
+        "answer": "Mùa xuân, hoa xoan nở đầy.",
+        "hint": "Xuân(x) — mùa xuân; xoan(x) — hoa xoan; cả hai đều viết x"
+      },
+      {
+        "id": "tv14h008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành đoạn văn đúng thứ tự logic:",
+        "words": ["học", "Bé", "giỏi", ".", "được", "Bé", "khen", ".", "chăm", "Bé"],
+        "answer": ["Bé", "chăm", "học", ".", "Bé", "học", "giỏi", ".", "Bé", "được", "khen", "."],
+        "hint": "Nguyên nhân→Kết quả: chăm học → giỏi → được khen"
+      },
+      {
+        "id": "tv14h009",
+        "type": "fill_blank",
+        "question": "Viết lại câu sai thành đúng: 'hôm nay bé nam đi thăm hà nội với bố.' → ___",
+        "answer": "Hôm nay bé Nam đi thăm Hà Nội với bố.",
+        "hint": "Hoa: Hôm(đầu câu), Nam(tên người), Hà Nội(địa danh)"
+      },
+      {
+        "id": "tv14h010",
+        "type": "true_false",
+        "question": "Đoạn: 'Mùa xuân đến, hoa đào nở rộ. Bướm bay nhẹ nhàng, ong hút mật. Khắp vườn ngập tràn hương thơm.' — Đoạn văn này tả cảnh mùa xuân với 2 từ láy: nhẹ nhàng và ngập tràn.",
+        "answer": "false",
+        "hint": "'Nhẹ nhàng' là từ láy âm đầu NH; 'ngập tràn' là từ ghép — chỉ có 1 từ láy"
+      }
+    ]
+  }
+}

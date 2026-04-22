@@ -17,7 +17,7 @@ export function useGame(questions) {
     const question = questions[currentIndex]
     let correct = false
 
-    if (question.type === 'drag_drop') {
+    if (['drag_drop', 'word_match', 'sentence_arrange'].includes(question.type)) {
       // Compare arrays
       correct = JSON.stringify(userAnswer) === JSON.stringify(question.answer)
     } else if (question.type === 'true_false') {

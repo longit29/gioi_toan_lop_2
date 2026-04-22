@@ -1,6 +1,9 @@
 import { useNavigate, useParams } from 'react-router-dom'
-import { LESSONS_META } from '../data/lessons/index'
+import { LESSONS_META as TOAN_META } from '../data/lessons/index'
+import { LESSONS_META as TV_META } from '../data/tiengviet/index'
 import { getLessonStars } from '../utils/progressStore'
+
+const ALL_META = [...TOAN_META, ...TV_META]
 import { useSound } from '../hooks/useSound'
 import Header from '../components/layout/Header'
 import StarRating from '../components/ui/StarRating'
@@ -42,7 +45,7 @@ export default function LevelSelect() {
   const { lessonId } = useParams()
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
-  const lesson = LESSONS_META.find(l => l.id === lessonId)
+  const lesson = ALL_META.find(l => l.id === lessonId)
 
   if (!lesson) return <div className="p-8 text-center">Bài không tồn tại</div>
 

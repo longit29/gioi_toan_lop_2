@@ -1,0 +1,271 @@
+{
+  "id": "tv03",
+  "title": "Chính tả c/k/q",
+  "icon": "🔤",
+  "color": "#6C5CE7",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv03e001",
+        "type": "multiple_choice",
+        "question": "Chữ nào đúng: ___ẹo bánh?",
+        "options": ["cẹo", "kẹo", "qẹo", "gẹo"],
+        "answer": "kẹo",
+        "hint": "K đứng trước E: kẹo (k + ẹo)"
+      },
+      {
+        "id": "tv03e002",
+        "type": "fill_blank",
+        "question": "Điền c, k hoặc q: ___uả cam ngọt lịm",
+        "answer": "q",
+        "hint": "Quả — Q + u: qu + ả = quả"
+      },
+      {
+        "id": "tv03e003",
+        "type": "multiple_choice",
+        "question": "Chữ nào đúng: ___on mèo kêu meo meo",
+        "options": ["kon", "qon", "con", "gon"],
+        "answer": "con",
+        "hint": "C đứng trước O: con (c + on)"
+      },
+      {
+        "id": "tv03e004",
+        "type": "true_false",
+        "question": "'Khi' là từ viết đúng chính tả (dùng K trước I)",
+        "answer": "true",
+        "hint": "K đứng trước I, E, Ê — khi (k + hi)"
+      },
+      {
+        "id": "tv03e005",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng?",
+        "options": ["cế", "kế", "qế", "cế hoạch"],
+        "answer": "kế",
+        "hint": "K đứng trước E: kế hoạch (k + ế)"
+      },
+      {
+        "id": "tv03e006",
+        "type": "fill_blank",
+        "question": "Điền c, k hoặc q: bé ___ết bông hoa bằng len",
+        "answer": "k",
+        "hint": "Kết — K + ết (k đứng trước E)"
+      },
+      {
+        "id": "tv03e007",
+        "type": "true_false",
+        "question": "'Quê hương' là cách viết đúng",
+        "answer": "true",
+        "hint": "Q luôn đi với U: quê (q + uê)"
+      },
+      {
+        "id": "tv03e008",
+        "type": "multiple_choice",
+        "question": "Từ nào bắt đầu bằng K?",
+        "options": ["cây", "quả", "kẻ", "cô"],
+        "answer": "kẻ",
+        "hint": "K đứng trước E: kẻ (k + ẻ)"
+      },
+      {
+        "id": "tv03e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành từ đúng: K - Ẹ - O",
+        "items": ["Ẹ", "K", "O"],
+        "answer": ["K", "Ẹ", "O"],
+        "hint": "KẸO — k đứng trước ẹ"
+      },
+      {
+        "id": "tv03e010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG bắt đầu bằng C?",
+        "options": ["cá", "cơm", "cây", "kể"],
+        "answer": "kể",
+        "hint": "Kể bắt đầu bằng K (trước E)"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv03m001",
+        "type": "multiple_choice",
+        "question": "Quy tắc: C viết trước nguyên âm nào?",
+        "options": ["i, e, ê", "a, o, u, ă, â", "u (trong qu)", "tất cả nguyên âm"],
+        "answer": "a, o, u, ă, â",
+        "hint": "C + a/o/u/ă/â: ca, co, cu, căn, câu"
+      },
+      {
+        "id": "tv03m002",
+        "type": "word_match",
+        "question": "Nối chữ cái với ví dụ đúng:",
+        "pairs": [
+          ["C", "cá, cơm, cây"],
+          ["K", "kẹo, khi, kế"],
+          ["Q", "quả, quê, quân"]
+        ],
+        "answer": ["cá, cơm, cây", "kẹo, khi, kế", "quả, quê, quân"],
+        "hint": "C+a/o/ơ, K+e/i/ê, Q+u"
+      },
+      {
+        "id": "tv03m003",
+        "type": "fill_blank",
+        "question": "Điền c, k hoặc q: bông ___ết đẹp lắm",
+        "answer": "k",
+        "hint": "Kết — K đứng trước E"
+      },
+      {
+        "id": "tv03m004",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng chính tả?",
+        "options": [
+          "Cây kề cận quê hương tôi.",
+          "Cây kề cận quê hương tôi.",
+          "Qây cề cận quê hương tôi.",
+          "Cây cề cận quê hương tôi."
+        ],
+        "answer": "Cây kề cận quê hương tôi.",
+        "hint": "Cây(C), kề(K), cận(C), quê(Q)"
+      },
+      {
+        "id": "tv03m005",
+        "type": "true_false",
+        "question": "'Kiên cường' là cách viết đúng",
+        "answer": "true",
+        "hint": "Kiên(K trước I), cường(C trước Ư)"
+      },
+      {
+        "id": "tv03m006",
+        "type": "fill_blank",
+        "question": "Điền c, k hoặc q: ___uốc gia Việt Nam xinh đẹp",
+        "answer": "q",
+        "hint": "Quốc — Q + u + ốc"
+      },
+      {
+        "id": "tv03m007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["quê", "kề", "Cây", "bên", "hương"],
+        "answer": ["Cây", "kề", "bên", "quê", "hương"],
+        "hint": "C(ây) + k(ề) + bên + q(uê) hương"
+      },
+      {
+        "id": "tv03m008",
+        "type": "multiple_choice",
+        "question": "Dòng nào viết đúng tất cả?",
+        "options": [
+          "cá, kẹo, quả, khi, cơm",
+          "cá, kẹo, quả, chi, cơm",
+          "cá, cẹo, quả, khi, cơm",
+          "cá, kẹo, cuả, khi, cơm"
+        ],
+        "answer": "cá, kẹo, quả, khi, cơm",
+        "hint": "cá(C+a), kẹo(K+e), quả(Q+u), khi(K+i), cơm(C+ơ)"
+      },
+      {
+        "id": "tv03m009",
+        "type": "true_false",
+        "question": "'Kế hoạch' viết đúng khi dùng K trước E",
+        "answer": "true",
+        "hint": "K + ế = kế — đúng quy tắc"
+      },
+      {
+        "id": "tv03m010",
+        "type": "multiple_choice",
+        "question": "Từ nào viết SAI?",
+        "options": ["cây", "kẹo", "cuả", "quê"],
+        "answer": "cuả",
+        "hint": "Đúng phải là 'quả' — Q+u, không phải C+uả"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv03h001",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng tất cả?",
+        "options": [
+          "Quê hương em có cánh đồng kì diệu.",
+          "Quê hương em có cánh đồng ci diệu.",
+          "Quê hương em có cánh đồng ki diệu.",
+          "Cuê hương em có cánh đồng kì diệu."
+        ],
+        "answer": "Quê hương em có cánh đồng kì diệu.",
+        "hint": "Quê(Q), cánh(C), đồng(Đ), kì(K trước I), diệu(D)"
+      },
+      {
+        "id": "tv03h002",
+        "type": "word_match",
+        "question": "Nối từ với quy tắc viết đúng:",
+        "pairs": [
+          ["câu cá", "C đứng trước Â và A"],
+          ["kêu gọi", "K đứng trước Ê"],
+          ["quân đội", "Q đứng trước U"]
+        ],
+        "answer": ["C đứng trước Â và A", "K đứng trước Ê", "Q đứng trước U"],
+        "hint": "Câu(C+â), kêu(K+ê), quân(Q+u)"
+      },
+      {
+        "id": "tv03h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng chính tả:",
+        "words": ["quê", "Khi", "về", "kiều", "cây", "nhớ"],
+        "answer": ["Khi", "về", "quê", "nhớ", "cây", "kiều"],
+        "hint": "K(hi) + về + q(uê) + nhớ + c(ây) + k(iều)"
+      },
+      {
+        "id": "tv03h004",
+        "type": "fill_blank",
+        "question": "Điền đúng: ___uốc ___ì ___hông ___hể ___uên",
+        "answer": "q-k-k-k-q",
+        "hint": "Quốc(Q), kì(K), không(KH), khuên→quên(Q): quốc kì không thể quên"
+      },
+      {
+        "id": "tv03h005",
+        "type": "true_false",
+        "question": "'Cứu kiều' là cách viết đúng (người Việt ở nước ngoài)",
+        "answer": "false",
+        "hint": "Đúng phải là 'kiều bào' hoặc 'Việt kiều' — kiều(K trước I)"
+      },
+      {
+        "id": "tv03h006",
+        "type": "multiple_choice",
+        "question": "Từ nào viết sai?",
+        "options": ["cộng đồng", "kết quả", "quản lí", "cết hợp"],
+        "answer": "cết hợp",
+        "hint": "Đúng phải là 'kết hợp' — K đứng trước E"
+      },
+      {
+        "id": "tv03h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp: từ nào dùng C, từ nào dùng K?",
+        "items": ["cơm", "kẹo", "căn", "kê"],
+        "answer": ["cơm", "căn", "kẹo", "kê"],
+        "hint": "C+ơ/ă: cơm, căn — K+e: kẹo, kê"
+      },
+      {
+        "id": "tv03h008",
+        "type": "multiple_choice",
+        "question": "Chọn câu viết đúng chính tả:",
+        "options": [
+          "Quê em có cánh kiều đẹp kì lạ.",
+          "Cuê em có cánh cồng cảnh đẹp.",
+          "Quê em có con kênh trong xanh.",
+          "Quê em có con qênh trong xanh."
+        ],
+        "answer": "Quê em có con kênh trong xanh.",
+        "hint": "Quê(Q), con(C), kênh(K+ê), trong(TR), xanh(X)"
+      },
+      {
+        "id": "tv03h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["quê", "kì", "Cảnh", "đẹp", "hương", "diệu"],
+        "answer": ["Cảnh", "quê", "hương", "đẹp", "kì", "diệu"],
+        "hint": "Cảnh(C) + quê hương + đẹp + kì diệu"
+      },
+      {
+        "id": "tv03h010",
+        "type": "true_false",
+        "question": "Trong câu 'Cô ấy kể câu chuyện kì lạ', có 2 từ bắt đầu bằng K",
+        "answer": "true",
+        "hint": "kể(K+ể), kì(K+ì) — hai từ bắt đầu bằng K"
+      }
+    ]
+  }
+}

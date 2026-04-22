@@ -88,12 +88,44 @@
 
 ---
 
+## TIẾNG VIỆT [THÊM MỚI v1.2]
+
+### Slice 9: Infrastructure Tiếng Việt (2h)
+- [ ] `SubjectSelect.jsx` — màn hình chọn môn (2 thẻ lớn Toán/TV, hiển thị tổng sao)
+- [ ] `App.jsx` — thêm route `/` → SubjectSelect, `/toan` → Home Toán, `/tiengviet` → Home TV
+- [ ] `progressStore.js` — thêm subject namespace (`toan_bai01`, `tv_tv01`)
+- [ ] `WordMatch.jsx` — kéo thả nối từ theo cặp, hiệu ứng snap + highlight
+- [ ] `SentenceArrange.jsx` — kéo sắp xếp từ thành câu, word chips draggable
+- [ ] `Game.jsx` — thêm 2 case: `word_match`, `sentence_arrange`
+- [ ] `src/data/tiengviet/index.js` — LESSONS_META + loadLesson cho TV
+- [ ] Verify: `npm test` pass, chọn môn → vào Home Toán/TV đúng
+
+### Slice 10: 14 Bài Tiếng Việt JSON (3h)
+- [ ] `tv01.json` — Chính tả s/x (30 câu, mix 6 loại)
+- [ ] `tv02.json` — Chính tả d/gi/r
+- [ ] `tv03.json` — Chính tả c/k/q
+- [ ] `tv04.json` — Chính tả n/ng/nh
+- [ ] `tv05.json` — Từ đơn và từ ghép
+- [ ] `tv06.json` — Từ láy
+- [ ] `tv07.json` — Từ trái nghĩa (nhiều word_match)
+- [ ] `tv08.json` — Từ đồng nghĩa
+- [ ] `tv09.json` — Đọc hiểu đoạn văn
+- [ ] `tv10.json` — Câu kể và câu hỏi (nhiều sentence_arrange)
+- [ ] `tv11.json` — Câu cảm và câu khiến
+- [ ] `tv12.json` — Viết hoa đúng chỗ
+- [ ] `tv13.json` — Dấu câu
+- [ ] `tv14.json` — Ôn tập tổng hợp TV
+- [ ] Verify đáp án: 5 câu random mỗi bài
+
+---
+
 ## Acceptance Criteria Cuối Cùng
-- [ ] 420 câu hỏi (14 bài × 3 mức × 10 câu)
-- [ ] 4 dạng câu hỏi hoạt động đúng
-- [ ] Stars + coins + badges hoạt động
+- [ ] 420 câu Toán + 420 câu Tiếng Việt = 840 câu tổng
+- [ ] 6 dạng câu hỏi hoạt động đúng (kể cả word_match, sentence_arrange)
+- [ ] SubjectSelect hiển thị đúng tổng sao 2 môn
+- [ ] Stars + coins + badges hoạt động cho cả 2 môn
 - [ ] SFX phát không crash
-- [ ] localStorage: reload vẫn còn tiến độ
+- [ ] localStorage tách biệt 2 môn: reload vẫn còn tiến độ
 - [ ] Responsive 375px+
-- [ ] Bản đồ lock/unlock đúng
+- [ ] Bản đồ lock/unlock đúng ở cả 2 môn
 - [ ] 0 JS error trong console Chrome

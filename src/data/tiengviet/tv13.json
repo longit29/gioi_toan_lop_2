@@ -1,0 +1,284 @@
+{
+  "id": "tv13",
+  "title": "Dấu câu",
+  "icon": "🔣",
+  "color": "#6C5CE7",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv13e001",
+        "type": "multiple_choice",
+        "question": "Dấu gì dùng để kết thúc câu kể?",
+        "options": ["Dấu chấm hỏi (?)", "Dấu chấm than (!)", "Dấu chấm (.)", "Dấu phẩy (,)"],
+        "answer": "Dấu chấm (.)",
+        "hint": "Câu kể → dấu chấm (.)"
+      },
+      {
+        "id": "tv13e002",
+        "type": "true_false",
+        "question": "Dấu chấm hỏi (?) dùng để kết thúc câu hỏi.",
+        "answer": "true",
+        "hint": "Câu hỏi → dấu chấm hỏi (?)"
+      },
+      {
+        "id": "tv13e003",
+        "type": "multiple_choice",
+        "question": "Điền dấu đúng: 'Bạn tên là gì___'",
+        "options": [".", "!", "?", ","],
+        "answer": "?",
+        "hint": "Câu hỏi → dấu chấm hỏi (?)"
+      },
+      {
+        "id": "tv13e004",
+        "type": "fill_blank",
+        "question": "Câu cảm kết thúc bằng dấu ___",
+        "answer": "chấm than",
+        "hint": "Dấu chấm than (!)"
+      },
+      {
+        "id": "tv13e005",
+        "type": "multiple_choice",
+        "question": "Dấu phẩy (,) dùng để làm gì?",
+        "options": [
+          "Kết thúc câu",
+          "Ngăn cách các vế hoặc liệt kê",
+          "Bắt đầu câu hỏi",
+          "Kết thúc câu cảm"
+        ],
+        "answer": "Ngăn cách các vế hoặc liệt kê",
+        "hint": "Dấu phẩy dùng để ngăn cách, liệt kê các từ hoặc mệnh đề"
+      },
+      {
+        "id": "tv13e006",
+        "type": "true_false",
+        "question": "Câu 'Ôi, đẹp quá!' dùng đúng dấu câu.",
+        "answer": "true",
+        "hint": "Câu cảm → dấu (!), dấu phẩy sau từ cảm thán (Ôi,)"
+      },
+      {
+        "id": "tv13e007",
+        "type": "multiple_choice",
+        "question": "Câu 'Bé thích ăn táo, cam, và nho.' dùng dấu gì để liệt kê?",
+        "options": ["Dấu chấm", "Dấu chấm hỏi", "Dấu phẩy", "Dấu chấm than"],
+        "answer": "Dấu phẩy",
+        "hint": "Liệt kê nhiều thứ → ngăn cách bằng dấu phẩy (,)"
+      },
+      {
+        "id": "tv13e008",
+        "type": "fill_blank",
+        "question": "Điền dấu đúng: 'Hãy học bài đi___'",
+        "answer": "!",
+        "hint": "Câu khiến → dấu chấm than (!)"
+      },
+      {
+        "id": "tv13e009",
+        "type": "true_false",
+        "question": "Câu 'Bé đi học.' dùng sai dấu câu.",
+        "answer": "false",
+        "hint": "Câu kể → dấu chấm (.) — hoàn toàn đúng"
+      },
+      {
+        "id": "tv13e010",
+        "type": "multiple_choice",
+        "question": "Dấu nào KHÔNG phải dấu kết thúc câu?",
+        "options": ["Dấu chấm (.)", "Dấu chấm hỏi (?)", "Dấu phẩy (,)", "Dấu chấm than (!)"],
+        "answer": "Dấu phẩy (,)",
+        "hint": "Dấu phẩy dùng trong câu, không dùng để kết thúc câu"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv13m001",
+        "type": "multiple_choice",
+        "question": "Điền dấu đúng vào chỗ trống: 'Sáng nay___ bé dậy sớm___ ăn sáng rồi đến trường.'",
+        "options": [
+          "(.)(,)",
+          "(,)(.)",
+          "(?)(,)",
+          "(,)(!)"
+        ],
+        "answer": "(,)(.)",
+        "hint": "Sáng nay[,] bé dậy sớm[,] ăn sáng rồi đến trường[.]"
+      },
+      {
+        "id": "tv13m002",
+        "type": "word_match",
+        "question": "Nối loại câu với dấu kết thúc:",
+        "pairs": [
+          ["Câu kể", "Dấu chấm (.)"],
+          ["Câu hỏi", "Dấu chấm hỏi (?)"],
+          ["Câu cảm", "Dấu chấm than (!)"]
+        ],
+        "answer": ["Dấu chấm (.)", "Dấu chấm hỏi (?)", "Dấu chấm than (!)"],
+        "hint": "Kể→(.) | Hỏi→(?) | Cảm/Khiến→(!)"
+      },
+      {
+        "id": "tv13m003",
+        "type": "fill_blank",
+        "question": "Thêm dấu phẩy đúng chỗ: 'Trong lớp có bàn ghế sách vở và bảng.' → ___",
+        "answer": "Trong lớp có bàn, ghế, sách, vở và bảng.",
+        "hint": "Liệt kê: dùng dấu phẩy ngăn cách; trước 'và' thường không cần dấu phẩy"
+      },
+      {
+        "id": "tv13m004",
+        "type": "true_false",
+        "question": "Câu 'Ơi, bạn ơi, chờ mình với!' dùng dấu phẩy để ngắt câu đúng.",
+        "answer": "true",
+        "hint": "Dấu phẩy sau tiếng gọi (Ơi,) và sau bổ ngữ (bạn ơi,)"
+      },
+      {
+        "id": "tv13m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp câu và thêm dấu đúng: 'bé học giỏi bé được khen'",
+        "words": ["học", "Bé", "giỏi", ",", "bé", "được", "khen", "."],
+        "answer": ["Bé", "học", "giỏi", ",", "bé", "được", "khen", "."],
+        "hint": "Bé học giỏi[,] bé được khen[.] — dấu phẩy ngăn cách 2 vế"
+      },
+      {
+        "id": "tv13m006",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu câu đúng?",
+        "options": [
+          "Bé đi học? mỗi sáng.",
+          "Bé đi học mỗi sáng.",
+          "Bé đi học mỗi sáng!",
+          "Bé. đi học mỗi sáng"
+        ],
+        "answer": "Bé đi học mỗi sáng.",
+        "hint": "Câu kể đơn giản → kết thúc bằng dấu chấm (.)"
+      },
+      {
+        "id": "tv13m007",
+        "type": "fill_blank",
+        "question": "Điền dấu câu: 'Mẹ ơi___ con đói bụng rồi___'",
+        "answer": ",-!",
+        "hint": "Mẹ ơi[,] → gọi → dấu phẩy; con đói bụng rồi[!] → cảm thán"
+      },
+      {
+        "id": "tv13m008",
+        "type": "true_false",
+        "question": "Câu 'Bé thích: vẽ tranh, đọc sách, và chơi đàn.' dùng dấu hai chấm (:) để giới thiệu danh sách.",
+        "answer": "true",
+        "hint": "Dấu hai chấm (:) dùng để giới thiệu, liệt kê sau đó"
+      },
+      {
+        "id": "tv13m009",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng sai dấu phẩy?",
+        "options": [
+          "Sáng nay, trời đẹp lắm.",
+          "Bé ăn, cơm, rau, và thịt.",
+          "Nếu trời mưa, bé ở nhà.",
+          "Bé học Toán, Tiếng Việt và Tự nhiên."
+        ],
+        "answer": "Bé ăn, cơm, rau, và thịt.",
+        "hint": "Không đặt dấu phẩy sau động từ 'ăn'; chỉ dùng phẩy giữa các vật được liệt kê"
+      },
+      {
+        "id": "tv13m010",
+        "type": "multiple_choice",
+        "question": "Điền dấu: 'Thật tuyệt___ Bạn làm được rồi___'",
+        "options": ["(!)(!)", "(.)(.)","(?)(!)","(!)(.)"],
+        "answer": "(!)(!)",
+        "hint": "'Thật tuyệt[!]' = câu cảm; 'Bạn làm được rồi[!]' = câu cảm/khiến"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv13h001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào dùng dấu câu đúng hoàn toàn?",
+        "options": [
+          "Sáng nay trời đẹp bé đi học vui lắm.",
+          "Sáng nay, trời đẹp. Bé đi học, vui lắm.",
+          "Sáng nay, trời đẹp. Bé đi học vui lắm.",
+          "Sáng nay? trời đẹp! bé đi học vui lắm."
+        ],
+        "answer": "Sáng nay, trời đẹp. Bé đi học vui lắm.",
+        "hint": "Phẩy sau trạng ngữ (Sáng nay,) + chấm kết câu(.) + câu sau viết hoa"
+      },
+      {
+        "id": "tv13h002",
+        "type": "word_match",
+        "question": "Nối dấu câu với công dụng:",
+        "pairs": [
+          ["Dấu phẩy (,)", "Ngăn cách vế câu, liệt kê"],
+          ["Dấu hai chấm (:)", "Giới thiệu, giải thích điều tiếp theo"],
+          ["Dấu chấm lửng (...)", "Biểu thị còn nhiều, bỏ lửng, ngập ngừng"]
+        ],
+        "answer": ["Ngăn cách vế câu, liệt kê", "Giới thiệu, giải thích điều tiếp theo", "Biểu thị còn nhiều, bỏ lửng, ngập ngừng"],
+        "hint": "Phẩy=ngăn cách, hai chấm=giới thiệu, lửng=bỏ lửng"
+      },
+      {
+        "id": "tv13h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp câu có dấu phẩy đúng chỗ:",
+        "words": ["trời", "Nếu", "mưa", ",", "bé", "ở", "nhà", "."],
+        "answer": ["Nếu", "trời", "mưa", ",", "bé", "ở", "nhà", "."],
+        "hint": "Nếu trời mưa[,] bé ở nhà[.] — phẩy sau mệnh đề điều kiện"
+      },
+      {
+        "id": "tv13h004",
+        "type": "fill_blank",
+        "question": "Thêm dấu câu đúng: 'Bé hỏi mẹ Con có thể xem tivi không ạ'",
+        "answer": "Bé hỏi mẹ: \"Con có thể xem tivi không ạ?\"",
+        "hint": "Dấu hai chấm trước lời nói trực tiếp; dấu ngoặc kép bao quanh lời nói; dấu (?) cuối câu hỏi"
+      },
+      {
+        "id": "tv13h005",
+        "type": "true_false",
+        "question": "Câu 'Bé học Toán, Tiếng Việt, Tự nhiên và Xã hội, Đạo đức.' dùng dấu phẩy đúng.",
+        "answer": "true",
+        "hint": "Liệt kê 4 môn: phẩy giữa các môn, trước 'và' không cần phẩy"
+      },
+      {
+        "id": "tv13h006",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu câu SAI?",
+        "options": [
+          "Bé ơi, ăn cơm đi!",
+          "Hôm nay, trời đẹp lắm.",
+          "Bé hỏi: 'Con đi đâu vậy?'",
+          "Con đi học, về."
+        ],
+        "answer": "Con đi học, về.",
+        "hint": "Không nên đặt phẩy giữa 2 hành động liên tiếp bình thường như đi học và về"
+      },
+      {
+        "id": "tv13h007",
+        "type": "multiple_choice",
+        "question": "Đoạn nào dùng dấu câu đúng nhất?",
+        "options": [
+          "Mẹ mua cam, táo, và chuối. Bé thích nhất là chuối!",
+          "Mẹ mua cam táo và chuối bé thích nhất là chuối",
+          "Mẹ mua? cam, táo, và chuối. Bé thích nhất là chuối.",
+          "Mẹ mua cam, táo, và chuối bé thích nhất là chuối."
+        ],
+        "answer": "Mẹ mua cam, táo, và chuối. Bé thích nhất là chuối!",
+        "hint": "Liệt kê đúng + chấm cuối câu kể + chấm than câu cảm"
+      },
+      {
+        "id": "tv13h008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp câu phức có dấu câu đúng:",
+        "words": ["giỏi", "Bé", "học", "chăm", ",", "nên", "được", "khen", "."],
+        "answer": ["Bé", "học", "chăm", "giỏi", ",", "nên", "được", "khen", "."],
+        "hint": "Bé học chăm giỏi[,] nên được khen[.] — phẩy ngăn 2 vế nguyên nhân-kết quả"
+      },
+      {
+        "id": "tv13h009",
+        "type": "fill_blank",
+        "question": "Điền dấu vào đúng chỗ: 'Trong vườn có hoa hồng___ hoa cúc___ hoa lan và nhiều loài khác___'",
+        "answer": ",-,,...",
+        "hint": "[,] sau hồng, [,] sau cúc, [...] sau 'khác' — liệt kê + bỏ lửng"
+      },
+      {
+        "id": "tv13h010",
+        "type": "true_false",
+        "question": "Câu 'Bé hỏi: \"Tại sao bầu trời xanh, mẹ ơi?\"' dùng đúng dấu hai chấm và dấu ngoặc kép.",
+        "answer": "true",
+        "hint": "Hai chấm(:) trước lời nói trực tiếp + ngoặc kép(\" \") bao lời nói + (?) câu hỏi bên trong"
+      }
+    ]
+  }
+}

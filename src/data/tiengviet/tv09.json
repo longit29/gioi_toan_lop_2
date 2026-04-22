@@ -1,0 +1,244 @@
+{
+  "id": "tv09",
+  "title": "Đọc hiểu đoạn văn",
+  "icon": "📚",
+  "color": "#74B9FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv09e001",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Bé Nam thích đọc sách. Mỗi tối, Nam ngồi đọc sách cùng bố.' — Nam thích làm gì?",
+        "options": ["Chơi game", "Đọc sách", "Xem phim", "Chơi đá bóng"],
+        "answer": "Đọc sách",
+        "hint": "Câu đầu nói: 'Bé Nam thích đọc sách'"
+      },
+      {
+        "id": "tv09e002",
+        "type": "true_false",
+        "question": "Đọc: 'Bé Nam thích đọc sách. Mỗi tối, Nam ngồi đọc sách cùng bố.' — Nam đọc sách cùng mẹ.",
+        "answer": "false",
+        "hint": "Câu văn nói Nam đọc sách cùng 'bố', không phải mẹ"
+      },
+      {
+        "id": "tv09e003",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Con chim nhỏ đậu trên cành cây. Nó hót líu lo làm vui cả khu vườn.' — Con chim đậu ở đâu?",
+        "options": ["Trên mái nhà", "Trên cành cây", "Dưới đất", "Trên hòn đá"],
+        "answer": "Trên cành cây",
+        "hint": "Câu đầu nói: 'đậu trên cành cây'"
+      },
+      {
+        "id": "tv09e004",
+        "type": "true_false",
+        "question": "Đọc: 'Con chim nhỏ đậu trên cành cây. Nó hót líu lo làm vui cả khu vườn.' — Tiếng hót của chim làm vui khu vườn.",
+        "answer": "true",
+        "hint": "Câu 2 nói: 'làm vui cả khu vườn'"
+      },
+      {
+        "id": "tv09e005",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Mùa xuân đến, hoa đào nở rộ. Bướm và ong bay đến hút mật.' — Ai bay đến hút mật?",
+        "options": ["Chim và sóc", "Bướm và ong", "Bé và bạn", "Mưa và gió"],
+        "answer": "Bướm và ong",
+        "hint": "Câu 2 nói: 'Bướm và ong bay đến hút mật'"
+      },
+      {
+        "id": "tv09e006",
+        "type": "fill_blank",
+        "question": "Đọc: 'Mùa xuân đến, hoa đào nở rộ.' — Loài hoa nào nở vào mùa xuân? ___",
+        "answer": "hoa đào",
+        "hint": "Câu văn nói 'hoa đào nở rộ'"
+      },
+      {
+        "id": "tv09e007",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Lớp học của bé có 30 học sinh. Có 15 bạn nam và 15 bạn nữ.' — Lớp có bao nhiêu bạn nữ?",
+        "options": ["10 bạn", "15 bạn", "20 bạn", "30 bạn"],
+        "answer": "15 bạn",
+        "hint": "Câu 2 nói: '15 bạn nữ'"
+      },
+      {
+        "id": "tv09e008",
+        "type": "true_false",
+        "question": "Đọc: 'Lớp học của bé có 30 học sinh. Có 15 bạn nam và 15 bạn nữ.' — Số bạn nam nhiều hơn số bạn nữ.",
+        "answer": "false",
+        "hint": "15 nam = 15 nữ — bằng nhau, không có ai nhiều hơn"
+      },
+      {
+        "id": "tv09e009",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Trời mưa, bé ở nhà. Bé ngồi tô màu và đọc sách.' — Bé làm gì khi trời mưa?",
+        "options": ["Ra sân chơi", "Đi học", "Tô màu và đọc sách", "Xem ti vi"],
+        "answer": "Tô màu và đọc sách",
+        "hint": "Câu 2 nói: 'tô màu và đọc sách'"
+      },
+      {
+        "id": "tv09e010",
+        "type": "fill_blank",
+        "question": "Đọc: 'Trời mưa, bé ở nhà.' — Bé ở đâu khi trời mưa? ___",
+        "answer": "ở nhà",
+        "hint": "Câu văn nói 'bé ở nhà'"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv09m001",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Bé Lan chăm chỉ học bài mỗi ngày. Nhờ đó, Lan luôn đạt điểm cao và được thầy cô khen.' — Vì sao Lan được khen?",
+        "options": ["Vì Lan ngoan ngoãn", "Vì Lan chăm chỉ học và đạt điểm cao", "Vì Lan xinh đẹp", "Vì Lan giúp đỡ bạn"],
+        "answer": "Vì Lan chăm chỉ học và đạt điểm cao",
+        "hint": "Câu 2 nói 'nhờ đó' (nhờ chăm chỉ) nên được khen"
+      },
+      {
+        "id": "tv09m002",
+        "type": "true_false",
+        "question": "Đọc: 'Bé Lan chăm chỉ học bài mỗi ngày. Nhờ đó, Lan luôn đạt điểm cao và được thầy cô khen.' — Lan không bao giờ đạt điểm cao.",
+        "answer": "false",
+        "hint": "Câu văn nói 'luôn đạt điểm cao' — nghĩa là lúc nào cũng cao"
+      },
+      {
+        "id": "tv09m003",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Ông mặt trời nhô lên khỏi rặng núi. Ánh nắng vàng rải khắp cánh đồng xanh. Chim chóc bắt đầu hót vang.' — Đoạn văn tả cảnh gì?",
+        "options": ["Cảnh chiều tà", "Cảnh bình minh buổi sáng", "Cảnh hoàng hôn", "Cảnh mưa rào"],
+        "answer": "Cảnh bình minh buổi sáng",
+        "hint": "Mặt trời nhô lên + ánh nắng + chim hót = cảnh sáng sớm"
+      },
+      {
+        "id": "tv09m004",
+        "type": "fill_blank",
+        "question": "Đọc: 'Ánh nắng vàng rải khắp cánh đồng xanh.' — Màu của ánh nắng là gì? ___",
+        "answer": "vàng",
+        "hint": "Câu văn nói 'ánh nắng vàng'"
+      },
+      {
+        "id": "tv09m005",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Bé và bạn chơi ở sân trường. Bé chơi nhảy dây, còn bạn chơi đá cầu. Cả hai đều rất vui.' — Bé chơi trò gì?",
+        "options": ["Đá cầu", "Nhảy dây", "Đá bóng", "Trốn tìm"],
+        "answer": "Nhảy dây",
+        "hint": "'Bé chơi nhảy dây' — được nói rõ trong câu 2"
+      },
+      {
+        "id": "tv09m006",
+        "type": "true_false",
+        "question": "Đọc: 'Cả hai đều rất vui.' — Bé và bạn đều buồn khi chơi.",
+        "answer": "false",
+        "hint": "Câu văn nói 'đều rất vui' — không buồn"
+      },
+      {
+        "id": "tv09m007",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Mẹ mua cho bé một hộp màu vẽ. Bé vui lắm. Bé liền vẽ ngay một bức tranh tặng mẹ.' — Bé làm gì với hộp màu?",
+        "options": ["Bé cất vào tủ", "Bé vẽ tranh tặng mẹ", "Bé cho bạn mượn", "Bé chơi xong bỏ đi"],
+        "answer": "Bé vẽ tranh tặng mẹ",
+        "hint": "Câu 3 nói: 'vẽ ngay một bức tranh tặng mẹ'"
+      },
+      {
+        "id": "tv09m008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp ý chính của đoạn văn theo thứ tự:",
+        "words": ["vẽ", "Mẹ", "mua", "tặng", "màu", "bé"],
+        "answer": ["Mẹ", "mua", "màu", "bé", "vẽ", "tặng"],
+        "hint": "Mẹ mua → bé vẽ → tặng lại mẹ"
+      },
+      {
+        "id": "tv09m009",
+        "type": "true_false",
+        "question": "Đọc: 'Mẹ mua cho bé một hộp màu vẽ. Bé vui lắm.' — Bé vui vì được mẹ mua hộp màu.",
+        "answer": "true",
+        "hint": "Câu 1 mua hộp màu → Câu 2 bé vui — quan hệ nguyên nhân kết quả"
+      },
+      {
+        "id": "tv09m010",
+        "type": "fill_blank",
+        "question": "Đọc: 'Bé liền vẽ ngay một bức tranh tặng mẹ.' — Bé tặng ai bức tranh? ___",
+        "answer": "mẹ",
+        "hint": "'tặng mẹ' — nói rõ trong câu văn"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv09h001",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Mùa hè, bé được nghỉ học. Bé về quê thăm ông bà. Quê nội có cánh đồng rộng, dòng sông xanh và nhiều cây trái. Bé rất thích được về quê.' — Chủ đề đoạn văn là gì?",
+        "options": ["Tả con sông", "Tả cánh đồng", "Kể về chuyến về quê của bé", "Tả mùa hè"],
+        "answer": "Kể về chuyến về quê của bé",
+        "hint": "Toàn đoạn kể bé về quê: từ lý do, nơi đến, cảnh vật, cảm xúc"
+      },
+      {
+        "id": "tv09h002",
+        "type": "true_false",
+        "question": "Đọc đoạn trên: Quê nội của bé ở gần thành phố, có nhiều nhà cao tầng.",
+        "answer": "false",
+        "hint": "Câu văn tả quê có: cánh đồng, sông xanh, cây trái — không phải nhà cao tầng"
+      },
+      {
+        "id": "tv09h003",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Bạn Nam học rất giỏi Toán nhưng chưa giỏi Tiếng Việt. Thầy giáo khuyên Nam đọc sách nhiều hơn. Nam làm theo và dần tiến bộ.' — Nam tiến bộ nhờ đâu?",
+        "options": [
+          "Nhờ học thêm Toán",
+          "Nhờ đọc sách nhiều hơn theo lời thầy",
+          "Nhờ chép bài của bạn",
+          "Nhờ không đi học"
+        ],
+        "answer": "Nhờ đọc sách nhiều hơn theo lời thầy",
+        "hint": "Câu 3: 'Nam làm theo' (đọc sách) 'và dần tiến bộ'"
+      },
+      {
+        "id": "tv09h004",
+        "type": "fill_blank",
+        "question": "Đọc đoạn trên: Nam chưa giỏi môn học nào? ___",
+        "answer": "Tiếng Việt",
+        "hint": "'chưa giỏi Tiếng Việt' — nói rõ trong câu 1"
+      },
+      {
+        "id": "tv09h005",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Gia đình bé có 4 người: bố, mẹ, chị và bé. Bố là kỹ sư, mẹ là giáo viên. Chị học lớp 5, bé học lớp 2.' — Mẹ làm nghề gì?",
+        "options": ["Kỹ sư", "Bác sĩ", "Giáo viên", "Nông dân"],
+        "answer": "Giáo viên",
+        "hint": "Câu 2 nói: 'mẹ là giáo viên'"
+      },
+      {
+        "id": "tv09h006",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp ý chính của đoạn văn về gia đình bé:",
+        "words": ["4", "bố", "mẹ", "người", "Gia", "đình"],
+        "answer": ["Gia", "đình", "4", "người", "bố", "mẹ"],
+        "hint": "Gia đình + 4 người + bố mẹ..."
+      },
+      {
+        "id": "tv09h007",
+        "type": "true_false",
+        "question": "Đọc đoạn gia đình trên: Chị của bé đang học lớp 5.",
+        "answer": "true",
+        "hint": "'Chị học lớp 5' — nói rõ trong câu 3"
+      },
+      {
+        "id": "tv09h008",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Trên bầu trời đêm, hàng ngàn ngôi sao lấp lánh. Trăng tròn tỏa ánh sáng dịu dàng. Tiếng dế kêu ri rỉ trong đêm yên tĩnh.' — Đây là cảnh gì?",
+        "options": ["Cảnh ban ngày", "Cảnh buổi sáng sớm", "Cảnh ban đêm yên tĩnh", "Cảnh trời mưa"],
+        "answer": "Cảnh ban đêm yên tĩnh",
+        "hint": "Sao lấp lánh + trăng + tiếng dế = cảnh đêm yên tĩnh"
+      },
+      {
+        "id": "tv09h009",
+        "type": "fill_blank",
+        "question": "Đọc đoạn trên: Từ nào tả tiếng dế kêu? ___",
+        "answer": "ri rỉ",
+        "hint": "'Tiếng dế kêu ri rỉ' — ri rỉ là từ láy tả tiếng dế"
+      },
+      {
+        "id": "tv09h010",
+        "type": "true_false",
+        "question": "Đọc: 'Trăng tròn tỏa ánh sáng dịu dàng.' — Ánh trăng mạnh mẽ và chói sáng.",
+        "answer": "false",
+        "hint": "'Dịu dàng' = nhẹ nhàng, không phải mạnh hay chói"
+      }
+    ]
+  }
+}

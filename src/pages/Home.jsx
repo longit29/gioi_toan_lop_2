@@ -1,12 +1,12 @@
 import { useNavigate } from 'react-router-dom'
-import { LESSONS_META } from '../data/lessons/index'
+import { LESSONS_META as DEFAULT_META } from '../data/lessons/index'
 import { isLessonUnlocked, getBestStars } from '../utils/progressStore'
 import { useSound } from '../hooks/useSound'
 import Header from '../components/layout/Header'
 import StarRating from '../components/ui/StarRating'
 import Mascot from '../components/mascot/Mascot'
 
-export default function Home() {
+export default function Home({ lessons = DEFAULT_META }) {
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
 
@@ -32,7 +32,7 @@ export default function Home() {
       {/* Lesson Grid */}
       <div className="max-w-2xl mx-auto px-4 pb-8">
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 md:grid-cols-3">
-          {LESSONS_META.map((lesson, idx) => {
+          {lessons.map((lesson, idx) => {
             const unlocked = isLessonUnlocked(lesson.id)
             const bestStars = getBestStars(lesson.id)
 

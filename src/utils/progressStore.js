@@ -61,9 +61,11 @@ export function getBestStars(lessonId) {
 }
 
 export function isLessonUnlocked(lessonId) {
-  if (lessonId === 'bai01') return true
-  const num = parseInt(lessonId.replace('bai', ''), 10)
-  const prevId = `bai${String(num - 1).padStart(2, '0')}`
+  const prefix = lessonId.startsWith('tv') ? 'tv' : 'bai'
+  const firstLesson = `${prefix}01`
+  if (lessonId === firstLesson) return true
+  const num = parseInt(lessonId.replace(prefix, ''), 10)
+  const prevId = `${prefix}${String(num - 1).padStart(2, '0')}`
   return getBestStars(prevId) >= 1
 }
 

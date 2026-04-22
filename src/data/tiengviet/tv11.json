@@ -1,0 +1,291 @@
+{
+  "id": "tv11",
+  "title": "Câu cảm và câu khiến",
+  "icon": "😲",
+  "color": "#FD79A8",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv11e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu cảm?",
+        "options": [
+          "Bé đi học mỗi ngày.",
+          "Trời đẹp quá!",
+          "Bạn tên là gì?",
+          "Hãy ngồi xuống."
+        ],
+        "answer": "Trời đẹp quá!",
+        "hint": "Câu cảm kết thúc bằng dấu chấm than (!) và bày tỏ cảm xúc"
+      },
+      {
+        "id": "tv11e002",
+        "type": "true_false",
+        "question": "Câu 'Ôi, đẹp quá!' là câu cảm.",
+        "answer": "true",
+        "hint": "Có từ 'Ôi' + dấu chấm than → câu cảm"
+      },
+      {
+        "id": "tv11e003",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu khiến?",
+        "options": [
+          "Hoa nở đẹp.",
+          "Con thích gì?",
+          "Hãy rửa tay trước khi ăn!",
+          "Trời hôm nay nắng."
+        ],
+        "answer": "Hãy rửa tay trước khi ăn!",
+        "hint": "Câu khiến dùng để yêu cầu/đề nghị, thường có 'hãy', 'đừng', 'nào'"
+      },
+      {
+        "id": "tv11e004",
+        "type": "fill_blank",
+        "question": "Câu cảm kết thúc bằng dấu ___",
+        "answer": "chấm than",
+        "hint": "Dấu chấm than (!)"
+      },
+      {
+        "id": "tv11e005",
+        "type": "multiple_choice",
+        "question": "Câu 'Đừng chạy nhanh quá!' thuộc loại gì?",
+        "options": ["Câu kể", "Câu hỏi", "Câu cảm", "Câu khiến"],
+        "answer": "Câu khiến",
+        "hint": "Có từ 'đừng' + yêu cầu → câu khiến"
+      },
+      {
+        "id": "tv11e006",
+        "type": "true_false",
+        "question": "Câu 'Hay quá, bạn làm được rồi!' là câu cảm.",
+        "answer": "true",
+        "hint": "'Hay quá' + dấu chấm than → bày tỏ cảm xúc → câu cảm"
+      },
+      {
+        "id": "tv11e007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu cảm đúng:",
+        "words": ["quá", "Đẹp", "hoa", "!"],
+        "answer": ["Đẹp", "quá", "hoa", "!"],
+        "hint": "Đẹp quá hoa! — câu cảm bày tỏ ngạc nhiên"
+      },
+      {
+        "id": "tv11e008",
+        "type": "multiple_choice",
+        "question": "Từ nào thường xuất hiện trong câu khiến?",
+        "options": ["vì", "khi", "hãy/đừng", "nhưng"],
+        "answer": "hãy/đừng",
+        "hint": "Câu khiến thường có: hãy, đừng, nào, xin, mời"
+      },
+      {
+        "id": "tv11e009",
+        "type": "true_false",
+        "question": "Câu 'Ngồi xuống nào!' là câu khiến.",
+        "answer": "true",
+        "hint": "Có từ 'nào' + yêu cầu hành động → câu khiến"
+      },
+      {
+        "id": "tv11e010",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu cảm?",
+        "options": [
+          "Bé học bài.",
+          "Bạn đi đâu?",
+          "Ôi trời, lạnh ghê!",
+          "Hãy học bài đi."
+        ],
+        "answer": "Ôi trời, lạnh ghê!",
+        "hint": "'Ôi trời' + cảm xúc + dấu (!) → câu cảm"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv11m001",
+        "type": "multiple_choice",
+        "question": "Câu 'Xin hãy giữ yên lặng!' thuộc loại gì?",
+        "options": ["Câu kể", "Câu hỏi", "Câu cảm", "Câu khiến"],
+        "answer": "Câu khiến",
+        "hint": "'Xin hãy' + đề nghị → câu khiến lịch sự"
+      },
+      {
+        "id": "tv11m002",
+        "type": "word_match",
+        "question": "Nối câu với loại câu đúng:",
+        "pairs": [
+          ["Ôi đẹp quá!", "Câu cảm"],
+          ["Hãy học bài đi!", "Câu khiến"],
+          ["Bé học bài.", "Câu kể"]
+        ],
+        "answer": ["Câu cảm", "Câu khiến", "Câu kể"],
+        "hint": "Ôi/dấu!=cảm, hãy/đừng=khiến, kể sự việc=kể"
+      },
+      {
+        "id": "tv11m003",
+        "type": "fill_blank",
+        "question": "Điền từ khiến: '___ ăn cơm đi con!'",
+        "answer": "Hãy",
+        "hint": "Hãy = từ dùng trong câu khiến để yêu cầu nhẹ nhàng"
+      },
+      {
+        "id": "tv11m004",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu khiến đúng:",
+        "words": ["bài", "học", "đi", "Hãy", "!"],
+        "answer": ["Hãy", "học", "bài", "đi", "!"],
+        "hint": "Hãy + học bài + đi! — câu khiến yêu cầu học bài"
+      },
+      {
+        "id": "tv11m005",
+        "type": "multiple_choice",
+        "question": "Câu cảm nào bày tỏ cảm xúc vui?",
+        "options": [
+          "Ôi, buồn quá!",
+          "Thật tuyệt vời!",
+          "Sợ quá đi!",
+          "Mệt ghê!"
+        ],
+        "answer": "Thật tuyệt vời!",
+        "hint": "'Tuyệt vời' = cảm xúc tích cực, vui mừng"
+      },
+      {
+        "id": "tv11m006",
+        "type": "true_false",
+        "question": "Câu 'Đừng chạy ra đường!' vừa là câu khiến vừa là lời nhắc nhở.",
+        "answer": "true",
+        "hint": "Có 'đừng' + cấm đoán → câu khiến mang ý nghĩa nhắc nhở"
+      },
+      {
+        "id": "tv11m007",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đúng câu khiến?",
+        "options": [
+          "Hãy bạn học bài.",
+          "Hãy học bài đi!",
+          "Bạn hãy là học bài.",
+          "Học hãy bài đi."
+        ],
+        "answer": "Hãy học bài đi!",
+        "hint": "Câu khiến: Hãy + động từ + (bổ ngữ) + dấu (!)"
+      },
+      {
+        "id": "tv11m008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu cảm đúng:",
+        "words": ["tài", "bạn", "Thật", "năng", "!"],
+        "answer": ["Thật", "tài", "năng", "bạn", "!"],
+        "hint": "Thật + tài năng + bạn! — câu cảm khen ngợi"
+      },
+      {
+        "id": "tv11m009",
+        "type": "true_false",
+        "question": "Câu 'Mời bạn vào nhà chơi!' là câu khiến lịch sự.",
+        "answer": "true",
+        "hint": "'Mời' = từ dùng để mời/đề nghị → câu khiến lịch sự"
+      },
+      {
+        "id": "tv11m010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG dùng trong câu khiến?",
+        "options": ["hãy", "đừng", "mời", "vì sao"],
+        "answer": "vì sao",
+        "hint": "'Vì sao' dùng trong câu hỏi, không phải câu khiến"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv11h001",
+        "type": "multiple_choice",
+        "question": "Câu 'Ôi chao, sao bạn giỏi thế!' vừa là câu cảm vừa thể hiện điều gì?",
+        "options": [
+          "Thể hiện sự ngạc nhiên và khen ngợi",
+          "Thể hiện sự buồn bã",
+          "Yêu cầu bạn làm gì đó",
+          "Hỏi về năng lực của bạn"
+        ],
+        "answer": "Thể hiện sự ngạc nhiên và khen ngợi",
+        "hint": "'Ôi chao' + giỏi + dấu (!) → ngạc nhiên + khen ngợi"
+      },
+      {
+        "id": "tv11h002",
+        "type": "word_match",
+        "question": "Nối câu với chức năng:",
+        "pairs": [
+          ["Hãy cẩn thận khi qua đường!", "Nhắc nhở, cảnh báo"],
+          ["Ôi, đẹp quá trời!", "Bày tỏ ngạc nhiên, thán phục"],
+          ["Xin mời vào ạ!", "Lời mời lịch sự"]
+        ],
+        "answer": ["Nhắc nhở, cảnh báo", "Bày tỏ ngạc nhiên, thán phục", "Lời mời lịch sự"],
+        "hint": "Hãy=nhắc nhở, Ôi=ngạc nhiên, Xin mời=lịch sự"
+      },
+      {
+        "id": "tv11h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu khiến lịch sự:",
+        "words": ["giúp", "Xin", "tôi", "bạn", "với", "!"],
+        "answer": ["Xin", "bạn", "giúp", "tôi", "với", "!"],
+        "hint": "Xin bạn giúp tôi với! — câu khiến lịch sự"
+      },
+      {
+        "id": "tv11h004",
+        "type": "fill_blank",
+        "question": "Biến câu kể thành câu khiến: 'Bé rửa tay.' → '___ rửa tay đi!'",
+        "answer": "Hãy",
+        "hint": "Thêm 'Hãy' vào đầu → câu khiến yêu cầu"
+      },
+      {
+        "id": "tv11h005",
+        "type": "true_false",
+        "question": "Câu 'Đừng bao giờ nói dối!' vừa là câu khiến vừa mang tính giáo dục.",
+        "answer": "true",
+        "hint": "'Đừng' + cấm đoán + nội dung đạo đức → khiến + giáo dục"
+      },
+      {
+        "id": "tv11h006",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu cảm bày tỏ nỗi sợ hãi?",
+        "options": [
+          "Ôi, đẹp quá!",
+          "Trời ơi, sợ ghê!",
+          "Hãy dũng cảm lên!",
+          "Bạn có sợ không?"
+        ],
+        "answer": "Trời ơi, sợ ghê!",
+        "hint": "'Trời ơi' + sợ + dấu (!) → cảm xúc sợ hãi"
+      },
+      {
+        "id": "tv11h007",
+        "type": "multiple_choice",
+        "question": "Câu khiến nào thể hiện sự cấm đoán?",
+        "options": [
+          "Hãy học bài nhé!",
+          "Mời bạn ngồi xuống!",
+          "Đừng vứt rác bừa bãi!",
+          "Nào, cùng chơi nào!"
+        ],
+        "answer": "Đừng vứt rác bừa bãi!",
+        "hint": "'Đừng' = từ dùng để cấm đoán trong câu khiến"
+      },
+      {
+        "id": "tv11h008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu cảm bày tỏ niềm vui:",
+        "words": ["vui", "Thật", "được", "quá", "điểm", "10", "!"],
+        "answer": ["Thật", "vui", "quá", "được", "điểm", "10", "!"],
+        "hint": "Thật vui quá được điểm 10! — cảm xúc vui mừng"
+      },
+      {
+        "id": "tv11h009",
+        "type": "fill_blank",
+        "question": "Điền dấu câu: 'Ôi, bạn vẽ đẹp lắm___'",
+        "answer": "!",
+        "hint": "Câu cảm → kết thúc bằng dấu chấm than (!)"
+      },
+      {
+        "id": "tv11h010",
+        "type": "true_false",
+        "question": "Một câu có thể vừa là câu cảm vừa là câu khiến: 'Ôi thôi, hãy chạy nhanh lên!'",
+        "answer": "true",
+        "hint": "'Ôi thôi'=cảm, 'hãy chạy'=khiến — câu có 2 chức năng"
+      }
+    ]
+  }
+}

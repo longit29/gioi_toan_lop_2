@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { loadLesson } from '../data/lessons/index'
+import { loadLesson as loadTVLesson } from '../data/tiengviet/index'
 import { getQuestions, shuffleOptions } from '../utils/questionEngine'
 import { useGame } from '../hooks/useGame'
 import { useSound } from '../hooks/useSound'
@@ -12,6 +13,8 @@ import MultipleChoice from '../components/game/MultipleChoice'
 import FillBlank from '../components/game/FillBlank'
 import TrueFalse from '../components/game/TrueFalse'
 import DragDrop from '../components/game/DragDrop'
+import WordMatch from '../components/game/WordMatch'
+import SentenceArrange from '../components/game/SentenceArrange'
 
 const LEVEL_LABELS = { easy: 'Dễ 😊', medium: 'Trung bình 😎', hard: 'Khó 🔥' }
 
@@ -28,7 +31,8 @@ export default function Game() {
   const mascotTimerRef = useRef(null)
 
   useEffect(() => {
-    loadLesson(lessonId).then(data => {
+    const loader = lessonId.startsWith('tv') ? loadTVLesson : loadLesson
+    loader(lessonId).then(data => {
       setLessonMeta(data)
       const qs = getQuestions(data, level, 10).map(q =>
         q.type === 'multiple_choice' ? shuffleOptions(q) : q
@@ -175,6 +179,22 @@ export default function Game() {
           )}
           {currentQ.type === 'drag_drop' && (
             <DragDrop
+              question={currentQ}
+              onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer}
+              showFeedback={game.showFeedback}
+            />
+          )}
+          {currentQ.type === 'word_match' && (
+            <WordMatch
+              question={currentQ}
+              onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer}
+              showFeedback={game.showFeedback}
+            />
+          )}
+          {currentQ.type === 'sentence_arrange' && (
+            <SentenceArrange
               question={currentQ}
               onAnswer={game.submitAnswer}
               selectedAnswer={game.selectedAnswer}

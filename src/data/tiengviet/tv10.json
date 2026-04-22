@@ -1,0 +1,281 @@
+{
+  "id": "tv10",
+  "title": "Câu kể và câu hỏi",
+  "icon": "❓",
+  "color": "#A29BFE",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv10e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu hỏi?",
+        "options": [
+          "Bé đi học mỗi ngày.",
+          "Trời hôm nay đẹp quá.",
+          "Bạn tên là gì?",
+          "Mẹ mua cam cho bé."
+        ],
+        "answer": "Bạn tên là gì?",
+        "hint": "Câu hỏi kết thúc bằng dấu chấm hỏi (?)"
+      },
+      {
+        "id": "tv10e002",
+        "type": "true_false",
+        "question": "Câu 'Hôm nay trời nắng.' là câu kể.",
+        "answer": "true",
+        "hint": "Câu kể dùng để kể sự việc, kết thúc bằng dấu chấm (.)"
+      },
+      {
+        "id": "tv10e003",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu kể?",
+        "options": [
+          "Bạn có khỏe không?",
+          "Em học lớp mấy?",
+          "Mèo con đang ngủ.",
+          "Ai ăn hết bánh rồi?"
+        ],
+        "answer": "Mèo con đang ngủ.",
+        "hint": "Câu kể = kể sự việc, kết thúc dấu chấm (.)"
+      },
+      {
+        "id": "tv10e004",
+        "type": "fill_blank",
+        "question": "Câu hỏi kết thúc bằng dấu ___",
+        "answer": "chấm hỏi",
+        "hint": "Dấu chấm hỏi (?)"
+      },
+      {
+        "id": "tv10e005",
+        "type": "multiple_choice",
+        "question": "Câu hỏi thường bắt đầu bằng từ nào?",
+        "options": ["vì", "khi", "ai/gì/đâu", "nhưng"],
+        "answer": "ai/gì/đâu",
+        "hint": "Câu hỏi thường có: ai, gì, đâu, khi nào, tại sao, như thế nào"
+      },
+      {
+        "id": "tv10e006",
+        "type": "true_false",
+        "question": "Câu 'Bạn đi đâu vậy?' là câu hỏi.",
+        "answer": "true",
+        "hint": "Có từ 'đâu' + dấu chấm hỏi → câu hỏi"
+      },
+      {
+        "id": "tv10e007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu kể đúng:",
+        "words": ["học", "Bé", "bài", "chăm"],
+        "answer": ["Bé", "học", "bài", "chăm"],
+        "hint": "Chủ ngữ (Bé) + vị ngữ (học bài chăm)"
+      },
+      {
+        "id": "tv10e008",
+        "type": "multiple_choice",
+        "question": "Đặt dấu gì cuối câu kể?",
+        "options": ["Dấu chấm hỏi (?)", "Dấu chấm than (!)", "Dấu chấm (.)", "Dấu phẩy (,)"],
+        "answer": "Dấu chấm (.)",
+        "hint": "Câu kể kết thúc bằng dấu chấm (.)"
+      },
+      {
+        "id": "tv10e009",
+        "type": "true_false",
+        "question": "Câu 'Con mèo ăn cá.' là câu kể vì kể việc mèo ăn cá.",
+        "answer": "true",
+        "hint": "Câu kể = mô tả sự việc, sự vật"
+      },
+      {
+        "id": "tv10e010",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu hỏi?",
+        "options": [
+          "Bé ăn cơm rồi.",
+          "Trời mưa to.",
+          "Khi nào bé đi học?",
+          "Hoa nở đẹp."
+        ],
+        "answer": "Khi nào bé đi học?",
+        "hint": "Có từ 'khi nào' + dấu (?) → câu hỏi"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv10m001",
+        "type": "multiple_choice",
+        "question": "Câu hỏi 'Tại sao bé khóc?' hỏi về điều gì?",
+        "options": ["Thời gian", "Nơi chốn", "Lý do/Nguyên nhân", "Số lượng"],
+        "answer": "Lý do/Nguyên nhân",
+        "hint": "Tại sao = hỏi về lý do, nguyên nhân"
+      },
+      {
+        "id": "tv10m002",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu hỏi đúng:",
+        "words": ["học", "mấy", "Em", "lớp", "?"],
+        "answer": ["Em", "học", "lớp", "mấy", "?"],
+        "hint": "Em học lớp mấy? — câu hỏi với từ 'mấy'"
+      },
+      {
+        "id": "tv10m003",
+        "type": "true_false",
+        "question": "Câu 'Bạn ấy đi đâu thế?' dùng từ 'đâu' để hỏi về nơi chốn.",
+        "answer": "true",
+        "hint": "Đâu = hỏi về nơi chốn"
+      },
+      {
+        "id": "tv10m004",
+        "type": "multiple_choice",
+        "question": "Câu kể nào đúng ngữ pháp?",
+        "options": [
+          "Bé học bài mỗi tối.",
+          "Bé học bài mỗi tối?",
+          "Học bé bài mỗi tối.",
+          "Bé bài học mỗi tối."
+        ],
+        "answer": "Bé học bài mỗi tối.",
+        "hint": "Câu kể: Chủ ngữ (Bé) + Vị ngữ (học bài mỗi tối) + dấu chấm"
+      },
+      {
+        "id": "tv10m005",
+        "type": "word_match",
+        "question": "Nối từ để hỏi với điều nó hỏi:",
+        "pairs": [
+          ["Ai?", "Hỏi về người"],
+          ["Đâu?", "Hỏi về nơi chốn"],
+          ["Khi nào?", "Hỏi về thời gian"]
+        ],
+        "answer": ["Hỏi về người", "Hỏi về nơi chốn", "Hỏi về thời gian"],
+        "hint": "Ai=người, đâu=nơi, khi nào=thời gian"
+      },
+      {
+        "id": "tv10m006",
+        "type": "fill_blank",
+        "question": "Điền từ hỏi: '___ đã ăn hết bánh?' — hỏi về người thực hiện",
+        "answer": "Ai",
+        "hint": "Ai = từ dùng để hỏi về người"
+      },
+      {
+        "id": "tv10m007",
+        "type": "multiple_choice",
+        "question": "Câu 'Mẹ bé là cô giáo dạy Toán.' là loại câu gì?",
+        "options": ["Câu hỏi", "Câu cảm", "Câu kể", "Câu khiến"],
+        "answer": "Câu kể",
+        "hint": "Câu kể sự thật về mẹ của bé — kết thúc dấu chấm"
+      },
+      {
+        "id": "tv10m008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu kể đúng:",
+        "words": ["học", "chăm", "chỉ", "rất", "Bé", "bài"],
+        "answer": ["Bé", "học", "bài", "rất", "chăm", "chỉ"],
+        "hint": "Chủ ngữ (Bé) + vị ngữ (học bài rất chăm chỉ)"
+      },
+      {
+        "id": "tv10m009",
+        "type": "true_false",
+        "question": "Câu 'Hôm nay thời tiết như thế nào?' hỏi về thời tiết.",
+        "answer": "true",
+        "hint": "'Như thế nào' hỏi về tình trạng/tính chất — ở đây hỏi thời tiết"
+      },
+      {
+        "id": "tv10m010",
+        "type": "multiple_choice",
+        "question": "Từ nào dùng để hỏi về số lượng?",
+        "options": ["Ai", "Đâu", "Bao nhiêu", "Khi nào"],
+        "answer": "Bao nhiêu",
+        "hint": "Bao nhiêu/mấy = hỏi về số lượng"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv10h001",
+        "type": "multiple_choice",
+        "question": "Câu hỏi 'Tại sao bầu trời xanh?' hỏi về điều gì và cần trả lời như thế nào?",
+        "options": [
+          "Hỏi màu sắc — trả lời 'màu xanh'",
+          "Hỏi nguyên nhân — giải thích lý do",
+          "Hỏi thời gian — nói giờ nào",
+          "Hỏi nơi chốn — nói ở đâu"
+        ],
+        "answer": "Hỏi nguyên nhân — giải thích lý do",
+        "hint": "Tại sao = hỏi nguyên nhân → trả lời phải giải thích lý do"
+      },
+      {
+        "id": "tv10h002",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu hỏi đúng:",
+        "words": ["ở", "trường", "học", "cô", "Bé", "đâu", "?"],
+        "answer": ["Bé", "học", "ở", "trường", "cô", "đâu", "?"],
+        "hint": "Bé học ở trường cô đâu? — hỏi về nơi chốn"
+      },
+      {
+        "id": "tv10h003",
+        "type": "word_match",
+        "question": "Nối câu hỏi với từ hỏi đúng:",
+        "pairs": [
+          ["___ ăn hết bánh?", "Ai"],
+          ["Bé học ở ___?", "đâu"],
+          ["Mấy giờ bé ___ học?", "đi"]
+        ],
+        "answer": ["Ai", "đâu", "đi"],
+        "hint": "Ai(người), đâu(nơi), đi(hành động)"
+      },
+      {
+        "id": "tv10h004",
+        "type": "fill_blank",
+        "question": "Biến câu kể thành câu hỏi: 'Bé học lớp 2.' → 'Bé học lớp ___?'",
+        "answer": "mấy",
+        "hint": "Thay '2' bằng từ hỏi 'mấy' để tạo câu hỏi"
+      },
+      {
+        "id": "tv10h005",
+        "type": "true_false",
+        "question": "Câu 'Bạn có muốn chơi cùng mình không?' vừa là câu hỏi vừa là lời mời.",
+        "answer": "true",
+        "hint": "Có hình thức câu hỏi (dấu ?) nhưng mang nội dung lời mời"
+      },
+      {
+        "id": "tv10h006",
+        "type": "multiple_choice",
+        "question": "Câu kể nào đúng và có nghĩa rõ ràng nhất?",
+        "options": [
+          "Bé học.",
+          "Bé học bài rất chăm chỉ mỗi tối.",
+          "Học bé bài.",
+          "Chăm bé học."
+        ],
+        "answer": "Bé học bài rất chăm chỉ mỗi tối.",
+        "hint": "Câu kể đầy đủ: chủ ngữ rõ ràng + vị ngữ chi tiết"
+      },
+      {
+        "id": "tv10h007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu hỏi đúng ngữ pháp:",
+        "words": ["học", "Bé", "chăm", "không", "chỉ", "có", "?"],
+        "answer": ["Bé", "có", "học", "chăm", "chỉ", "không", "?"],
+        "hint": "Bé có học chăm chỉ không? — câu hỏi với 'có...không'"
+      },
+      {
+        "id": "tv10h008",
+        "type": "multiple_choice",
+        "question": "Câu 'Bạn học giỏi thật!' thuộc loại gì?",
+        "options": ["Câu kể", "Câu hỏi", "Câu cảm", "Câu khiến"],
+        "answer": "Câu cảm",
+        "hint": "Có dấu chấm than (!) + bày tỏ cảm xúc → câu cảm"
+      },
+      {
+        "id": "tv10h009",
+        "type": "fill_blank",
+        "question": "Điền dấu câu: 'Bạn đang làm gì___'",
+        "answer": "?",
+        "hint": "Câu hỏi → kết thúc bằng dấu chấm hỏi (?)"
+      },
+      {
+        "id": "tv10h010",
+        "type": "true_false",
+        "question": "Một câu hỏi luôn phải bắt đầu bằng từ hỏi (ai, gì, đâu, khi nào...)",
+        "answer": "false",
+        "hint": "Câu hỏi 'Bé ăn cơm chưa?' không bắt đầu bằng từ hỏi nhưng vẫn là câu hỏi"
+      }
+    ]
+  }
+}

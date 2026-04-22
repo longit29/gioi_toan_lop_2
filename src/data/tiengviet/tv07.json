@@ -1,0 +1,278 @@
+{
+  "id": "tv07",
+  "title": "Từ trái nghĩa",
+  "icon": "↔️",
+  "color": "#E84393",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv07e001",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa với 'cao' là gì?",
+        "options": ["to", "lớn", "thấp", "bé"],
+        "answer": "thấp",
+        "hint": "Cao ↔ thấp (trái nghĩa về chiều cao)"
+      },
+      {
+        "id": "tv07e002",
+        "type": "word_match",
+        "question": "Nối từ với từ trái nghĩa:",
+        "pairs": [
+          ["nhanh", "chậm"],
+          ["to", "nhỏ"],
+          ["sáng", "tối"]
+        ],
+        "answer": ["chậm", "nhỏ", "tối"],
+        "hint": "Nhanh↔chậm, to↔nhỏ, sáng↔tối"
+      },
+      {
+        "id": "tv07e003",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa với 'vui' là ___",
+        "answer": "buồn",
+        "hint": "Vui ↔ buồn"
+      },
+      {
+        "id": "tv07e004",
+        "type": "true_false",
+        "question": "Từ trái nghĩa với 'đen' là 'trắng'",
+        "answer": "true",
+        "hint": "Đen ↔ trắng (màu sắc đối lập)"
+      },
+      {
+        "id": "tv07e005",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa với 'mở' là gì?",
+        "options": ["đóng", "tắt", "bật", "khóa"],
+        "answer": "đóng",
+        "hint": "Mở ↔ đóng"
+      },
+      {
+        "id": "tv07e006",
+        "type": "word_match",
+        "question": "Nối từ với từ trái nghĩa:",
+        "pairs": [
+          ["ngày", "đêm"],
+          ["đến", "đi"],
+          ["trên", "dưới"]
+        ],
+        "answer": ["đêm", "đi", "dưới"],
+        "hint": "Ngày↔đêm, đến↔đi, trên↔dưới"
+      },
+      {
+        "id": "tv07e007",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa với 'nóng' là ___",
+        "answer": "lạnh",
+        "hint": "Nóng ↔ lạnh (nhiệt độ đối lập)"
+      },
+      {
+        "id": "tv07e008",
+        "type": "true_false",
+        "question": "Từ trái nghĩa với 'khó' là 'dễ'",
+        "answer": "true",
+        "hint": "Khó ↔ dễ"
+      },
+      {
+        "id": "tv07e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành cặp trái nghĩa: (mỗi cặp 2 từ)",
+        "items": ["già", "mới", "cũ", "trẻ"],
+        "answer": ["già", "trẻ", "mới", "cũ"],
+        "hint": "Già↔trẻ, mới↔cũ"
+      },
+      {
+        "id": "tv07e010",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ trái nghĩa với 'rộng'?",
+        "options": ["hẹp", "nhỏ", "thấp", "ngắn"],
+        "answer": "hẹp",
+        "hint": "Rộng ↔ hẹp (chỉ diện tích/không gian)"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv07m001",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Bé vui khi được điểm cao', từ trái nghĩa với 'vui' là:",
+        "options": ["buồn", "nhỏ", "thấp", "khóc"],
+        "answer": "buồn",
+        "hint": "Vui ↔ buồn (cảm xúc đối lập)"
+      },
+      {
+        "id": "tv07m002",
+        "type": "word_match",
+        "question": "Nối từ với từ trái nghĩa:",
+        "pairs": [
+          ["siêng năng", "lười biếng"],
+          ["dũng cảm", "nhút nhát"],
+          ["thật thà", "gian dối"]
+        ],
+        "answer": ["lười biếng", "nhút nhát", "gian dối"],
+        "hint": "Siêng↔lười, dũng cảm↔nhút nhát, thật↔gian"
+      },
+      {
+        "id": "tv07m003",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa với 'bắt đầu' là ___",
+        "answer": "kết thúc",
+        "hint": "Bắt đầu ↔ kết thúc"
+      },
+      {
+        "id": "tv07m004",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu dùng từ trái nghĩa:",
+        "words": ["cao", "thấp", "bạn", "bạn", "vừa", "vừa"],
+        "answer": ["bạn", "vừa", "cao", "bạn", "vừa", "thấp"],
+        "hint": "Bạn vừa cao, bạn vừa thấp — dùng cặp trái nghĩa"
+      },
+      {
+        "id": "tv07m005",
+        "type": "true_false",
+        "question": "'Ngắn' và 'dài' là cặp từ trái nghĩa",
+        "answer": "true",
+        "hint": "Ngắn ↔ dài (độ dài đối lập)"
+      },
+      {
+        "id": "tv07m006",
+        "type": "multiple_choice",
+        "question": "Chọn từ trái nghĩa với 'hòa bình':",
+        "options": ["chiến tranh", "yên tĩnh", "an lành", "tốt đẹp"],
+        "answer": "chiến tranh",
+        "hint": "Hòa bình ↔ chiến tranh"
+      },
+      {
+        "id": "tv07m007",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa với 'trước' là ___",
+        "answer": "sau",
+        "hint": "Trước ↔ sau (thứ tự đối lập)"
+      },
+      {
+        "id": "tv07m008",
+        "type": "true_false",
+        "question": "Từ trái nghĩa với 'nhớ' là 'quên'",
+        "answer": "true",
+        "hint": "Nhớ ↔ quên"
+      },
+      {
+        "id": "tv07m009",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đúng cặp từ trái nghĩa?",
+        "options": [
+          "Ngày nắng, đêm mưa.",
+          "Ngày sáng, đêm sáng.",
+          "Ngày cao, đêm thấp.",
+          "Ngày dài, ngày ngắn."
+        ],
+        "answer": "Ngày nắng, đêm mưa.",
+        "hint": "Ngày↔đêm là cặp trái nghĩa. Nắng↔mưa cũng là cặp trái nghĩa."
+      },
+      {
+        "id": "tv07m010",
+        "type": "word_match",
+        "question": "Nối từ với từ trái nghĩa:",
+        "pairs": [
+          ["khỏe mạnh", "ốm yếu"],
+          ["hạnh phúc", "đau khổ"],
+          ["yêu thương", "căm ghét"]
+        ],
+        "answer": ["ốm yếu", "đau khổ", "căm ghét"],
+        "hint": "Khỏe↔ốm, hạnh phúc↔đau khổ, yêu↔ghét"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv07h001",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng cặp từ trái nghĩa hay nhất?",
+        "options": [
+          "Cuộc sống có lúc vui lúc buồn.",
+          "Cuộc sống có lúc vui lúc vui.",
+          "Cuộc sống có lúc buồn lúc buồn.",
+          "Cuộc sống luôn luôn vui vẻ."
+        ],
+        "answer": "Cuộc sống có lúc vui lúc buồn.",
+        "hint": "Vui ↔ buồn — dùng cặp trái nghĩa để diễn đạt đầy đủ"
+      },
+      {
+        "id": "tv07h002",
+        "type": "word_match",
+        "question": "Nối từ với từ trái nghĩa (mức khó):",
+        "pairs": [
+          ["tiết kiệm", "lãng phí"],
+          ["khiêm tốn", "kiêu ngạo"],
+          ["cần cù", "lười nhác"]
+        ],
+        "answer": ["lãng phí", "kiêu ngạo", "lười nhác"],
+        "hint": "Tiết kiệm↔lãng phí, khiêm tốn↔kiêu ngạo, cần cù↔lười nhác"
+      },
+      {
+        "id": "tv07h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu dùng từ trái nghĩa:",
+        "words": ["buồn", "Vui", "đời", "là", "của"],
+        "answer": ["Vui", "buồn", "là", "của", "đời"],
+        "hint": "Vui buồn là của đời (tục ngữ)"
+      },
+      {
+        "id": "tv07h004",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa: 'Gần nhà xa ngõ' — trái nghĩa: 'xa nhà ___ ngõ'",
+        "answer": "gần",
+        "hint": "Gần ↔ xa — xa nhà gần ngõ"
+      },
+      {
+        "id": "tv07h005",
+        "type": "true_false",
+        "question": "Trong 'Thương nhau củ ấu cũng tròn, ghét nhau bồ hòn cũng méo' — thương↔ghét, tròn↔méo là các cặp trái nghĩa",
+        "answer": "true",
+        "hint": "Thương↔ghét (tình cảm), tròn↔méo (hình dạng)"
+      },
+      {
+        "id": "tv07h006",
+        "type": "multiple_choice",
+        "question": "Từ 'bình thường' có từ trái nghĩa là:",
+        "options": ["đặc biệt", "thường ngày", "bình lặng", "đơn giản"],
+        "answer": "đặc biệt",
+        "hint": "Bình thường ↔ đặc biệt/phi thường"
+      },
+      {
+        "id": "tv07h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành 3 cặp trái nghĩa:",
+        "items": ["tiết kiệm", "lãng phí", "khiêm tốn", "kiêu ngạo"],
+        "answer": ["tiết kiệm", "lãng phí", "khiêm tốn", "kiêu ngạo"],
+        "hint": "Tiết kiệm↔lãng phí | Khiêm tốn↔kiêu ngạo"
+      },
+      {
+        "id": "tv07h008",
+        "type": "multiple_choice",
+        "question": "Câu tục ngữ nào dùng cặp từ trái nghĩa?",
+        "options": [
+          "Uống nước nhớ nguồn.",
+          "Gần mực thì đen, gần đèn thì sáng.",
+          "Học ăn, học nói, học gói, học mở.",
+          "Chị ngã em nâng."
+        ],
+        "answer": "Gần mực thì đen, gần đèn thì sáng.",
+        "hint": "Đen ↔ sáng — cặp trái nghĩa trong câu tục ngữ"
+      },
+      {
+        "id": "tv07h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng nghĩa:",
+        "words": ["cũ", "mới", "nhớ", "không", "quên"],
+        "answer": ["mới", "không", "quên", "cũ"],
+        "hint": "Mới không quên cũ — dùng trái nghĩa mới↔cũ"
+      },
+      {
+        "id": "tv07h010",
+        "type": "true_false",
+        "question": "Trong câu 'Khi giàu nhớ kẻ nghèo', giàu↔nghèo là cặp từ trái nghĩa",
+        "answer": "true",
+        "hint": "Giàu ↔ nghèo — trái nghĩa về tài sản"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "tv05",
+  "title": "Từ đơn và từ ghép",
+  "icon": "🧩",
+  "color": "#00B894",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv05e001",
+        "type": "multiple_choice",
+        "question": "Từ 'hoa' là từ gì?",
+        "options": ["Từ ghép", "Từ đơn", "Từ láy", "Từ phức"],
+        "answer": "Từ đơn",
+        "hint": "Từ đơn = chỉ có 1 tiếng có nghĩa. 'Hoa' chỉ có 1 tiếng."
+      },
+      {
+        "id": "tv05e002",
+        "type": "multiple_choice",
+        "question": "Từ 'học sinh' là từ gì?",
+        "options": ["Từ đơn", "Từ ghép", "Từ láy", "Không phải từ"],
+        "answer": "Từ ghép",
+        "hint": "Từ ghép = 2 tiếng ghép lại có nghĩa. Học + sinh = học sinh."
+      },
+      {
+        "id": "tv05e003",
+        "type": "true_false",
+        "question": "'Nhà' là từ đơn vì chỉ có 1 tiếng",
+        "answer": "true",
+        "hint": "Nhà = 1 tiếng → từ đơn"
+      },
+      {
+        "id": "tv05e004",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ ghép?",
+        "options": ["cây", "hoa", "trường học", "lá"],
+        "answer": "trường học",
+        "hint": "Trường + học = trường học (2 tiếng ghép lại)"
+      },
+      {
+        "id": "tv05e005",
+        "type": "fill_blank",
+        "question": "Từ 'bàn ghế' là từ ___ (đơn/ghép)",
+        "answer": "ghép",
+        "hint": "Bàn + ghế = bàn ghế (2 tiếng ghép lại)"
+      },
+      {
+        "id": "tv05e006",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ ĐƠN?",
+        "options": ["bàn ghế", "học sinh", "mặt trời", "biển"],
+        "answer": "biển",
+        "hint": "Biển = 1 tiếng → từ đơn"
+      },
+      {
+        "id": "tv05e007",
+        "type": "true_false",
+        "question": "'Mặt trời' là từ ghép",
+        "answer": "true",
+        "hint": "Mặt + trời = mặt trời (2 tiếng ghép lại có nghĩa)"
+      },
+      {
+        "id": "tv05e008",
+        "type": "multiple_choice",
+        "question": "Trong các từ sau, từ nào là từ đơn?",
+        "options": ["sách vở", "bút mực", "cây", "cặp sách"],
+        "answer": "cây",
+        "hint": "Cây = 1 tiếng → từ đơn"
+      },
+      {
+        "id": "tv05e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp: từ nào là từ đơn, từ nào là từ ghép?",
+        "items": ["hoa", "trường học", "cá", "học sinh"],
+        "answer": ["hoa", "cá", "trường học", "học sinh"],
+        "hint": "Từ đơn: hoa, cá — Từ ghép: trường học, học sinh"
+      },
+      {
+        "id": "tv05e010",
+        "type": "fill_blank",
+        "question": "Từ 'sách' là từ ___ (đơn/ghép)",
+        "answer": "đơn",
+        "hint": "Sách = 1 tiếng → từ đơn"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv05m001",
+        "type": "multiple_choice",
+        "question": "Từ ghép 'cha mẹ' thuộc loại nào?",
+        "options": [
+          "Từ ghép tổng hợp (ghép 2 từ cùng nghĩa)",
+          "Từ ghép phân loại (làm rõ loại)",
+          "Từ láy",
+          "Từ đơn"
+        ],
+        "answer": "Từ ghép tổng hợp (ghép 2 từ cùng nghĩa)",
+        "hint": "Cha + mẹ = cha mẹ (ghép 2 từ cùng loại thân trong gia đình)"
+      },
+      {
+        "id": "tv05m002",
+        "type": "word_match",
+        "question": "Phân loại từ:",
+        "pairs": [
+          ["núi non", "Từ ghép"],
+          ["sông", "Từ đơn"],
+          ["đất nước", "Từ ghép"]
+        ],
+        "answer": ["Từ ghép", "Từ đơn", "Từ ghép"],
+        "hint": "núi non(2 tiếng), sông(1 tiếng), đất nước(2 tiếng)"
+      },
+      {
+        "id": "tv05m003",
+        "type": "fill_blank",
+        "question": "Ghép 'cây' và 'cầu' thành từ ghép: ___",
+        "answer": "cây cầu",
+        "hint": "Cây + cầu = cây cầu (chiếc cầu)"
+      },
+      {
+        "id": "tv05m004",
+        "type": "multiple_choice",
+        "question": "Câu 'Bé mang sách vở đến trường học' có mấy từ ghép?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "hint": "Sách vở (ghép) + trường học (ghép) = 2 từ ghép"
+      },
+      {
+        "id": "tv05m005",
+        "type": "true_false",
+        "question": "'Quần áo' là từ ghép tổng hợp",
+        "answer": "true",
+        "hint": "Quần + áo = quần áo (2 loại trang phục ghép lại)"
+      },
+      {
+        "id": "tv05m006",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu có từ ghép:",
+        "words": ["học", "đến", "Bé", "trường", "mang", "sách"],
+        "answer": ["Bé", "mang", "sách", "đến", "trường", "học"],
+        "hint": "Chủ ngữ (Bé) + mang sách + đến trường học"
+      },
+      {
+        "id": "tv05m007",
+        "type": "multiple_choice",
+        "question": "Ghép từ nào với 'con' để tạo từ ghép chỉ người?",
+        "options": ["mèo", "chim", "người", "cá"],
+        "answer": "người",
+        "hint": "Con người = từ ghép chỉ người"
+      },
+      {
+        "id": "tv05m008",
+        "type": "true_false",
+        "question": "'Bạn bè' là từ ghép tổng hợp",
+        "answer": "true",
+        "hint": "Bạn + bè = bạn bè (ghép 2 từ cùng nghĩa chỉ người quen)"
+      },
+      {
+        "id": "tv05m009",
+        "type": "multiple_choice",
+        "question": "Từ nào không phải từ ghép?",
+        "options": ["bàn tay", "chân tay", "ngón tay", "tay"],
+        "answer": "tay",
+        "hint": "Tay = 1 tiếng → từ đơn, không phải từ ghép"
+      },
+      {
+        "id": "tv05m010",
+        "type": "fill_blank",
+        "question": "Câu 'Em yêu gia đình và đất nước' có ___ từ ghép.",
+        "answer": "2",
+        "hint": "Gia đình (ghép) + đất nước (ghép) = 2 từ ghép"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv05h001",
+        "type": "multiple_choice",
+        "question": "Câu nào chỉ gồm từ đơn?",
+        "options": [
+          "Nhà tôi đẹp.",
+          "Trường học rộng.",
+          "Học sinh vui.",
+          "Sách vở nhiều."
+        ],
+        "answer": "Nhà tôi đẹp.",
+        "hint": "Nhà(đơn) + tôi(đơn) + đẹp(đơn) — toàn từ đơn"
+      },
+      {
+        "id": "tv05h002",
+        "type": "word_match",
+        "question": "Phân loại từ đơn / từ ghép:",
+        "pairs": [
+          ["hoa hồng", "Từ ghép phân loại"],
+          ["hoa quả", "Từ ghép tổng hợp"],
+          ["hoa", "Từ đơn"]
+        ],
+        "answer": ["Từ ghép phân loại", "Từ ghép tổng hợp", "Từ đơn"],
+        "hint": "Hoa hồng(chỉ loại hoa cụ thể), hoa quả(tổng hợp 2 loại quả/hoa), hoa(1 tiếng)"
+      },
+      {
+        "id": "tv05h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng nghĩa:",
+        "words": ["đất", "nước", "yêu", "gia", "đình", "Em"],
+        "answer": ["Em", "yêu", "gia", "đình", "và", "đất"],
+        "hint": "Em + yêu + gia đình + (và) + đất nước"
+      },
+      {
+        "id": "tv05h004",
+        "type": "fill_blank",
+        "question": "Tìm 3 từ ghép trong câu: 'Học sinh chăm chỉ mang sách vở đến trường học'",
+        "answer": "học sinh-sách vở-trường học",
+        "hint": "Học sinh, sách vở, trường học — ba từ ghép"
+      },
+      {
+        "id": "tv05h005",
+        "type": "true_false",
+        "question": "'Quê hương' và 'đất nước' đều là từ ghép tổng hợp",
+        "answer": "true",
+        "hint": "Quê+hương, đất+nước — đều ghép 2 tiếng có nghĩa gần nhau"
+      },
+      {
+        "id": "tv05h006",
+        "type": "multiple_choice",
+        "question": "Từ ghép 'xe đạp' thuộc loại nào?",
+        "options": [
+          "Tổng hợp (xe + đạp cùng nghĩa)",
+          "Phân loại (đạp làm rõ loại xe)",
+          "Từ láy",
+          "Từ đơn"
+        ],
+        "answer": "Phân loại (đạp làm rõ loại xe)",
+        "hint": "Xe đạp = loại xe phải đạp chân — phân loại xe"
+      },
+      {
+        "id": "tv05h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành 2 nhóm: Từ đơn và Từ ghép",
+        "items": ["sông", "núi non", "biển", "đất trời"],
+        "answer": ["sông", "biển", "núi non", "đất trời"],
+        "hint": "Từ đơn: sông, biển — Từ ghép: núi non, đất trời"
+      },
+      {
+        "id": "tv05h008",
+        "type": "multiple_choice",
+        "question": "Trong 'Mặt trời mọc sáng', 'mặt trời' là:",
+        "options": [
+          "Từ đơn vì chỉ 1 vật",
+          "Từ ghép phân loại",
+          "Từ ghép tổng hợp",
+          "Từ láy"
+        ],
+        "answer": "Từ ghép tổng hợp",
+        "hint": "Mặt + trời = ghép 2 tiếng thành từ mới chỉ thiên thể"
+      },
+      {
+        "id": "tv05h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["nước", "yêu", "đất", "Em", "hương", "quê"],
+        "answer": ["Em", "yêu", "quê", "hương", "đất", "nước"],
+        "hint": "Em + yêu + quê hương + đất nước"
+      },
+      {
+        "id": "tv05h010",
+        "type": "true_false",
+        "question": "Từ 'bố mẹ' có thể thay bằng từ ghép 'cha mẹ' mà nghĩa không đổi",
+        "answer": "true",
+        "hint": "Bố mẹ = cha mẹ — đều là từ ghép chỉ cha và mẹ"
+      }
+    ]
+  }
+}

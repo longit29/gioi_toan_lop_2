@@ -1,0 +1,274 @@
+{
+  "id": "tv08",
+  "title": "Từ đồng nghĩa",
+  "icon": "🔁",
+  "color": "#55EFC4",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv08e001",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với 'to lớn'?",
+        "options": ["nhỏ", "bé", "khổng lồ", "thấp"],
+        "answer": "khổng lồ",
+        "hint": "To lớn ≈ khổng lồ (cùng chỉ kích thước lớn)"
+      },
+      {
+        "id": "tv08e002",
+        "type": "word_match",
+        "question": "Nối từ với từ đồng nghĩa:",
+        "pairs": [
+          ["vui", "hạnh phúc"],
+          ["buồn", "đau khổ"],
+          ["đẹp", "xinh"]
+        ],
+        "answer": ["hạnh phúc", "đau khổ", "xinh"],
+        "hint": "Vui≈hạnh phúc, buồn≈đau khổ, đẹp≈xinh"
+      },
+      {
+        "id": "tv08e003",
+        "type": "fill_blank",
+        "question": "Từ đồng nghĩa với 'xe hơi' là ___",
+        "answer": "ô tô",
+        "hint": "Xe hơi ≈ ô tô (cùng chỉ loại xe 4 bánh)"
+      },
+      {
+        "id": "tv08e004",
+        "type": "true_false",
+        "question": "'Bố' và 'cha' là hai từ đồng nghĩa",
+        "answer": "true",
+        "hint": "Bố ≈ cha ≈ ba (đều chỉ người cha)"
+      },
+      {
+        "id": "tv08e005",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với 'mẹ'?",
+        "options": ["bà", "chị", "má", "cô"],
+        "answer": "má",
+        "hint": "Mẹ ≈ má (ở miền Nam) ≈ mợ"
+      },
+      {
+        "id": "tv08e006",
+        "type": "word_match",
+        "question": "Nối từ với từ đồng nghĩa:",
+        "pairs": [
+          ["nhanh", "lẹ"],
+          ["chậm", "từ từ"],
+          ["mạnh", "khỏe"]
+        ],
+        "answer": ["lẹ", "từ từ", "khỏe"],
+        "hint": "Nhanh≈lẹ, chậm≈từ từ, mạnh≈khỏe"
+      },
+      {
+        "id": "tv08e007",
+        "type": "fill_blank",
+        "question": "Từ đồng nghĩa với 'nhìn' là ___",
+        "answer": "xem",
+        "hint": "Nhìn ≈ xem ≈ ngó ≈ trông (đều chỉ hành động dùng mắt)"
+      },
+      {
+        "id": "tv08e008",
+        "type": "true_false",
+        "question": "'Ăn' và 'xơi' là hai từ đồng nghĩa",
+        "answer": "true",
+        "hint": "Ăn ≈ xơi ≈ dùng bữa (đều chỉ hành động ăn uống)"
+      },
+      {
+        "id": "tv08e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành cặp đồng nghĩa:",
+        "items": ["xinh", "đẹp", "lẹ", "nhanh"],
+        "answer": ["xinh", "đẹp", "lẹ", "nhanh"],
+        "hint": "Xinh≈đẹp | Lẹ≈nhanh"
+      },
+      {
+        "id": "tv08e010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG đồng nghĩa với 'vui'?",
+        "options": ["hạnh phúc", "phấn khởi", "buồn", "vui vẻ"],
+        "answer": "buồn",
+        "hint": "Buồn = trái nghĩa với vui, không phải đồng nghĩa"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv08m001",
+        "type": "multiple_choice",
+        "question": "Có thể thay 'nhìn' bằng từ nào trong câu 'Bé nhìn bầu trời xanh'?",
+        "options": ["nghe", "ngửi", "ngắm", "sờ"],
+        "answer": "ngắm",
+        "hint": "Ngắm ≈ nhìn (đặc biệt là nhìn say mê)"
+      },
+      {
+        "id": "tv08m002",
+        "type": "word_match",
+        "question": "Nối từ với từ đồng nghĩa:",
+        "pairs": [
+          ["tặng", "cho, biếu"],
+          ["chạy", "phi, lao"],
+          ["nói", "kể, bảo"]
+        ],
+        "answer": ["cho, biếu", "phi, lao", "kể, bảo"],
+        "hint": "Tặng≈cho/biếu, chạy≈phi/lao, nói≈kể/bảo"
+      },
+      {
+        "id": "tv08m003",
+        "type": "fill_blank",
+        "question": "Từ đồng nghĩa với 'dũng cảm' là ___",
+        "answer": "can đảm",
+        "hint": "Dũng cảm ≈ can đảm ≈ anh dũng"
+      },
+      {
+        "id": "tv08m004",
+        "type": "multiple_choice",
+        "question": "Câu nào có nghĩa giống câu 'Bé vui vẻ đến trường'?",
+        "options": [
+          "Bé hạnh phúc đến trường.",
+          "Bé buồn bã đến trường.",
+          "Bé nhanh chóng đến trường.",
+          "Bé cẩn thận đến trường."
+        ],
+        "answer": "Bé hạnh phúc đến trường.",
+        "hint": "Vui vẻ ≈ hạnh phúc — đồng nghĩa"
+      },
+      {
+        "id": "tv08m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu có từ đồng nghĩa với 'đẹp':",
+        "words": ["hoa", "xinh", "Bông", "tươi", "rất"],
+        "answer": ["Bông", "hoa", "xinh", "tươi", "rất"],
+        "hint": "Bông hoa + xinh (đồng nghĩa đẹp) + tươi + rất"
+      },
+      {
+        "id": "tv08m006",
+        "type": "true_false",
+        "question": "'Thông minh' và 'sáng dạ' là hai từ đồng nghĩa",
+        "answer": "true",
+        "hint": "Thông minh ≈ sáng dạ ≈ lanh lợi (đều chỉ người học nhanh)"
+      },
+      {
+        "id": "tv08m007",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với 'siêng năng'?",
+        "options": ["lười biếng", "chăm chỉ", "nhút nhát", "kiêu ngạo"],
+        "answer": "chăm chỉ",
+        "hint": "Siêng năng ≈ chăm chỉ ≈ cần cù"
+      },
+      {
+        "id": "tv08m008",
+        "type": "fill_blank",
+        "question": "Từ đồng nghĩa với 'to' (kích thước) là ___",
+        "answer": "lớn",
+        "hint": "To ≈ lớn (cùng chỉ kích thước)"
+      },
+      {
+        "id": "tv08m009",
+        "type": "true_false",
+        "question": "Trong câu 'Bạn Nam học giỏi, thông minh và sáng dạ', có 3 từ đồng nghĩa",
+        "answer": "false",
+        "hint": "Giỏi + thông minh + sáng dạ — giỏi không hẳn đồng nghĩa thông minh, nhưng thông minh≈sáng dạ (2 từ)"
+      },
+      {
+        "id": "tv08m010",
+        "type": "multiple_choice",
+        "question": "Từ nào có thể thay cho 'đi' trong 'Bé đi học'?",
+        "options": ["chạy", "bò", "đến", "nhảy"],
+        "answer": "đến",
+        "hint": "Đi học ≈ đến trường (đến = đồng nghĩa một phần với đi trong ngữ cảnh này)"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv08h001",
+        "type": "multiple_choice",
+        "question": "Câu nào giữ nguyên nghĩa khi thay từ in đậm?",
+        "options": [
+          "Bé **xinh** đẹp → Bé đẹp đẽ",
+          "Bé **xinh** đẹp → Bé xấu xí",
+          "Bé **xinh** đẹp → Bé nhỏ nhoi",
+          "Bé **xinh** đẹp → Bé cao lớn"
+        ],
+        "answer": "Bé **xinh** đẹp → Bé đẹp đẽ",
+        "hint": "Xinh ≈ đẹp ≈ đẹp đẽ — thay mà nghĩa không đổi"
+      },
+      {
+        "id": "tv08h002",
+        "type": "word_match",
+        "question": "Nối từ với nhóm đồng nghĩa:",
+        "pairs": [
+          ["can đảm", "dũng cảm, anh dũng"],
+          ["chăm chỉ", "cần cù, siêng năng"],
+          ["thông minh", "sáng dạ, lanh lợi"]
+        ],
+        "answer": ["dũng cảm, anh dũng", "cần cù, siêng năng", "sáng dạ, lanh lợi"],
+        "hint": "Can đảm=dũng cảm, chăm chỉ=cần cù, thông minh=sáng dạ"
+      },
+      {
+        "id": "tv08h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu, thay 'đẹp' bằng từ đồng nghĩa:",
+        "words": ["xinh", "trời", "Hôm", "nay", "đẹp", "tươi"],
+        "answer": ["Hôm", "nay", "trời", "xinh", "tươi", "đẹp"],
+        "hint": "Hôm nay trời xinh tươi đẹp — dùng cả 2 từ đồng nghĩa"
+      },
+      {
+        "id": "tv08h004",
+        "type": "fill_blank",
+        "question": "Viết 2 từ đồng nghĩa với 'dũng cảm': ___, ___",
+        "answer": "can đảm-anh dũng",
+        "hint": "Dũng cảm ≈ can đảm ≈ anh dũng"
+      },
+      {
+        "id": "tv08h005",
+        "type": "true_false",
+        "question": "'Hy sinh' và 'xả thân' là hai từ đồng nghĩa",
+        "answer": "true",
+        "hint": "Hy sinh ≈ xả thân (đều chỉ hành động cống hiến vì người khác)"
+      },
+      {
+        "id": "tv08h006",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng sai từ đồng nghĩa?",
+        "options": [
+          "Em yêu mến quê hương.",
+          "Em yêu quý quê hương.",
+          "Em yêu thích quê hương.",
+          "Em yêu ghét quê hương."
+        ],
+        "answer": "Em yêu ghét quê hương.",
+        "hint": "Yêu ghét không phải đồng nghĩa — ghét là trái nghĩa với yêu"
+      },
+      {
+        "id": "tv08h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp thành 2 nhóm đồng nghĩa:",
+        "items": ["vui", "hạnh phúc", "nhanh", "lẹ"],
+        "answer": ["vui", "hạnh phúc", "nhanh", "lẹ"],
+        "hint": "Nhóm 1: vui ≈ hạnh phúc | Nhóm 2: nhanh ≈ lẹ"
+      },
+      {
+        "id": "tv08h008",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với 'chăm sóc'?",
+        "options": ["thương yêu", "nuôi dưỡng", "bỏ bê", "ghét bỏ"],
+        "answer": "nuôi dưỡng",
+        "hint": "Chăm sóc ≈ nuôi dưỡng (đều chỉ hành động quan tâm, lo lắng)"
+      },
+      {
+        "id": "tv08h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu dùng từ đồng nghĩa với 'xinh':",
+        "words": ["đẹp", "Bông", "hoa", "tươi", "xinh"],
+        "answer": ["Bông", "hoa", "xinh", "đẹp", "tươi"],
+        "hint": "Bông hoa + xinh đẹp (đồng nghĩa) + tươi"
+      },
+      {
+        "id": "tv08h010",
+        "type": "true_false",
+        "question": "Trong câu tục ngữ 'Uống nước nhớ nguồn', có thể thay 'nhớ' bằng 'không quên' mà nghĩa không đổi",
+        "answer": "true",
+        "hint": "Nhớ ≈ không quên (đều chỉ sự ghi nhớ, biết ơn)"
+      }
+    ]
+  }
+}

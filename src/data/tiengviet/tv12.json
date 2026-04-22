@@ -1,0 +1,295 @@
+{
+  "id": "tv12",
+  "title": "Viết hoa đúng chỗ",
+  "icon": "🔠",
+  "color": "#00CEC9",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv12e001",
+        "type": "multiple_choice",
+        "question": "Chữ nào phải viết hoa?",
+        "options": [
+          "Chữ đầu câu",
+          "Chữ giữa câu",
+          "Chữ cuối câu",
+          "Chữ nào cũng được"
+        ],
+        "answer": "Chữ đầu câu",
+        "hint": "Luôn viết hoa chữ cái đầu tiên của một câu"
+      },
+      {
+        "id": "tv12e002",
+        "type": "true_false",
+        "question": "Tên người phải viết hoa chữ đầu mỗi tiếng.",
+        "answer": "true",
+        "hint": "Tên riêng (người, địa danh) viết hoa chữ cái đầu mỗi tiếng"
+      },
+      {
+        "id": "tv12e003",
+        "type": "multiple_choice",
+        "question": "Câu nào viết hoa đúng?",
+        "options": [
+          "bé nam đi học.",
+          "Bé nam đi học.",
+          "Bé Nam đi học.",
+          "bé Nam đi học."
+        ],
+        "answer": "Bé Nam đi học.",
+        "hint": "Viết hoa chữ đầu câu (Bé) và tên riêng (Nam)"
+      },
+      {
+        "id": "tv12e004",
+        "type": "fill_blank",
+        "question": "Tên riêng 'hà nội' viết đúng là ___",
+        "answer": "Hà Nội",
+        "hint": "Tên địa danh: viết hoa chữ đầu mỗi tiếng"
+      },
+      {
+        "id": "tv12e005",
+        "type": "multiple_choice",
+        "question": "Từ nào viết hoa đúng?",
+        "options": ["hà nội", "Hà nội", "hà Nội", "Hà Nội"],
+        "answer": "Hà Nội",
+        "hint": "Tên địa danh gồm 2 tiếng → viết hoa cả 2 chữ đầu"
+      },
+      {
+        "id": "tv12e006",
+        "type": "true_false",
+        "question": "Sau dấu chấm (.) phải viết hoa chữ tiếp theo.",
+        "answer": "true",
+        "hint": "Dấu chấm kết thúc câu → câu sau bắt đầu bằng chữ hoa"
+      },
+      {
+        "id": "tv12e007",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu viết hoa đúng:",
+        "words": ["học", "Bé", "lớp", "Lan", "2", "."],
+        "answer": ["Bé", "Lan", "học", "lớp", "2", "."],
+        "hint": "Bé Lan học lớp 2. — Hoa đầu câu (Bé) và tên (Lan)"
+      },
+      {
+        "id": "tv12e008",
+        "type": "multiple_choice",
+        "question": "Câu nào viết hoa đúng?",
+        "options": [
+          "con sông hồng chảy qua hà nội.",
+          "con sông Hồng chảy qua Hà Nội.",
+          "Con sông hồng chảy qua hà nội.",
+          "Con sông Hồng chảy qua Hà Nội."
+        ],
+        "answer": "Con sông Hồng chảy qua Hà Nội.",
+        "hint": "Hoa đầu câu (Con) + tên sông (Hồng) + tên thành phố (Hà Nội)"
+      },
+      {
+        "id": "tv12e009",
+        "type": "true_false",
+        "question": "Từ 'học sinh' không cần viết hoa vì không phải tên riêng.",
+        "answer": "true",
+        "hint": "Danh từ chung (học sinh, bàn, ghế...) không viết hoa"
+      },
+      {
+        "id": "tv12e010",
+        "type": "multiple_choice",
+        "question": "Tên nào viết hoa đúng?",
+        "options": ["nguyễn văn a", "Nguyễn văn A", "Nguyễn Văn A", "nguyễn Văn a"],
+        "answer": "Nguyễn Văn A",
+        "hint": "Họ và tên: mỗi tiếng đều viết hoa chữ cái đầu"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv12m001",
+        "type": "multiple_choice",
+        "question": "Câu nào viết hoa đúng hoàn toàn?",
+        "options": [
+          "trường tiểu học Nguyễn Du ở Hà Nội.",
+          "Trường tiểu học Nguyễn Du ở hà nội.",
+          "Trường Tiểu Học Nguyễn Du ở Hà Nội.",
+          "Trường tiểu học Nguyễn Du ở Hà Nội."
+        ],
+        "answer": "Trường tiểu học Nguyễn Du ở Hà Nội.",
+        "hint": "Hoa đầu câu + tên người (Nguyễn Du) + tên địa danh (Hà Nội)"
+      },
+      {
+        "id": "tv12m002",
+        "type": "word_match",
+        "question": "Nối từ với quy tắc viết hoa:",
+        "pairs": [
+          ["Hà Nội", "Tên địa danh"],
+          ["Nguyễn Văn A", "Tên người"],
+          ["Bé đi học.", "Đầu câu"]
+        ],
+        "answer": ["Tên địa danh", "Tên người", "Đầu câu"],
+        "hint": "Địa danh, tên người, đầu câu đều cần viết hoa"
+      },
+      {
+        "id": "tv12m003",
+        "type": "fill_blank",
+        "question": "Sửa lại cho đúng: 'bé lan học giỏi.' → '___'",
+        "answer": "Bé Lan học giỏi.",
+        "hint": "Hoa chữ đầu câu (Bé) và tên người (Lan)"
+      },
+      {
+        "id": "tv12m004",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Ngày mai, bé Nam đi thăm hồ Hoàn Kiếm.', chữ nào viết hoa đúng?",
+        "options": [
+          "Chỉ 'Ngày'",
+          "Ngày, Nam, Hoàn, Kiếm",
+          "Ngày, nam, hoàn kiếm",
+          "ngày mai, bé nam"
+        ],
+        "answer": "Ngày, Nam, Hoàn, Kiếm",
+        "hint": "Đầu câu (Ngày) + tên người (Nam) + tên địa danh (Hoàn Kiếm)"
+      },
+      {
+        "id": "tv12m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu viết hoa đúng:",
+        "words": ["sinh", "Lan", "ở", "Bé", "ra", "Huế", "."],
+        "answer": ["Bé", "Lan", "sinh", "ra", "ở", "Huế", "."],
+        "hint": "Bé Lan sinh ra ở Huế. — Hoa: Bé(đầu câu), Lan(tên), Huế(địa danh)"
+      },
+      {
+        "id": "tv12m006",
+        "type": "true_false",
+        "question": "Trong câu 'Chủ Nhật, bé được nghỉ học.', 'Chủ Nhật' viết hoa đúng vì là tên riêng ngày trong tuần.",
+        "answer": "true",
+        "hint": "Tên các ngày thứ (Thứ Hai, Thứ Ba... Chủ Nhật) viết hoa cả 2 tiếng"
+      },
+      {
+        "id": "tv12m007",
+        "type": "multiple_choice",
+        "question": "Tháng nào viết đúng?",
+        "options": ["tháng Một", "Tháng một", "tháng một", "Tháng Một"],
+        "answer": "tháng Một",
+        "hint": "Tên tháng: chữ 'tháng' thường, số/tên tháng viết hoa"
+      },
+      {
+        "id": "tv12m008",
+        "type": "fill_blank",
+        "question": "Viết đúng tên trường: 'trường tiểu học lê lợi' → ___",
+        "answer": "Trường Tiểu học Lê Lợi",
+        "hint": "Đầu câu + tên riêng (Lê Lợi) viết hoa; 'tiểu học' là danh từ chung"
+      },
+      {
+        "id": "tv12m009",
+        "type": "true_false",
+        "question": "Câu 'Sông Hương chảy qua thành phố Huế.' viết hoa đúng.",
+        "answer": "true",
+        "hint": "Sông(đầu câu) + Hương(tên sông) + Huế(tên thành phố)"
+      },
+      {
+        "id": "tv12m010",
+        "type": "multiple_choice",
+        "question": "Câu nào có lỗi viết hoa?",
+        "options": [
+          "Bé học trường Lê Văn Tám.",
+          "bé học trường Lê Văn Tám.",
+          "Bé Lan học lớp 2A.",
+          "Ngày mai là Thứ Hai."
+        ],
+        "answer": "bé học trường Lê Văn Tám.",
+        "hint": "'bé' đầu câu phải viết hoa thành 'Bé'"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv12h001",
+        "type": "multiple_choice",
+        "question": "Câu nào viết hoa đúng HOÀN TOÀN?",
+        "options": [
+          "Thứ Hai, bé Nam đến trường Lê lợi ở Hà Nội.",
+          "Thứ Hai, bé Nam đến trường Lê Lợi ở Hà Nội.",
+          "Thứ hai, Bé Nam đến trường lê lợi ở hà nội.",
+          "thứ Hai, bé nam đến trường Lê Lợi ở Hà Nội."
+        ],
+        "answer": "Thứ Hai, bé Nam đến trường Lê Lợi ở Hà Nội.",
+        "hint": "Đầu câu(Thứ Hai) + tên người(Nam) + tên trường(Lê Lợi) + địa danh(Hà Nội)"
+      },
+      {
+        "id": "tv12h002",
+        "type": "word_match",
+        "question": "Phân loại: viết hoa hay không viết hoa?",
+        "pairs": [
+          ["Sài Gòn", "Viết hoa — tên địa danh"],
+          ["học sinh", "Không viết hoa — danh từ chung"],
+          ["Trần Văn B", "Viết hoa — tên người"]
+        ],
+        "answer": ["Viết hoa — tên địa danh", "Không viết hoa — danh từ chung", "Viết hoa — tên người"],
+        "hint": "Tên riêng viết hoa; danh từ chung không viết hoa"
+      },
+      {
+        "id": "tv12h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu viết hoa đúng:",
+        "words": ["Minh", "học", "trường", "Bé", "Đinh", "Tiên", "Hoàng", "."],
+        "answer": ["Bé", "Minh", "học", "trường", "Đinh", "Tiên", "Hoàng", "."],
+        "hint": "Bé Minh học trường Đinh Tiên Hoàng. — tên người + tên trường"
+      },
+      {
+        "id": "tv12h004",
+        "type": "fill_blank",
+        "question": "Tìm và sửa lỗi: 'bé lan và bé nam học ở trường lê lợi, hà nội.' → (viết lại đúng)\n→ '___'",
+        "answer": "Bé Lan và bé Nam học ở trường Lê Lợi, Hà Nội.",
+        "hint": "Hoa: Bé(đầu câu), Lan, Nam(tên người), Lê Lợi(tên trường), Hà Nội(địa danh)"
+      },
+      {
+        "id": "tv12h005",
+        "type": "true_false",
+        "question": "Trong đoạn thơ, chữ đầu mỗi dòng thơ cũng phải viết hoa.",
+        "answer": "true",
+        "hint": "Quy tắc thơ: chữ đầu mỗi dòng thơ viết hoa"
+      },
+      {
+        "id": "tv12h006",
+        "type": "multiple_choice",
+        "question": "Câu nào có lỗi viết hoa?",
+        "options": [
+          "Bác Hồ sinh ra ở làng Sen, Nghệ An.",
+          "bác Hồ sinh ra ở Làng Sen, Nghệ An.",
+          "Bác Hồ sinh ra ở làng Sen, Nghệ An.",
+          "Bác hồ sinh ra ở làng sen, nghệ an."
+        ],
+        "answer": "bác Hồ sinh ra ở Làng Sen, Nghệ An.",
+        "hint": "'bác' đầu câu phải viết hoa; 'làng' là danh từ chung không cần hoa"
+      },
+      {
+        "id": "tv12h007",
+        "type": "multiple_choice",
+        "question": "Cách viết nào đúng nhất cho tên sách?",
+        "options": [
+          "truyện cổ tích việt nam",
+          "Truyện Cổ Tích Việt Nam",
+          "Truyện cổ tích Việt Nam",
+          "TRUYỆN CỔ TÍCH VIỆT NAM"
+        ],
+        "answer": "Truyện cổ tích Việt Nam",
+        "hint": "Tên tác phẩm: hoa chữ đầu + tên riêng bên trong (Việt Nam)"
+      },
+      {
+        "id": "tv12h008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp câu có nhiều tên riêng đúng:",
+        "words": ["Hội", "An", "đến", "Bé", "thăm", "phố", "."],
+        "answer": ["Bé", "đến", "thăm", "phố", "Hội", "An", "."],
+        "hint": "Bé đến thăm phố Hội An. — phố(danh từ chung) + Hội An(tên địa danh)"
+      },
+      {
+        "id": "tv12h009",
+        "type": "fill_blank",
+        "question": "Viết đúng tên môn học: 'toán' và 'tiếng việt' → ___ và ___",
+        "answer": "Toán-Tiếng Việt",
+        "hint": "Tên môn học viết hoa: Toán, Tiếng Việt (mỗi tiếng hoa đầu)"
+      },
+      {
+        "id": "tv12h010",
+        "type": "true_false",
+        "question": "Câu 'Ngày 2 tháng 9 là Quốc Khánh Việt Nam.' viết hoa đúng.",
+        "answer": "true",
+        "hint": "Đầu câu(Ngày) + tên ngày lễ(Quốc Khánh) + tên nước(Việt Nam)"
+      }
+    ]
+  }
+}

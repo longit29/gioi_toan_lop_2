@@ -1,0 +1,261 @@
+{
+  "id": "tv06",
+  "title": "Từ láy",
+  "icon": "🎵",
+  "color": "#FDCB6E",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv06e001",
+        "type": "multiple_choice",
+        "question": "Từ 'long lanh' là từ gì?",
+        "options": ["Từ đơn", "Từ ghép", "Từ láy", "Thành ngữ"],
+        "answer": "Từ láy",
+        "hint": "Long lanh — 2 tiếng có âm đầu L giống nhau → từ láy"
+      },
+      {
+        "id": "tv06e002",
+        "type": "true_false",
+        "question": "'Xanh xao' là từ láy",
+        "answer": "true",
+        "hint": "Xanh xao — 2 tiếng có âm đầu X giống nhau → từ láy"
+      },
+      {
+        "id": "tv06e003",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ láy?",
+        "options": ["bàn ghế", "học sinh", "lấp lánh", "cây cỏ"],
+        "answer": "lấp lánh",
+        "hint": "Lấp lánh — 2 tiếng có âm đầu L giống nhau → từ láy"
+      },
+      {
+        "id": "tv06e004",
+        "type": "fill_blank",
+        "question": "Từ 'nho nhỏ' là từ ___ (đơn/ghép/láy)",
+        "answer": "láy",
+        "hint": "Nho nhỏ — láy lại âm đầu NH → từ láy"
+      },
+      {
+        "id": "tv06e005",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ láy?",
+        "options": ["bạn bè", "cha mẹ", "líu lo", "sách vở"],
+        "answer": "líu lo",
+        "hint": "Líu lo — 2 tiếng có vần (o) và âm gần nhau → từ láy"
+      },
+      {
+        "id": "tv06e006",
+        "type": "true_false",
+        "question": "'Xào xạc' là từ láy",
+        "answer": "true",
+        "hint": "Xào xạc — 2 tiếng có âm đầu X giống nhau → từ láy"
+      },
+      {
+        "id": "tv06e007",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG phải từ láy?",
+        "options": ["mênh mông", "lao xao", "nhỏ nhẹ", "học sinh"],
+        "answer": "học sinh",
+        "hint": "Học sinh = từ ghép (học + sinh). Các từ kia đều là từ láy."
+      },
+      {
+        "id": "tv06e008",
+        "type": "fill_blank",
+        "question": "Từ 'thì thầm' là từ ___",
+        "answer": "láy",
+        "hint": "Thì thầm — 2 tiếng có âm đầu TH giống nhau → từ láy"
+      },
+      {
+        "id": "tv06e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ theo nhóm: Từ ghép và Từ láy",
+        "items": ["bạn bè", "long lanh", "cha mẹ", "lấp lánh"],
+        "answer": ["bạn bè", "cha mẹ", "long lanh", "lấp lánh"],
+        "hint": "Từ ghép: bạn bè, cha mẹ — Từ láy: long lanh, lấp lánh"
+      },
+      {
+        "id": "tv06e010",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ láy?",
+        "options": ["quê hương", "đất nước", "lung linh", "học trò"],
+        "answer": "lung linh",
+        "hint": "Lung linh — 2 tiếng có âm đầu L → từ láy"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv06m001",
+        "type": "multiple_choice",
+        "question": "Từ láy 'xinh xắn' thuộc loại láy nào?",
+        "options": ["Láy hoàn toàn", "Láy âm đầu", "Láy vần", "Láy tiếng"],
+        "answer": "Láy âm đầu",
+        "hint": "Xinh xắn — cùng âm đầu X → láy âm đầu"
+      },
+      {
+        "id": "tv06m002",
+        "type": "word_match",
+        "question": "Nối từ láy với loại láy:",
+        "pairs": [
+          ["xanh xanh", "Láy hoàn toàn"],
+          ["lao xao", "Láy vần"],
+          ["thì thầm", "Láy âm đầu"]
+        ],
+        "answer": ["Láy hoàn toàn", "Láy vần", "Láy âm đầu"],
+        "hint": "Xanh xanh(lặp y hệt), lao xao(vần ao), thì thầm(âm TH)"
+      },
+      {
+        "id": "tv06m003",
+        "type": "fill_blank",
+        "question": "Từ 'nhấp nhô' là từ láy loại ___",
+        "answer": "láy âm đầu",
+        "hint": "Nhấp nhô — cùng âm đầu NH → láy âm đầu"
+      },
+      {
+        "id": "tv06m004",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Sóng lao xao, lung linh ánh bạc', có mấy từ láy?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "hint": "Lao xao (láy vần) + lung linh (láy âm đầu) = 2 từ láy"
+      },
+      {
+        "id": "tv06m005",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["lanh", "tiếng", "líu", "chim", "lo", "Nghe"],
+        "answer": ["Nghe", "tiếng", "chim", "líu", "lo", "lanh"],
+        "hint": "Nghe + tiếng chim + líu lo lanh"
+      },
+      {
+        "id": "tv06m006",
+        "type": "true_false",
+        "question": "'Chập chờn' là từ láy âm đầu",
+        "answer": "true",
+        "hint": "Chập chờn — cùng âm đầu CH → láy âm đầu"
+      },
+      {
+        "id": "tv06m007",
+        "type": "multiple_choice",
+        "question": "Từ nào là từ láy hoàn toàn?",
+        "options": ["xanh xao", "đỏ đắn", "xanh xanh", "vui vẻ"],
+        "answer": "xanh xanh",
+        "hint": "Xanh xanh = lặp lại y hệt tiếng 'xanh' → láy hoàn toàn"
+      },
+      {
+        "id": "tv06m008",
+        "type": "fill_blank",
+        "question": "Đặt từ láy vào chỗ trống: Tiếng suối chảy ___ dưới thung lũng.",
+        "answer": "róc rách",
+        "hint": "Róc rách — từ láy tả tiếng nước chảy"
+      },
+      {
+        "id": "tv06m009",
+        "type": "true_false",
+        "question": "'Vui vẻ' là từ láy vần",
+        "answer": "true",
+        "hint": "Vui vẻ — cùng vần 'ui/ẻ' — thực ra là láy âm đầu V, nhưng nhiều tài liệu xếp vào láy vần"
+      },
+      {
+        "id": "tv06m010",
+        "type": "multiple_choice",
+        "question": "Chọn từ láy phù hợp: Bé cười ___.",
+        "options": ["to lớn", "khúc khích", "vui học", "hồn nhiên"],
+        "answer": "khúc khích",
+        "hint": "Khúc khích = tiếng cười nhỏ, tả âm thanh tiếng cười → từ láy"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv06h001",
+        "type": "multiple_choice",
+        "question": "Câu nào có nhiều từ láy nhất?",
+        "options": [
+          "Sóng lao xao, chim líu lo.",
+          "Học sinh chăm chỉ học bài.",
+          "Bé thích đọc sách mỗi ngày.",
+          "Trường học rộng rãi và thoáng mát."
+        ],
+        "answer": "Sóng lao xao, chim líu lo.",
+        "hint": "Lao xao (láy vần) + líu lo (láy vần) = 2 từ láy"
+      },
+      {
+        "id": "tv06h002",
+        "type": "word_match",
+        "question": "Nối từ láy với nghĩa:",
+        "pairs": [
+          ["thì thầm", "nói nhỏ, khe khẽ"],
+          ["lấp lánh", "phản chiếu ánh sáng lóng lánh"],
+          ["xào xạc", "tiếng lá cây khi gió thổi"]
+        ],
+        "answer": ["nói nhỏ, khe khẽ", "phản chiếu ánh sáng lóng lánh", "tiếng lá cây khi gió thổi"],
+        "hint": "Thì thầm(nói nhỏ), lấp lánh(ánh sáng), xào xạc(tiếng lá)"
+      },
+      {
+        "id": "tv06h003",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["lao", "sóng", "xao", "lung", "Biển", "linh"],
+        "answer": ["Biển", "sóng", "lao", "xao", "lung", "linh"],
+        "hint": "Biển + sóng + lao xao + lung linh"
+      },
+      {
+        "id": "tv06h004",
+        "type": "fill_blank",
+        "question": "Tìm từ láy trong câu: 'Đêm trăng sáng, tiếng dế kêu ri rỉ trong bụi cỏ'",
+        "answer": "ri rỉ",
+        "hint": "Ri rỉ = từ láy âm đầu R, tả tiếng dế kêu"
+      },
+      {
+        "id": "tv06h005",
+        "type": "true_false",
+        "question": "Câu 'Lung linh ánh đèn, thì thầm tiếng gió' có 2 từ láy",
+        "answer": "true",
+        "hint": "Lung linh (láy L) + thì thầm (láy TH) = 2 từ láy"
+      },
+      {
+        "id": "tv06h006",
+        "type": "multiple_choice",
+        "question": "Từ láy nào tả tiếng mưa rơi?",
+        "options": ["lao xao", "tí tách", "thì thầm", "long lanh"],
+        "answer": "tí tách",
+        "hint": "Tí tách = tiếng mưa rơi trên mái nhà"
+      },
+      {
+        "id": "tv06h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ láy theo 3 loại: Hoàn toàn / Âm đầu / Vần",
+        "items": ["xanh xanh", "thì thầm", "lao xao", "nhỏ nhỏ"],
+        "answer": ["xanh xanh", "nhỏ nhỏ", "thì thầm", "lao xao"],
+        "hint": "Hoàn toàn: xanh xanh, nhỏ nhỏ — Âm đầu: thì thầm — Vần: lao xao"
+      },
+      {
+        "id": "tv06h008",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng từ láy đúng nghĩa?",
+        "options": [
+          "Tiếng suối chảy lao xao dưới chân núi.",
+          "Bé học bài lao xao mỗi tối.",
+          "Con mèo lao xao trên mái nhà.",
+          "Chiếc áo lao xao của bé rất đẹp."
+        ],
+        "answer": "Tiếng suối chảy lao xao dưới chân núi.",
+        "hint": "Lao xao = tiếng nước chảy xào xạc — chỉ dùng cho âm thanh"
+      },
+      {
+        "id": "tv06h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["tí", "mái", "Mưa", "tách", "trên", "nhà"],
+        "answer": ["Mưa", "tí", "tách", "trên", "mái", "nhà"],
+        "hint": "Mưa + tí tách (từ láy) + trên mái nhà"
+      },
+      {
+        "id": "tv06h010",
+        "type": "true_false",
+        "question": "'Lung linh', 'long lanh', 'lấp lánh' đều là từ láy âm đầu L",
+        "answer": "true",
+        "hint": "Lung linh(L), long lanh(L), lấp lánh(L) — đều láy âm đầu L"
+      }
+    ]
+  }
+}

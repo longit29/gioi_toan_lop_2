@@ -128,7 +128,7 @@ export default function Result() {
           </button>
 
           <button
-            onClick={() => navigate('/')}
+            onClick={() => navigate(lessonId.startsWith('tv') ? '/tiengviet' : '/toan')}
             className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-extrabold
               text-lg py-4 rounded-2xl transition-all active:scale-95"
           >
