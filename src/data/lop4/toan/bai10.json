@@ -1,0 +1,240 @@
+{
+  "id": "bai10",
+  "title": "Đo lường: diện tích",
+  "icon": "📏",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "b10e001",
+        "type": "multiple_choice",
+        "question": "1 dm² bằng bao nhiêu cm²?",
+        "options": ["10 cm²", "100 cm²", "1000 cm²", "10 000 cm²"],
+        "answer": "100 cm²",
+        "hint": "1 dm = 10 cm, nên 1 dm² = 10 × 10 = 100 cm²"
+      },
+      {
+        "id": "b10e002",
+        "type": "fill_blank",
+        "question": "1 m² = ? dm²",
+        "answer": "100",
+        "hint": "1 m = 10 dm, nên 1 m² = 10 × 10 = 100 dm²"
+      },
+      {
+        "id": "b10e003",
+        "type": "multiple_choice",
+        "question": "3 dm² = ? cm²",
+        "options": ["30", "300", "3000", "30 000"],
+        "answer": "300",
+        "hint": "1 dm² = 100 cm², vậy 3 dm² = 3 × 100 = 300 cm²"
+      },
+      {
+        "id": "b10e004",
+        "type": "true_false",
+        "question": "5 m² = 500 dm².",
+        "answer": "true",
+        "hint": "1 m² = 100 dm², vậy 5 m² = 5 × 100 = 500 dm²"
+      },
+      {
+        "id": "b10e005",
+        "type": "fill_blank",
+        "question": "200 cm² = ? dm²",
+        "answer": "2",
+        "hint": "100 cm² = 1 dm², vậy 200 cm² = 200 ÷ 100 = 2 dm²"
+      },
+      {
+        "id": "b10e006",
+        "type": "multiple_choice",
+        "question": "Đơn vị nào dùng để đo diện tích một cái bàn học?",
+        "options": ["cm", "m", "dm²", "cm²"],
+        "answer": "dm²",
+        "hint": "Bàn học có diện tích vừa phải, đơn vị dm² là phù hợp nhất"
+      },
+      {
+        "id": "b10e007",
+        "type": "fill_blank",
+        "question": "400 dm² = ? m²",
+        "answer": "4",
+        "hint": "100 dm² = 1 m², vậy 400 dm² = 400 ÷ 100 = 4 m²"
+      },
+      {
+        "id": "b10e008",
+        "type": "true_false",
+        "question": "1 m² = 10 000 cm².",
+        "answer": "true",
+        "hint": "1 m = 100 cm, vậy 1 m² = 100 × 100 = 10 000 cm²"
+      },
+      {
+        "id": "b10e009",
+        "type": "multiple_choice",
+        "question": "6 m² 5 dm² = ? dm²",
+        "options": ["605", "650", "56", "65"],
+        "answer": "605",
+        "hint": "6 m² = 600 dm²; 6 m² 5 dm² = 600 + 5 = 605 dm²"
+      },
+      {
+        "id": "b10e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["5 dm²", "300 cm²", "0.5 m²"],
+        "answer": ["300 cm²", "5 dm²", "0.5 m²"],
+        "hint": "300 cm² = 3 dm²; 5 dm² = 5 dm²; 0.5 m² = 50 dm² → 3 < 5 < 50"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b10m001",
+        "type": "multiple_choice",
+        "question": "Hình chữ nhật dài 8 cm, rộng 5 cm. Diện tích là:",
+        "options": ["40 cm", "26 cm²", "40 cm²", "13 cm²"],
+        "answer": "40 cm²",
+        "hint": "S = dài × rộng = 8 × 5 = 40 cm²"
+      },
+      {
+        "id": "b10m002",
+        "type": "fill_blank",
+        "question": "Hình vuông cạnh 9 dm. Diện tích là ? dm²",
+        "answer": "81",
+        "hint": "S = cạnh × cạnh = 9 × 9 = 81 dm²"
+      },
+      {
+        "id": "b10m003",
+        "type": "multiple_choice",
+        "question": "Hình chữ nhật có diện tích 72 cm², chiều dài 12 cm. Chiều rộng là:",
+        "options": ["5 cm", "6 cm", "7 cm", "8 cm"],
+        "answer": "6 cm",
+        "hint": "Chiều rộng = 72 ÷ 12 = 6 cm"
+      },
+      {
+        "id": "b10m004",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật dài 15 m, rộng 8 m. Diện tích là ? m²",
+        "answer": "120",
+        "hint": "S = 15 × 8 = 120 m²"
+      },
+      {
+        "id": "b10m005",
+        "type": "true_false",
+        "question": "Hình vuông cạnh 12 cm có diện tích 144 cm².",
+        "answer": "true",
+        "hint": "S = 12 × 12 = 144 cm²"
+      },
+      {
+        "id": "b10m006",
+        "type": "multiple_choice",
+        "question": "Hình chữ nhật có chu vi 36 cm, chiều dài 12 cm. Diện tích là:",
+        "options": ["48 cm²", "72 cm²", "144 cm²", "80 cm²"],
+        "answer": "72 cm²",
+        "hint": "Chu vi = 2(d+r) = 36, nên d+r=18; r = 18-12=6; S = 12×6 = 72 cm²"
+      },
+      {
+        "id": "b10m007",
+        "type": "fill_blank",
+        "question": "Nền nhà hình chữ nhật dài 6 m rộng 4 m. Diện tích nền nhà là ? m²",
+        "answer": "24",
+        "hint": "S = 6 × 4 = 24 m²"
+      },
+      {
+        "id": "b10m008",
+        "type": "multiple_choice",
+        "question": "Khu đất hình vuông cạnh 25 m. Diện tích khu đất là:",
+        "options": ["625 m²", "100 m²", "50 m²", "500 m²"],
+        "answer": "625 m²",
+        "hint": "S = 25 × 25 = 625 m²"
+      },
+      {
+        "id": "b10m009",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật có S = 84 dm², chiều rộng 7 dm. Chiều dài là ? dm",
+        "answer": "12",
+        "hint": "Chiều dài = 84 ÷ 7 = 12 dm"
+      },
+      {
+        "id": "b10m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn (diện tích):",
+        "items": ["HCN 8cm × 6cm", "HV cạnh 7cm", "HCN 10cm × 4cm"],
+        "answer": ["HCN 10cm × 4cm", "HV cạnh 7cm", "HCN 8cm × 6cm"],
+        "hint": "8×6=48; 7×7=49; 10×4=40 → 40 < 48 < 49"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b10h001",
+        "type": "multiple_choice",
+        "question": "1 km² = ? m²",
+        "options": ["100 m²", "10 000 m²", "1 000 000 m²", "100 000 m²"],
+        "answer": "1 000 000 m²",
+        "hint": "1 km = 1000 m, vậy 1 km² = 1000 × 1000 = 1 000 000 m²"
+      },
+      {
+        "id": "b10h002",
+        "type": "fill_blank",
+        "question": "Căn phòng hình chữ nhật dài 8 m rộng 5 m. Lát gạch 40 × 40 cm. Cần bao nhiêu viên gạch ?",
+        "answer": "250",
+        "hint": "S phòng = 8×5=40m²=400000cm²; S gạch=40×40=1600cm²; số gạch=400000÷1600=250"
+      },
+      {
+        "id": "b10h003",
+        "type": "multiple_choice",
+        "question": "Khu vườn rộng 120 m², trồng rau chiếm 3/4 diện tích. Phần còn lại trồng hoa là bao nhiêu?",
+        "options": ["30 m²", "90 m²", "40 m²", "45 m²"],
+        "answer": "30 m²",
+        "hint": "Trồng hoa = 1/4 × 120 = 30 m²"
+      },
+      {
+        "id": "b10h004",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật có diện tích gấp đôi hình vuông cạnh 10 cm. Nếu chiều dài hình chữ nhật là 25 cm thì chiều rộng là ? cm",
+        "answer": "8",
+        "hint": "S hình vuông = 100cm²; S HCN = 200cm²; chiều rộng = 200÷25 = 8 cm"
+      },
+      {
+        "id": "b10h005",
+        "type": "true_false",
+        "question": "3 m² 25 dm² = 325 dm².",
+        "answer": "true",
+        "hint": "3 m² = 300 dm²; 300 + 25 = 325 dm²"
+      },
+      {
+        "id": "b10h006",
+        "type": "multiple_choice",
+        "question": "Mảnh đất hình chữ nhật dài 36 m, rộng hơn chiều rộng khu vườn vuông cạnh 12 m là 4 m. Diện tích mảnh đất là:",
+        "options": ["576 m²", "576 m", "432 m²", "480 m²"],
+        "answer": "576 m²",
+        "hint": "Chiều rộng = 12 + 4 = 16 m; S = 36 × 16 = 576 m²"
+      },
+      {
+        "id": "b10h007",
+        "type": "fill_blank",
+        "question": "5 m² 80 dm² = ? dm²",
+        "answer": "580",
+        "hint": "5 m² = 500 dm²; 500 + 80 = 580 dm²"
+      },
+      {
+        "id": "b10h008",
+        "type": "multiple_choice",
+        "question": "Hai mảnh vườn liền nhau hình chữ nhật: mảnh 1 dài 45 m rộng 20 m, mảnh 2 dài 30 m rộng 25 m. Tổng diện tích là:",
+        "options": ["1 650 m²", "1 550 m²", "1 600 m²", "1 750 m²"],
+        "answer": "1 650 m²",
+        "hint": "S1 = 45×20 = 900 m²; S2 = 30×25 = 750 m²; tổng = 1650 m²"
+      },
+      {
+        "id": "b10h009",
+        "type": "fill_blank",
+        "question": "Sân trường hình chữ nhật dài 80 m, rộng 45 m. Mỗi m² cần 15 000 đồng để lát gạch. Chi phí lát gạch là ?",
+        "answer": "54000000",
+        "hint": "S = 80×45 = 3600 m²; chi phí = 3600 × 15000 = 54 000 000 đồng"
+      },
+      {
+        "id": "b10h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước tính: Căn phòng hình chữ nhật có chu vi 30 m. Chiều dài hơn chiều rộng 3 m. Tính diện tích.",
+        "items": ["S = 9 × 6 = 54 m²", "Tổng hai cạnh = 30 ÷ 2 = 15 m", "Chiều dài = (15 + 3) ÷ 2 = 9 m; chiều rộng = 9 - 3 = 6 m"],
+        "answer": ["Tổng hai cạnh = 30 ÷ 2 = 15 m", "Chiều dài = (15 + 3) ÷ 2 = 9 m; chiều rộng = 9 - 3 = 6 m", "S = 9 × 6 = 54 m²"],
+        "hint": "Từ chu vi tìm tổng hai cạnh, rồi dùng bài toán hơn kém để tìm từng cạnh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "id": "bai02",
+  "title": "Cộng, trừ số có nhiều chữ số",
+  "icon": "➕",
+  "color": "#FF8E53",
+  "bgColor": "#FFE8D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b02e001",
+        "type": "multiple_choice",
+        "question": "23 450 + 12 300 = ?",
+        "options": ["35 750", "35 650", "36 750", "34 750"],
+        "answer": "35 750",
+        "hint": "Cộng từng hàng: 0+0=0, 5+0=5, 4+3=7, 3+2=5, 2+1=3 → 35 750"
+      },
+      {
+        "id": "b02e002",
+        "type": "fill_blank",
+        "question": "46 500 + 32 100 = ?",
+        "answer": "78600",
+        "hint": "46 500 + 32 100 = 78 600, cộng thẳng hàng, không nhớ"
+      },
+      {
+        "id": "b02e003",
+        "type": "multiple_choice",
+        "question": "85 700 - 34 200 = ?",
+        "options": ["51 400", "51 500", "50 500", "52 500"],
+        "answer": "51 500",
+        "hint": "Trừ từng hàng: 0-0=0, 0-0=0, 7-2=5, 5-4=1, 8-3=5 → 51 500"
+      },
+      {
+        "id": "b02e004",
+        "type": "fill_blank",
+        "question": "98 640 - 45 320 = ?",
+        "answer": "53320",
+        "hint": "Trừ thẳng hàng: 0-0=0, 4-2=2, 6-3=3, 8-5=3, 9-4=5 → 53 320"
+      },
+      {
+        "id": "b02e005",
+        "type": "true_false",
+        "question": "54 000 + 26 000 = 80 000.",
+        "answer": "true",
+        "hint": "54 + 26 = 80, thêm 3 số 0 → 80 000"
+      },
+      {
+        "id": "b02e006",
+        "type": "multiple_choice",
+        "question": "310 200 + 200 300 = ?",
+        "options": ["510 500", "510 400", "511 500", "500 500"],
+        "answer": "510 500",
+        "hint": "310 200 + 200 300: cộng từng hàng không nhớ → 510 500"
+      },
+      {
+        "id": "b02e007",
+        "type": "fill_blank",
+        "question": "760 000 - 350 000 = ?",
+        "answer": "410000",
+        "hint": "760 - 350 = 410, thêm 3 số 0 → 410 000"
+      },
+      {
+        "id": "b02e008",
+        "type": "true_false",
+        "question": "432 100 + 100 000 = 532 100.",
+        "answer": "true",
+        "hint": "Chỉ cộng hàng trăm nghìn: 4+1=5, các hàng khác giữ nguyên → 532 100"
+      },
+      {
+        "id": "b02e009",
+        "type": "multiple_choice",
+        "question": "Tổng của 25 000 và 35 000 là:",
+        "options": ["50 000", "60 000", "70 000", "55 000"],
+        "answer": "60 000",
+        "hint": "25 000 + 35 000 = (25 + 35) × 1000 = 60 × 1000 = 60 000"
+      },
+      {
+        "id": "b02e010",
+        "type": "fill_blank",
+        "question": "500 000 - 200 000 = ?",
+        "answer": "300000",
+        "hint": "5 - 2 = 3, thêm 5 số 0 → 300 000"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b02m001",
+        "type": "multiple_choice",
+        "question": "38 456 + 47 285 = ?",
+        "options": ["85 741", "85 641", "86 741", "85 711"],
+        "answer": "85 741",
+        "hint": "Cộng có nhớ: 6+5=11 viết 1 nhớ 1; 5+8+1=14 viết 4 nhớ 1; 4+2+1=7; 8+7=15 viết 5 nhớ 1; 3+4+1=8 → 85 741"
+      },
+      {
+        "id": "b02m002",
+        "type": "fill_blank",
+        "question": "73 647 + 18 576 = ?",
+        "answer": "92223",
+        "hint": "Cộng có nhớ: 7+6=13; 4+7+1=12; 6+5+1=12; 3+8+1=12; 7+1+1=9 → 92 223"
+      },
+      {
+        "id": "b02m003",
+        "type": "multiple_choice",
+        "question": "92 413 - 38 756 = ?",
+        "options": ["53 657", "53 757", "54 657", "53 647"],
+        "answer": "53 657",
+        "hint": "Trừ có nhớ: 3-6 không được, mượn 1: 13-6=7; 1-1(mượn)-5 không được mượn 1: 11-1-5=5; 4-1(mượn)-7 không được mượn: 14-1-7=6; 2-1(mượn)-8 không được mượn: 12-1-8=3; 9-1-3=5 → 53 657"
+      },
+      {
+        "id": "b02m004",
+        "type": "fill_blank",
+        "question": "486 351 + 275 489 = ?",
+        "answer": "761840",
+        "hint": "Cộng thẳng cột có nhớ: 1+9=10; 5+8+1=14; 3+4+1=8; 6+5=11; 8+7+1=16; 4+2+1=7 → 761 840"
+      },
+      {
+        "id": "b02m005",
+        "type": "multiple_choice",
+        "question": "720 000 - 358 476 = ?",
+        "options": ["361 524", "361 534", "362 524", "361 424"],
+        "answer": "361 524",
+        "hint": "Trừ 720 000 - 358 476: thực hiện trừ có nhớ từng hàng → 361 524"
+      },
+      {
+        "id": "b02m006",
+        "type": "true_false",
+        "question": "54 638 + 45 362 = 100 000.",
+        "answer": "true",
+        "hint": "54 638 + 45 362: cộng từng hàng 8+2=10; 3+6+1=10; 6+3+1=10; 4+5+1=10; 5+4+1=10 → 100 000"
+      },
+      {
+        "id": "b02m007",
+        "type": "fill_blank",
+        "question": "Tìm x: x + 34 250 = 87 000. x = ?",
+        "answer": "52750",
+        "hint": "x = 87 000 - 34 250 = 52 750"
+      },
+      {
+        "id": "b02m008",
+        "type": "multiple_choice",
+        "question": "Hiệu của 600 000 và 243 758 là:",
+        "options": ["356 242", "356 252", "357 242", "356 248"],
+        "answer": "356 242",
+        "hint": "600 000 - 243 758: thực hiện trừ có nhớ → 356 242"
+      },
+      {
+        "id": "b02m009",
+        "type": "fill_blank",
+        "question": "Tìm x: 96 480 - x = 47 293. x = ?",
+        "answer": "49187",
+        "hint": "x = 96 480 - 47 293 = 49 187"
+      },
+      {
+        "id": "b02m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp theo thứ tự tính: (từ bước 1 đến bước 3 của phép tính 327 + 486)",
+        "items": ["Cộng hàng trăm: 3+4=7", "Cộng hàng đơn vị: 7+6=13, viết 3 nhớ 1", "Cộng hàng chục: 2+8+1=11, viết 1 nhớ 1"],
+        "answer": ["Cộng hàng đơn vị: 7+6=13, viết 3 nhớ 1", "Cộng hàng chục: 2+8+1=11, viết 1 nhớ 1", "Cộng hàng trăm: 3+4=7"],
+        "hint": "Khi cộng, ta bắt đầu từ hàng đơn vị, rồi đến hàng chục, cuối cùng hàng trăm"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b02h001",
+        "type": "multiple_choice",
+        "question": "Một trường có 348 học sinh nữ và 276 học sinh nam. Tổng số học sinh của trường là:",
+        "options": ["614", "624", "634", "604"],
+        "answer": "624",
+        "hint": "348 + 276 = 624 học sinh"
+      },
+      {
+        "id": "b02h002",
+        "type": "fill_blank",
+        "question": "Nhà máy sản xuất 486 350 chiếc bánh trong tháng 1 và 375 870 chiếc trong tháng 2. Tổng số bánh hai tháng là ?",
+        "answer": "862220",
+        "hint": "486 350 + 375 870 = 862 220 chiếc bánh"
+      },
+      {
+        "id": "b02h003",
+        "type": "multiple_choice",
+        "question": "Tỉnh A có 523 461 dân và tỉnh B có 378 652 dân. Tỉnh A nhiều hơn tỉnh B bao nhiêu người?",
+        "options": ["144 809", "144 909", "145 809", "143 809"],
+        "answer": "144 809",
+        "hint": "523 461 - 378 652 = 144 809 người"
+      },
+      {
+        "id": "b02h004",
+        "type": "fill_blank",
+        "question": "Tìm x: x - 275 364 = 348 917. x = ?",
+        "answer": "624281",
+        "hint": "x = 348 917 + 275 364 = 624 281"
+      },
+      {
+        "id": "b02h005",
+        "type": "multiple_choice",
+        "question": "Ba kho gạo chứa lần lượt: 128 400 kg, 235 700 kg và 186 500 kg. Tổng lượng gạo là:",
+        "options": ["550 600", "550 000", "551 600", "540 600"],
+        "answer": "550 600",
+        "hint": "128 400 + 235 700 + 186 500 = 550 600 kg"
+      },
+      {
+        "id": "b02h006",
+        "type": "fill_blank",
+        "question": "Tìm số hạng chưa biết: 453 000 + ? = 900 000. Số cần tìm là ?",
+        "answer": "447000",
+        "hint": "? = 900 000 - 453 000 = 447 000"
+      },
+      {
+        "id": "b02h007",
+        "type": "true_false",
+        "question": "Biểu thức 850 000 - 376 459 + 126 459 = 600 000.",
+        "answer": "true",
+        "hint": "850 000 - 376 459 = 473 541; 473 541 + 126 459 = 600 000"
+      },
+      {
+        "id": "b02h008",
+        "type": "multiple_choice",
+        "question": "Khách du lịch một năm: quý 1 có 235 480, quý 2 có 312 600, quý 3 có 198 750. Quý 4 cần thêm bao nhiêu để tổng cả năm đạt 1 000 000?",
+        "options": ["253 170", "252 170", "243 170", "254 170"],
+        "answer": "253 170",
+        "hint": "235 480 + 312 600 + 198 750 = 746 830; 1 000 000 - 746 830 = 253 170"
+      },
+      {
+        "id": "b02h009",
+        "type": "fill_blank",
+        "question": "Chu vi một khu đất hình chữ nhật: chiều dài 385 000 m, chiều rộng 215 000 m. Chu vi là ?",
+        "answer": "1200000",
+        "hint": "Chu vi = 2 × (385 000 + 215 000) = 2 × 600 000 = 1 200 000 m"
+      },
+      {
+        "id": "b02h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước giải: Tổng của hai số là 573 400. Số lớn là 312 700. Tìm số nhỏ.",
+        "items": ["Số nhỏ = 260 700", "Đọc đề, xác định phép tính", "Số nhỏ = 573 400 - 312 700"],
+        "answer": ["Đọc đề, xác định phép tính", "Số nhỏ = 573 400 - 312 700", "Số nhỏ = 260 700"],
+        "hint": "Muốn tìm số nhỏ: lấy tổng trừ đi số lớn"
+      }
+    ]
+  }
+}

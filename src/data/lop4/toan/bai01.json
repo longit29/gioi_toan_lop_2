@@ -1,0 +1,240 @@
+{
+  "id": "bai01",
+  "title": "Số tự nhiên đến lớp triệu",
+  "icon": "🔢",
+  "color": "#FF6B6B",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b01e001",
+        "type": "multiple_choice",
+        "question": "Số 34 567 đọc là gì?",
+        "options": ["Ba mươi bốn nghìn năm trăm sáu mươi bảy", "Ba mươi tư nghìn năm trăm sáu mươi bảy", "Ba mươi bốn nghìn sáu trăm bảy mươi lăm", "Ba tư nghìn năm sáu bảy"],
+        "answer": "Ba mươi tư nghìn năm trăm sáu mươi bảy",
+        "hint": "34 567 = 3 chục nghìn + 4 nghìn + 5 trăm + 6 chục + 7 đơn vị"
+      },
+      {
+        "id": "b01e002",
+        "type": "fill_blank",
+        "question": "Viết số: Năm mươi hai nghìn ba trăm = ?",
+        "answer": "52300",
+        "hint": "5 chục nghìn + 2 nghìn + 3 trăm = 52300"
+      },
+      {
+        "id": "b01e003",
+        "type": "multiple_choice",
+        "question": "Số 75 400 có chữ số hàng chục nghìn là:",
+        "options": ["7", "5", "4", "0"],
+        "answer": "7",
+        "hint": "Trong 75400: hàng chục nghìn là chữ số 7 (đứng thứ năm từ phải)"
+      },
+      {
+        "id": "b01e004",
+        "type": "true_false",
+        "question": "Số 100 000 là số có sáu chữ số.",
+        "answer": "true",
+        "hint": "100 000 gồm 6 chữ số: 1, 0, 0, 0, 0, 0"
+      },
+      {
+        "id": "b01e005",
+        "type": "multiple_choice",
+        "question": "Số nào dưới đây có năm chữ số?",
+        "options": ["9 999", "10 000", "100 000", "1 000 000"],
+        "answer": "10 000",
+        "hint": "10 000 = mười nghìn, gồm đúng 5 chữ số"
+      },
+      {
+        "id": "b01e006",
+        "type": "fill_blank",
+        "question": "Số liền sau của 49 999 là ?",
+        "answer": "50000",
+        "hint": "Số liền sau = số đó cộng thêm 1: 49 999 + 1 = 50 000"
+      },
+      {
+        "id": "b01e007",
+        "type": "multiple_choice",
+        "question": "Số 60 000 + 5 000 + 300 + 7 bằng:",
+        "options": ["65 037", "65 307", "60 537", "65 370"],
+        "answer": "65 307",
+        "hint": "6 chục nghìn + 5 nghìn + 3 trăm + 7 đơn vị = 65 307"
+      },
+      {
+        "id": "b01e008",
+        "type": "true_false",
+        "question": "Số 80 050 đọc là: Tám mươi nghìn không trăm năm mươi.",
+        "answer": "true",
+        "hint": "80 050 = 8 chục nghìn + 0 nghìn + 0 trăm + 5 chục = tám mươi nghìn không trăm năm mươi"
+      },
+      {
+        "id": "b01e009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["45 000", "54 000", "40 500"],
+        "answer": ["40 500", "45 000", "54 000"],
+        "hint": "So sánh hàng chục nghìn: 40 500 < 45 000 < 54 000"
+      },
+      {
+        "id": "b01e010",
+        "type": "fill_blank",
+        "question": "Số 93 000 gồm bao nhiêu nghìn? = ?",
+        "answer": "93",
+        "hint": "93 000 = 93 × 1000, vậy có 93 nghìn"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b01m001",
+        "type": "multiple_choice",
+        "question": "Số 374 502 có chữ số hàng trăm nghìn là:",
+        "options": ["3", "7", "4", "5"],
+        "answer": "3",
+        "hint": "374 502: hàng trăm nghìn là chữ số đầu tiên bên trái = 3"
+      },
+      {
+        "id": "b01m002",
+        "type": "fill_blank",
+        "question": "Số liền trước của 700 000 là ?",
+        "answer": "699999",
+        "hint": "Số liền trước = số đó trừ 1: 700 000 - 1 = 699 999"
+      },
+      {
+        "id": "b01m003",
+        "type": "multiple_choice",
+        "question": "Số nào lớn hơn 500 000 và nhỏ hơn 600 000?",
+        "options": ["499 999", "500 000", "550 000", "600 000"],
+        "answer": "550 000",
+        "hint": "500 000 < 550 000 < 600 000, đúng điều kiện"
+      },
+      {
+        "id": "b01m004",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["234 000", "324 000", "243 000"],
+        "answer": ["324 000", "243 000", "234 000"],
+        "hint": "So sánh hàng trăm nghìn: 3 > 2, rồi hàng chục nghìn: 4 > 3"
+      },
+      {
+        "id": "b01m005",
+        "type": "fill_blank",
+        "question": "400 000 + 60 000 + 5 000 + 200 + 30 + 8 = ?",
+        "answer": "465238",
+        "hint": "Ghép từng hàng: 4 trăm nghìn + 6 chục nghìn + 5 nghìn + 2 trăm + 3 chục + 8 đơn vị"
+      },
+      {
+        "id": "b01m006",
+        "type": "multiple_choice",
+        "question": "Số 629 040 đọc là:",
+        "options": ["Sáu trăm hai mươi chín nghìn không trăm bốn mươi", "Sáu trăm hai chín nghìn bốn mươi", "Sáu hai chín không bốn không", "Sáu trăm hai mươi chín nghìn bốn trăm"],
+        "answer": "Sáu trăm hai mươi chín nghìn không trăm bốn mươi",
+        "hint": "629 040 = 629 nghìn + 0 trăm + 40 đơn vị"
+      },
+      {
+        "id": "b01m007",
+        "type": "true_false",
+        "question": "Số có sáu chữ số lớn nhất là 999 999.",
+        "answer": "true",
+        "hint": "9 ở tất cả sáu hàng: 999 999 là lớn nhất trong phạm vi sáu chữ số"
+      },
+      {
+        "id": "b01m008",
+        "type": "fill_blank",
+        "question": "Điền dấu >, <, = : 489 712 __ 489 721. Điền ký tự < hoặc > ?",
+        "answer": "<",
+        "hint": "So sánh từ hàng cao nhất: 489 7__ → hàng chục: 1 < 2, nên 489 712 < 489 721"
+      },
+      {
+        "id": "b01m009",
+        "type": "multiple_choice",
+        "question": "Số 850 000 thuộc lớp nào?",
+        "options": ["Lớp đơn vị", "Lớp nghìn", "Lớp triệu", "Lớp trăm"],
+        "answer": "Lớp nghìn",
+        "hint": "850 000 có chữ số khác 0 ở hàng trăm nghìn và chục nghìn — đây là lớp nghìn"
+      },
+      {
+        "id": "b01m010",
+        "type": "fill_blank",
+        "question": "Số 7 trăm nghìn 4 chục nghìn 0 nghìn 6 trăm 0 chục 9 đơn vị = ?",
+        "answer": "740609",
+        "hint": "700 000 + 40 000 + 0 + 600 + 0 + 9 = 740 609"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b01h001",
+        "type": "multiple_choice",
+        "question": "Chữ số 5 trong số 352 471 có giá trị là:",
+        "options": ["5", "500", "50 000", "5 000"],
+        "answer": "50 000",
+        "hint": "352 471: chữ số 5 ở hàng chục nghìn, giá trị = 5 × 10 000 = 50 000"
+      },
+      {
+        "id": "b01h002",
+        "type": "fill_blank",
+        "question": "Tìm số x: x là số lớn nhất có năm chữ số đều là 6 = ?",
+        "answer": "66666",
+        "hint": "5 chữ số đều là 6: 66 666"
+      },
+      {
+        "id": "b01h003",
+        "type": "multiple_choice",
+        "question": "Làm tròn 483 650 đến hàng nghìn, ta được:",
+        "options": ["480 000", "483 000", "484 000", "490 000"],
+        "answer": "484 000",
+        "hint": "Chữ số hàng trăm là 6 ≥ 5, nên làm tròn lên: 484 000"
+      },
+      {
+        "id": "b01h004",
+        "type": "true_false",
+        "question": "Số 1 000 000 thuộc lớp triệu.",
+        "answer": "true",
+        "hint": "1 000 000 = một triệu, chữ số 1 ở hàng triệu → thuộc lớp triệu"
+      },
+      {
+        "id": "b01h005",
+        "type": "fill_blank",
+        "question": "Làm tròn 726 489 đến hàng chục nghìn, ta được ?",
+        "answer": "730000",
+        "hint": "Chữ số hàng nghìn là 6 ≥ 5, làm tròn lên: 730 000"
+      },
+      {
+        "id": "b01h006",
+        "type": "multiple_choice",
+        "question": "Số nào có chữ số 7 ở hàng trăm nghìn?",
+        "options": ["174 321", "714 000", "417 000", "147 000"],
+        "answer": "714 000",
+        "hint": "714 000: chữ số đầu tiên là 7 → hàng trăm nghìn = 7"
+      },
+      {
+        "id": "b01h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["900 001", "900 100", "900 010", "900 000"],
+        "answer": ["900 000", "900 001", "900 010", "900 100"],
+        "hint": "So sánh từ hàng trăm nghìn, cùng 9; hàng chục nghìn cùng 0; rồi hàng nghìn, trăm, chục, đơn vị"
+      },
+      {
+        "id": "b01h008",
+        "type": "fill_blank",
+        "question": "Số có sáu chữ số nhỏ nhất mà các chữ số đều khác nhau là ?",
+        "answer": "102345",
+        "hint": "Nhỏ nhất: hàng trăm nghìn = 1, rồi 0, 2, 3, 4, 5 → 102 345"
+      },
+      {
+        "id": "b01h009",
+        "type": "multiple_choice",
+        "question": "Tổng giá trị của chữ số 3 trong số 303 030 là:",
+        "options": ["9", "303 030", "330 030", "303 000"],
+        "answer": "303 000",
+        "hint": "3 xuất hiện ở hàng trăm nghìn (300 000) và hàng nghìn (3 000) → tổng = 303 000"
+      },
+      {
+        "id": "b01h010",
+        "type": "true_false",
+        "question": "Làm tròn 995 000 đến hàng chục nghìn ta được 1 000 000.",
+        "answer": "true",
+        "hint": "Chữ số hàng nghìn là 5 ≥ 5, hàng chục nghìn 9 + 1 = 10, nhớ lên → 1 000 000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "bai09",
+  "title": "Nhân và chia phân số",
+  "icon": "⭐",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF5D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b09e001",
+        "type": "multiple_choice",
+        "question": "3/4 × 2 = ?",
+        "options": ["5/4", "6/4", "6/8", "3/8"],
+        "answer": "6/4",
+        "hint": "Nhân phân số với số tự nhiên: nhân tử số, giữ mẫu: 3×2=6 → 6/4"
+      },
+      {
+        "id": "b09e002",
+        "type": "fill_blank",
+        "question": "2/5 × 4 = ?",
+        "answer": "8/5",
+        "hint": "2 × 4 = 8, mẫu vẫn là 5 → 8/5"
+      },
+      {
+        "id": "b09e003",
+        "type": "multiple_choice",
+        "question": "1/3 × 9 = ?",
+        "options": ["3", "9/3", "1/27", "3/9"],
+        "answer": "3",
+        "hint": "1/3 × 9 = 9/3 = 3"
+      },
+      {
+        "id": "b09e004",
+        "type": "true_false",
+        "question": "3/7 × 7 = 3.",
+        "answer": "true",
+        "hint": "3/7 × 7 = 21/7 = 3"
+      },
+      {
+        "id": "b09e005",
+        "type": "fill_blank",
+        "question": "5/6 × 6 = ?",
+        "answer": "5",
+        "hint": "5/6 × 6 = 30/6 = 5"
+      },
+      {
+        "id": "b09e006",
+        "type": "multiple_choice",
+        "question": "4/5 × 5 = ?",
+        "options": ["20/5", "4", "20/25", "1"],
+        "answer": "4",
+        "hint": "4/5 × 5 = 20/5 = 4"
+      },
+      {
+        "id": "b09e007",
+        "type": "fill_blank",
+        "question": "Tính 2/3 × 12 = ?",
+        "answer": "8",
+        "hint": "2/3 × 12 = 24/3 = 8"
+      },
+      {
+        "id": "b09e008",
+        "type": "true_false",
+        "question": "1/4 của 20 là 5.",
+        "answer": "true",
+        "hint": "1/4 × 20 = 20/4 = 5"
+      },
+      {
+        "id": "b09e009",
+        "type": "multiple_choice",
+        "question": "Rổ cam có 30 quả. Bình ăn 2/5 số cam trong rổ. Bình ăn bao nhiêu quả cam?",
+        "options": ["10", "12", "15", "6"],
+        "answer": "12",
+        "hint": "2/5 × 30 = 60/5 = 12 quả cam"
+      },
+      {
+        "id": "b09e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["1/3 × 9", "1/4 × 20", "1/5 × 30"],
+        "answer": ["1/3 × 9", "1/4 × 20", "1/5 × 30"],
+        "hint": "1/3×9=3; 1/4×20=5; 1/5×30=6 → 3 < 5 < 6"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b09m001",
+        "type": "multiple_choice",
+        "question": "2/3 × 3/4 = ?",
+        "options": ["5/7", "1/2", "6/12", "2/4"],
+        "answer": "1/2",
+        "hint": "Nhân tử với tử, mẫu với mẫu: (2×3)/(3×4) = 6/12 = 1/2"
+      },
+      {
+        "id": "b09m002",
+        "type": "fill_blank",
+        "question": "3/5 × 4/7 = ?",
+        "answer": "12/35",
+        "hint": "(3×4)/(5×7) = 12/35"
+      },
+      {
+        "id": "b09m003",
+        "type": "multiple_choice",
+        "question": "4/5 ÷ 4 = ?",
+        "options": ["16/5", "4/20", "1/5", "4/5"],
+        "answer": "1/5",
+        "hint": "Chia phân số cho số nguyên: nhân mẫu với số đó: 4/(5×4) = 4/20 = 1/5"
+      },
+      {
+        "id": "b09m004",
+        "type": "fill_blank",
+        "question": "6/7 ÷ 3 = ?",
+        "answer": "2/7",
+        "hint": "6/7 ÷ 3 = 6/(7×3) = 6/21 = 2/7"
+      },
+      {
+        "id": "b09m005",
+        "type": "true_false",
+        "question": "3/8 × 4/9 = 1/6.",
+        "answer": "true",
+        "hint": "(3×4)/(8×9) = 12/72 = 1/6"
+      },
+      {
+        "id": "b09m006",
+        "type": "multiple_choice",
+        "question": "8/9 ÷ 4 = ?",
+        "options": ["32/9", "2/9", "8/36", "2/3"],
+        "answer": "2/9",
+        "hint": "8/9 ÷ 4 = 8/(9×4) = 8/36 = 2/9"
+      },
+      {
+        "id": "b09m007",
+        "type": "fill_blank",
+        "question": "5/6 × 3/10 = ?",
+        "answer": "1/4",
+        "hint": "(5×3)/(6×10) = 15/60 = 1/4"
+      },
+      {
+        "id": "b09m008",
+        "type": "multiple_choice",
+        "question": "Một sợi dây dài 3/4 m, chia thành 3 đoạn bằng nhau. Mỗi đoạn dài bao nhiêu?",
+        "options": ["1/4 m", "9/4 m", "3/12 m", "1/3 m"],
+        "answer": "1/4 m",
+        "hint": "3/4 ÷ 3 = 3/(4×3) = 3/12 = 1/4 m"
+      },
+      {
+        "id": "b09m009",
+        "type": "fill_blank",
+        "question": "7/8 × 4/7 = ?",
+        "answer": "1/2",
+        "hint": "(7×4)/(8×7) = 28/56 = 1/2"
+      },
+      {
+        "id": "b09m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp đúng thứ tự tính 3/4 × 2/9:",
+        "items": ["Rút gọn: 6/36 = 1/6", "Nhân tử với tử: 3×2=6", "Nhân mẫu với mẫu: 4×9=36"],
+        "answer": ["Nhân tử với tử: 3×2=6", "Nhân mẫu với mẫu: 4×9=36", "Rút gọn: 6/36 = 1/6"],
+        "hint": "Nhân phân số: (a/b)×(c/d) = (a×c)/(b×d) rồi rút gọn"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b09h001",
+        "type": "multiple_choice",
+        "question": "Tính: 3/4 × 8/9 × 3/2 = ?",
+        "options": ["1", "3/4", "1/2", "2/3"],
+        "answer": "1",
+        "hint": "(3×8×3)/(4×9×2) = 72/72 = 1"
+      },
+      {
+        "id": "b09h002",
+        "type": "fill_blank",
+        "question": "Tính: (2/3 + 1/6) × 4/5 = ?",
+        "answer": "2/3",
+        "hint": "2/3+1/6=4/6+1/6=5/6; 5/6×4/5=20/30=2/3"
+      },
+      {
+        "id": "b09h003",
+        "type": "multiple_choice",
+        "question": "Khu vườn hình chữ nhật rộng 3/4 m, dài 8/5 m. Diện tích là:",
+        "options": ["6/5 m²", "12/20 m²", "24/20 m²", "11/9 m²"],
+        "answer": "6/5 m²",
+        "hint": "S = 3/4 × 8/5 = 24/20 = 6/5 m²"
+      },
+      {
+        "id": "b09h004",
+        "type": "fill_blank",
+        "question": "Tính: 5/6 ÷ 5 × 12 = ?",
+        "answer": "2",
+        "hint": "5/6 ÷ 5 = 1/6; 1/6 × 12 = 12/6 = 2"
+      },
+      {
+        "id": "b09h005",
+        "type": "true_false",
+        "question": "4/5 × 15/16 = 3/4.",
+        "answer": "true",
+        "hint": "(4×15)/(5×16) = 60/80 = 3/4"
+      },
+      {
+        "id": "b09h006",
+        "type": "multiple_choice",
+        "question": "Tìm x: x × 3/5 = 9/20. x = ?",
+        "options": ["27/100", "3/4", "4/3", "15/4"],
+        "answer": "3/4",
+        "hint": "x = 9/20 ÷ (3/5) = 9/20 × 5/3 = 45/60 = 3/4"
+      },
+      {
+        "id": "b09h007",
+        "type": "fill_blank",
+        "question": "Bình có 2/3 kg đường. Dùng 3/4 số đường đó. Còn lại bao nhiêu kg đường ?",
+        "answer": "1/6",
+        "hint": "Dùng đi: 2/3 × 3/4 = 6/12 = 1/2 kg; còn lại = 2/3 - 1/2 = 4/6 - 3/6 = 1/6 kg"
+      },
+      {
+        "id": "b09h008",
+        "type": "multiple_choice",
+        "question": "Tính: (3/4 - 1/2) × 8/3 = ?",
+        "options": ["2/3", "1/3", "1", "4/3"],
+        "answer": "2/3",
+        "hint": "3/4-1/2=1/4; 1/4×8/3=8/12=2/3"
+      },
+      {
+        "id": "b09h009",
+        "type": "fill_blank",
+        "question": "Một mảnh vải dài 5/6 m. Cắt lấy 3/5 mảnh vải đó. Phần cắt lấy dài bao nhiêu mét ?",
+        "answer": "1/2",
+        "hint": "5/6 × 3/5 = 15/30 = 1/2 m"
+      },
+      {
+        "id": "b09h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước giải: Mảnh vườn rộng 4/5 m, dài gấp 5/2 lần chiều rộng. Tính diện tích.",
+        "items": ["S = 4/5 × 2 = 8/5 m²", "Chiều dài = 4/5 × 5/2 = 20/10 = 2 m", "Đọc đề: tìm chiều dài rồi tính diện tích"],
+        "answer": ["Đọc đề: tìm chiều dài rồi tính diện tích", "Chiều dài = 4/5 × 5/2 = 20/10 = 2 m", "S = 4/5 × 2 = 8/5 m²"],
+        "hint": "Tìm chiều dài trước bằng cách nhân chiều rộng với tỉ số, sau đó tính diện tích"
+      }
+    ]
+  }
+}

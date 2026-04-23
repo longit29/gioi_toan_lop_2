@@ -1,0 +1,329 @@
+{
+  "id": "tv10",
+  "title": "Tóm tắt và nhận xét",
+  "icon": "📝",
+  "color": "#55EFC4",
+  "bgColor": "#E0FFF6",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv10e001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn văn: \"Bạn Minh rất chăm chỉ. Mỗi buổi tối, bạn ôn bài 2 giờ. Bạn không bao giờ bỏ học. Kết quả là bạn luôn đứng đầu lớp.\" — Câu nào tóm tắt đúng đoạn văn?",
+        "options": [
+          "Bạn Minh chăm chỉ học tập nên đạt kết quả tốt.",
+          "Bạn Minh không bao giờ chơi.",
+          "Bạn Minh học 2 giờ mỗi ngày.",
+          "Bạn Minh đứng đầu lớp."
+        ],
+        "answer": "Bạn Minh chăm chỉ học tập nên đạt kết quả tốt.",
+        "hint": "Tóm tắt cần nêu ý chính: nguyên nhân (chăm chỉ) và kết quả (đứng đầu lớp)."
+      },
+      {
+        "id": "tv10e002",
+        "type": "true_false",
+        "question": "Tóm tắt là viết lại toàn bộ văn bản theo cách dài hơn bản gốc.",
+        "answer": "false",
+        "hint": "Tóm tắt là rút gọn văn bản, chỉ giữ lại ý chính — ngắn hơn bản gốc."
+      },
+      {
+        "id": "tv10e003",
+        "type": "multiple_choice",
+        "question": "Khi tóm tắt, ta cần làm gì?",
+        "options": [
+          "Giữ lại ý chính, bỏ chi tiết không quan trọng.",
+          "Viết lại y hệt bản gốc.",
+          "Thêm nhiều ý kiến cá nhân vào.",
+          "Chỉ viết câu đầu và câu cuối."
+        ],
+        "answer": "Giữ lại ý chính, bỏ chi tiết không quan trọng.",
+        "hint": "Tóm tắt = giữ ý chính + bỏ chi tiết rườm rà = ngắn gọn nhưng đủ nghĩa."
+      },
+      {
+        "id": "tv10e004",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: \"Mùa xuân, chim én bay về. Hoa đào nở rực rỡ. Cây cối đâm chồi nảy lộc. Trời ấm áp dễ chịu.\" — Câu tóm tắt ĐÚNG là:",
+        "options": [
+          "Vào mùa xuân, thiên nhiên tươi đẹp và tràn đầy sức sống.",
+          "Mùa xuân có chim én.",
+          "Hoa đào rất đẹp.",
+          "Trời ấm vào mùa xuân."
+        ],
+        "answer": "Vào mùa xuân, thiên nhiên tươi đẹp và tràn đầy sức sống.",
+        "hint": "Tóm tắt cần bao quát toàn bộ ý của đoạn — mùa xuân có nhiều điều đẹp đẽ."
+      },
+      {
+        "id": "tv10e005",
+        "type": "true_false",
+        "question": "Khi tóm tắt, ta không được thêm thông tin mới không có trong văn bản gốc.",
+        "answer": "true",
+        "hint": "Tóm tắt chỉ rút gọn nội dung có sẵn — không sáng tạo thêm ý mới."
+      },
+      {
+        "id": "tv10e006",
+        "type": "fill_blank",
+        "question": "Tóm tắt câu chuyện \"Ba chú lợn con\": Ba chú lợn con xây nhà. Nhà rơm và nhà gỗ bị ___ thổi đổ. Chỉ nhà gạch đứng vững. (điền: sói / gió / bão)",
+        "answer": "sói",
+        "hint": "Trong truyện, con vật phá nhà của các chú lợn là con vật nào?"
+      },
+      {
+        "id": "tv10e007",
+        "type": "multiple_choice",
+        "question": "Câu tóm tắt nào KHÔNG đúng so với đoạn gốc: \"Mỗi năm, hàng triệu tấn rác thải nhựa được đổ ra đại dương, gây ô nhiễm nghiêm trọng và làm chết nhiều sinh vật biển.\"?",
+        "options": [
+          "Rác thải nhựa mang lại nhiều lợi ích cho đại dương.",
+          "Rác nhựa gây ô nhiễm đại dương và hại sinh vật biển.",
+          "Hàng triệu tấn rác nhựa đổ ra biển mỗi năm.",
+          "Ô nhiễm nhựa là vấn đề nghiêm trọng của đại dương."
+        ],
+        "answer": "Rác thải nhựa mang lại nhiều lợi ích cho đại dương.",
+        "hint": "Đoạn gốc nói rác nhựa GÂY HẠI — câu tóm tắt nào trái ngược với nội dung này?"
+      },
+      {
+        "id": "tv10e008",
+        "type": "true_false",
+        "question": "Tóm tắt tốt là tóm tắt ngắn gọn, đủ ý chính và không sai so với bản gốc.",
+        "answer": "true",
+        "hint": "Tóm tắt tốt cần 3 yếu tố: ngắn gọn + đủ ý + không sai."
+      },
+      {
+        "id": "tv10e009",
+        "type": "fill_blank",
+        "question": "Tóm tắt đoạn sau bằng một từ: \"Lan học rất giỏi, luôn đứng đầu lớp.\" — Tính cách của Lan là gì? (điền một từ)",
+        "answer": "giỏi",
+        "hint": "Đọc câu và tìm từ mô tả đặc điểm chính của Lan."
+      },
+      {
+        "id": "tv10e010",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: \"Mỗi buổi sáng, em thức dậy, đánh răng, rửa mặt, ăn sáng rồi đi học.\" — Tóm tắt ĐÚNG nhất là:",
+        "options": [
+          "Em có thói quen buổi sáng ngăn nắp trước khi đi học.",
+          "Em thức dậy sớm.",
+          "Em ăn sáng trước khi đi học.",
+          "Em đánh răng mỗi ngày."
+        ],
+        "answer": "Em có thói quen buổi sáng ngăn nắp trước khi đi học.",
+        "hint": "Tóm tắt bao quát toàn bộ các hoạt động — đây là thói quen buổi sáng của em."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv10m001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn văn: \"Bài thơ 'Mùa hè xanh' miêu tả vẻ đẹp thiên nhiên mùa hè với trời xanh, biển xanh và cây cối tươi tốt. Qua đó, tác giả bày tỏ tình yêu tha thiết với quê hương.\" — Nhận xét nào ĐÚNG về đoạn văn này?",
+        "options": [
+          "Đoạn văn tóm tắt bài thơ và nêu ý nghĩa.",
+          "Đoạn văn kể chuyện về mùa hè.",
+          "Đoạn văn phân tích từng câu thơ.",
+          "Đoạn văn chỉ miêu tả thiên nhiên."
+        ],
+        "answer": "Đoạn văn tóm tắt bài thơ và nêu ý nghĩa.",
+        "hint": "Đoạn văn làm hai việc: tóm tắt nội dung (miêu tả thiên nhiên) và nhận xét ý nghĩa (tình yêu quê hương)."
+      },
+      {
+        "id": "tv10m002",
+        "type": "fill_blank",
+        "question": "Sắp xếp ý tóm tắt câu chuyện \"Cô bé Lọ Lem\": (1) Cô bé sống khổ cực với mẹ kế; (2) Hoàng tử tìm được chủ nhân chiếc giày; (3) Cô bé đi dự vũ hội; (4) Cô bé lấy hoàng tử sống hạnh phúc. Thứ tự đúng là: ___",
+        "answer": "1, 3, 2, 4",
+        "hint": "Câu chuyện theo thứ tự: khởi đầu khổ cực → sự kiện chính → tìm kiếm → kết thúc hạnh phúc."
+      },
+      {
+        "id": "tv10m003",
+        "type": "multiple_choice",
+        "question": "Khi nhận xét một câu chuyện, ta cần làm gì?",
+        "options": [
+          "Đưa ra ý kiến của mình về nội dung, ý nghĩa và bài học.",
+          "Kể lại toàn bộ câu chuyện.",
+          "Chỉ nêu tên nhân vật.",
+          "Đếm số câu trong câu chuyện."
+        ],
+        "answer": "Đưa ra ý kiến của mình về nội dung, ý nghĩa và bài học.",
+        "hint": "Nhận xét = ý kiến cá nhân về giá trị của tác phẩm."
+      },
+      {
+        "id": "tv10m004",
+        "type": "true_false",
+        "question": "Nhận xét \"Câu chuyện hay và có bài học tốt\" là nhận xét đầy đủ và cụ thể.",
+        "answer": "false",
+        "hint": "Nhận xét tốt cần cụ thể: hay ở điểm nào, bài học là gì — không nên nói chung chung."
+      },
+      {
+        "id": "tv10m005",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: \"Bạn Hùng rất hiếu động và hay nói chuyện trong lớp. Tuy nhiên, bạn ấy lại học toán rất giỏi.\" — Nhận xét nào PHÙ HỢP nhất?",
+        "options": [
+          "Bạn Hùng có điểm hạn chế (hay nói chuyện) nhưng cũng có điểm mạnh (giỏi toán).",
+          "Bạn Hùng là học sinh xấu.",
+          "Bạn Hùng hoàn hảo.",
+          "Bạn Hùng không có điểm nào tốt."
+        ],
+        "answer": "Bạn Hùng có điểm hạn chế (hay nói chuyện) nhưng cũng có điểm mạnh (giỏi toán).",
+        "hint": "Nhận xét cân bằng: thấy cả điểm yếu lẫn điểm mạnh — không phán xét một chiều."
+      },
+      {
+        "id": "tv10m006",
+        "type": "fill_blank",
+        "question": "Điền vào nhận xét: \"Câu chuyện 'Chú thỏ và con rùa' dạy cho em bài học về sự ___\" (điền: kiên trì / ngủ / chạy)",
+        "answer": "kiên trì",
+        "hint": "Bài học của câu chuyện là: chậm mà chắc, kiên trì sẽ thắng người nhanh mà lơ là."
+      },
+      {
+        "id": "tv10m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các ý tóm tắt bài thơ \"Hạt gạo làng ta\" theo đúng thứ tự:",
+        "items": [
+          "Hạt gạo chứa đựng công lao của người trồng lúa.",
+          "Hạt gạo là sản phẩm của đất và người.",
+          "Trẻ em cũng góp phần vào việc làm ra hạt gạo."
+        ],
+        "answer": [
+          "Hạt gạo là sản phẩm của đất và người.",
+          "Hạt gạo chứa đựng công lao của người trồng lúa.",
+          "Trẻ em cũng góp phần vào việc làm ra hạt gạo."
+        ],
+        "hint": "Sắp xếp từ ý khái quát → cụ thể → mở rộng."
+      },
+      {
+        "id": "tv10m008",
+        "type": "true_false",
+        "question": "Khi tóm tắt một truyện, ta có thể bỏ tên nhân vật phụ và chỉ giữ lại nhân vật chính.",
+        "answer": "true",
+        "hint": "Tóm tắt tập trung vào điều quan trọng nhất — nhân vật phụ ít quan trọng hơn nhân vật chính."
+      },
+      {
+        "id": "tv10m009",
+        "type": "fill_blank",
+        "question": "Tóm tắt đoạn: \"Buổi chiều, chị em Lan và Minh cùng nhau giúp mẹ nấu cơm, quét nhà và rửa bát.\" — Ý chính là hai chị em ___ mẹ việc nhà.",
+        "answer": "giúp",
+        "hint": "Hành động chính của hai chị em trong đoạn là gì?"
+      },
+      {
+        "id": "tv10m010",
+        "type": "multiple_choice",
+        "question": "Nhận xét nào về tóm tắt sau là ĐÚNG? Tóm tắt: \"Câu chuyện kể về một bé trai dũng cảm.\" Gốc: \"Câu chuyện kể về bé An 8 tuổi, đã dũng cảm lao xuống ao cứu em gái bị ngã.\"",
+        "options": [
+          "Tóm tắt đúng nhưng chưa đầy đủ — thiếu chi tiết bé An cứu em gái.",
+          "Tóm tắt hoàn toàn đúng và đầy đủ.",
+          "Tóm tắt sai vì bé An không dũng cảm.",
+          "Tóm tắt sai hoàn toàn."
+        ],
+        "answer": "Tóm tắt đúng nhưng chưa đầy đủ — thiếu chi tiết bé An cứu em gái.",
+        "hint": "Tóm tắt không sai nhưng bỏ mất thông tin quan trọng nhất là hành động cứu em gái."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv10h001",
+        "type": "multiple_choice",
+        "question": "Tóm tắt nào hay nhất cho đoạn: \"Sóng thần là hiện tượng tự nhiên nguy hiểm. Nó được tạo ra khi có động đất dưới đáy biển. Sóng cao hàng chục mét có thể tàn phá bờ biển trong vài phút. Nhiều nước đã lắp hệ thống cảnh báo sớm để bảo vệ người dân.\"?",
+        "options": [
+          "Sóng thần là thảm họa nguy hiểm do động đất gây ra, và các nước đã có biện pháp phòng ngừa.",
+          "Sóng thần rất cao và đẹp.",
+          "Động đất dưới biển rất nguy hiểm.",
+          "Hệ thống cảnh báo sóng thần đang được xây dựng."
+        ],
+        "answer": "Sóng thần là thảm họa nguy hiểm do động đất gây ra, và các nước đã có biện pháp phòng ngừa.",
+        "hint": "Tóm tắt tốt bao quát đủ 3 ý: sóng thần nguy hiểm, nguyên nhân (động đất), giải pháp (cảnh báo sớm)."
+      },
+      {
+        "id": "tv10h002",
+        "type": "fill_blank",
+        "question": "Viết nhận xét ngắn gọn (điền một cụm từ): Câu chuyện \"Cây tre trăm đốt\" có bài học về việc ___ kẻ xấu và được hưởng phần thưởng xứng đáng.",
+        "answer": "trừng phạt",
+        "hint": "Kết thúc câu chuyện: kẻ xấu bị trừng phạt, người tốt được thưởng."
+      },
+      {
+        "id": "tv10h003",
+        "type": "multiple_choice",
+        "question": "Đọc hai tóm tắt về cùng một đoạn văn. Tóm tắt nào TỐT HƠN? (A) \"Bài văn hay.\" (B) \"Bài văn miêu tả cảnh biển bình minh với màu sắc rực rỡ và âm thanh trong trẻo của sóng, thể hiện tình yêu thiên nhiên của tác giả.\"",
+        "options": [
+          "Tóm tắt B — cụ thể, đầy đủ ý chính.",
+          "Tóm tắt A — ngắn gọn hơn.",
+          "Cả hai đều tốt như nhau.",
+          "Tóm tắt A — vì không cần giải thích nhiều."
+        ],
+        "answer": "Tóm tắt B — cụ thể, đầy đủ ý chính.",
+        "hint": "Tóm tắt tốt cần cụ thể (nêu rõ nội dung và ý nghĩa) — không chỉ nói \"hay\" mà không giải thích."
+      },
+      {
+        "id": "tv10h004",
+        "type": "true_false",
+        "question": "Nhận xét \"Câu chuyện cho thấy sự chăm chỉ quan trọng hơn sự thông minh\" là nhận xét có căn cứ nếu câu chuyện đó thật sự nói về điều này.",
+        "answer": "true",
+        "hint": "Nhận xét có căn cứ là nhận xét dựa trên nội dung thực tế của văn bản."
+      },
+      {
+        "id": "tv10h005",
+        "type": "multiple_choice",
+        "question": "Khi tóm tắt, điều nào là LỖI phổ biến nhất?",
+        "options": [
+          "Giữ quá nhiều chi tiết nhỏ, không nêu được ý chính.",
+          "Viết quá ngắn.",
+          "Sử dụng từ ngữ rõ ràng.",
+          "Giữ ý chính của văn bản."
+        ],
+        "answer": "Giữ quá nhiều chi tiết nhỏ, không nêu được ý chính.",
+        "hint": "Lỗi tóm tắt thường gặp: sa vào chi tiết vụn vặt, quên nêu ý chính của toàn bộ văn bản."
+      },
+      {
+        "id": "tv10h006",
+        "type": "fill_blank",
+        "question": "Hoàn thành nhận xét: \"Đoạn văn miêu tả cảnh làng quê Việt Nam rất sinh động và gần gũi. Điều này cho thấy tác giả có tình cảm ___ với quê hương.\"",
+        "answer": "sâu sắc",
+        "hint": "Khi miêu tả quê hương sinh động và chân thật, người viết thường có tình cảm như thế nào?"
+      },
+      {
+        "id": "tv10h007",
+        "type": "multiple_choice",
+        "question": "Đọc tóm tắt: \"Câu chuyện kể về bạn Hoa dũng cảm giúp đỡ người già. Kết thúc, Hoa được mọi người yêu quý.\" Tóm tắt này còn thiếu điều gì để hoàn chỉnh?",
+        "options": [
+          "Chi tiết về hành động cụ thể mà Hoa đã làm.",
+          "Tên trường của Hoa.",
+          "Ngày tháng sự việc xảy ra.",
+          "Số tuổi của Hoa."
+        ],
+        "answer": "Chi tiết về hành động cụ thể mà Hoa đã làm.",
+        "hint": "Tóm tắt có đầu (bạn Hoa dũng cảm) và cuối (được yêu quý) nhưng thiếu phần giữa — Hoa đã làm gì cụ thể?"
+      },
+      {
+        "id": "tv10h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước tóm tắt một bài đọc theo đúng thứ tự:",
+        "items": [
+          "Viết tóm tắt bằng ngôn ngữ của mình.",
+          "Đọc kỹ toàn bộ văn bản.",
+          "Xác định ý chính của từng đoạn.",
+          "Kiểm tra lại tóm tắt so với bản gốc."
+        ],
+        "answer": [
+          "Đọc kỹ toàn bộ văn bản.",
+          "Xác định ý chính của từng đoạn.",
+          "Viết tóm tắt bằng ngôn ngữ của mình.",
+          "Kiểm tra lại tóm tắt so với bản gốc."
+        ],
+        "hint": "Các bước theo thứ tự: đọc → phân tích → viết → kiểm tra."
+      },
+      {
+        "id": "tv10h009",
+        "type": "true_false",
+        "question": "Tóm tắt một bài thơ khác tóm tắt một bài văn xuôi vì thơ thường tập trung vào hình ảnh và cảm xúc, không phải sự kiện.",
+        "answer": "true",
+        "hint": "Thơ: tóm tắt chủ đề, cảm xúc, hình ảnh chính. Văn xuôi: tóm tắt sự kiện, diễn biến, nhân vật."
+      },
+      {
+        "id": "tv10h010",
+        "type": "multiple_choice",
+        "question": "Nhận xét nào thể hiện suy nghĩ phê bình ĐÚNG và CÓ CĂN CỨ?",
+        "options": [
+          "\"Câu chuyện có kết thúc hợp lý vì nhân vật tốt bụng xứng đáng được thưởng.\"",
+          "\"Câu chuyện dở vì tôi không thích.\"",
+          "\"Câu chuyện hay.\"",
+          "\"Câu chuyện này tôi đã đọc rồi.\""
+        ],
+        "answer": "\"Câu chuyện có kết thúc hợp lý vì nhân vật tốt bụng xứng đáng được thưởng.\"",
+        "hint": "Nhận xét có căn cứ phải nêu rõ: đánh giá (hợp lý) + lý do (nhân vật tốt bụng xứng đáng)."
+      }
+    ]
+  }
+}

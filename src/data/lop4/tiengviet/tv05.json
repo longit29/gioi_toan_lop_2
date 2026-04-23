@@ -1,0 +1,276 @@
+{
+  "id": "tv05",
+  "title": "Tính từ và phó từ",
+  "icon": "✨",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF5D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv05e001",
+        "type": "multiple_choice",
+        "question": "Từ nào là tính từ trong câu \"Con mèo trắng đang ngủ\"?",
+        "options": ["trắng", "con", "mèo", "ngủ"],
+        "answer": "trắng",
+        "hint": "Tính từ chỉ đặc điểm, tính chất của sự vật. \"Trắng\" miêu tả màu sắc của con mèo."
+      },
+      {
+        "id": "tv05e002",
+        "type": "true_false",
+        "question": "\"Cao\", \"thấp\", \"đẹp\", \"xấu\" đều là tính từ.",
+        "answer": "true",
+        "hint": "Đây đều là những từ chỉ đặc điểm, tính chất của người hoặc vật."
+      },
+      {
+        "id": "tv05e003",
+        "type": "multiple_choice",
+        "question": "Từ nào là tính từ?",
+        "options": ["chạy", "thông minh", "học sinh", "trường"],
+        "answer": "thông minh",
+        "hint": "Tính từ miêu tả đặc điểm. \"Thông minh\" miêu tả đặc điểm trí tuệ của người."
+      },
+      {
+        "id": "tv05e004",
+        "type": "fill_blank",
+        "question": "Điền tính từ thích hợp: \"Bông hoa hồng này rất ___.\" (đẹp / chạy / học)",
+        "answer": "đẹp",
+        "hint": "Tính từ miêu tả đặc điểm của bông hoa hồng."
+      },
+      {
+        "id": "tv05e005",
+        "type": "multiple_choice",
+        "question": "Câu nào có tính từ miêu tả màu sắc?",
+        "options": [
+          "Bầu trời xanh biếc.",
+          "Em đang học bài.",
+          "Bạn Nam chạy nhanh.",
+          "Con chó sủa to."
+        ],
+        "answer": "Bầu trời xanh biếc.",
+        "hint": "\"Xanh biếc\" là tính từ chỉ màu sắc của bầu trời."
+      },
+      {
+        "id": "tv05e006",
+        "type": "true_false",
+        "question": "Tính từ thường đứng sau danh từ để bổ sung ý nghĩa cho danh từ đó.",
+        "answer": "true",
+        "hint": "Ví dụ: \"ngôi nhà [đẹp]\", \"quyển sách [mới]\" — tính từ đứng sau danh từ."
+      },
+      {
+        "id": "tv05e007",
+        "type": "multiple_choice",
+        "question": "Chọn tính từ chỉ kích thước trong câu \"Ngôi nhà ___ nằm cuối con đường\":",
+        "options": ["to lớn", "chạy", "học", "viết"],
+        "answer": "to lớn",
+        "hint": "\"To lớn\" là tính từ chỉ kích thước của ngôi nhà."
+      },
+      {
+        "id": "tv05e008",
+        "type": "fill_blank",
+        "question": "Tìm tính từ trong câu: \"Bạn Hoa có mái tóc dài và đôi mắt to.\" Viết hai tính từ cách nhau bằng dấu phẩy.",
+        "answer": "dài, to",
+        "hint": "Tính từ miêu tả đặc điểm: mái tóc ___ và đôi mắt ___."
+      },
+      {
+        "id": "tv05e009",
+        "type": "true_false",
+        "question": "Từ \"nhanh\" trong câu \"Bạn Nam chạy nhanh\" là tính từ.",
+        "answer": "true",
+        "hint": "\"Nhanh\" miêu tả tốc độ chạy của bạn Nam — đây là tính từ bổ sung ý nghĩa cho động từ."
+      },
+      {
+        "id": "tv05e010",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG phải tính từ?",
+        "options": ["vui", "buồn", "học", "xinh"],
+        "answer": "học",
+        "hint": "\"Học\" là động từ chỉ hành động. Ba từ còn lại đều là tính từ chỉ trạng thái, cảm xúc."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv05m001",
+        "type": "multiple_choice",
+        "question": "Từ nào là phó từ trong câu \"Em đã làm xong bài tập\"?",
+        "options": ["đã", "em", "làm", "bài tập"],
+        "answer": "đã",
+        "hint": "Phó từ bổ sung ý nghĩa thời gian, mức độ cho động từ/tính từ. \"Đã\" chỉ hành động đã xảy ra."
+      },
+      {
+        "id": "tv05m002",
+        "type": "true_false",
+        "question": "\"Rất\", \"quá\", \"lắm\", \"hơi\" đều là phó từ chỉ mức độ.",
+        "answer": "true",
+        "hint": "Các từ này đứng trước hoặc sau tính từ/động từ để chỉ mức độ: rất đẹp, đẹp quá, đẹp lắm."
+      },
+      {
+        "id": "tv05m003",
+        "type": "multiple_choice",
+        "question": "Phó từ trong câu \"Bạn ấy đang viết thư\" là từ nào?",
+        "options": ["đang", "bạn", "viết", "thư"],
+        "answer": "đang",
+        "hint": "\"Đang\" là phó từ chỉ thời gian, cho biết hành động đang diễn ra ở hiện tại."
+      },
+      {
+        "id": "tv05m004",
+        "type": "fill_blank",
+        "question": "Điền phó từ thích hợp: \"Bông hoa này ___ đẹp.\" để chỉ mức độ cao.",
+        "answer": "rất",
+        "hint": "Để chỉ mức độ cao, ta thường dùng phó từ \"rất\" đứng trước tính từ."
+      },
+      {
+        "id": "tv05m005",
+        "type": "multiple_choice",
+        "question": "Phân biệt: \"Đã\", \"đang\", \"sẽ\" là phó từ chỉ điều gì?",
+        "options": ["Thời gian", "Mức độ", "Phủ định", "Tiếp diễn"],
+        "answer": "Thời gian",
+        "hint": "\"Đã\" = quá khứ, \"đang\" = hiện tại, \"sẽ\" = tương lai — đây là các phó từ chỉ thời gian."
+      },
+      {
+        "id": "tv05m006",
+        "type": "true_false",
+        "question": "Trong câu \"Em sẽ không đến trường ngày mai\", \"không\" là phó từ phủ định.",
+        "answer": "true",
+        "hint": "\"Không\", \"chưa\", \"chẳng\" là phó từ phủ định, phủ nhận ý nghĩa của động từ sau nó."
+      },
+      {
+        "id": "tv05m007",
+        "type": "multiple_choice",
+        "question": "Câu nào có phó từ chỉ sự tiếp diễn?",
+        "options": [
+          "Bạn vẫn còn đang chờ.",
+          "Em đã làm xong.",
+          "Hoa sẽ đến sớm.",
+          "Trời không mưa."
+        ],
+        "answer": "Bạn vẫn còn đang chờ.",
+        "hint": "\"Vẫn còn\" thể hiện sự tiếp diễn của hành động — việc đó vẫn chưa dừng."
+      },
+      {
+        "id": "tv05m008",
+        "type": "fill_blank",
+        "question": "Xác định phó từ trong câu: \"Bạn Minh học rất chăm chỉ.\" Phó từ là từ gì?",
+        "answer": "rất",
+        "hint": "Từ đứng trước tính từ \"chăm chỉ\" để chỉ mức độ cao là phó từ."
+      },
+      {
+        "id": "tv05m009",
+        "type": "drag_drop",
+        "question": "Phân loại các từ sau vào 2 nhóm: tính từ và phó từ:",
+        "items": ["đẹp", "rất", "cao", "đã", "thông minh", "đang"],
+        "answer": ["đẹp", "cao", "thông minh", "rất", "đã", "đang"],
+        "hint": "Tính từ: miêu tả đặc điểm (đẹp, cao, thông minh). Phó từ: bổ sung ý nghĩa cho ĐT/TT (rất, đã, đang)."
+      },
+      {
+        "id": "tv05m010",
+        "type": "true_false",
+        "question": "Phó từ \"rất\" luôn đứng SAU tính từ (ví dụ: \"đẹp rất\").",
+        "answer": "false",
+        "hint": "\"Rất\" thường đứng TRƯỚC tính từ: \"rất đẹp\", \"rất thông minh\" — không phải sau."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv05h001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng tính từ và phó từ ĐÚNG ngữ pháp?",
+        "options": [
+          "Bông hoa này rất đẹp.",
+          "Bông hoa này đẹp rất.",
+          "Rất bông hoa này đẹp.",
+          "Đẹp bông hoa này rất."
+        ],
+        "answer": "Bông hoa này rất đẹp.",
+        "hint": "Phó từ \"rất\" đứng trước tính từ \"đẹp\": rất + đẹp — đây là trật tự đúng."
+      },
+      {
+        "id": "tv05h002",
+        "type": "fill_blank",
+        "question": "Trong câu \"Bạn Nam không những học giỏi mà còn rất tốt bụng\", có bao nhiêu tính từ? Ghi số.",
+        "answer": "2",
+        "hint": "Đọc kỹ và tìm từ chỉ đặc điểm: \"giỏi\" và \"tốt bụng\" — hai tính từ."
+      },
+      {
+        "id": "tv05h003",
+        "type": "multiple_choice",
+        "question": "Phân tích câu: \"Em đang đọc một cuốn sách rất thú vị.\" Tính từ và phó từ trong câu lần lượt là:",
+        "options": [
+          "Tính từ: thú vị; Phó từ: đang, rất",
+          "Tính từ: đang; Phó từ: rất, thú vị",
+          "Tính từ: rất; Phó từ: thú vị",
+          "Tính từ: thú vị, rất; Phó từ: đang"
+        ],
+        "answer": "Tính từ: thú vị; Phó từ: đang, rất",
+        "hint": "\"Thú vị\" miêu tả cuốn sách (tính từ); \"đang\" chỉ thời gian, \"rất\" chỉ mức độ (phó từ)."
+      },
+      {
+        "id": "tv05h004",
+        "type": "true_false",
+        "question": "\"Nhanh\" trong câu \"Bạn chạy nhanh\" và \"nhanh\" trong câu \"Bạn ấy nhanh nhẹn\" đều là tính từ.",
+        "answer": "true",
+        "hint": "Trong cả hai câu, \"nhanh\" đều miêu tả đặc điểm — tốc độ chạy và tính cách của người."
+      },
+      {
+        "id": "tv05h005",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng phó từ chỉ thời gian KHÔNG phù hợp?",
+        "options": [
+          "Hôm qua, em đã đi học.",
+          "Ngày mai, em sẽ đi chơi.",
+          "Bây giờ, em đang ăn cơm.",
+          "Tuần trước, em sẽ đi thăm bà."
+        ],
+        "answer": "Tuần trước, em sẽ đi thăm bà.",
+        "hint": "\"Tuần trước\" là quá khứ nhưng \"sẽ\" là phó từ tương lai — không phù hợp với nhau."
+      },
+      {
+        "id": "tv05h006",
+        "type": "fill_blank",
+        "question": "Điền tính từ phù hợp: \"Mặt trời buổi chiều ___ như quả cầu lửa khổng lồ.\" (đỏ rực / xanh lá / tím than)",
+        "answer": "đỏ rực",
+        "hint": "Buổi chiều, mặt trời có màu gì? \"___ như quả cầu lửa\" — màu nào phù hợp nhất?"
+      },
+      {
+        "id": "tv05h007",
+        "type": "multiple_choice",
+        "question": "Từ \"chậm\" trong câu \"Rùa đi chậm\" là tính từ hay phó từ?",
+        "options": [
+          "Tính từ, vì miêu tả đặc điểm tốc độ.",
+          "Phó từ, vì bổ sung nghĩa cho động từ \"đi\".",
+          "Động từ, vì chỉ hành động.",
+          "Danh từ, vì là tên gọi."
+        ],
+        "answer": "Tính từ, vì miêu tả đặc điểm tốc độ.",
+        "hint": "\"Chậm\" miêu tả cách đi (đặc điểm) của rùa — đây là tính từ đứng sau động từ."
+      },
+      {
+        "id": "tv05h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ sau để tạo câu đúng ngữ pháp với tính từ và phó từ:",
+        "items": ["bạn", "rất", "Lan", "thông minh", "và", "chăm chỉ"],
+        "answer": ["bạn", "Lan", "rất", "thông minh", "và", "chăm chỉ"],
+        "hint": "Cấu trúc: [Chủ ngữ] + phó từ + tính từ. Phó từ \"rất\" đứng trước tính từ."
+      },
+      {
+        "id": "tv05h009",
+        "type": "true_false",
+        "question": "Trong câu \"Bầu trời trong xanh quá!\", \"quá\" là phó từ chỉ mức độ, thể hiện cảm thán.",
+        "answer": "true",
+        "hint": "\"Quá\" đứng sau tính từ \"trong xanh\" để chỉ mức độ cao và thể hiện cảm xúc ngạc nhiên, thán phục."
+      },
+      {
+        "id": "tv05h010",
+        "type": "multiple_choice",
+        "question": "Câu nào có sự kết hợp tính từ và phó từ HAY và ĐÚNG nhất để miêu tả mùa xuân?",
+        "options": [
+          "Mùa xuân thật ấm áp và tươi đẹp.",
+          "Mùa xuân rất ấm áp tươi đẹp.",
+          "Ấm áp và tươi đẹp rất mùa xuân.",
+          "Mùa xuân ấm áp đã tươi đẹp."
+        ],
+        "answer": "Mùa xuân thật ấm áp và tươi đẹp.",
+        "hint": "\"Thật\" là phó từ chỉ mức độ, đứng trước hai tính từ \"ấm áp\" và \"tươi đẹp\" — diễn đạt tự nhiên nhất."
+      }
+    ]
+  }
+}

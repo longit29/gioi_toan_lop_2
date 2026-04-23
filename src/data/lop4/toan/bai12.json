@@ -1,0 +1,241 @@
+{
+  "id": "bai12",
+  "title": "Thống kê: biểu đồ cột",
+  "icon": "📈",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b12e001",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột dùng để làm gì?",
+        "options": ["Vẽ hình", "Thể hiện và so sánh số liệu", "Tính toán phân số", "Đo chiều dài"],
+        "answer": "Thể hiện và so sánh số liệu",
+        "hint": "Biểu đồ cột giúp ta nhìn trực quan để so sánh các số liệu"
+      },
+      {
+        "id": "b12e002",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột cho thấy: Lớp 4A có 38 HS, 4B có 42 HS, 4C có 36 HS. Lớp nào có nhiều học sinh nhất?",
+        "options": ["4A", "4B", "4C", "Bằng nhau"],
+        "answer": "4B",
+        "hint": "So sánh: 42 > 38 > 36 → Lớp 4B có nhiều nhất"
+      },
+      {
+        "id": "b12e003",
+        "type": "fill_blank",
+        "question": "Biểu đồ cột: Thứ 2 bán 50 vé, Thứ 3 bán 35 vé, Thứ 4 bán 45 vé. Tổng số vé bán trong 3 ngày là ?",
+        "answer": "130",
+        "hint": "Tổng = 50 + 35 + 45 = 130 vé"
+      },
+      {
+        "id": "b12e004",
+        "type": "true_false",
+        "question": "Trong biểu đồ cột, cột cao hơn biểu thị số liệu lớn hơn.",
+        "answer": "true",
+        "hint": "Trục tung (đứng) thể hiện giá trị; cột cao hơn = giá trị lớn hơn"
+      },
+      {
+        "id": "b12e005",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột 4 tháng: T1=120, T2=150, T3=90, T4=180. Tháng nào bán được ít nhất?",
+        "options": ["Tháng 1", "Tháng 2", "Tháng 3", "Tháng 4"],
+        "answer": "Tháng 3",
+        "hint": "So sánh: 90 < 120 < 150 < 180 → tháng 3 ít nhất (90)"
+      },
+      {
+        "id": "b12e006",
+        "type": "fill_blank",
+        "question": "Biểu đồ: Cam=60 quả, Táo=45 quả, Xoài=75 quả. Loại quả nào nhiều nhất? (viết tên không dấu) ?",
+        "answer": "xoai",
+        "hint": "75 > 60 > 45 → Xoài nhiều nhất"
+      },
+      {
+        "id": "b12e007",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột: Lớp 4A đọc 25 sách, 4B đọc 30 sách, 4C đọc 20 sách. Tổng số sách ba lớp đọc được là:",
+        "options": ["65", "70", "75", "80"],
+        "answer": "75",
+        "hint": "25 + 30 + 20 = 75 cuốn sách"
+      },
+      {
+        "id": "b12e008",
+        "type": "true_false",
+        "question": "Trong biểu đồ cột, trục nằm ngang thường ghi các danh mục (tên).",
+        "answer": "true",
+        "hint": "Trục hoành (nằm ngang) ghi tên danh mục; trục tung (đứng) ghi giá trị"
+      },
+      {
+        "id": "b12e009",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột: Thứ 2 bán 80 bánh, Thứ 3 bán 60 bánh, Thứ 4 bán 90 bánh. Ngày bán nhiều nhất là:",
+        "options": ["Thứ 2", "Thứ 3", "Thứ 4", "Bằng nhau"],
+        "answer": "Thứ 4",
+        "hint": "90 > 80 > 60 → Thứ 4 bán nhiều nhất"
+      },
+      {
+        "id": "b12e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn (dữ liệu từ biểu đồ: số cây trồng):",
+        "items": ["Lớp 4A: 45 cây", "Lớp 4B: 60 cây", "Lớp 4C: 38 cây"],
+        "answer": ["Lớp 4C: 38 cây", "Lớp 4A: 45 cây", "Lớp 4B: 60 cây"],
+        "hint": "So sánh số: 38 < 45 < 60"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b12m001",
+        "type": "multiple_choice",
+        "question": "Biểu đồ điểm Toán của 5 bạn: An=8, Bình=7, Chi=9, Dũng=6, Em=8. Bạn có điểm cao hơn điểm trung bình là:",
+        "options": ["An, Chi", "Chi, Em, An", "Bình, Dũng", "An, Bình"],
+        "answer": "An, Chi",
+        "hint": "TB = (8+7+9+6+8)÷5 = 38÷5 = 7.6; điểm > 7.6 là An(8) và Chi(9)"
+      },
+      {
+        "id": "b12m002",
+        "type": "fill_blank",
+        "question": "Biểu đồ: T1 = 240 kg, T2 = 315 kg, T3 = 285 kg, T4 = 360 kg. Tháng có số kg nhiều hơn trung bình 4 tháng là T4. Trung bình 4 tháng là ? kg",
+        "answer": "300",
+        "hint": "(240+315+285+360) ÷ 4 = 1200 ÷ 4 = 300 kg"
+      },
+      {
+        "id": "b12m003",
+        "type": "multiple_choice",
+        "question": "Biểu đồ bán sách 4 môn: Toán=350, Văn=280, Anh=420, KHTN=150. Tổng sách bán được là:",
+        "options": ["1 100", "1 150", "1 200", "1 250"],
+        "answer": "1 200",
+        "hint": "350 + 280 + 420 + 150 = 1 200 cuốn"
+      },
+      {
+        "id": "b12m004",
+        "type": "fill_blank",
+        "question": "Biểu đồ: Táo=120, Xoài=90, Cam=150, Ổi=60. Xoài ít hơn Cam bao nhiêu quả ?",
+        "answer": "60",
+        "hint": "Cam - Xoài = 150 - 90 = 60 quả"
+      },
+      {
+        "id": "b12m005",
+        "type": "true_false",
+        "question": "Biểu đồ: 5 lớp trồng cây: 4A=30, 4B=25, 4C=35, 4D=28, 4E=32. Lớp 4C trồng nhiều nhất.",
+        "answer": "true",
+        "hint": "35 > 32 > 30 > 28 > 25 → 4C nhiều nhất với 35 cây"
+      },
+      {
+        "id": "b12m006",
+        "type": "multiple_choice",
+        "question": "Biểu đồ sản xuất 3 tháng: T1=450, T2=525, T3=375. Tháng nào vượt trung bình 3 tháng?",
+        "options": ["Tháng 1", "Tháng 2", "Tháng 3", "Không tháng nào"],
+        "answer": "Tháng 2",
+        "hint": "TB = (450+525+375)÷3 = 450; chỉ T2=525 > 450"
+      },
+      {
+        "id": "b12m007",
+        "type": "fill_blank",
+        "question": "Biểu đồ doanh thu: T1=125M, T2=140M, T3=120M, T4=155M. Chênh lệch giữa tháng cao nhất và thấp nhất là ? triệu đồng",
+        "answer": "35",
+        "hint": "Cao nhất T4=155, thấp nhất T3=120; chênh lệch = 155-120 = 35 triệu"
+      },
+      {
+        "id": "b12m008",
+        "type": "multiple_choice",
+        "question": "Biểu đồ: Toán 8.5, Văn 7.0, Anh 8.0, KHTN 9.0, Đạo đức 9.5. Điểm trung bình là:",
+        "options": ["8.0", "8.2", "8.4", "8.6"],
+        "answer": "8.4",
+        "hint": "(8.5+7.0+8.0+9.0+9.5)÷5 = 42÷5 = 8.4"
+      },
+      {
+        "id": "b12m009",
+        "type": "fill_blank",
+        "question": "Biểu đồ 4 đội thu hoạch: Đội 1=480, Đội 2=360, Đội 3=540, Đội 4=420 kg. Đội nào thu hoạch nhiều hơn trung bình? Tổng của các đội đó là ? kg",
+        "answer": "1020",
+        "hint": "TB = (480+360+540+420)÷4 = 450; đội vượt TB: Đội 1(480) và Đội 3(540); tổng = 480+540 = 1020"
+      },
+      {
+        "id": "b12m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ (dữ liệu biểu đồ sản lượng):",
+        "items": ["Quý 1: 1 250 tấn", "Quý 3: 1 480 tấn", "Quý 2: 1 320 tấn"],
+        "answer": ["Quý 3: 1 480 tấn", "Quý 2: 1 320 tấn", "Quý 1: 1 250 tấn"],
+        "hint": "1480 > 1320 > 1250"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b12h001",
+        "type": "multiple_choice",
+        "question": "Biểu đồ bán sản phẩm 6 tháng: T1=120, T2=135, T3=90, T4=150, T5=105, T6=180. Để tháng 7 đưa trung bình 7 tháng lên 130, tháng 7 cần bán bao nhiêu?",
+        "options": ["110", "120", "130", "140"],
+        "answer": "110",
+        "hint": "Tổng 6 tháng = 780; TB 7 tháng = 130 → tổng 7 tháng = 910; T7 = 910-780 = 130"
+      },
+      {
+        "id": "b12h002",
+        "type": "fill_blank",
+        "question": "Biểu đồ: 5 học sinh điểm KT: 6, 8, 7, 9, 5. Học sinh có điểm cao hơn điểm trung bình là bao nhiêu bạn ?",
+        "answer": "2",
+        "hint": "TB = (6+8+7+9+5)÷5 = 35÷5 = 7; điểm > 7: 8 và 9 → 2 bạn"
+      },
+      {
+        "id": "b12h003",
+        "type": "multiple_choice",
+        "question": "Biểu đồ bán hàng 4 cửa hàng: A=2400, B=1800, C=3200, D=2600. Cửa hàng B chiếm bao nhiêu phần trăm tổng doanh thu?",
+        "options": ["18%", "20%", "22%", "16%"],
+        "answer": "18%",
+        "hint": "Tổng = 10000; B/tổng = 1800/10000 = 18%"
+      },
+      {
+        "id": "b12h004",
+        "type": "fill_blank",
+        "question": "Biểu đồ sản lượng 4 xưởng: X1=450, X2=630, X3=540, X4=480. Xưởng nào có sản lượng trên mức trung bình? Sản lượng của xưởng đó là ? tấn",
+        "answer": "630",
+        "hint": "TB = (450+630+540+480)÷4 = 2100÷4 = 525; chỉ X2=630 > 525"
+      },
+      {
+        "id": "b12h005",
+        "type": "true_false",
+        "question": "Biểu đồ: T1=300, T2=250, T3=400, T4=350. Tổng của hai tháng cao nhất bằng tổng của hai tháng còn lại cộng thêm 200.",
+        "answer": "true",
+        "hint": "Hai cao nhất: T3+T4=750; hai còn lại: T1+T2=550; 750-550=200. Đúng!"
+      },
+      {
+        "id": "b12h006",
+        "type": "multiple_choice",
+        "question": "Biểu đồ cột tháng 1 đến 4: 480, 360, 540, 420. Nếu tháng 5 tăng gấp đôi tháng thấp nhất, tổng 5 tháng là:",
+        "options": ["2 520", "2 440", "2 520", "2 400"],
+        "answer": "2 520",
+        "hint": "Tổng 4 tháng=1800; tháng thấp nhất=360; T5=720; tổng 5 tháng=2520"
+      },
+      {
+        "id": "b12h007",
+        "type": "fill_blank",
+        "question": "Biểu đồ học sinh giỏi 3 năm: Năm 1: 45, Năm 2: 60, Năm 3: x. Biết trung bình 3 năm là 55. x = ?",
+        "answer": "60",
+        "hint": "Tổng 3 năm = 55×3 = 165; x = 165 - 45 - 60 = 60"
+      },
+      {
+        "id": "b12h008",
+        "type": "multiple_choice",
+        "question": "Biểu đồ số sản phẩm 4 ngày: N1=240, N2=360, N3=300, N4=420. Ngày 5 cần sản xuất bao nhiêu để đạt tổng 5 ngày = 1 680?",
+        "options": ["340", "350", "360", "370"],
+        "answer": "360",
+        "hint": "Tổng 4 ngày = 1320; ngày 5 = 1680 - 1320 = 360"
+      },
+      {
+        "id": "b12h009",
+        "type": "fill_blank",
+        "question": "Biểu đồ điểm thi: 4A trung bình 8.2, 4B trung bình 7.8, 4C trung bình 8.6. Lớp nào cao hơn trung bình chung 3 lớp? Điểm trung bình chung là ?",
+        "answer": "8.2",
+        "hint": "TB chung = (8.2+7.8+8.6)÷3 = 24.6÷3 = 8.2; 4C(8.6) > 8.2 là lớp cao hơn; TB chung = 8.2"
+      },
+      {
+        "id": "b12h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước phân tích biểu đồ cột:",
+        "items": ["Nhận xét xu hướng (tăng/giảm)", "Đọc giá trị từng cột", "Tính tổng và trung bình"],
+        "answer": ["Đọc giá trị từng cột", "Tính tổng và trung bình", "Nhận xét xu hướng (tăng/giảm)"],
+        "hint": "Phân tích biểu đồ: đọc số liệu → tính toán → rút nhận xét"
+      }
+    ]
+  }
+}

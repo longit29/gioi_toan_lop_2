@@ -1,0 +1,281 @@
+{
+  "id": "tv09",
+  "title": "Đọc hiểu (báo cáo, thông tin)",
+  "icon": "📰",
+  "color": "#FF7675",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv09e001",
+        "type": "multiple_choice",
+        "question": "Đọc thông báo sau và trả lời: \"Thông báo: Ngày 20/11, trường tổ chức lễ kỷ niệm Ngày Nhà giáo Việt Nam tại sân trường, bắt đầu lúc 7h30.\" — Lễ kỷ niệm tổ chức vào ngày nào?",
+        "options": ["Ngày 20/11", "Ngày 20/10", "Ngày 1/6", "Ngày 20/3"],
+        "answer": "Ngày 20/11",
+        "hint": "Đọc kỹ thông báo, thông tin ngày tháng được ghi rõ trong văn bản."
+      },
+      {
+        "id": "tv09e002",
+        "type": "true_false",
+        "question": "Đọc thông báo: \"Lễ kỷ niệm tổ chức tại sân trường, bắt đầu lúc 7h30.\" — Lễ kỷ niệm tổ chức trong lớp học.",
+        "answer": "false",
+        "hint": "Văn bản ghi rõ \"tại sân trường\" — không phải trong lớp học."
+      },
+      {
+        "id": "tv09e003",
+        "type": "multiple_choice",
+        "question": "Đọc tin tức: \"Đội bóng đá của trường tiểu học Minh Khai vừa giành giải nhất cuộc thi thể thao cấp quận. Các em học sinh đã tập luyện rất chăm chỉ trong suốt 3 tháng.\" — Đội bóng của trường nào đã giành giải?",
+        "options": ["Trường tiểu học Minh Khai", "Trường THCS Lê Văn Tám", "Trường tiểu học Nguyễn Du", "Trường THPT Trần Phú"],
+        "answer": "Trường tiểu học Minh Khai",
+        "hint": "Tên trường được nêu rõ trong văn bản tin tức."
+      },
+      {
+        "id": "tv09e004",
+        "type": "fill_blank",
+        "question": "Đọc tin: \"Đội bóng đã tập luyện chăm chỉ trong suốt 3 tháng.\" — Đội bóng đã tập luyện trong bao lâu? Điền số.",
+        "answer": "3",
+        "hint": "Thông tin số tháng tập luyện được ghi rõ trong câu tin tức."
+      },
+      {
+        "id": "tv09e005",
+        "type": "multiple_choice",
+        "question": "Đọc báo cáo: \"Kết quả học kỳ 1: Lớp 4A có 30 học sinh, trong đó 20 em đạt học sinh giỏi, 8 em học sinh tiên tiến, 2 em trung bình.\" — Có bao nhiêu học sinh đạt loại giỏi?",
+        "options": ["20 em", "8 em", "2 em", "30 em"],
+        "answer": "20 em",
+        "hint": "Đọc kỹ báo cáo — số học sinh giỏi được nêu cụ thể."
+      },
+      {
+        "id": "tv09e006",
+        "type": "true_false",
+        "question": "Đọc báo cáo: \"Lớp 4A có 30 học sinh, trong đó 20 em đạt học sinh giỏi.\" — Số học sinh giỏi chiếm hơn một nửa số học sinh cả lớp.",
+        "answer": "true",
+        "hint": "Một nửa của 30 là 15. Số học sinh giỏi là 20 > 15 — vậy 20 chiếm hơn một nửa."
+      },
+      {
+        "id": "tv09e007",
+        "type": "multiple_choice",
+        "question": "Đọc thông báo: \"Thư viện mở cửa từ thứ Hai đến thứ Sáu, từ 8h đến 17h. Ngày thứ Bảy mở cửa từ 8h đến 12h.\" — Thư viện đóng cửa vào ngày nào?",
+        "options": ["Chủ nhật", "Thứ Hai", "Thứ Sáu", "Thứ Bảy"],
+        "answer": "Chủ nhật",
+        "hint": "Thư viện mở T2-T6 và T7 buổi sáng — vậy ngày nào không được đề cập (= đóng cửa)?"
+      },
+      {
+        "id": "tv09e008",
+        "type": "fill_blank",
+        "question": "Đọc thông báo thư viện: Thứ Bảy thư viện mở đến mấy giờ? Ghi số giờ.",
+        "answer": "12",
+        "hint": "Thông báo ghi rõ: thứ Bảy mở từ 8h đến 12h."
+      },
+      {
+        "id": "tv09e009",
+        "type": "true_false",
+        "question": "Đọc tin: \"Vào ngày 5/6, hơn 500 học sinh trường Nguyễn Trãi tham gia trồng cây tại công viên địa phương.\" — Số học sinh tham gia trồng cây ít hơn 500 em.",
+        "answer": "false",
+        "hint": "Tin tức ghi \"hơn 500 học sinh\" — tức là nhiều hơn 500, không phải ít hơn."
+      },
+      {
+        "id": "tv09e010",
+        "type": "multiple_choice",
+        "question": "Đọc tin: \"Hơn 500 học sinh tham gia trồng cây tại công viên địa phương.\" — Hoạt động này diễn ra ở đâu?",
+        "options": ["Công viên địa phương", "Sân trường", "Vườn hoa trường", "Đường phố"],
+        "answer": "Công viên địa phương",
+        "hint": "Địa điểm được nêu rõ trong câu tin tức."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv09m001",
+        "type": "multiple_choice",
+        "question": "Đọc báo cáo: \"Trong học kỳ 1, lớp 4B đã đọc 150 cuốn sách. Trung bình mỗi tháng lớp đọc 30 cuốn. Bạn Nam là người đọc nhiều nhất với 15 cuốn.\" — Dựa vào số liệu, học kỳ 1 kéo dài bao nhiêu tháng?",
+        "options": ["5 tháng", "3 tháng", "6 tháng", "4 tháng"],
+        "answer": "5 tháng",
+        "hint": "Tổng sách đọc ÷ trung bình mỗi tháng = số tháng. 150 ÷ 30 = ?"
+      },
+      {
+        "id": "tv09m002",
+        "type": "true_false",
+        "question": "Đọc báo cáo trên: \"Bạn Nam đọc 15 cuốn.\" — Nếu lớp có 30 bạn đọc đều nhau, mỗi bạn đọc 5 cuốn. Bạn Nam đọc nhiều hơn mức trung bình của lớp.",
+        "answer": "true",
+        "hint": "150 cuốn ÷ 30 bạn = 5 cuốn/bạn. Nam đọc 15 cuốn > 5 cuốn — nhiều hơn trung bình."
+      },
+      {
+        "id": "tv09m003",
+        "type": "multiple_choice",
+        "question": "Đọc thông tin: \"Rừng nhiệt đới chiếm khoảng 6% diện tích đất liền nhưng chứa hơn 50% tổng số loài động thực vật trên Trái Đất. Tuy nhiên, mỗi năm thế giới mất đi hàng triệu hecta rừng nhiệt đới.\" — Điều gì đáng lo ngại được đề cập trong văn bản?",
+        "options": [
+          "Rừng nhiệt đới đang bị mất dần do chặt phá.",
+          "Rừng nhiệt đới quá nhỏ so với đại dương.",
+          "Động vật trong rừng nhiều hơn thực vật.",
+          "Khí hậu rừng nhiệt đới quá nóng."
+        ],
+        "answer": "Rừng nhiệt đới đang bị mất dần do chặt phá.",
+        "hint": "Đọc phần sau của văn bản — \"mỗi năm thế giới mất đi hàng triệu hecta\" là điều đáng lo ngại."
+      },
+      {
+        "id": "tv09m004",
+        "type": "fill_blank",
+        "question": "Đọc thông tin rừng nhiệt đới: Rừng nhiệt đới chứa hơn bao nhiêu % tổng số loài sinh vật? Điền số.",
+        "answer": "50",
+        "hint": "Văn bản ghi rõ \"hơn 50% tổng số loài động thực vật\"."
+      },
+      {
+        "id": "tv09m005",
+        "type": "multiple_choice",
+        "question": "Đọc thông báo: \"Câu lạc bộ toán học trường mở đăng ký cho học sinh lớp 4 và 5. Học sinh cần nộp đơn trước ngày 15/9 tại phòng giáo vụ. Lệ phí: miễn phí.\" — Ai có thể tham gia câu lạc bộ?",
+        "options": [
+          "Học sinh lớp 4 và 5",
+          "Tất cả học sinh trường",
+          "Chỉ học sinh lớp 5",
+          "Giáo viên và học sinh"
+        ],
+        "answer": "Học sinh lớp 4 và 5",
+        "hint": "Thông báo ghi rõ đối tượng tham gia."
+      },
+      {
+        "id": "tv09m006",
+        "type": "true_false",
+        "question": "Đọc thông báo câu lạc bộ toán học: Muốn tham gia, học sinh phải đóng lệ phí.",
+        "answer": "false",
+        "hint": "Thông báo ghi \"Lệ phí: miễn phí\" — không cần đóng tiền."
+      },
+      {
+        "id": "tv09m007",
+        "type": "fill_blank",
+        "question": "Đọc thông báo câu lạc bộ: Học sinh nộp đơn ở đâu? Điền 3 từ.",
+        "answer": "phòng giáo vụ",
+        "hint": "Thông báo ghi rõ địa điểm nộp đơn đăng ký."
+      },
+      {
+        "id": "tv09m008",
+        "type": "multiple_choice",
+        "question": "Đọc tin tức: \"Trận lũ lụt ở miền Trung làm ngập hàng nghìn ngôi nhà và nhiều cánh đồng bị mất trắng. Chính quyền địa phương đã khẩn cấp sơ tán dân.\" — Hành động nào được thực hiện để ứng phó với lũ lụt?",
+        "options": [
+          "Sơ tán người dân đến nơi an toàn.",
+          "Xây thêm nhà mới.",
+          "Trồng lại cánh đồng.",
+          "Dự báo thời tiết."
+        ],
+        "answer": "Sơ tán người dân đến nơi an toàn.",
+        "hint": "Đọc phần hành động trong tin tức — chính quyền đã \"sơ tán dân\"."
+      },
+      {
+        "id": "tv09m009",
+        "type": "true_false",
+        "question": "Đọc tin lũ lụt: Tác động chính của trận lũ là làm ngập nhà và phá hoại mùa màng.",
+        "answer": "true",
+        "hint": "Tin tức nêu hai tác động: \"ngập hàng nghìn ngôi nhà\" và \"cánh đồng bị mất trắng\"."
+      },
+      {
+        "id": "tv09m010",
+        "type": "multiple_choice",
+        "question": "Đọc báo cáo: \"Chương trình tái chế rác trường học: Trong 1 tháng, học sinh đã thu gom được 200kg giấy, 50kg nhựa và 30kg kim loại.\" — Loại rác nào được thu gom nhiều nhất?",
+        "options": ["Giấy", "Nhựa", "Kim loại", "Cả ba loại bằng nhau"],
+        "answer": "Giấy",
+        "hint": "So sánh số liệu: giấy 200kg, nhựa 50kg, kim loại 30kg — loại nào nhiều nhất?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv09h001",
+        "type": "multiple_choice",
+        "question": "Đọc văn bản: \"Nước biển đang dâng cao do biến đổi khí hậu. Theo các nhà khoa học, đến năm 2100, mực nước biển có thể tăng từ 0,3 đến 1 mét. Điều này đe dọa các vùng đất thấp ven biển trên toàn thế giới.\" — Câu nào phân tích văn bản ĐÚNG nhất?",
+        "options": [
+          "Văn bản cảnh báo về nguy cơ của biến đổi khí hậu đối với các vùng ven biển.",
+          "Văn bản giải thích tại sao nên sống ở vùng ven biển.",
+          "Văn bản khuyên người dân chuyển đến sống ở biển.",
+          "Văn bản mô tả cảnh đẹp của biển."
+        ],
+        "answer": "Văn bản cảnh báo về nguy cơ của biến đổi khí hậu đối với các vùng ven biển.",
+        "hint": "Phân tích mục đích văn bản: đây là cảnh báo về nguy cơ — \"đe dọa các vùng đất thấp\"."
+      },
+      {
+        "id": "tv09h002",
+        "type": "fill_blank",
+        "question": "Đọc văn bản nước biển dâng: Theo khoa học, đến năm 2100 nước biển dâng tối đa bao nhiêu mét? Ghi số.",
+        "answer": "1",
+        "hint": "Văn bản ghi \"từ 0,3 đến 1 mét\" — mức tối đa là 1 mét."
+      },
+      {
+        "id": "tv09h003",
+        "type": "multiple_choice",
+        "question": "Đọc báo cáo: \"Kết quả kiểm tra cuối năm: 35% học sinh đạt loại xuất sắc, 45% loại giỏi, 15% loại khá, 5% loại trung bình.\" — Điều gì có thể suy ra từ báo cáo này?",
+        "options": [
+          "Phần lớn học sinh (80%) đạt từ giỏi trở lên — chất lượng học tập tốt.",
+          "Chỉ một ít học sinh học tốt.",
+          "Số học sinh trung bình nhiều nhất.",
+          "Kết quả không đáng kể."
+        ],
+        "answer": "Phần lớn học sinh (80%) đạt từ giỏi trở lên — chất lượng học tập tốt.",
+        "hint": "35% xuất sắc + 45% giỏi = 80% đạt từ giỏi trở lên — đây là con số đáng chú ý."
+      },
+      {
+        "id": "tv09h004",
+        "type": "true_false",
+        "question": "Đọc báo cáo kết quả học tập trên: Số học sinh loại khá và trung bình cộng lại là 20%.",
+        "answer": "true",
+        "hint": "Khá 15% + Trung bình 5% = 20% — đúng với số liệu trong báo cáo."
+      },
+      {
+        "id": "tv09h005",
+        "type": "multiple_choice",
+        "question": "Đọc thông tin: \"Việt Nam có khoảng 3260 km bờ biển, đứng thứ 27 thế giới về chiều dài bờ biển. Biển Đông không chỉ là con đường thương mại quan trọng mà còn là nguồn tài nguyên phong phú.\" — Thông tin nào KHÔNG được đề cập trong văn bản?",
+        "options": [
+          "Nhiệt độ nước biển Việt Nam.",
+          "Chiều dài bờ biển Việt Nam.",
+          "Thứ hạng bờ biển Việt Nam trên thế giới.",
+          "Vai trò thương mại của Biển Đông."
+        ],
+        "answer": "Nhiệt độ nước biển Việt Nam.",
+        "hint": "Đọc lại văn bản — thông tin gì không được đề cập? Nhiệt độ nước biển không xuất hiện trong văn bản."
+      },
+      {
+        "id": "tv09h006",
+        "type": "fill_blank",
+        "question": "Đọc thông tin bờ biển: Việt Nam đứng thứ bao nhiêu thế giới về chiều dài bờ biển? Ghi số.",
+        "answer": "27",
+        "hint": "Thông tin về thứ hạng được ghi rõ trong văn bản."
+      },
+      {
+        "id": "tv09h007",
+        "type": "multiple_choice",
+        "question": "Đọc báo cáo: \"Chương trình trồng cây xanh: mục tiêu trồng 1000 cây, đã trồng được 750 cây, đạt 75% kế hoạch.\" — Nhận xét nào PHÙ HỢP với báo cáo này?",
+        "options": [
+          "Chương trình đang tiến triển tốt nhưng chưa đạt mục tiêu.",
+          "Chương trình đã hoàn thành vượt mục tiêu.",
+          "Chương trình thất bại hoàn toàn.",
+          "Chương trình mới bắt đầu."
+        ],
+        "answer": "Chương trình đang tiến triển tốt nhưng chưa đạt mục tiêu.",
+        "hint": "75% là con số khá tốt (đã làm được 3/4), nhưng vẫn còn 250 cây chưa trồng — chưa đạt mục tiêu."
+      },
+      {
+        "id": "tv09h008",
+        "type": "drag_drop",
+        "question": "Đọc đoạn tin: \"Lớp 4C tổ chức hội chợ sách. Sự kiện diễn ra ngày 15/4. Hơn 200 học sinh tham dự. Thu được 5 triệu đồng ủng hộ học sinh nghèo.\" Sắp xếp thông tin theo thứ tự xuất hiện trong văn bản:",
+        "items": ["Thu 5 triệu đồng", "Sự kiện ngày 15/4", "Lớp 4C tổ chức hội chợ sách", "200 học sinh tham dự"],
+        "answer": ["Lớp 4C tổ chức hội chợ sách", "Sự kiện ngày 15/4", "200 học sinh tham dự", "Thu 5 triệu đồng"],
+        "hint": "Sắp xếp theo đúng thứ tự các câu trong đoạn tin."
+      },
+      {
+        "id": "tv09h009",
+        "type": "true_false",
+        "question": "Khi đọc tin tức, ta nên chú ý đến nguồn thông tin (ai viết, đăng ở đâu) để đánh giá độ tin cậy.",
+        "answer": "true",
+        "hint": "Thông tin từ nguồn đáng tin cậy (báo chính thống, chuyên gia...) đáng tin hơn nguồn không rõ ràng."
+      },
+      {
+        "id": "tv09h010",
+        "type": "multiple_choice",
+        "question": "Đọc hai thông tin: (A) \"Nhà khoa học X nói: Ăn 5 phần rau củ mỗi ngày tốt cho sức khỏe.\" (B) \"Bạn em nghe nói: Ăn rau làm người ta cao hơn 30cm.\" — Thông tin nào đáng tin cậy hơn và tại sao?",
+        "options": [
+          "Thông tin A — vì có nguồn từ nhà khoa học, có số liệu cụ thể và hợp lý.",
+          "Thông tin B — vì nghe nói nhiều người biết.",
+          "Cả hai đều đáng tin như nhau.",
+          "Không thông tin nào đáng tin."
+        ],
+        "answer": "Thông tin A — vì có nguồn từ nhà khoa học, có số liệu cụ thể và hợp lý.",
+        "hint": "Thông tin đáng tin cần: nguồn rõ ràng (nhà khoa học), số liệu hợp lý (5 phần rau/ngày là thực tế)."
+      }
+    ]
+  }
+}

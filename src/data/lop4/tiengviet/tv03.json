@@ -1,0 +1,311 @@
+{
+  "id": "tv03",
+  "title": "Thành ngữ và tục ngữ",
+  "icon": "📜",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv03e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là tục ngữ?",
+        "options": [
+          "Có chí thì nên.",
+          "Hôm nay trời đẹp quá.",
+          "Em đi học về.",
+          "Bạn Nam rất chăm chỉ."
+        ],
+        "answer": "Có chí thì nên.",
+        "hint": "Tục ngữ là câu ngắn gọn, có vần điệu, chứa bài học kinh nghiệm của dân gian."
+      },
+      {
+        "id": "tv03e002",
+        "type": "true_false",
+        "question": "\"Uống nước nhớ nguồn\" là tục ngữ nói về lòng biết ơn.",
+        "answer": "true",
+        "hint": "Tục ngữ này nhắc nhở phải nhớ ơn người đã giúp đỡ mình, như nhớ nguồn nước mình uống."
+      },
+      {
+        "id": "tv03e003",
+        "type": "multiple_choice",
+        "question": "\"Học thầy không tày học bạn\" có nghĩa là gì?",
+        "options": [
+          "Học bạn cũng có giá trị như học thầy.",
+          "Bạn giỏi hơn thầy.",
+          "Không cần học thầy.",
+          "Chỉ cần học bạn."
+        ],
+        "answer": "Học bạn cũng có giá trị như học thầy.",
+        "hint": "Câu này khuyên ta học hỏi từ bạn bè xung quanh — không kém gì học từ thầy giáo."
+      },
+      {
+        "id": "tv03e004",
+        "type": "true_false",
+        "question": "\"Đất lành chim đậu\" có nghĩa là nơi tốt đẹp, yên bình thì người ta mới đến sống.",
+        "answer": "true",
+        "hint": "Như chim chỉ đậu ở cành an toàn, người cũng tìm nơi tốt để định cư."
+      },
+      {
+        "id": "tv03e005",
+        "type": "multiple_choice",
+        "question": "Câu nào là thành ngữ (không phải tục ngữ)?",
+        "options": [
+          "Mặt hoa da phấn.",
+          "Gần mực thì đen gần đèn thì sáng.",
+          "Có công mài sắt có ngày nên kim.",
+          "Thương người như thể thương thân."
+        ],
+        "answer": "Mặt hoa da phấn.",
+        "hint": "Thành ngữ thường là cụm từ cố định dùng để miêu tả, không chứa bài học hoàn chỉnh."
+      },
+      {
+        "id": "tv03e006",
+        "type": "fill_blank",
+        "question": "Hoàn thành tục ngữ: \"Gần mực thì đen, gần ___ thì sáng.\"",
+        "answer": "đèn",
+        "hint": "Ánh sáng của ___ làm sáng mọi thứ xung quanh — như người tốt ảnh hưởng tốt đến ta."
+      },
+      {
+        "id": "tv03e007",
+        "type": "multiple_choice",
+        "question": "Tục ngữ \"Có công mài sắt, có ngày nên kim\" khuyên điều gì?",
+        "options": [
+          "Kiên trì, nhẫn nại sẽ đạt được kết quả.",
+          "Cần mua nhiều kim.",
+          "Không nên làm nghề rèn sắt.",
+          "Chơi nhiều hơn học."
+        ],
+        "answer": "Kiên trì, nhẫn nại sẽ đạt được kết quả.",
+        "hint": "Mài sắt thành kim cần rất nhiều công sức — ý nói nỗ lực bền bỉ sẽ thành công."
+      },
+      {
+        "id": "tv03e008",
+        "type": "true_false",
+        "question": "\"Chân cứng đá mềm\" là thành ngữ chúc ai đó khỏe mạnh và bước đi vững vàng.",
+        "answer": "true",
+        "hint": "Thành ngữ này chúc người đi đường xa được bình an, khỏe mạnh."
+      },
+      {
+        "id": "tv03e009",
+        "type": "fill_blank",
+        "question": "Hoàn thành tục ngữ: \"Thương người như thể ___ thân.\"",
+        "answer": "thương",
+        "hint": "Tục ngữ khuyên ta yêu thương người khác như yêu thương chính bản thân mình."
+      },
+      {
+        "id": "tv03e010",
+        "type": "multiple_choice",
+        "question": "Câu nào KHÔNG phải là thành ngữ hay tục ngữ?",
+        "options": [
+          "Ngày mai em sẽ đi học.",
+          "Tốt gỗ hơn tốt nước sơn.",
+          "Ăn quả nhớ kẻ trồng cây.",
+          "Lời nói chẳng mất tiền mua."
+        ],
+        "answer": "Ngày mai em sẽ đi học.",
+        "hint": "Câu này là câu thông thường, không có vần điệu hay ý nghĩa sâu xa như thành ngữ, tục ngữ."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv03m001",
+        "type": "multiple_choice",
+        "question": "Tục ngữ nào phù hợp với tình huống: \"Bạn An học rất cố gắng dù thi trượt nhiều lần, cuối cùng cũng đậu vào trường giỏi.\"",
+        "options": [
+          "Có chí thì nên.",
+          "Học thầy không tày học bạn.",
+          "Đất lành chim đậu.",
+          "Uống nước nhớ nguồn."
+        ],
+        "answer": "Có chí thì nên.",
+        "hint": "Cố gắng và kiên trì cuối cùng đạt được mục tiêu — tục ngữ nào phù hợp?"
+      },
+      {
+        "id": "tv03m002",
+        "type": "fill_blank",
+        "question": "\"___ nhớ kẻ trồng cây\" — điền từ còn thiếu để hoàn thành tục ngữ.",
+        "answer": "ăn quả",
+        "hint": "Khi được hưởng kết quả (ăn quả), phải nhớ người đã tạo ra nó (trồng cây)."
+      },
+      {
+        "id": "tv03m003",
+        "type": "multiple_choice",
+        "question": "\"Gần mực thì đen, gần đèn thì sáng\" khuyên ta điều gì?",
+        "options": [
+          "Nên chọn bạn tốt, tránh xa người xấu.",
+          "Nên mua nhiều mực và đèn.",
+          "Học vẽ thì cần dùng mực.",
+          "Buổi tối cần thắp đèn học bài."
+        ],
+        "answer": "Nên chọn bạn tốt, tránh xa người xấu.",
+        "hint": "Môi trường và bạn bè xung quanh ảnh hưởng đến tính cách của ta."
+      },
+      {
+        "id": "tv03m004",
+        "type": "true_false",
+        "question": "Thành ngữ \"Chân cứng đá mềm\" dùng để chúc người sắp đi xa được bình an, sức khỏe.",
+        "answer": "true",
+        "hint": "Thành ngữ này hay dùng khi tiễn người đi xa — chúc họ khỏe mạnh, đi lại thuận lợi."
+      },
+      {
+        "id": "tv03m005",
+        "type": "multiple_choice",
+        "question": "Tục ngữ \"Uống nước nhớ nguồn\" phù hợp với tình huống nào?",
+        "options": [
+          "Nam được nhận học bổng, luôn nhớ ơn thầy cô đã dạy dỗ.",
+          "Nam khát nước nên đi tìm giếng nước.",
+          "Nam thích uống nước mát.",
+          "Nam đang học địa lý về nguồn nước."
+        ],
+        "answer": "Nam được nhận học bổng, luôn nhớ ơn thầy cô đã dạy dỗ.",
+        "hint": "\"Uống nước nhớ nguồn\" có nghĩa là phải biết ơn người đã giúp đỡ mình."
+      },
+      {
+        "id": "tv03m006",
+        "type": "fill_blank",
+        "question": "Điền từ: \"___ lành chim đậu\" — chỉ nơi tốt đẹp thì người ta mới đến sống.",
+        "answer": "đất",
+        "hint": "Từ đầu tiên trong tục ngữ này chỉ nơi ở, môi trường sống."
+      },
+      {
+        "id": "tv03m007",
+        "type": "multiple_choice",
+        "question": "\"Tốt gỗ hơn tốt nước sơn\" có nghĩa là gì?",
+        "options": [
+          "Phẩm chất bên trong quan trọng hơn vẻ đẹp bên ngoài.",
+          "Nên mua đồ gỗ tốt.",
+          "Sơn nhà đẹp hơn quan trọng.",
+          "Gỗ đắt hơn sơn."
+        ],
+        "answer": "Phẩm chất bên trong quan trọng hơn vẻ đẹp bên ngoài.",
+        "hint": "Gỗ tốt = phẩm chất thật sự. Nước sơn đẹp = vẻ ngoài hào nhoáng."
+      },
+      {
+        "id": "tv03m008",
+        "type": "drag_drop",
+        "question": "Ghép tục ngữ với ý nghĩa đúng:",
+        "items": ["Có chí thì nên", "Uống nước nhớ nguồn", "Gần mực thì đen"],
+        "answer": ["Có chí thì nên", "Uống nước nhớ nguồn", "Gần mực thì đen"],
+        "hint": "Có chí → kiên trì thành công; Uống nước → biết ơn; Gần mực → ảnh hưởng xấu."
+      },
+      {
+        "id": "tv03m009",
+        "type": "true_false",
+        "question": "Thành ngữ \"Mặt hoa da phấn\" miêu tả người phụ nữ đẹp.",
+        "answer": "true",
+        "hint": "Mặt hoa = mặt đẹp như hoa; da phấn = da trắng mịn như phấn — miêu tả vẻ đẹp phụ nữ."
+      },
+      {
+        "id": "tv03m010",
+        "type": "fill_blank",
+        "question": "Hoàn thành tục ngữ: \"Lời nói chẳng mất tiền ___, liệu lời mà nói cho vừa lòng nhau.\"",
+        "answer": "mua",
+        "hint": "Lời nói không tốn tiền nhưng có giá trị lớn — hãy nói lời hay, lời tốt."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv03h001",
+        "type": "multiple_choice",
+        "question": "Tình huống nào phù hợp nhất để dùng tục ngữ \"Học thầy không tày học bạn\"?",
+        "options": [
+          "Mai không hiểu bài, bạn Tuấn ngồi bên giải thích rất hay, Mai hiểu ngay.",
+          "Mai không thích đến trường học.",
+          "Thầy giáo dạy toán giỏi hơn bạn bè.",
+          "Mai mượn sách của bạn để đọc."
+        ],
+        "answer": "Mai không hiểu bài, bạn Tuấn ngồi bên giải thích rất hay, Mai hiểu ngay.",
+        "hint": "Tục ngữ này nói về việc học từ bạn bè có khi hiệu quả hơn học thầy — vì bạn hiểu cùng trình độ."
+      },
+      {
+        "id": "tv03h002",
+        "type": "fill_blank",
+        "question": "Điền thành ngữ thích hợp: \"Bạn Hoa học rất nhanh và thông minh, thầy giáo khen bạn ấy ___\" (mặt hoa da phấn / nhanh như gió / sáng như ban ngày)",
+        "answer": "nhanh như gió",
+        "hint": "Thầy khen sự nhanh nhẹn trong học tập — thành ngữ nào về tốc độ?"
+      },
+      {
+        "id": "tv03h003",
+        "type": "multiple_choice",
+        "question": "Tục ngữ \"Có công mài sắt có ngày nên kim\" và tục ngữ \"Có chí thì nên\" giống nhau ở điều gì?",
+        "options": [
+          "Cả hai đều nhấn mạnh sự kiên trì sẽ dẫn đến thành công.",
+          "Cả hai nói về nghề thủ công.",
+          "Cả hai nói về học hành.",
+          "Cả hai nói về sức khỏe."
+        ],
+        "answer": "Cả hai đều nhấn mạnh sự kiên trì sẽ dẫn đến thành công.",
+        "hint": "Cả hai tục ngữ đều có thông điệp: bền bỉ, nỗ lực thì nhất định thành công."
+      },
+      {
+        "id": "tv03h004",
+        "type": "true_false",
+        "question": "Trong câu \"Bạn Nam học ở trường mới, bạn bè toàn đứa xấu, lâu dần bạn Nam cũng thay đổi theo chiều xấu\", tục ngữ \"Gần mực thì đen, gần đèn thì sáng\" phù hợp để giải thích tình huống này.",
+        "answer": "true",
+        "hint": "Tục ngữ này nói về ảnh hưởng của môi trường — ở cạnh người xấu lâu ngày cũng bị ảnh hưởng xấu."
+      },
+      {
+        "id": "tv03h005",
+        "type": "multiple_choice",
+        "question": "Câu nào phân biệt ĐÚNG sự khác nhau giữa thành ngữ và tục ngữ?",
+        "options": [
+          "Thành ngữ thường là cụm từ dùng để miêu tả, tục ngữ là câu hoàn chỉnh chứa bài học.",
+          "Thành ngữ dài hơn tục ngữ.",
+          "Tục ngữ chỉ nói về thiên nhiên.",
+          "Thành ngữ và tục ngữ giống nhau hoàn toàn."
+        ],
+        "answer": "Thành ngữ thường là cụm từ dùng để miêu tả, tục ngữ là câu hoàn chỉnh chứa bài học.",
+        "hint": "Thành ngữ: cụm từ cố định (mặt hoa da phấn). Tục ngữ: câu có ý nghĩa đầy đủ (Có chí thì nên)."
+      },
+      {
+        "id": "tv03h006",
+        "type": "fill_blank",
+        "question": "Chọn tục ngữ phù hợp điền vào: \"Nhìn thấy ngôi làng xinh đẹp, yên bình, ông nói: '___'.\" (Đất lành chim đậu / Có chí thì nên / Gần mực thì đen)",
+        "answer": "đất lành chim đậu",
+        "hint": "Nơi đẹp đẽ, yên bình — tục ngữ nào nói về nơi tốt lành thu hút người đến ở?"
+      },
+      {
+        "id": "tv03h007",
+        "type": "multiple_choice",
+        "question": "Đọc câu: \"Con cái học hỏi từ cha mẹ, vì vậy cha mẹ cần làm gương tốt.\" Tục ngữ nào phù hợp nhất với ý này?",
+        "options": [
+          "Gần mực thì đen, gần đèn thì sáng.",
+          "Uống nước nhớ nguồn.",
+          "Có chí thì nên.",
+          "Lời nói chẳng mất tiền mua."
+        ],
+        "answer": "Gần mực thì đen, gần đèn thì sáng.",
+        "hint": "Cha mẹ là môi trường gần nhất của con cái — họ ảnh hưởng trực tiếp đến con."
+      },
+      {
+        "id": "tv03h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ để tạo thành tục ngữ hoàn chỉnh: [nên] [thì] [chí] [có]",
+        "items": ["nên", "thì", "chí", "có"],
+        "answer": ["có", "chí", "thì", "nên"],
+        "hint": "Tục ngữ bắt đầu bằng điều kiện (có chí) rồi đến kết quả (thì nên)."
+      },
+      {
+        "id": "tv03h009",
+        "type": "true_false",
+        "question": "Tục ngữ \"Lời nói chẳng mất tiền mua\" khuyên ta nên nói nhiều vì nói không tốn gì.",
+        "answer": "false",
+        "hint": "Câu đầy đủ là: \"Lời nói chẳng mất tiền mua, liệu lời mà nói cho vừa lòng nhau\" — khuyên nói lời hay, ý tứ."
+      },
+      {
+        "id": "tv03h010",
+        "type": "multiple_choice",
+        "question": "Khi muốn khuyên bạn nên biết ơn thầy cô giáo, em nên dùng tục ngữ nào?",
+        "options": [
+          "Uống nước nhớ nguồn.",
+          "Đất lành chim đậu.",
+          "Có công mài sắt có ngày nên kim.",
+          "Học thầy không tày học bạn."
+        ],
+        "answer": "Uống nước nhớ nguồn.",
+        "hint": "Thầy cô là \"nguồn\" kiến thức, học sinh là người \"uống nước\" — cần biết ơn."
+      }
+    ]
+  }
+}
