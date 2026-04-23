@@ -1,0 +1,290 @@
+{
+  "id": "tv12",
+  "title": "Dấu câu tổng hợp",
+  "icon": "🖋️",
+  "color": "#636E72",
+  "bgColor": "#F0F0F0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv12e001",
+        "type": "multiple_choice",
+        "question": "Dấu chấm (.) dùng để:",
+        "options": ["Kết thúc câu hỏi", "Kết thúc câu trần thuật, câu kể", "Liệt kê các ý", "Thể hiện sự ngạc nhiên"],
+        "answer": "Kết thúc câu trần thuật, câu kể",
+        "hint": "Dấu chấm dùng cuối câu trần thuật; câu hỏi dùng (?), câu cảm dùng (!)"
+      },
+      {
+        "id": "tv12e002",
+        "type": "true_false",
+        "question": "Dấu phẩy (,) dùng để ngăn cách các ý trong câu hoặc các vế câu ghép.",
+        "answer": "true",
+        "hint": "Dấu phẩy: liệt kê (cà, bắp, đậu), ngăn cách mệnh đề phụ"
+      },
+      {
+        "id": "tv12e003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu chấm hỏi đúng?",
+        "options": ["Trời hôm nay đẹp quá?", "Em ăn cơm chưa?", "Mẹ ơi, con đi học?", "Chúc mừng sinh nhật?"],
+        "answer": "Em ăn cơm chưa?",
+        "hint": "Dấu (?) dùng cuối câu nghi vấn — câu hỏi thật sự"
+      },
+      {
+        "id": "tv12e004",
+        "type": "fill_blank",
+        "question": "Câu 'Ôi, bông hoa đẹp quá___' cần điền dấu câu gì?",
+        "answer": "!",
+        "hint": "Câu cảm thán (thể hiện cảm xúc mạnh) dùng dấu chấm than (!)"
+      },
+      {
+        "id": "tv12e005",
+        "type": "multiple_choice",
+        "question": "Dấu hai chấm (:) thường dùng trước:",
+        "options": ["Câu hỏi", "Phần giải thích hoặc liệt kê", "Câu cảm thán", "Tên riêng"],
+        "answer": "Phần giải thích hoặc liệt kê",
+        "hint": "Ví dụ: 'Bộ môn yêu thích: Toán, Tiếng Việt, Thể dục'"
+      },
+      {
+        "id": "tv12e006",
+        "type": "true_false",
+        "question": "Dấu ngoặc kép (\"\") dùng để trích dẫn lời nói trực tiếp của ai đó.",
+        "answer": "true",
+        "hint": "Ví dụ: Bố nói: \"Con học giỏi lắm!\""
+      },
+      {
+        "id": "tv12e007",
+        "type": "multiple_choice",
+        "question": "Điền dấu câu phù hợp: 'Mẹ hỏi con___Con đã ăn sáng chưa___'",
+        "options": [". ?", ": ?", "; ?", ", ?"],
+        "answer": ": ?",
+        "hint": "Dấu hai chấm trước lời dẫn trực tiếp, dấu hỏi cuối câu hỏi"
+      },
+      {
+        "id": "tv12e008",
+        "type": "fill_blank",
+        "question": "Dấu chấm lửng (...) dùng để thể hiện ý còn _____ hoặc bỏ lửng.",
+        "answer": "dở",
+        "hint": "Chấm lửng = câu chưa nói hết, bỏ ngỏ, hoặc bỏ bớt nội dung"
+      },
+      {
+        "id": "tv12e009",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu câu sai?",
+        "options": [
+          "Em yêu mẹ.",
+          "Hôm nay trời đẹp quá!",
+          "Bạn tên là gì.",
+          "Nam, Hoa và Minh đi học."
+        ],
+        "answer": "Bạn tên là gì.",
+        "hint": "'Bạn tên là gì' là câu hỏi, phải dùng dấu (?) không phải dấu (.)"
+      },
+      {
+        "id": "tv12e010",
+        "type": "true_false",
+        "question": "Dấu gạch ngang (—) và dấu gạch nối (-) là hai dấu câu giống nhau.",
+        "answer": "false",
+        "hint": "Gạch ngang (—) dài hơn, dùng trong hội thoại; gạch nối (-) ngắn, nối từ ghép"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv12m001",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang (—) ở đầu câu trong đoạn hội thoại dùng để:",
+        "options": ["Liệt kê", "Đánh dấu lời thoại của nhân vật", "Giải thích thêm", "Ngăn cách các vế câu"],
+        "answer": "Đánh dấu lời thoại của nhân vật",
+        "hint": "Ví dụ:\n— Bạn tên gì?\n— Tôi tên Nam."
+      },
+      {
+        "id": "tv12m002",
+        "type": "fill_blank",
+        "question": "Điền dấu câu: 'Hà Nội___ thủ đô của Việt Nam___ là thành phố ngàn năm văn hiến.'",
+        "answer": ",",
+        "hint": "Dùng dấu phẩy để ngăn cách thành phần phụ chú (thủ đô của Việt Nam)"
+      },
+      {
+        "id": "tv12m003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu chấm lửng đúng nhất?",
+        "options": [
+          "Tôi biết nhiều thứ: Toán, Văn, ...",
+          "Mẹ dặn con... học giỏi nhé.",
+          "Anh nói: 'Tôi sẽ về...' rồi im lặng.",
+          "Trời hôm nay đẹp..."
+        ],
+        "answer": "Anh nói: 'Tôi sẽ về...' rồi im lặng.",
+        "hint": "Dấu (...) dùng khi câu nói bỏ dở, chưa nói hết"
+      },
+      {
+        "id": "tv12m004",
+        "type": "true_false",
+        "question": "Dấu chấm phẩy (;) mạnh hơn dấu phẩy nhưng yếu hơn dấu chấm, dùng ngăn cách các vế câu ghép dài.",
+        "answer": "true",
+        "hint": "Dấu ; = ranh giới rõ hơn phẩy, dùng khi các vế đã có phẩy bên trong"
+      },
+      {
+        "id": "tv12m005",
+        "type": "multiple_choice",
+        "question": "Điền dấu câu đúng vào chỗ trống: 'Bác sĩ Lan nói___\"Bé cần nghỉ ngơi thêm.\"'",
+        "options": [". ", ", ", ": ", "? "],
+        "answer": ": ",
+        "hint": "Trước lời dẫn trực tiếp (trong ngoặc kép) dùng dấu hai chấm (:)"
+      },
+      {
+        "id": "tv12m006",
+        "type": "fill_blank",
+        "question": "Dấu ngoặc đơn ( ) thường dùng để chú thích hoặc _____ thêm thông tin.",
+        "answer": "bổ sung",
+        "hint": "Ví dụ: 'Nguyễn Du (1765-1820) là đại thi hào của Việt Nam'"
+      },
+      {
+        "id": "tv12m007",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu ngoặc kép đúng mục đích?",
+        "options": [
+          "Tên trường em là \"Lê Văn Tám\".",
+          "Em học bài \"rất chăm chỉ\".",
+          "Thầy khen: \"Em làm bài tốt lắm!\"",
+          "Ngày mai là \"thứ Hai\"."
+        ],
+        "answer": "Thầy khen: \"Em làm bài tốt lắm!\"",
+        "hint": "Ngoặc kép dùng để trích lời nói trực tiếp — câu này trích nguyên văn lời thầy"
+      },
+      {
+        "id": "tv12m008",
+        "type": "true_false",
+        "question": "Đoạn văn: 'Trời đã tối. Mẹ gọi con về. Con ơi về thôi.' — câu cuối thiếu dấu chấm than.",
+        "answer": "false",
+        "hint": "'Con ơi về thôi' là câu khiến/kêu gọi, có thể dùng dấu (.) hoặc (!); không bắt buộc dùng (!)"
+      },
+      {
+        "id": "tv12m009",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang trong câu 'Hà Nội — thủ đô của đất nước — mang vẻ đẹp ngàn năm.' dùng để:",
+        "options": ["Đánh dấu lời thoại", "Liệt kê", "Chú thích, giải thích thêm về Hà Nội", "Nối hai vế câu"],
+        "answer": "Chú thích, giải thích thêm về Hà Nội",
+        "hint": "Cặp dấu gạch ngang (—...—) dùng để chú thích, giải thích, tương tự ngoặc đơn"
+      },
+      {
+        "id": "tv12m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các dấu câu theo mức độ ngắt nghỉ từ nhẹ đến nặng:",
+        "items": ["Dấu chấm (.)", "Dấu phẩy (,)", "Dấu chấm phẩy (;)"],
+        "answer": ["Dấu phẩy (,)", "Dấu chấm phẩy (;)", "Dấu chấm (.)"],
+        "hint": "Phẩy < Chấm phẩy < Chấm (theo mức độ ngắt/kết thúc)"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv12h001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn sau có lỗi dấu câu gì? 'Lan hỏi: Bạn có thích toán không. Minh trả lời: Mình thích lắm!'",
+        "options": [
+          "Thiếu dấu (?) sau câu hỏi của Lan",
+          "Thừa dấu (!) sau câu trả lời",
+          "Thiếu dấu gạch ngang",
+          "Không có lỗi"
+        ],
+        "answer": "Thiếu dấu (?) sau câu hỏi của Lan",
+        "hint": "'Bạn có thích toán không' là câu hỏi, phải kết thúc bằng dấu (?)"
+      },
+      {
+        "id": "tv12h002",
+        "type": "fill_blank",
+        "question": "Điền dấu câu đúng: 'Để học giỏi___ học sinh cần chăm chỉ___ tập trung và có phương pháp tốt.'",
+        "answer": ",",
+        "hint": "Dấu phẩy sau trạng ngữ 'Để học giỏi' và sau mỗi ý liệt kê"
+      },
+      {
+        "id": "tv12h003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu câu phức tạp đúng nhất?",
+        "options": [
+          "Mẹ mua: táo, cam, và chuối.",
+          "Mẹ mua: táo; cam; và chuối.",
+          "Mẹ mua táo, cam và chuối.",
+          "Mẹ mua (táo, cam, chuối)."
+        ],
+        "answer": "Mẹ mua táo, cam và chuối.",
+        "hint": "Liệt kê đơn giản dùng dấu phẩy; không cần dấu hai chấm khi không có cụm dẫn"
+      },
+      {
+        "id": "tv12h004",
+        "type": "true_false",
+        "question": "Trong đoạn hội thoại, mỗi lượt lời mới của nhân vật bắt đầu bằng dấu gạch ngang và xuống dòng.",
+        "answer": "true",
+        "hint": "Quy ước viết hội thoại: xuống dòng + dấu gạch ngang cho mỗi người nói"
+      },
+      {
+        "id": "tv12h005",
+        "type": "multiple_choice",
+        "question": "Đoạn: 'Anh ấy nói... rồi bỏ đi.' Dấu (...) ở đây thể hiện:",
+        "options": [
+          "Anh ấy nói rất nhiều",
+          "Lời nói bị bỏ qua, không ghi lại",
+          "Anh ấy nói chậm",
+          "Câu chưa kết thúc"
+        ],
+        "answer": "Lời nói bị bỏ qua, không ghi lại",
+        "hint": "Dấu (...) ở đây thay thế cho nội dung lời nói (bị lược bỏ trong văn bản)"
+      },
+      {
+        "id": "tv12h006",
+        "type": "fill_blank",
+        "question": "Câu 'Truyện Kiều (1765-1820) được Nguyễn Du sáng tác' — dấu ngoặc đơn dùng để ghi _____.",
+        "answer": "năm sinh và mất",
+        "hint": "Ngoặc đơn chứa thông tin bổ sung: năm sinh (1765) và năm mất (1820) của Nguyễn Du"
+      },
+      {
+        "id": "tv12h007",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu chấm lửng (...) để tạo hiệu ứng văn học (hồi hộp, chờ đợi)?",
+        "options": [
+          "Bài văn gồm các phần: mở bài..., thân bài..., kết bài...",
+          "Cửa bỗng mở ra... Một bóng người xuất hiện trong bóng tối...",
+          "Hà Nội có nhiều di tích: Hồ Gươm..., Văn Miếu...",
+          "Theo thống kê..., số học sinh giỏi tăng 5%."
+        ],
+        "answer": "Cửa bỗng mở ra... Một bóng người xuất hiện trong bóng tối...",
+        "hint": "Dấu (...) trong văn học tạo sự hồi hộp, chờ đợi — khác với dấu (...) lược bỏ trong học thuật"
+      },
+      {
+        "id": "tv12h008",
+        "type": "true_false",
+        "question": "Dấu ngoặc kép có thể dùng để tạo nghĩa mỉa mai hoặc trích dẫn thuật ngữ.",
+        "answer": "true",
+        "hint": "Ví dụ: 'Anh ta thật \"dũng cảm\"' (mỉa mai); hoặc 'Hiện tượng \"hiệu ứng nhà kính\"' (thuật ngữ)"
+      },
+      {
+        "id": "tv12h009",
+        "type": "multiple_choice",
+        "question": "Đoạn có lỗi: 'Lớp trưởng thông báo — Ngày mai có kiểm tra Toán — Cả lớp nhớ ôn bài.' Lỗi ở đây là:",
+        "options": [
+          "Dùng sai dấu gạch ngang — không phải hội thoại nên không dùng gạch ngang",
+          "Thiếu dấu chấm cuối câu",
+          "Thiếu dấu phẩy",
+          "Không có lỗi"
+        ],
+        "answer": "Dùng sai dấu gạch ngang — không phải hội thoại nên không dùng gạch ngang",
+        "hint": "Dấu gạch ngang trong đoạn này dùng sai — nên dùng dấu (:) và ngoặc kép cho lời thông báo"
+      },
+      {
+        "id": "tv12h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp đoạn hội thoại đúng quy cách viết:",
+        "items": [
+          "— Tôi không biết.",
+          "— Bạn có biết ngày mai kiểm tra không?",
+          "— Cảm ơn bạn nhé!"
+        ],
+        "answer": [
+          "— Bạn có biết ngày mai kiểm tra không?",
+          "— Tôi không biết.",
+          "— Cảm ơn bạn nhé!"
+        ],
+        "hint": "Hội thoại logic: hỏi → trả lời → phản hồi"
+      }
+    ]
+  }
+}

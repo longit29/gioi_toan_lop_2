@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { loadLesson } from '../data/lessons/index'
-import { loadLesson as loadTVLesson } from '../data/tiengviet/index'
+import { getSubjectData, GRADE_LABELS, SUBJECT_LABELS } from '../data/registry'
 import { getQuestions, shuffleOptions } from '../utils/questionEngine'
 import { useGame } from '../hooks/useGame'
 import { useSound } from '../hooks/useSound'
@@ -20,9 +19,13 @@ const LEVEL_LABELS = { easy: 'Dễ 😊', medium: 'Trung bình 😎', hard: 'Kh�
 const LEVEL_SHORT = { easy: 'Dễ', medium: 'Trung bình', hard: 'Khó' }
 
 export default function Game() {
-  const { lessonId, level } = useParams()
+  const { grade, lessonId, level } = useParams()
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
+
+  const subject = lessonId.startsWith('tv') ? 'tiengviet' : 'toan'
+  const gradeLabel = GRADE_LABELS[grade] ?? grade
+  const subjectLabel = SUBJECT_LABELS[subject]
 
   const [questions, setQuestions] = useState(null)
   const [lessonMeta, setLessonMeta] = useState(null)
@@ -32,22 +35,23 @@ export default function Game() {
   const mascotTimerRef = useRef(null)
 
   useEffect(() => {
-    const loader = lessonId.startsWith('tv') ? loadTVLesson : loadLesson
-    loader(lessonId).then(data => {
+    const subjectData = getSubjectData(grade, subject)
+    if (!subjectData) { navigate('/'); return }
+    subjectData.loadLesson(lessonId).then(data => {
+      if (!data) { navigate(`/${grade}/${subject}`); return }
       setLessonMeta(data)
       const qs = getQuestions(data, level, 10).map(q =>
         q.type === 'multiple_choice' ? shuffleOptions(q) : q
       )
       setQuestions(qs)
     }).catch(() => navigate('/'))
-  }, [lessonId, level, navigate])
+  }, [grade, lessonId, level, subject, navigate])
 
   const game = useGame(questions || [])
 
-  // Navigate to result when complete
   useEffect(() => {
     if (game.isComplete) {
-      navigate(`/result/${lessonId}/${level}`, {
+      navigate(`/${grade}/result/${lessonId}/${level}`, {
         state: {
           stars: game.stars,
           coins: game.coins,
@@ -56,14 +60,12 @@ export default function Game() {
         },
       })
     }
-  }, [game.isComplete, game.stars, game.coins, game.correctCount, game.total, lessonId, level, navigate])
+  }, [game.isComplete, game.stars, game.coins, game.correctCount, game.total, grade, lessonId, level, navigate])
 
-  // Handle sound + mascot when feedback changes
   useEffect(() => {
     if (!game.showFeedback || !game.answers.length) return
     const last = game.answers[game.answers.length - 1]
 
-    // Clear any pending mascot reset before setting new one
     clearTimeout(mascotTimerRef.current)
 
     if (last.correct) {
@@ -84,7 +86,6 @@ export default function Game() {
     return () => clearTimeout(mascotTimerRef.current)
   }, [game.showFeedback, game.answers.length, play])
 
-  // TTS: read question aloud
   function speakQuestion(text) {
     if (!window.speechSynthesis) return
     window.speechSynthesis.cancel()
@@ -111,7 +112,7 @@ export default function Game() {
   return (
     <div className="min-h-screen font-nunito bg-gradient-to-b from-purple-50 to-blue-50">
       <Header
-        breadcrumbs={['Lớp 2', lessonId.startsWith('tv') ? 'Tiếng Việt' : 'Toán', lessonMeta.title, LEVEL_SHORT[level]]}
+        breadcrumbs={[gradeLabel, subjectLabel, lessonMeta.title, LEVEL_SHORT[level]]}
         showBack
         muted={muted}
         onToggleMute={toggleMute}
@@ -119,7 +120,6 @@ export default function Game() {
       />
 
       <div className="max-w-lg mx-auto px-4 py-4 space-y-5">
-        {/* Top bar: progress + coins */}
         <div className="flex items-center gap-4">
           <div className="flex-1">
             <ProgressBar current={game.currentIndex} total={game.total} />
@@ -131,14 +131,11 @@ export default function Game() {
           />
         </div>
 
-        {/* Mascot */}
         <div className="flex justify-center">
           <Mascot mood={mascotMood} size={90} />
         </div>
 
-        {/* Question card */}
         <div className="bg-white rounded-3xl shadow-lg p-6 space-y-5">
-          {/* Question text */}
           <div className="flex items-start gap-2">
             <p className="text-xl font-extrabold text-gray-800 flex-1 leading-snug">
               {currentQ.question}
@@ -153,57 +150,31 @@ export default function Game() {
             </button>
           </div>
 
-          {/* Answer component */}
           {currentQ.type === 'multiple_choice' && (
-            <MultipleChoice
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <MultipleChoice question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
           {currentQ.type === 'fill_blank' && (
-            <FillBlank
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <FillBlank question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
           {currentQ.type === 'true_false' && (
-            <TrueFalse
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <TrueFalse question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
           {currentQ.type === 'drag_drop' && (
-            <DragDrop
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <DragDrop question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
           {currentQ.type === 'word_match' && (
-            <WordMatch
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <WordMatch question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
           {currentQ.type === 'sentence_arrange' && (
-            <SentenceArrange
-              question={currentQ}
-              onAnswer={game.submitAnswer}
-              selectedAnswer={game.selectedAnswer}
-              showFeedback={game.showFeedback}
-            />
+            <SentenceArrange question={currentQ} onAnswer={game.submitAnswer}
+              selectedAnswer={game.selectedAnswer} showFeedback={game.showFeedback} />
           )}
 
-          {/* Feedback bar */}
           {game.showFeedback && (
             <div className={`rounded-2xl p-3 text-center font-bold text-base bounce-in ${
               game.answers.at(-1)?.correct
@@ -218,7 +189,6 @@ export default function Game() {
           )}
         </div>
 
-        {/* Next button */}
         {game.showFeedback && (
           <button
             onClick={game.nextQuestion}

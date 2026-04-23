@@ -1,0 +1,240 @@
+{
+  "id": "bai03",
+  "title": "Nhân với số có 2 và 3 chữ số",
+  "icon": "✖️",
+  "color": "#6BCB77",
+  "bgColor": "#E0F7E3",
+  "levels": {
+    "easy": [
+      {
+        "id": "b03e001",
+        "type": "multiple_choice",
+        "question": "24 × 3 = ?",
+        "options": ["62", "72", "82", "52"],
+        "answer": "72",
+        "hint": "24 × 3 = 20×3 + 4×3 = 60 + 12 = 72"
+      },
+      {
+        "id": "b03e002",
+        "type": "fill_blank",
+        "question": "36 × 4 = ?",
+        "answer": "144",
+        "hint": "36 × 4 = 30×4 + 6×4 = 120 + 24 = 144"
+      },
+      {
+        "id": "b03e003",
+        "type": "multiple_choice",
+        "question": "57 × 6 = ?",
+        "options": ["322", "342", "332", "312"],
+        "answer": "342",
+        "hint": "57 × 6: 7×6=42 viết 2 nhớ 4; 5×6+4=34 → 342"
+      },
+      {
+        "id": "b03e004",
+        "type": "true_false",
+        "question": "48 × 5 = 240.",
+        "answer": "true",
+        "hint": "48 × 5 = 40×5 + 8×5 = 200 + 40 = 240"
+      },
+      {
+        "id": "b03e005",
+        "type": "fill_blank",
+        "question": "83 × 7 = ?",
+        "answer": "581",
+        "hint": "83 × 7: 3×7=21 viết 1 nhớ 2; 8×7+2=58 → 581"
+      },
+      {
+        "id": "b03e006",
+        "type": "multiple_choice",
+        "question": "Tích của 29 và 8 là:",
+        "options": ["222", "232", "242", "252"],
+        "answer": "232",
+        "hint": "29 × 8: 9×8=72 viết 2 nhớ 7; 2×8+7=23 → 232"
+      },
+      {
+        "id": "b03e007",
+        "type": "fill_blank",
+        "question": "65 × 9 = ?",
+        "answer": "585",
+        "hint": "65 × 9: 5×9=45 viết 5 nhớ 4; 6×9+4=58 → 585"
+      },
+      {
+        "id": "b03e008",
+        "type": "true_false",
+        "question": "75 × 4 = 300.",
+        "answer": "true",
+        "hint": "75 × 4 = 70×4 + 5×4 = 280 + 20 = 300"
+      },
+      {
+        "id": "b03e009",
+        "type": "multiple_choice",
+        "question": "Một hộp có 18 quả cam. 5 hộp có bao nhiêu quả cam?",
+        "options": ["80", "85", "90", "95"],
+        "answer": "90",
+        "hint": "18 × 5 = 90 quả cam"
+      },
+      {
+        "id": "b03e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["45 × 3", "35 × 4", "25 × 6"],
+        "answer": ["35 × 4", "25 × 6", "45 × 3"],
+        "hint": "35×4=140; 25×6=150; 45×3=135 → 135 < 140 < 150"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b03m001",
+        "type": "multiple_choice",
+        "question": "123 × 24 = ?",
+        "options": ["2 952", "2 862", "2 902", "2 852"],
+        "answer": "2 952",
+        "hint": "123 × 24 = 123×20 + 123×4 = 2460 + 492 = 2 952"
+      },
+      {
+        "id": "b03m002",
+        "type": "fill_blank",
+        "question": "246 × 35 = ?",
+        "answer": "8610",
+        "hint": "246 × 35 = 246×30 + 246×5 = 7380 + 1230 = 8 610"
+      },
+      {
+        "id": "b03m003",
+        "type": "multiple_choice",
+        "question": "384 × 52 = ?",
+        "options": ["19 968", "20 068", "19 878", "20 168"],
+        "answer": "19 968",
+        "hint": "384 × 52 = 384×50 + 384×2 = 19200 + 768 = 19 968"
+      },
+      {
+        "id": "b03m004",
+        "type": "fill_blank",
+        "question": "275 × 48 = ?",
+        "answer": "13200",
+        "hint": "275 × 48 = 275×50 - 275×2 = 13750 - 550 = 13 200"
+      },
+      {
+        "id": "b03m005",
+        "type": "true_false",
+        "question": "412 × 37 = 15 244.",
+        "answer": "true",
+        "hint": "412 × 37 = 412×30 + 412×7 = 12360 + 2884 = 15 244"
+      },
+      {
+        "id": "b03m006",
+        "type": "multiple_choice",
+        "question": "Mỗi ngày trường học có 348 học sinh đến. Hỏi 25 ngày có bao nhiêu lượt học sinh?",
+        "options": ["8 600", "8 700", "8 800", "8 500"],
+        "answer": "8 700",
+        "hint": "348 × 25 = 348×20 + 348×5 = 6960 + 1740 = 8 700"
+      },
+      {
+        "id": "b03m007",
+        "type": "fill_blank",
+        "question": "507 × 64 = ?",
+        "answer": "32448",
+        "hint": "507 × 64 = 507×60 + 507×4 = 30420 + 2028 = 32 448"
+      },
+      {
+        "id": "b03m008",
+        "type": "multiple_choice",
+        "question": "Tích của 235 và 46 là:",
+        "options": ["10 710", "10 810", "10 610", "10 510"],
+        "answer": "10 810",
+        "hint": "235 × 46 = 235×40 + 235×6 = 9400 + 1410 = 10 810"
+      },
+      {
+        "id": "b03m009",
+        "type": "true_false",
+        "question": "360 × 25 = 9 000.",
+        "answer": "true",
+        "hint": "360 × 25 = 36 × 250 = 36 × 25 × 10 = 900 × 10 = 9 000"
+      },
+      {
+        "id": "b03m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước nhân 234 × 32:",
+        "items": ["234 × 30 = 7 020", "234 × 2 = 468", "7 020 + 468 = 7 488"],
+        "answer": ["234 × 2 = 468", "234 × 30 = 7 020", "7 020 + 468 = 7 488"],
+        "hint": "Nhân với chữ số hàng đơn vị trước, rồi hàng chục, cuối cùng cộng lại"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b03h001",
+        "type": "multiple_choice",
+        "question": "2 345 × 23 = ?",
+        "options": ["53 935", "53 835", "54 035", "52 935"],
+        "answer": "53 935",
+        "hint": "2345 × 23 = 2345×20 + 2345×3 = 46900 + 7035 = 53 935"
+      },
+      {
+        "id": "b03h002",
+        "type": "fill_blank",
+        "question": "3 407 × 45 = ?",
+        "answer": "153315",
+        "hint": "3407 × 45 = 3407×40 + 3407×5 = 136280 + 17035 = 153 315"
+      },
+      {
+        "id": "b03h003",
+        "type": "multiple_choice",
+        "question": "Một xưởng mỗi ngày làm được 1 245 sản phẩm. Hỏi 32 ngày làm được bao nhiêu sản phẩm?",
+        "options": ["39 740", "39 840", "38 840", "40 840"],
+        "answer": "39 840",
+        "hint": "1245 × 32 = 1245×30 + 1245×2 = 37350 + 2490 = 39 840"
+      },
+      {
+        "id": "b03h004",
+        "type": "fill_blank",
+        "question": "4 506 × 27 = ?",
+        "answer": "121662",
+        "hint": "4506 × 27 = 4506×20 + 4506×7 = 90120 + 31542 = 121 662"
+      },
+      {
+        "id": "b03h005",
+        "type": "multiple_choice",
+        "question": "Tìm x: x × 36 = 12 600. x = ?",
+        "options": ["350", "360", "370", "340"],
+        "answer": "350",
+        "hint": "x = 12 600 ÷ 36 = 350"
+      },
+      {
+        "id": "b03h006",
+        "type": "true_false",
+        "question": "1 250 × 28 = 35 000.",
+        "answer": "true",
+        "hint": "1250 × 28 = 1250 × 4 × 7 = 5000 × 7 = 35 000"
+      },
+      {
+        "id": "b03h007",
+        "type": "fill_blank",
+        "question": "Tính 125 × 8 × 36 = ?",
+        "answer": "36000",
+        "hint": "125 × 8 = 1000; 1000 × 36 = 36 000"
+      },
+      {
+        "id": "b03h008",
+        "type": "multiple_choice",
+        "question": "Một khu vườn hình chữ nhật có chiều dài 1 250 m, chiều rộng 36 m. Diện tích khu vườn là:",
+        "options": ["45 000 m²", "44 000 m²", "45 500 m²", "46 000 m²"],
+        "answer": "45 000 m²",
+        "hint": "Diện tích = 1250 × 36 = 45 000 m²"
+      },
+      {
+        "id": "b03h009",
+        "type": "fill_blank",
+        "question": "3 750 × 24 = ?",
+        "answer": "90000",
+        "hint": "3750 × 24 = 3750 × 8 × 3 = 30000 × 3 = 90 000"
+      },
+      {
+        "id": "b03h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["1 234 × 25", "2 000 × 15", "1 500 × 20"],
+        "answer": ["1 234 × 25", "2 000 × 15", "1 500 × 20"],
+        "hint": "1234×25=30850; 2000×15=30000; 1500×20=30000 → 30000 = 30000 < 30850"
+      }
+    ]
+  }
+}

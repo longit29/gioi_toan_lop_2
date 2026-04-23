@@ -1,0 +1,45 @@
+{
+  "id": "tv04",
+  "title": "Từ nhiều nghĩa",
+  "icon": "💡",
+  "color": "#0984E3",
+  "bgColor": "#E0F0FF",
+  "levels": {
+    "easy": [
+      { "id": "tv04e001", "type": "multiple_choice", "question": "Từ \"chân\" trong câu nào có nghĩa khác với các câu còn lại?", "options": ["Chân núi rất rộng.", "Bé đau chân.", "Chân bàn bị gãy.", "Chân tường bị ẩm."], "answer": "Bé đau chân.", "hint": "Chân người là nghĩa gốc, các câu khác là nghĩa chuyển" },
+      { "id": "tv04e002", "type": "fill_blank", "question": "Từ \"đầu\" trong \"đầu làng\" có nghĩa là ___.", "answer": "phần đầu tiên", "hint": "Đầu làng = phần đầu tiên, bắt đầu của làng" },
+      { "id": "tv04e003", "type": "multiple_choice", "question": "Từ \"mắt\" trong câu nào là nghĩa chuyển?", "options": ["Cô bé có đôi mắt đẹp.", "Mắt xích bị đứt.", "Mắt mèo sáng trong đêm.", "Đôi mắt bà nội hiền từ."], "answer": "Mắt xích bị đứt.", "hint": "Mắt xích = mắt của dây xích, không phải mắt người/động vật" },
+      { "id": "tv04e004", "type": "true_false", "question": "Từ \"lá\" trong \"lá thư\" và \"lá cây\" có hai nghĩa khác nhau.", "answer": "true", "hint": "Lá cây = nghĩa gốc; lá thư = dùng từ lá để chỉ tờ thư" },
+      { "id": "tv04e005", "type": "multiple_choice", "question": "Từ nào là từ nhiều nghĩa?", "options": ["bàn phím", "chiếc xe", "chân", "quyển sách"], "answer": "chân", "hint": "Chân có thể là: chân người, chân bàn, chân núi, chân tường" },
+      { "id": "tv04e006", "type": "fill_blank", "question": "Từ \"tay\" trong \"tay ghế\" có nghĩa gì?", "answer": "phần bên cạnh của ghế", "hint": "Tay ghế = phần chỗ tựa tay, hình dáng giống cánh tay người" },
+      { "id": "tv04e007", "type": "multiple_choice", "question": "\"Miệng túi\" nghĩa là gì?", "options": ["Lỗ của túi để cho đồ vào", "Người nói nhiều", "Ăn nhiều", "Không có gì"], "answer": "Lỗ của túi để cho đồ vào", "hint": "Miệng túi giống như miệng người — cái lỗ để mở" },
+      { "id": "tv04e008", "type": "true_false", "question": "\"Cổ chai\" dùng từ \"cổ\" theo nghĩa chuyển.", "answer": "true", "hint": "Cổ chai = phần thon nhỏ ở đầu chai, giống hình cổ người" },
+      { "id": "tv04e009", "type": "fill_blank", "question": "Từ \"mũi\" trong \"mũi tàu\" chỉ ___.", "answer": "phần trước", "hint": "Mũi tàu = phần đầu, phần trước của tàu" },
+      { "id": "tv04e010", "type": "multiple_choice", "question": "Câu nào dùng từ \"lưng\" theo nghĩa chuyển?", "options": ["Anh ấy đau lưng.", "Lưng đồi có nhiều cây.", "Bà xoa lưng cho bé.", "Con trẻ cõng em trên lưng."], "answer": "Lưng đồi có nhiều cây.", "hint": "Lưng đồi = phần giữa/phía sau của đồi, không phải lưng người" }
+    ],
+    "medium": [
+      { "id": "tv04m001", "type": "multiple_choice", "question": "Từ \"chín\" trong câu nào là nghĩa chuyển?", "options": ["Chuối chín vàng ươm.", "Kế hoạch đã chín muồi.", "Táo chín đỏ thơm ngon.", "Dứa chín thơm lừng."], "answer": "Kế hoạch đã chín muồi.", "hint": "Chín muồi = đã sẵn sàng, hoàn thiện (không phải trái cây chín)" },
+      { "id": "tv04m002", "type": "fill_blank", "question": "Giải thích nghĩa của từ \"sắc\" trong \"dao sắc\": ___.", "answer": "bén, cắt được", "hint": "Dao sắc = dao bén, cắt được dễ dàng" },
+      { "id": "tv04m003", "type": "multiple_choice", "question": "Từ \"ăn\" có bao nhiêu nghĩa trong các câu: ăn cơm, ăn tiền, tàu ăn xăng?", "options": ["1 nghĩa", "2 nghĩa", "3 nghĩa", "4 nghĩa"], "answer": "3 nghĩa", "hint": "ăn cơm=tiêu thụ thức ăn, ăn tiền=nhận tiền trái phép, tàu ăn xăng=tiêu thụ nhiên liệu" },
+      { "id": "tv04m004", "type": "true_false", "question": "\"Anh ấy có cái nhìn sắc bén\" dùng từ \"sắc\" theo nghĩa chuyển.", "answer": "true", "hint": "Sắc bén = tinh tế, nhạy, không phải dao sắc" },
+      { "id": "tv04m005", "type": "fill_blank", "question": "Đặt câu với từ \"chân\" theo nghĩa chuyển: Cây ___ núi rất rộng.", "answer": "chân", "hint": "Chân núi = phần dưới cùng của núi" },
+      { "id": "tv04m006", "type": "multiple_choice", "question": "Từ \"đứng\" trong \"giá đứng\" có nghĩa là gì?", "options": ["Không chuyển động", "Đứng thẳng", "Bất động, không thay đổi", "Đứng dậy"], "answer": "Bất động, không thay đổi", "hint": "Giá đứng = giá không thay đổi, bất biến" },
+      { "id": "tv04m007", "type": "fill_blank", "question": "Từ \"mặt\" trong \"mặt hồ\" và \"mặt người\" — nghĩa nào là gốc?", "answer": "mặt người", "hint": "Mặt người là nghĩa ban đầu, mặt hồ là nghĩa chuyển" },
+      { "id": "tv04m008", "type": "multiple_choice", "question": "Câu nào dùng từ \"nặng\" theo nghĩa chuyển?", "options": ["Cái ba lô nặng quá.", "Anh ấy bị bệnh nặng.", "Viên gạch này rất nặng.", "Hộp sắt nặng 10 kg."], "answer": "Anh ấy bị bệnh nặng.", "hint": "Bệnh nặng = bệnh trầm trọng, không phải nặng về trọng lượng" },
+      { "id": "tv04m009", "type": "true_false", "question": "\"Giọng nói nhẹ nhàng\" dùng từ \"nhẹ\" theo nghĩa chuyển.", "answer": "true", "hint": "Nhẹ nhàng trong giọng nói = êm dịu, dễ nghe; không phải nhẹ về trọng lượng" },
+      { "id": "tv04m010", "type": "fill_blank", "question": "Từ \"ngọt\" trong \"lời nói ngọt\" nghĩa là ___.", "answer": "dễ nghe, dịu dàng", "hint": "Ngọt ngào = dễ nghe, nhẹ nhàng (nghĩa chuyển từ vị ngọt)" }
+    ],
+    "hard": [
+      { "id": "tv04h001", "type": "multiple_choice", "question": "Từ \"xuân\" trong \"tuổi xuân\" có nghĩa là gì?", "options": ["Mùa xuân trong năm", "Tuổi trẻ, thời kỳ tươi đẹp nhất", "Loài hoa xuân", "Thời tiết ấm áp"], "answer": "Tuổi trẻ, thời kỳ tươi đẹp nhất", "hint": "Tuổi xuân = thời trẻ tươi đẹp (nghĩa chuyển từ mùa xuân)" },
+      { "id": "tv04h002", "type": "fill_blank", "question": "Giải thích nghĩa chuyển của \"mặt trận\" trong \"mặt trận văn hóa\":", "answer": "lĩnh vực, địa bàn hoạt động", "hint": "Mặt trận văn hóa = lĩnh vực văn hóa là nơi đấu tranh, phát triển" },
+      { "id": "tv04h003", "type": "multiple_choice", "question": "Trong câu \"Cô giáo có trái tim nhân hậu\", từ \"trái tim\" dùng theo nghĩa nào?", "options": ["Cơ quan bơm máu trong cơ thể", "Tình cảm, tâm hồn, phẩm chất", "Tim của trái cây", "Hình dáng trái tim"], "answer": "Tình cảm, tâm hồn, phẩm chất", "hint": "Trái tim nhân hậu = tâm hồn, tình cảm tốt đẹp" },
+      { "id": "tv04h004", "type": "true_false", "question": "\"Thời gian là vàng\" dùng từ \"vàng\" theo nghĩa chuyển để nói thời gian rất quý.", "answer": "true", "hint": "Vàng = quý giá, ở đây dùng để ví thời gian quý như vàng" },
+      { "id": "tv04h005", "type": "fill_blank", "question": "Đặt 2 câu với từ \"cao\" (1 nghĩa gốc và 1 nghĩa chuyển): Tòa nhà rất ___ / Ước mơ ___.", "answer": "cao", "hint": "Cao (gốc) = chiều cao; cao (chuyển) = ước mơ cao đẹp, lý tưởng" },
+      { "id": "tv04h006", "type": "multiple_choice", "question": "\"Đường đời\" trong \"con đường đời\" nghĩa là gì?", "options": ["Đường nhựa để đi lại", "Cuộc hành trình, cuộc đời của mỗi người", "Một loại đường ăn", "Con đường trong rừng"], "answer": "Cuộc hành trình, cuộc đời của mỗi người", "hint": "Đường đời = cuộc đời, hành trình sống" },
+      { "id": "tv04h007", "type": "fill_blank", "question": "Từ \"nặng\" có thể dùng theo nghĩa chuyển trong cụm từ: ___ lòng.", "answer": "nặng", "hint": "Nặng lòng = lo lắng, khó quên, không yên tâm" },
+      { "id": "tv04h008", "type": "multiple_choice", "question": "Câu nào thể hiện từ nhiều nghĩa hay nhất trong văn học?", "options": ["Con chim hót.", "Tiếng hót của con chim như giải băng lòng người.", "Chim có cánh.", "Chim bay trên trời."], "answer": "Tiếng hót của con chim như giải băng lòng người.", "hint": "Giải băng lòng người = làm tan chảy cảm xúc lạnh giá, dùng nghĩa chuyển của 'băng'" },
+      { "id": "tv04h009", "type": "drag_drop", "question": "Ghép từ với nghĩa chuyển phù hợp:", "items": ["chân thành", "mặt trận văn hóa", "tuổi xuân", "trái tim vàng"], "answer": ["chân thành", "mặt trận văn hóa", "tuổi xuân", "trái tim vàng"], "hint": "Mỗi từ đều là nghĩa chuyển của từ gốc" },
+      { "id": "tv04h010", "type": "fill_blank", "question": "Viết câu dùng từ \"lạnh\" theo nghĩa chuyển (không phải nhiệt độ):", "answer": "lạnh lùng", "hint": "Lạnh lùng = thái độ thờ ơ, không thân thiện (nghĩa chuyển)" }
+    ]
+  }
+}

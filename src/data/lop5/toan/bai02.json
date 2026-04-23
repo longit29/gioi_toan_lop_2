@@ -1,0 +1,233 @@
+{
+  "id": "bai02",
+  "title": "Cộng và trừ số thập phân",
+  "icon": "➕",
+  "color": "#FF8E53",
+  "bgColor": "#FFE8D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b02e001",
+        "type": "fill_blank",
+        "question": "1,5 + 2,3 = ?",
+        "answer": "3.8",
+        "hint": "Cộng phần mười: 5 + 3 = 8. Cộng phần nguyên: 1 + 2 = 3. Kết quả: 3,8."
+      },
+      {
+        "id": "b02e002",
+        "type": "fill_blank",
+        "question": "4,7 - 2,3 = ?",
+        "answer": "2.4",
+        "hint": "Trừ phần mười: 7 - 3 = 4. Trừ phần nguyên: 4 - 2 = 2. Kết quả: 2,4."
+      },
+      {
+        "id": "b02e003",
+        "type": "multiple_choice",
+        "question": "3,6 + 1,2 = ?",
+        "options": ["4,8", "4,6", "5,2", "3,8"],
+        "answer": "4,8",
+        "hint": "Phần mười: 6 + 2 = 8. Phần nguyên: 3 + 1 = 4. Kết quả: 4,8."
+      },
+      {
+        "id": "b02e004",
+        "type": "fill_blank",
+        "question": "5,9 - 3,4 = ?",
+        "answer": "2.5",
+        "hint": "Phần mười: 9 - 4 = 5. Phần nguyên: 5 - 3 = 2. Kết quả: 2,5."
+      },
+      {
+        "id": "b02e005",
+        "type": "true_false",
+        "question": "2,4 + 1,6 = 4,0",
+        "answer": "true",
+        "hint": "Đúng! Phần mười: 4 + 6 = 10, viết 0 nhớ 1. Phần nguyên: 2 + 1 + 1 = 4. Kết quả: 4,0."
+      },
+      {
+        "id": "b02e006",
+        "type": "multiple_choice",
+        "question": "7,8 - 5,5 = ?",
+        "options": ["2,3", "2,4", "3,3", "2,5"],
+        "answer": "2,3",
+        "hint": "Phần mười: 8 - 5 = 3. Phần nguyên: 7 - 5 = 2. Kết quả: 2,3."
+      },
+      {
+        "id": "b02e007",
+        "type": "fill_blank",
+        "question": "0,6 + 0,3 = ?",
+        "answer": "0.9",
+        "hint": "Phần mười: 6 + 3 = 9. Phần nguyên: 0 + 0 = 0. Kết quả: 0,9."
+      },
+      {
+        "id": "b02e008",
+        "type": "true_false",
+        "question": "6,5 - 6,5 = 0",
+        "answer": "true",
+        "hint": "Đúng! Trừ một số cho chính nó luôn bằng 0."
+      },
+      {
+        "id": "b02e009",
+        "type": "multiple_choice",
+        "question": "Tổng của 1,4 và 2,5 là bao nhiêu?",
+        "options": ["3,9", "3,8", "4,0", "3,7"],
+        "answer": "3,9",
+        "hint": "Tổng = cộng lại: 1,4 + 2,5 = 3,9."
+      },
+      {
+        "id": "b02e010",
+        "type": "fill_blank",
+        "question": "9,8 - 4,2 = ?",
+        "answer": "5.6",
+        "hint": "Phần mười: 8 - 2 = 6. Phần nguyên: 9 - 4 = 5. Kết quả: 5,6."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b02m001",
+        "type": "fill_blank",
+        "question": "3,45 + 2,17 = ?",
+        "answer": "5.62",
+        "hint": "Hàng phần trăm: 5+7=12, viết 2 nhớ 1. Hàng phần mười: 4+1+1=6. Phần nguyên: 3+2=5. Kết quả: 5,62."
+      },
+      {
+        "id": "b02m002",
+        "type": "fill_blank",
+        "question": "8,60 - 3,45 = ?",
+        "answer": "5.15",
+        "hint": "Phần trăm: 0-5 không đủ, mượn 1: 10-5=5, phần mười: 5-4-1=0... Tính cẩn thận: 8,60 - 3,45 = 5,15."
+      },
+      {
+        "id": "b02m003",
+        "type": "multiple_choice",
+        "question": "12,35 + 7,48 = ?",
+        "options": ["19,83", "19,73", "20,83", "19,84"],
+        "answer": "19,83",
+        "hint": "Phần trăm: 5+8=13, viết 3 nhớ 1. Phần mười: 3+4+1=8. Phần nguyên: 12+7=19. Kết quả: 19,83."
+      },
+      {
+        "id": "b02m004",
+        "type": "fill_blank",
+        "question": "15,00 - 6,75 = ?",
+        "answer": "8.25",
+        "hint": "15,00 - 6,75: Phần trăm: 0-5 mượn, 10-5=5; Phần mười: 9-7-1=... Kết quả: 8,25."
+      },
+      {
+        "id": "b02m005",
+        "type": "true_false",
+        "question": "5,63 + 4,37 = 10,00",
+        "answer": "true",
+        "hint": "Đúng! Phần trăm: 3+7=10; Phần mười: 6+3+1=10; Phần nguyên: 5+4+1=10. Kết quả: 10,00."
+      },
+      {
+        "id": "b02m006",
+        "type": "multiple_choice",
+        "question": "20,05 - 9,87 = ?",
+        "options": ["10,18", "10,28", "11,18", "10,17"],
+        "answer": "10,18",
+        "hint": "20,05 - 9,87 = 10,18. Tính từng hàng cẩn thận với các lần mượn."
+      },
+      {
+        "id": "b02m007",
+        "type": "fill_blank",
+        "question": "4,09 + 5,91 = ?",
+        "answer": "10.0",
+        "hint": "Phần trăm: 9+1=10, viết 0 nhớ 1. Phần mười: 0+9+1=10, viết 0 nhớ 1. Phần nguyên: 4+5+1=10. Kết quả: 10,0."
+      },
+      {
+        "id": "b02m008",
+        "type": "multiple_choice",
+        "question": "Hiệu của 7,30 và 2,85 là bao nhiêu?",
+        "options": ["4,45", "4,55", "5,45", "4,35"],
+        "answer": "4,45",
+        "hint": "7,30 - 2,85 = 4,45. Tính từng hàng từ phải sang trái."
+      },
+      {
+        "id": "b02m009",
+        "type": "true_false",
+        "question": "3,14 + 2,86 = 5,90",
+        "answer": "false",
+        "hint": "Sai! 3,14 + 2,86 = 6,00 (không phải 5,90). Phần trăm: 4+6=10; Phần mười: 1+8+1=10; Phần nguyên: 3+2+1=6."
+      },
+      {
+        "id": "b02m010",
+        "type": "fill_blank",
+        "question": "Tính: 6,7 + 0,05 = ?",
+        "answer": "6.75",
+        "hint": "6,7 = 6,70. Cộng: 6,70 + 0,05 = 6,75."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b02h001",
+        "type": "fill_blank",
+        "question": "Tìm x: x + 3,45 = 8,20. Vậy x = ?",
+        "answer": "4.75",
+        "hint": "x = 8,20 - 3,45 = 4,75."
+      },
+      {
+        "id": "b02h002",
+        "type": "fill_blank",
+        "question": "Tìm x: 12,5 - x = 7,35. Vậy x = ?",
+        "answer": "5.15",
+        "hint": "x = 12,5 - 7,35 = 12,50 - 7,35 = 5,15."
+      },
+      {
+        "id": "b02h003",
+        "type": "multiple_choice",
+        "question": "Buổi sáng nhiệt độ là 23,5°C, buổi trưa tăng thêm 4,7°C. Nhiệt độ buổi trưa là bao nhiêu?",
+        "options": ["28,2°C", "27,2°C", "28,3°C", "29,2°C"],
+        "answer": "28,2°C",
+        "hint": "23,5 + 4,7 = 28,2°C."
+      },
+      {
+        "id": "b02h004",
+        "type": "fill_blank",
+        "question": "Một cuộn dây dài 15,6 m. Cắt đi 7,85 m. Cuộn dây còn lại bao nhiêu mét?",
+        "answer": "7.75",
+        "hint": "15,6 - 7,85 = 15,60 - 7,85 = 7,75 m."
+      },
+      {
+        "id": "b02h005",
+        "type": "true_false",
+        "question": "Nếu a + b = 10,5 và a = 6,25 thì b = 4,25.",
+        "answer": "true",
+        "hint": "b = 10,5 - 6,25 = 10,50 - 6,25 = 4,25. Đúng!"
+      },
+      {
+        "id": "b02h006",
+        "type": "fill_blank",
+        "question": "Tính giá trị biểu thức: 5,6 + 3,8 - 2,45 = ?",
+        "answer": "6.95",
+        "hint": "Tính từ trái sang phải: 5,6 + 3,8 = 9,4. Rồi 9,4 - 2,45 = 9,40 - 2,45 = 6,95."
+      },
+      {
+        "id": "b02h007",
+        "type": "multiple_choice",
+        "question": "Bạn An có 20,00 nghìn đồng. Mua vở hết 8,75 nghìn đồng và bút hết 5,50 nghìn đồng. An còn lại bao nhiêu?",
+        "options": ["5,75 nghìn", "14,25 nghìn", "5,25 nghìn", "6,75 nghìn"],
+        "answer": "5,75 nghìn",
+        "hint": "Chi tiêu: 8,75 + 5,50 = 14,25. Còn lại: 20,00 - 14,25 = 5,75 nghìn đồng."
+      },
+      {
+        "id": "b02h008",
+        "type": "fill_blank",
+        "question": "Tìm x: x - 4,56 = 3,78. Vậy x = ?",
+        "answer": "8.34",
+        "hint": "x = 3,78 + 4,56 = 8,34."
+      },
+      {
+        "id": "b02h009",
+        "type": "true_false",
+        "question": "Tổng của 3 số 2,5; 3,75 và 4,25 bằng 10,5.",
+        "answer": "true",
+        "hint": "2,5 + 3,75 = 6,25. Rồi 6,25 + 4,25 = 10,5. Đúng!"
+      },
+      {
+        "id": "b02h010",
+        "type": "fill_blank",
+        "question": "Vận động viên chạy 3 vòng: vòng 1: 1,35 km, vòng 2: 1,48 km, vòng 3: 1,27 km. Tổng quãng đường là bao nhiêu km?",
+        "answer": "4.1",
+        "hint": "1,35 + 1,48 + 1,27 = 2,83 + 1,27 = 4,10 km."
+      }
+    ]
+  }
+}

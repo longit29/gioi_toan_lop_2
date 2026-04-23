@@ -1,0 +1,306 @@
+{
+  "id": "tv14",
+  "title": "Ôn tập tổng hợp lớp 4",
+  "icon": "🏅",
+  "color": "#F9CA24",
+  "bgColor": "#FFFBE0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv14e001",
+        "type": "multiple_choice",
+        "question": "Từ nào là tính từ?",
+        "options": ["xinh đẹp", "chạy", "học sinh", "trường học"],
+        "answer": "xinh đẹp",
+        "hint": "Tính từ miêu tả đặc điểm, tính chất của sự vật. \"Xinh đẹp\" miêu tả vẻ bề ngoài."
+      },
+      {
+        "id": "tv14e002",
+        "type": "true_false",
+        "question": "\"Đã\", \"đang\", \"sẽ\" là các phó từ chỉ thời gian.",
+        "answer": "true",
+        "hint": "Đã = quá khứ; đang = hiện tại; sẽ = tương lai — đây là phó từ chỉ thời gian."
+      },
+      {
+        "id": "tv14e003",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu ghép?",
+        "options": [
+          "Vì trời mưa nên em ở nhà.",
+          "Em học bài.",
+          "Bạn Nam đi chơi.",
+          "Mặt trời mọc."
+        ],
+        "answer": "Vì trời mưa nên em ở nhà.",
+        "hint": "Câu ghép có hai vế nối bằng quan hệ từ. \"Vì...nên\" là quan hệ từ nguyên nhân-kết quả."
+      },
+      {
+        "id": "tv14e004",
+        "type": "fill_blank",
+        "question": "Điền đại từ thích hợp: \"Ba em đi làm. ___ về nhà lúc 6 giờ chiều.\"",
+        "answer": "ba",
+        "hint": "Cần thay thế \"ba em\" bằng đại từ ngôi thứ 3 — có thể dùng \"ông ấy\" hoặc lặp lại \"ba\"."
+      },
+      {
+        "id": "tv14e005",
+        "type": "multiple_choice",
+        "question": "Câu \"Bạn đã ăn sáng chưa?\" là loại câu gì?",
+        "options": ["Câu nghi vấn", "Câu trần thuật", "Câu cầu khiến", "Câu cảm thán"],
+        "answer": "Câu nghi vấn",
+        "hint": "Câu có dấu ? và từ hỏi \"chưa\" — đây là câu nghi vấn."
+      },
+      {
+        "id": "tv14e006",
+        "type": "true_false",
+        "question": "Tục ngữ \"Uống nước nhớ nguồn\" dạy về lòng biết ơn.",
+        "answer": "true",
+        "hint": "\"Uống nước\" = hưởng thụ; \"nhớ nguồn\" = nhớ ơn người đã tạo ra — đây là lòng biết ơn."
+      },
+      {
+        "id": "tv14e007",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang đầu dòng trong hội thoại dùng để làm gì?",
+        "options": [
+          "Đánh dấu lời nói trực tiếp của nhân vật.",
+          "Kết thúc câu.",
+          "Hỏi.",
+          "Liệt kê."
+        ],
+        "answer": "Đánh dấu lời nói trực tiếp của nhân vật.",
+        "hint": "Trong văn học Việt Nam, lời thoại trực tiếp bắt đầu bằng dấu — ở đầu dòng."
+      },
+      {
+        "id": "tv14e008",
+        "type": "fill_blank",
+        "question": "Hoàn thành tục ngữ: \"Có chí ___ nên.\"",
+        "answer": "thì",
+        "hint": "Câu tục ngữ: \"Có chí thì nên\" — có ý chí kiên trì thì việc gì cũng thành công."
+      },
+      {
+        "id": "tv14e009",
+        "type": "true_false",
+        "question": "Biên bản họp nhóm cần ghi rõ ngày giờ, địa điểm, thành phần tham dự và nội dung họp.",
+        "answer": "true",
+        "hint": "Biên bản đầy đủ cần có đủ các thông tin cơ bản về cuộc họp."
+      },
+      {
+        "id": "tv14e010",
+        "type": "multiple_choice",
+        "question": "Khi viết thư cho thầy giáo, cách xưng hô nào phù hợp?",
+        "options": [
+          "\"Kính thưa thầy\" — xưng \"em\"",
+          "\"Ê mày\" — xưng \"tao\"",
+          "\"Gửi bạn\" — xưng \"tớ\"",
+          "\"Này ông\" — xưng \"tôi\""
+        ],
+        "answer": "\"Kính thưa thầy\" — xưng \"em\"",
+        "hint": "Viết thư cho thầy cô cần lịch sự và tôn trọng: gọi \"thầy/cô\", xưng \"em\"."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv14m001",
+        "type": "multiple_choice",
+        "question": "Câu \"Bạn Lan không những học giỏi mà còn hát hay\" dùng cặp quan hệ từ nào?",
+        "options": ["không những...mà còn", "vì...nên", "tuy...nhưng", "nếu...thì"],
+        "answer": "không những...mà còn",
+        "hint": "\"Không những...mà còn\" thể hiện sự tăng tiến — hai điều cùng tốt."
+      },
+      {
+        "id": "tv14m002",
+        "type": "fill_blank",
+        "question": "Phân tích câu: \"Em đang học bài rất chăm chỉ.\" Phó từ là những từ nào? Viết cách nhau bằng dấu phẩy.",
+        "answer": "đang, rất",
+        "hint": "Phó từ: \"đang\" (chỉ thời gian - hiện tại) và \"rất\" (chỉ mức độ cao)."
+      },
+      {
+        "id": "tv14m003",
+        "type": "multiple_choice",
+        "question": "Câu nghi vấn \"Sao em lại làm vậy?\" có mục đích gì?",
+        "options": [
+          "Bày tỏ sự ngạc nhiên hoặc trách móc.",
+          "Hỏi lý do một cách bình thường.",
+          "Khen em.",
+          "Thông báo em làm gì đó."
+        ],
+        "answer": "Bày tỏ sự ngạc nhiên hoặc trách móc.",
+        "hint": "Câu hỏi với \"sao\" thường thể hiện cảm xúc — ngạc nhiên, không hài lòng."
+      },
+      {
+        "id": "tv14m004",
+        "type": "true_false",
+        "question": "Trong câu \"Người dân — già trẻ lớn bé — đều tham gia dọn vệ sinh\", dấu gạch ngang dùng để giải thích cho \"người dân\".",
+        "answer": "true",
+        "hint": "Hai dấu — bao quanh \"già trẻ lớn bé\" — đây là giải thích cụ thể về \"người dân\" là ai."
+      },
+      {
+        "id": "tv14m005",
+        "type": "multiple_choice",
+        "question": "Tóm tắt đoạn sau bằng một câu: \"Bạn Hùng chăm tập thể dục. Bạn ăn uống điều độ. Bạn ngủ đủ giấc. Kết quả là bạn rất khỏe mạnh.\"",
+        "options": [
+          "Bạn Hùng có lối sống lành mạnh nên rất khỏe mạnh.",
+          "Bạn Hùng tập thể dục hàng ngày.",
+          "Bạn Hùng ăn uống tốt.",
+          "Bạn Hùng ngủ đủ giấc."
+        ],
+        "answer": "Bạn Hùng có lối sống lành mạnh nên rất khỏe mạnh.",
+        "hint": "Tóm tắt bao quát ý chính: nguyên nhân (lối sống lành mạnh) + kết quả (khỏe mạnh)."
+      },
+      {
+        "id": "tv14m006",
+        "type": "fill_blank",
+        "question": "Điền từ hỏi thích hợp: \"___ là người đã trồng cây này?\" (Ai / Cái gì / Ở đâu)",
+        "answer": "ai",
+        "hint": "Câu hỏi về người — dùng \"ai\" là từ hỏi chỉ người."
+      },
+      {
+        "id": "tv14m007",
+        "type": "multiple_choice",
+        "question": "Thành ngữ nào miêu tả người làm việc rất nhanh và hiệu quả?",
+        "options": [
+          "Nhanh như cắt.",
+          "Chậm như rùa.",
+          "To như voi.",
+          "Nhỏ như kiến."
+        ],
+        "answer": "Nhanh như cắt.",
+        "hint": "\"Nhanh như cắt\" so sánh với tốc độ của con cắt — loài chim bay rất nhanh."
+      },
+      {
+        "id": "tv14m008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các câu để tạo đoạn văn nghị luận hoàn chỉnh:",
+        "items": [
+          "Thứ nhất, sách giúp mở rộng kiến thức.",
+          "Vì vậy, mọi học sinh nên đọc sách hàng ngày.",
+          "Em nghĩ đọc sách rất quan trọng.",
+          "Thứ hai, đọc sách giúp rèn luyện ngôn ngữ."
+        ],
+        "answer": [
+          "Em nghĩ đọc sách rất quan trọng.",
+          "Thứ nhất, sách giúp mở rộng kiến thức.",
+          "Thứ hai, đọc sách giúp rèn luyện ngôn ngữ.",
+          "Vì vậy, mọi học sinh nên đọc sách hàng ngày."
+        ],
+        "hint": "Nghị luận: ý kiến → lý do 1 → lý do 2 → kết luận."
+      },
+      {
+        "id": "tv14m009",
+        "type": "true_false",
+        "question": "Khi dùng đại từ \"họ\", ta thay thế cho một nhóm người đã được nhắc đến trước đó.",
+        "answer": "true",
+        "hint": "\"Họ\" là đại từ ngôi thứ 3 số nhiều, thay thế cho nhóm người đã được đề cập."
+      },
+      {
+        "id": "tv14m010",
+        "type": "fill_blank",
+        "question": "Điền quan hệ từ đúng: \"___ bạn học chăm ___ bạn sẽ đạt kết quả tốt.\" (Nếu/thì)",
+        "answer": "nếu",
+        "hint": "Quan hệ điều kiện - kết quả dùng cặp \"Nếu...thì\"."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv14h001",
+        "type": "multiple_choice",
+        "question": "Phân tích câu: \"Mặc dù trời mưa to, nhưng bạn Lan vẫn đến trường đúng giờ.\" Câu này thuộc loại câu ghép nào và dùng quan hệ từ gì?",
+        "options": [
+          "Câu ghép tương phản, dùng \"mặc dù...nhưng\".",
+          "Câu ghép nguyên nhân, dùng \"vì...nên\".",
+          "Câu ghép điều kiện, dùng \"nếu...thì\".",
+          "Câu ghép tăng tiến, dùng \"không những...mà còn\"."
+        ],
+        "answer": "Câu ghép tương phản, dùng \"mặc dù...nhưng\".",
+        "hint": "\"Mặc dù...nhưng\" = tuy có điều trái ngược nhưng kết quả vẫn như vậy — đây là tương phản."
+      },
+      {
+        "id": "tv14h002",
+        "type": "fill_blank",
+        "question": "Đọc đoạn: \"Bác Hồ — vị lãnh tụ kính yêu của dân tộc Việt Nam — đã cống hiến cả cuộc đời cho độc lập, tự do của Tổ quốc...\" Dấu câu nào được dùng và có công dụng gì? Điền: dấu ___ dùng để giải thích.",
+        "answer": "gạch ngang",
+        "hint": "Hai dấu — bao quanh phần giải thích cho \"Bác Hồ\" — đây là dấu gạch ngang dùng để giải thích."
+      },
+      {
+        "id": "tv14h003",
+        "type": "multiple_choice",
+        "question": "Câu nào vận dụng tục ngữ ĐÚNG ngữ cảnh nhất?",
+        "options": [
+          "\"Bạn An học mãi không giỏi, nhưng không nản lòng. Đúng là 'có công mài sắt có ngày nên kim'.\"",
+          "\"Bạn Lan đẹp, đúng là 'có công mài sắt có ngày nên kim'.\"",
+          "\"Hôm nay trời đẹp, đúng là 'uống nước nhớ nguồn'.\"",
+          "\"Bạn Nam học giỏi, đúng là 'gần mực thì đen'.\""
+        ],
+        "answer": "\"Bạn An học mãi không giỏi, nhưng không nản lòng. Đúng là 'có công mài sắt có ngày nên kim'.\"",
+        "hint": "Dùng tục ngữ đúng ngữ cảnh: \"có công mài sắt...\" phù hợp với tình huống kiên trì không bỏ cuộc."
+      },
+      {
+        "id": "tv14h004",
+        "type": "true_false",
+        "question": "Câu \"Ai cũng biết điều đó\" dùng đại từ \"ai\" theo nghĩa chỉ tất cả mọi người, không phải hỏi.",
+        "answer": "true",
+        "hint": "\"Ai cũng\" = mọi người đều — đây là đại từ chỉ người nói chung, không phải câu hỏi."
+      },
+      {
+        "id": "tv14h005",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn nghị luận: \"Em nghĩ học sinh nên tham gia các hoạt động ngoại khóa vì nó giúp phát triển kỹ năng và tạo thêm bạn bè. Hơn nữa, các hoạt động này giúp giảm stress sau giờ học.\" Đánh giá lập luận:",
+        "options": [
+          "Lập luận tốt: có ý kiến rõ + 2 lý do cụ thể + từ nối logic.",
+          "Lập luận yếu vì không có ví dụ.",
+          "Lập luận sai vì không nên tham gia ngoại khóa.",
+          "Lập luận thiếu ý kiến."
+        ],
+        "answer": "Lập luận tốt: có ý kiến rõ + 2 lý do cụ thể + từ nối logic.",
+        "hint": "Đánh giá: có ý kiến (nên tham gia) + lý do 1 (phát triển kỹ năng, bạn bè) + lý do 2 (giảm stress) + nối tốt."
+      },
+      {
+        "id": "tv14h006",
+        "type": "fill_blank",
+        "question": "Biến câu trần thuật thành câu nghi vấn: \"Bạn đã hoàn thành bài tập.\" → \"Bạn đã hoàn thành bài tập ___?\"",
+        "answer": "chưa",
+        "hint": "Thêm \"chưa\" vào cuối câu và dấu ? để tạo câu hỏi từ câu trần thuật."
+      },
+      {
+        "id": "tv14h007",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng tổng hợp kiến thức ngữ pháp đúng và hay nhất?",
+        "options": [
+          "\"Tuy học bài chăm chỉ, nhưng bạn Nam — người học sinh giỏi nhất lớp — vẫn luôn khiêm tốn.\"",
+          "\"Bạn Nam tuy chăm nhưng giỏi nhưng khiêm tốn.\"",
+          "\"Bạn Nam, người học sinh giỏi, tuy chăm, nhưng khiêm tốn, luôn học.\"",
+          "\"Học bài chăm chỉ bạn Nam luôn khiêm tốn.\""
+        ],
+        "answer": "\"Tuy học bài chăm chỉ, nhưng bạn Nam — người học sinh giỏi nhất lớp — vẫn luôn khiêm tốn.\"",
+        "hint": "Câu dùng đúng: \"tuy...nhưng\" (câu ghép), dấu — (giải thích), cấu trúc rõ ràng và tự nhiên."
+      },
+      {
+        "id": "tv14h008",
+        "type": "drag_drop",
+        "question": "Xác định loại từ cho mỗi từ in đậm trong câu \"Em **đang** học **rất** **chăm chỉ** để chuẩn bị cho **kỳ thi** sắp tới\":",
+        "items": ["đang → phó từ thời gian", "rất → phó từ mức độ", "chăm chỉ → tính từ", "kỳ thi → danh từ"],
+        "answer": ["đang → phó từ thời gian", "rất → phó từ mức độ", "chăm chỉ → tính từ", "kỳ thi → danh từ"],
+        "hint": "Phân tích từng từ: đang (chỉ thời gian hiện tại), rất (chỉ mức độ), chăm chỉ (tính chất), kỳ thi (sự vật)."
+      },
+      {
+        "id": "tv14h009",
+        "type": "true_false",
+        "question": "Đoạn văn \"Mùa hè đến, tiếng ve kêu râm ran... Cánh đồng lúa — vàng óng dưới nắng — trải dài đến tận chân trời.\" sử dụng dấu ... để tạo âm thanh kéo dài và dấu — để nhấn mạnh vẻ đẹp cánh đồng.",
+        "answer": "true",
+        "hint": "Dấu ... sau \"râm ran\" gợi tiếng ve kéo dài; dấu — bao quanh \"vàng óng dưới nắng\" nhấn mạnh vẻ đẹp."
+      },
+      {
+        "id": "tv14h010",
+        "type": "multiple_choice",
+        "question": "Câu nào vận dụng đầy đủ và đúng nhất kiến thức lớp 4 (câu ghép, tính từ, phó từ, đại từ)?",
+        "options": [
+          "\"Tuy bạn Hoa học rất chăm chỉ, nhưng cô ấy vẫn luôn giúp đỡ bạn bè.\"",
+          "\"Bạn Hoa học chăm và giúp bạn bè.\"",
+          "\"Cô ấy chăm học và giúp bạn.\"",
+          "\"Hoa rất chăm học.\""
+        ],
+        "answer": "\"Tuy bạn Hoa học rất chăm chỉ, nhưng cô ấy vẫn luôn giúp đỡ bạn bè.\"",
+        "hint": "Câu dùng đủ: \"tuy...nhưng\" (câu ghép tương phản) + \"rất\" (phó từ) + \"chăm chỉ\" (tính từ) + \"cô ấy\" (đại từ)."
+      }
+    ]
+  }
+}

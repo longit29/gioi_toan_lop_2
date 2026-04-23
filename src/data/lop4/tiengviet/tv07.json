@@ -1,0 +1,296 @@
+{
+  "id": "tv07",
+  "title": "Câu trần thuật và câu nghi vấn",
+  "icon": "❓",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv07e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu trần thuật?",
+        "options": [
+          "Hôm nay trời nắng đẹp.",
+          "Trời có nắng không?",
+          "Hãy mang áo mưa theo!",
+          "Ồ, trời đẹp quá!"
+        ],
+        "answer": "Hôm nay trời nắng đẹp.",
+        "hint": "Câu trần thuật dùng để kể, miêu tả sự việc, kết thúc bằng dấu chấm."
+      },
+      {
+        "id": "tv07e002",
+        "type": "true_false",
+        "question": "Câu nghi vấn thường kết thúc bằng dấu chấm hỏi (?).",
+        "answer": "true",
+        "hint": "Câu nghi vấn là câu hỏi, luôn kết thúc bằng dấu chấm hỏi (?)."
+      },
+      {
+        "id": "tv07e003",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu nghi vấn?",
+        "options": [
+          "Bạn có muốn đi chơi không?",
+          "Chúng em đi học về.",
+          "Mặt trời mọc ở phía đông.",
+          "Hoa nở vào mùa xuân."
+        ],
+        "answer": "Bạn có muốn đi chơi không?",
+        "hint": "Câu nghi vấn dùng để hỏi, có từ hỏi hoặc dấu chấm hỏi."
+      },
+      {
+        "id": "tv07e004",
+        "type": "fill_blank",
+        "question": "Điền dấu câu phù hợp: \"Em đi học về rồi\" cần thêm dấu ___ ở cuối câu.",
+        "answer": "chấm",
+        "hint": "Đây là câu trần thuật (kể việc em đã làm) — kết thúc bằng dấu chấm (.)."
+      },
+      {
+        "id": "tv07e005",
+        "type": "multiple_choice",
+        "question": "Câu nào kết thúc đúng với dấu chấm hỏi?",
+        "options": [
+          "Bạn đến từ đâu?",
+          "Hôm nay thứ hai.",
+          "Em ăn cơm xong rồi.",
+          "Trời mưa to."
+        ],
+        "answer": "Bạn đến từ đâu?",
+        "hint": "Câu hỏi cần kết thúc bằng dấu chấm hỏi (?). Câu \"Bạn đến từ đâu\" đang hỏi nơi xuất phát."
+      },
+      {
+        "id": "tv07e006",
+        "type": "true_false",
+        "question": "Câu \"Em tên là Lan\" là câu trần thuật dùng để giới thiệu.",
+        "answer": "true",
+        "hint": "Câu trần thuật dùng để giới thiệu, kể, miêu tả — câu này giới thiệu tên."
+      },
+      {
+        "id": "tv07e007",
+        "type": "multiple_choice",
+        "question": "Từ nào thường xuất hiện trong câu nghi vấn?",
+        "options": ["ai", "và", "nhưng", "vì"],
+        "answer": "ai",
+        "hint": "Các từ hỏi như ai, gì, nào, đâu, khi nào, bao nhiêu... thường xuất hiện trong câu nghi vấn."
+      },
+      {
+        "id": "tv07e008",
+        "type": "fill_blank",
+        "question": "Biến câu trần thuật thành câu nghi vấn: \"Bạn thích môn toán.\" → \"Bạn có thích môn toán ___?\"",
+        "answer": "không",
+        "hint": "Thêm \"có...không\" vào câu trần thuật để tạo câu hỏi: \"Bạn có thích...không?\""
+      },
+      {
+        "id": "tv07e009",
+        "type": "true_false",
+        "question": "Câu trần thuật và câu nghi vấn khác nhau ở mục đích sử dụng và dấu câu kết thúc.",
+        "answer": "true",
+        "hint": "Trần thuật: kể/miêu tả + dấu chấm. Nghi vấn: hỏi + dấu chấm hỏi."
+      },
+      {
+        "id": "tv07e010",
+        "type": "multiple_choice",
+        "question": "Câu \"Đây là quyển sách của em\" thuộc loại câu nào?",
+        "options": ["Câu trần thuật", "Câu nghi vấn", "Câu cầu khiến", "Câu cảm thán"],
+        "answer": "Câu trần thuật",
+        "hint": "Câu này xác nhận thông tin (đây là sách của em) — đây là câu trần thuật."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv07m001",
+        "type": "multiple_choice",
+        "question": "Biến câu trần thuật sau thành câu nghi vấn: \"Bạn đã ăn cơm.\"",
+        "options": [
+          "Bạn đã ăn cơm chưa?",
+          "Bạn đã ăn cơm!",
+          "Ăn cơm đi bạn.",
+          "Bạn ăn cơm thật ngon."
+        ],
+        "answer": "Bạn đã ăn cơm chưa?",
+        "hint": "Thêm \"chưa\" vào cuối và dấu ? để biến câu trần thuật thành câu nghi vấn."
+      },
+      {
+        "id": "tv07m002",
+        "type": "fill_blank",
+        "question": "Điền từ hỏi thích hợp: \"___ là tác giả của bài thơ này?\" (Ai / Cái gì / Ở đâu)",
+        "answer": "ai",
+        "hint": "Đang hỏi về người — dùng từ hỏi chỉ người."
+      },
+      {
+        "id": "tv07m003",
+        "type": "multiple_choice",
+        "question": "Câu \"Hôm nay thứ mấy rồi?\" hỏi về điều gì?",
+        "options": ["Thứ trong tuần", "Giờ trong ngày", "Tháng trong năm", "Năm học"],
+        "answer": "Thứ trong tuần",
+        "hint": "\"Thứ mấy\" hỏi về ngày trong tuần: thứ hai, thứ ba..."
+      },
+      {
+        "id": "tv07m004",
+        "type": "true_false",
+        "question": "Câu \"Cậu có thể giúp tớ không?\" vừa là câu nghi vấn vừa là câu nhờ vả (cầu khiến lịch sự).",
+        "answer": "true",
+        "hint": "Dùng hình thức câu hỏi để nhờ vả là cách lịch sự — vừa hỏi vừa nhờ."
+      },
+      {
+        "id": "tv07m005",
+        "type": "fill_blank",
+        "question": "Biến câu trần thuật thành nghi vấn: \"Bạn sẽ đến dự sinh nhật em.\" → \"___ bạn có đến dự sinh nhật em ___?\"",
+        "answer": "liệu",
+        "hint": "\"Liệu...có...không\" là cấu trúc nghi vấn thể hiện sự không chắc chắn."
+      },
+      {
+        "id": "tv07m006",
+        "type": "multiple_choice",
+        "question": "Câu \"Sao em không học bài?\" là câu nghi vấn nhưng mục đích thực sự là gì?",
+        "options": [
+          "Trách móc, nhắc nhở em học bài.",
+          "Thật sự hỏi lý do em không học.",
+          "Khen em không học bài.",
+          "Thông báo em không học bài."
+        ],
+        "answer": "Trách móc, nhắc nhở em học bài.",
+        "hint": "Nhiều câu hỏi không nhằm lấy thông tin mà để bày tỏ cảm xúc như trách móc, lo lắng."
+      },
+      {
+        "id": "tv07m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo câu nghi vấn đúng:",
+        "items": ["đi", "bao giờ", "học", "bạn", "về"],
+        "answer": ["bao giờ", "bạn", "đi", "học", "về"],
+        "hint": "Câu hỏi: [Từ hỏi thời gian] + [chủ ngữ] + [động từ]. \"Bao giờ bạn đi học về?\""
+      },
+      {
+        "id": "tv07m008",
+        "type": "true_false",
+        "question": "Câu \"Làm ơn cho tôi hỏi đường đến bưu điện ở đâu ạ?\" là câu nghi vấn lịch sự.",
+        "answer": "true",
+        "hint": "Câu hỏi này lịch sự (dùng \"làm ơn\", \"ạ\") và hỏi thật sự về đường đi."
+      },
+      {
+        "id": "tv07m009",
+        "type": "fill_blank",
+        "question": "Điền từ hỏi phù hợp: \"Em học ở trường ___ vậy?\" để hỏi về tên trường.",
+        "answer": "nào",
+        "hint": "\"Nào\" dùng để hỏi về loại/tên trong số nhiều lựa chọn: trường nào, lớp nào..."
+      },
+      {
+        "id": "tv07m010",
+        "type": "multiple_choice",
+        "question": "Câu \"Trời đẹp như vậy mà không đi dạo thì tiếc quá nhỉ?\" có mục đích gì?",
+        "options": [
+          "Gợi ý, rủ người khác đi dạo.",
+          "Hỏi thật về thời tiết.",
+          "Thông báo trời đẹp.",
+          "Phê bình người không đi dạo."
+        ],
+        "answer": "Gợi ý, rủ người khác đi dạo.",
+        "hint": "Câu hỏi cuối bằng \"nhỉ\" thường dùng để gợi ý, rủ rê, tìm kiếm sự đồng ý."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv07h001",
+        "type": "multiple_choice",
+        "question": "Câu nghi vấn nào dùng để PHỦ ĐỊNH (không phải hỏi thật)?",
+        "options": [
+          "Ai mà làm được điều đó chứ! (= không ai làm được)",
+          "Bạn tên gì vậy?",
+          "Mấy giờ rồi?",
+          "Bạn đến từ đâu?"
+        ],
+        "answer": "Ai mà làm được điều đó chứ! (= không ai làm được)",
+        "hint": "\"Ai mà...chứ\" là câu hỏi tu từ dùng để phủ định mạnh — không phải hỏi thật."
+      },
+      {
+        "id": "tv07h002",
+        "type": "fill_blank",
+        "question": "Biến câu nghi vấn thành câu trần thuật: \"Bạn có thích ăn kem không?\" → \"Bạn ___ ăn kem.\" (điền từ phủ định hoặc khẳng định phù hợp)",
+        "answer": "thích",
+        "hint": "Câu trần thuật từ câu hỏi này có thể là \"Bạn thích ăn kem\" (khẳng định)."
+      },
+      {
+        "id": "tv07h003",
+        "type": "multiple_choice",
+        "question": "Câu \"Học mà không ôn thì có ích gì?\" là loại câu gì và có ý gì?",
+        "options": [
+          "Câu nghi vấn tu từ, ý nói học mà không ôn thì vô ích.",
+          "Câu nghi vấn thật sự hỏi về ích lợi.",
+          "Câu trần thuật về việc học.",
+          "Câu cầu khiến bảo ôn bài."
+        ],
+        "answer": "Câu nghi vấn tu từ, ý nói học mà không ôn thì vô ích.",
+        "hint": "Câu hỏi tu từ dùng hình thức câu hỏi nhưng không cần trả lời — ý đã rõ trong câu hỏi."
+      },
+      {
+        "id": "tv07h004",
+        "type": "true_false",
+        "question": "Câu \"Cậu không mệt sao?\" là câu nghi vấn thể hiện sự quan tâm, lo lắng.",
+        "answer": "true",
+        "hint": "Câu hỏi này không chỉ hỏi — người hỏi đang thể hiện sự quan tâm đến cảm giác của người kia."
+      },
+      {
+        "id": "tv07h005",
+        "type": "multiple_choice",
+        "question": "Câu trần thuật nào và câu nghi vấn nào có cùng một ý?",
+        "options": [
+          "\"Em không biết bài.\" ↔ \"Em biết bài không?\"",
+          "\"Trời mưa.\" ↔ \"Trời có mưa không?\"",
+          "\"Em chăm học.\" ↔ \"Em lười biếng chưa?\"",
+          "\"Bạn đến sớm.\" ↔ \"Bạn muốn đến không?\""
+        ],
+        "answer": "\"Trời mưa.\" ↔ \"Trời có mưa không?\"",
+        "hint": "Câu trần thuật khẳng định một sự việc, câu nghi vấn hỏi về sự việc đó — cùng chủ đề nhưng khác mục đích."
+      },
+      {
+        "id": "tv07h006",
+        "type": "fill_blank",
+        "question": "Câu: \"___ em không thể đến được ạ.\" — đây là câu trần thuật hay nghi vấn? Ghi 1 từ.",
+        "answer": "trần thuật",
+        "hint": "Câu kết thúc bằng dấu chấm, dùng để thông báo, không phải hỏi — câu trần thuật."
+      },
+      {
+        "id": "tv07h007",
+        "type": "multiple_choice",
+        "question": "Mục đích thực sự của câu \"Bạn có thể tắt TV giúp mình không?\" là gì?",
+        "options": [
+          "Nhờ bạn tắt TV một cách lịch sự.",
+          "Hỏi bạn có khả năng tắt TV không.",
+          "Thông báo TV đang mở.",
+          "Hỏi tại sao TV đang bật."
+        ],
+        "answer": "Nhờ bạn tắt TV một cách lịch sự.",
+        "hint": "Dùng hình thức câu hỏi để nhờ vả là cách nói lịch sự — không thật sự hỏi về khả năng."
+      },
+      {
+        "id": "tv07h008",
+        "type": "drag_drop",
+        "question": "Phân loại câu: kéo mỗi câu vào đúng loại (trần thuật / nghi vấn):",
+        "items": ["Em đi học hàng ngày.", "Bạn tên gì?", "Hoa nở vào mùa xuân.", "Mấy giờ rồi?"],
+        "answer": ["Em đi học hàng ngày.", "Hoa nở vào mùa xuân.", "Bạn tên gì?", "Mấy giờ rồi?"],
+        "hint": "Trần thuật: kể/miêu tả, kết thúc bằng (.). Nghi vấn: hỏi, kết thúc bằng (?)."
+      },
+      {
+        "id": "tv07h009",
+        "type": "true_false",
+        "question": "Câu \"Chẳng lẽ bạn không biết điều đó sao?\" thể hiện sự ngạc nhiên của người nói.",
+        "answer": "true",
+        "hint": "\"Chẳng lẽ...sao?\" diễn đạt sự ngạc nhiên, khó tin — đây là câu hỏi tu từ thể hiện cảm xúc."
+      },
+      {
+        "id": "tv07h010",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu nghi vấn KHÔNG nhằm mục đích hỏi lấy thông tin?",
+        "options": [
+          "\"Không có việc gì khó, chỉ sợ lòng không bền, đào núi và lấp biển, quyết chí ắt làm nên\" — có phải tục ngữ không?",
+          "\"Cậu có biết mình vừa làm gì không?\" (nói với người vừa mắc lỗi)",
+          "\"Hôm nay lớp mình học mấy môn?\"",
+          "\"Bài toán này làm như thế nào?\""
+        ],
+        "answer": "\"Cậu có biết mình vừa làm gì không?\" (nói với người vừa mắc lỗi)",
+        "hint": "Câu này không hỏi thật — người nói muốn chỉ ra rằng bạn đã mắc lỗi, không cần câu trả lời."
+      }
+    ]
+  }
+}

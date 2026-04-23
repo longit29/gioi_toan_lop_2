@@ -1,0 +1,232 @@
+{
+  "id": "bai10",
+  "title": "Vận tốc — Quãng đường — Thời gian",
+  "icon": "🚀",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "b10e001",
+        "type": "multiple_choice",
+        "question": "Công thức tính vận tốc là:",
+        "options": ["v = s ÷ t", "v = s × t", "v = t ÷ s", "v = s + t"],
+        "answer": "v = s ÷ t",
+        "hint": "Vận tốc = Quãng đường ÷ Thời gian. Ký hiệu: v = s ÷ t."
+      },
+      {
+        "id": "b10e002",
+        "type": "fill_blank",
+        "question": "Ô tô đi 120 km trong 2 giờ. Vận tốc là? (km/h)",
+        "answer": "60",
+        "hint": "v = s ÷ t = 120 ÷ 2 = 60 km/h."
+      },
+      {
+        "id": "b10e003",
+        "type": "true_false",
+        "question": "Đơn vị vận tốc có thể là km/h hoặc m/s.",
+        "answer": "true",
+        "hint": "Đúng! km/h (ki-lô-mét trên giờ) và m/s (mét trên giây) đều là đơn vị vận tốc thường dùng."
+      },
+      {
+        "id": "b10e004",
+        "type": "fill_blank",
+        "question": "Xe đạp đi với vận tốc 15 km/h trong 3 giờ. Quãng đường là? (km)",
+        "answer": "45",
+        "hint": "s = v × t = 15 × 3 = 45 km."
+      },
+      {
+        "id": "b10e005",
+        "type": "multiple_choice",
+        "question": "Công thức tính quãng đường là:",
+        "options": ["s = v × t", "s = v ÷ t", "s = t ÷ v", "s = v + t"],
+        "answer": "s = v × t",
+        "hint": "Quãng đường = Vận tốc × Thời gian. Ký hiệu: s = v × t."
+      },
+      {
+        "id": "b10e006",
+        "type": "fill_blank",
+        "question": "Người đi bộ vận tốc 4 km/h đi được 12 km. Thời gian là? (giờ)",
+        "answer": "3",
+        "hint": "t = s ÷ v = 12 ÷ 4 = 3 giờ."
+      },
+      {
+        "id": "b10e007",
+        "type": "true_false",
+        "question": "Vận tốc 72 km/h = 20 m/s.",
+        "answer": "true",
+        "hint": "72 km/h = 72000 m ÷ 3600 s = 20 m/s. Đúng!"
+      },
+      {
+        "id": "b10e008",
+        "type": "multiple_choice",
+        "question": "Tàu hỏa đi với vận tốc 80 km/h. Sau 4 giờ đi được bao nhiêu km?",
+        "options": ["320 km", "200 km", "360 km", "240 km"],
+        "answer": "320 km",
+        "hint": "s = v × t = 80 × 4 = 320 km."
+      },
+      {
+        "id": "b10e009",
+        "type": "fill_blank",
+        "question": "Quãng đường từ A đến B là 90 km. Xe máy đi với vận tốc 45 km/h. Thời gian đi hết quãng đường là? (giờ)",
+        "answer": "2",
+        "hint": "t = s ÷ v = 90 ÷ 45 = 2 giờ."
+      },
+      {
+        "id": "b10e010",
+        "type": "true_false",
+        "question": "Xe chạy 200 km trong 4 giờ có vận tốc 50 km/h.",
+        "answer": "true",
+        "hint": "v = 200 ÷ 4 = 50 km/h. Đúng!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b10m001",
+        "type": "fill_blank",
+        "question": "Một người chạy 400 m trong 50 giây. Vận tốc là? (m/s)",
+        "answer": "8",
+        "hint": "v = 400 ÷ 50 = 8 m/s."
+      },
+      {
+        "id": "b10m002",
+        "type": "fill_blank",
+        "question": "Ô tô xuất phát lúc 7 giờ, đến nơi lúc 10 giờ 30 phút, quãng đường 210 km. Vận tốc là? (km/h)",
+        "answer": "60",
+        "hint": "Thời gian = 3,5 giờ. v = 210 ÷ 3,5 = 60 km/h."
+      },
+      {
+        "id": "b10m003",
+        "type": "multiple_choice",
+        "question": "Máy bay vận tốc 900 km/h. Bay từ 8h đến 10h30. Quãng đường là:",
+        "options": ["2250 km", "1800 km", "2700 km", "1350 km"],
+        "answer": "2250 km",
+        "hint": "Thời gian = 2,5 giờ. s = 900 × 2,5 = 2250 km."
+      },
+      {
+        "id": "b10m004",
+        "type": "fill_blank",
+        "question": "Xe máy vận tốc 60 km/h xuất phát lúc 6h. Cần đến nơi lúc 9h. Quãng đường là? (km)",
+        "answer": "180",
+        "hint": "Thời gian = 9 - 6 = 3 giờ. s = 60 × 3 = 180 km."
+      },
+      {
+        "id": "b10m005",
+        "type": "true_false",
+        "question": "Người đi bộ vận tốc 5 km/h, xuất phát lúc 7h. Đến nơi cách 20 km lúc 11h.",
+        "answer": "true",
+        "hint": "t = 20 ÷ 5 = 4 giờ. 7h + 4h = 11h. Đúng!"
+      },
+      {
+        "id": "b10m006",
+        "type": "fill_blank",
+        "question": "Chuyển đổi: 54 km/h = ? m/s",
+        "answer": "15",
+        "hint": "54 km/h = 54000 m ÷ 3600 s = 15 m/s."
+      },
+      {
+        "id": "b10m007",
+        "type": "multiple_choice",
+        "question": "Ô tô đi 3,5 giờ với vận tốc 80 km/h. Quãng đường là:",
+        "options": ["280 km", "240 km", "320 km", "260 km"],
+        "answer": "280 km",
+        "hint": "s = 80 × 3,5 = 280 km."
+      },
+      {
+        "id": "b10m008",
+        "type": "fill_blank",
+        "question": "Chuyển đổi: 10 m/s = ? km/h",
+        "answer": "36",
+        "hint": "10 m/s = 10 × 3600 m/h = 36000 m/h = 36 km/h."
+      },
+      {
+        "id": "b10m009",
+        "type": "true_false",
+        "question": "Vận tốc 36 km/h = 10 m/s.",
+        "answer": "true",
+        "hint": "36 km/h = 36000 m ÷ 3600 s = 10 m/s. Đúng!"
+      },
+      {
+        "id": "b10m010",
+        "type": "fill_blank",
+        "question": "Quãng đường AB dài 135 km. Xe đi từ A lúc 8h với vận tốc 45 km/h. Đến B lúc mấy giờ?",
+        "answer": "11",
+        "hint": "t = 135 ÷ 45 = 3 giờ. 8h + 3h = 11h."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b10h001",
+        "type": "fill_blank",
+        "question": "Xe A và xe B xuất phát cùng lúc từ hai đầu đoạn đường AB dài 280 km, đi ngược chiều nhau. Xe A vận tốc 60 km/h, xe B vận tốc 80 km/h. Sau bao nhiêu giờ hai xe gặp nhau?",
+        "answer": "2",
+        "hint": "Tổng vận tốc: 60+80=140 km/h. Thời gian gặp nhau: 280÷140=2 giờ."
+      },
+      {
+        "id": "b10h002",
+        "type": "fill_blank",
+        "question": "Hai xe cùng xuất phát từ A đến B cùng chiều. Xe nhanh 70 km/h, xe chậm 50 km/h. Sau 4 giờ cách nhau bao nhiêu km?",
+        "answer": "80",
+        "hint": "Hiệu vận tốc: 70-50=20 km/h. Sau 4 giờ: 20×4=80 km."
+      },
+      {
+        "id": "b10h003",
+        "type": "multiple_choice",
+        "question": "Xe đi từ A lúc 6h với vận tốc 60 km/h. Xe khác đi từ A lúc 8h với vận tốc 90 km/h. Xe sau đuổi kịp xe trước lúc mấy giờ?",
+        "options": ["12h", "10h", "11h", "14h"],
+        "answer": "12h",
+        "hint": "Xe trước đi trước 2h: 60×2=120 km. Xe sau đuổi kịp khi bằng quãng đường: thêm t giờ → 90t=60t+120 → 30t=120 → t=4 giờ. Xe sau khởi hành 8h, sau 4h = 12h."
+      },
+      {
+        "id": "b10h004",
+        "type": "fill_blank",
+        "question": "Tàu thủy đi từ A đến B mất 6 giờ, về từ B đến A mất 4 giờ. Biết AB = 120 km. Vận tốc tàu lúc về là? (km/h)",
+        "answer": "30",
+        "hint": "v về = 120 ÷ 4 = 30 km/h."
+      },
+      {
+        "id": "b10h005",
+        "type": "true_false",
+        "question": "Hai người cùng xuất phát từ A đi đến B cách nhau 72 km. Người đi xe đạp vận tốc 12 km/h, người đi bộ vận tốc 4 km/h. Sau 9 giờ người đi xe đạp đã đến B còn người đi bộ mới đi được 36 km.",
+        "answer": "true",
+        "hint": "Xe đạp: 12×9=108 km > 72 km, đã đến. Người đi bộ: 4×9=36 km. Đúng!"
+      },
+      {
+        "id": "b10h006",
+        "type": "fill_blank",
+        "question": "Ô tô đi nửa quãng đường với vận tốc 60 km/h, nửa còn lại với vận tốc 40 km/h. Vận tốc trung bình trên toàn quãng đường là? (km/h)",
+        "answer": "48",
+        "hint": "Gọi mỗi nửa = d. Thời gian: d/60 + d/40 = (2d+3d)/120 = 5d/120. v_tb = 2d ÷ (5d/120) = 240/5 = 48 km/h."
+      },
+      {
+        "id": "b10h007",
+        "type": "multiple_choice",
+        "question": "Xe A đi từ A, xe B đi từ B cùng lúc hướng về nhau. AB = 360 km. Vận tốc A = 60 km/h, B = 90 km/h. Sau bao nhiêu giờ gặp nhau?",
+        "options": ["2,4 giờ", "3 giờ", "4 giờ", "6 giờ"],
+        "answer": "2,4 giờ",
+        "hint": "Tổng vận tốc: 60+90=150 km/h. Thời gian: 360÷150=2,4 giờ."
+      },
+      {
+        "id": "b10h008",
+        "type": "fill_blank",
+        "question": "Người đi bộ từ A lúc 7h, vận tốc 6 km/h. Người đi xe đạp từ A lúc 9h, vận tốc 18 km/h, cùng hướng. Xe đạp đuổi kịp người đi bộ lúc mấy giờ?",
+        "answer": "10",
+        "hint": "Người đi bộ đi trước 2h: 6×2=12 km. Thêm t giờ: 18t=6t+12 → 12t=12 → t=1 giờ. Xe đạp khởi hành 9h + 1h = 10h."
+      },
+      {
+        "id": "b10h009",
+        "type": "true_false",
+        "question": "Xe máy đi từ A lúc 6h, vận tốc 40 km/h. Ô tô đi từ A lúc 8h, vận tốc 60 km/h. Ô tô đuổi kịp xe máy sau 4 giờ kể từ lúc ô tô xuất phát.",
+        "answer": "true",
+        "hint": "Xe máy đi trước 2h: 40×2=80 km. Thêm t giờ: 60t=40t+80 → 20t=80 → t=4 giờ. Đúng!"
+      },
+      {
+        "id": "b10h010",
+        "type": "fill_blank",
+        "question": "Tàu đi từ cảng A đến cảng B (180 km) với vận tốc 30 km/h. Trên đường dừng lại 1 giờ 30 phút. Tổng thời gian từ lúc xuất phát đến khi đến B là? (giờ)",
+        "answer": "7.5",
+        "hint": "Thời gian đi: 180÷30=6 giờ. Dừng: 1,5 giờ. Tổng: 6+1,5=7,5 giờ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bai05",
+  "title": "Bảng chia 6, 7, 8, 9",
+  "icon": "➗",
+  "color": "#45B7D1",
+  "bgColor": "#DCEEF5",
+  "levels": {
+    "easy": [
+      { "id": "b05e001", "type": "multiple_choice", "question": "12 ÷ 6 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "6 × 2 = 12" },
+      { "id": "b05e002", "type": "multiple_choice", "question": "18 ÷ 6 = ?", "options": ["2", "3", "4", "5"], "answer": "3", "hint": "6 × 3 = 18" },
+      { "id": "b05e003", "type": "fill_blank", "question": "24 ÷ 6 = ?", "answer": "4", "hint": "6 × 4 = 24" },
+      { "id": "b05e004", "type": "multiple_choice", "question": "30 ÷ 6 = ?", "options": ["4", "5", "6", "7"], "answer": "5", "hint": "6 × 5 = 30" },
+      { "id": "b05e005", "type": "true_false", "question": "36 ÷ 6 = 6.", "answer": "true", "hint": "6 × 6 = 36" },
+      { "id": "b05e006", "type": "multiple_choice", "question": "14 ÷ 7 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "7 × 2 = 14" },
+      { "id": "b05e007", "type": "fill_blank", "question": "21 ÷ 7 = ?", "answer": "3", "hint": "7 × 3 = 21" },
+      { "id": "b05e008", "type": "multiple_choice", "question": "28 ÷ 7 = ?", "options": ["3", "4", "5", "6"], "answer": "4", "hint": "7 × 4 = 28" },
+      { "id": "b05e009", "type": "true_false", "question": "35 ÷ 7 = 5.", "answer": "true", "hint": "7 × 5 = 35" },
+      { "id": "b05e010", "type": "multiple_choice", "question": "42 ÷ 7 = ?", "options": ["5", "6", "7", "8"], "answer": "6", "hint": "7 × 6 = 42" }
+    ],
+    "medium": [
+      { "id": "b05m001", "type": "multiple_choice", "question": "16 ÷ 8 = ?", "options": ["1", "2", "3", "4"], "answer": "2", "hint": "8 × 2 = 16" },
+      { "id": "b05m002", "type": "fill_blank", "question": "24 ÷ 8 = ?", "answer": "3", "hint": "8 × 3 = 24" },
+      { "id": "b05m003", "type": "multiple_choice", "question": "32 ÷ 8 = ?", "options": ["3", "4", "5", "6"], "answer": "4", "hint": "8 × 4 = 32" },
+      { "id": "b05m004", "type": "true_false", "question": "40 ÷ 8 = 5.", "answer": "true", "hint": "8 × 5 = 40" },
+      { "id": "b05m005", "type": "multiple_choice", "question": "48 ÷ 8 = ?", "options": ["5", "6", "7", "8"], "answer": "6", "hint": "8 × 6 = 48" },
+      { "id": "b05m006", "type": "fill_blank", "question": "18 ÷ 9 = ?", "answer": "2", "hint": "9 × 2 = 18" },
+      { "id": "b05m007", "type": "multiple_choice", "question": "27 ÷ 9 = ?", "options": ["2", "3", "4", "5"], "answer": "3", "hint": "9 × 3 = 27" },
+      { "id": "b05m008", "type": "true_false", "question": "36 ÷ 9 = 4.", "answer": "true", "hint": "9 × 4 = 36" },
+      { "id": "b05m009", "type": "multiple_choice", "question": "45 ÷ 9 = ?", "options": ["4", "5", "6", "7"], "answer": "5", "hint": "9 × 5 = 45" },
+      { "id": "b05m010", "type": "fill_blank", "question": "54 ÷ 9 = ?", "answer": "6", "hint": "9 × 6 = 54" }
+    ],
+    "hard": [
+      { "id": "b05h001", "type": "multiple_choice", "question": "56 ÷ 7 = ?", "options": ["6", "7", "8", "9"], "answer": "8", "hint": "7 × 8 = 56" },
+      { "id": "b05h002", "type": "fill_blank", "question": "63 ÷ 9 = ?", "answer": "7", "hint": "9 × 7 = 63" },
+      { "id": "b05h003", "type": "multiple_choice", "question": "72 ÷ 8 = ?", "options": ["7", "8", "9", "10"], "answer": "9", "hint": "8 × 9 = 72" },
+      { "id": "b05h004", "type": "true_false", "question": "54 ÷ 6 = 9.", "answer": "true", "hint": "6 × 9 = 54" },
+      { "id": "b05h005", "type": "fill_blank", "question": "63 ÷ 7 = ?", "answer": "9", "hint": "7 × 9 = 63" },
+      { "id": "b05h006", "type": "multiple_choice", "question": "Có 48 bút chì chia đều cho 8 bạn. Mỗi bạn được mấy bút?", "options": ["5", "6", "7", "8"], "answer": "6", "hint": "48 ÷ 8 = 6" },
+      { "id": "b05h007", "type": "fill_blank", "question": "81 ÷ 9 = ?", "answer": "9", "hint": "9 × 9 = 81" },
+      { "id": "b05h008", "type": "multiple_choice", "question": "Có 42 kẹo chia đều vào 6 túi. Mỗi túi có mấy cái kẹo?", "options": ["5", "6", "7", "8"], "answer": "7", "hint": "42 ÷ 6 = 7" },
+      { "id": "b05h009", "type": "drag_drop", "question": "Sắp xếp phép tính từ kết quả nhỏ đến lớn:", "items": ["72 ÷ 8", "63 ÷ 7", "54 ÷ 6", "81 ÷ 9"], "answer": ["72 ÷ 8", "63 ÷ 7", "54 ÷ 6", "81 ÷ 9"], "hint": "72÷8=9, 63÷7=9, 54÷6=9, 81÷9=9 — đều bằng 9" },
+      { "id": "b05h010", "type": "multiple_choice", "question": "Số nào chia cho 9 bằng 8?", "options": ["63", "72", "81", "54"], "answer": "72", "hint": "72 ÷ 9 = 8 vì 9 × 8 = 72" }
+    ]
+  }
+}

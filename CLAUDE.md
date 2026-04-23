@@ -1,18 +1,18 @@
-# CLAUDE.md — Giỏi Toán Lớp 2
+# CLAUDE.md — Giỏi Tiểu Học
 
 Hướng dẫn cho AI assistant khi làm việc trong project này.
 
 ## Dự án là gì
 
-Website học toán lớp 2 dạng game — React 18 + Vite + Tailwind.
-Không có backend. Toàn bộ data trong JSON, tiến độ trong localStorage.
+Website học Toán + Tiếng Việt lớp 2–5 dạng game — React 18 + Vite + Tailwind.
+Không có backend. Data trong JSON (lazy-loaded), tiến độ trong **Dexie.js (IndexedDB)**.
 
 ## Commands
 
 ```bash
 npm run dev      # dev server tại localhost:5173
 npm run build    # production build → dist/
-npm test         # 65 unit tests (Vitest)
+npm test         # 108 unit tests (Vitest)
 npm run preview  # preview production build
 ```
 
@@ -20,20 +20,49 @@ npm run preview  # preview production build
 
 ```
 src/
-├── data/lessons/bai01-10.json  # 300 câu hỏi — KHÔNG tự ý thay đổi cấu trúc JSON
+├── data/
+│   ├── registry.js              # GRADES array + REGISTRY (grade+subject→meta+loader)
+│   ├── lop2/toan/               # 14 JSON + index.js (static imports)
+│   ├── lop2/tiengviet/          # 14 JSON + index.js (import.meta.glob)
+│   ├── lop3/toan/               # 14 JSON + index.js ✅
+│   ├── lop3/tiengviet/          # 14 JSON + index.js ✅
+│   ├── lop4/                    # TODO: Slice 16–17
+│   └── lop5/                    # TODO: Slice 18–19
 ├── hooks/useGame.js             # state machine của game — thay đổi cẩn thận
-├── utils/progressStore.js       # đọc/ghi localStorage
-├── utils/badgeEngine.js         # đọc progress 1 lần duy nhất (performance)
-└── test/                        # chạy test sau mỗi thay đổi logic
+├── pages/
+│   ├── GradeSelect.jsx          # Màn hình chọn lớp (entry point)
+│   ├── SubjectSelect.jsx        # Chọn môn học
+│   ├── Home.jsx                 # Danh sách bài học
+│   ├── LevelSelect.jsx          # Chọn cấp độ
+│   ├── Game.jsx                 # Màn hình chơi
+│   └── Result.jsx               # Kết quả + huy hiệu
+├── utils/progressStore.js       # Dexie + in-memory cache; initProgress() async
+├── utils/badgeEngine.js         # checkAndAwardBadges(grade)
+└── test/                        # 108 unit tests — chạy sau mỗi thay đổi logic
 ```
+
+## Routing
+
+```
+/                           → GradeSelect
+/:grade                     → SubjectSelect
+/:grade/toan                → Home (subject="toan")
+/:grade/tiengviet           → Home (subject="tiengviet")
+/:grade/level/:lessonId     → LevelSelect
+/:grade/game/:lessonId/:level → Game
+/:grade/result/:lessonId/:level → Result
+```
+
+`grade` ∈ `{ lop2, lop3, lop4, lop5 }`
 
 ## Quy tắc bắt buộc
 
-- **Chạy `npm test` sau mỗi thay đổi logic** (progressStore, questionEngine, useGame, badgeEngine)
+- **Chạy `npm test` sau mỗi thay đổi logic** (progressStore, useGame, badgeEngine)
 - **Không nested setState** — tính next state trong 1 pass rồi gọi cả 2 setter
 - **Cleanup setTimeout** bằng useRef + clearTimeout trong return của useEffect
 - **aria-label bắt buộc** cho mọi icon-only button
-- **Không thay đổi cấu trúc JSON** của câu hỏi mà không cập nhật SPEC.md trước
+- **Không thay đổi cấu trúc JSON** câu hỏi mà không cập nhật SPEC.md trước
+- **Dexie là async** — chỉ initProgress() cần await (trong main.jsx). Mọi read khác dùng cache sync
 
 ## JSON Schema câu hỏi
 
@@ -50,6 +79,15 @@ src/
 }
 ```
 
+## Thêm lớp mới (lop4 / lop5)
+
+1. Tạo `src/data/lopN/toan/index.js` — LESSONS_META + loadLesson()
+2. Tạo `src/data/lopN/tiengviet/index.js` — dùng `import.meta.glob('./tv*.json')`
+3. Tạo 28 JSON files (bai01–14 + tv01–14, mỗi file 30 câu, 3 levels × 10)
+4. Import vào `registry.js` → thêm vào REGISTRY object
+5. Set `available: true` trong GRADES array (registry.js)
+6. `npm run build && npm test`
+
 ## Hệ thống sao
 
 - ≥ 90% đúng → 3 sao
@@ -62,7 +100,6 @@ src/
 File MP3 placeholder trong `public/sounds/`. Thay bằng file thực:
 `correct.mp3`, `wrong.mp3`, `levelup.mp3`, `coin.mp3`, `click.mp3`
 
-<!-- code-review-graph MCP tools -->
 ## MCP Tools: code-review-graph
 
 **IMPORTANT: This project has a knowledge graph. ALWAYS use the

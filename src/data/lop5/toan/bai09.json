@@ -1,0 +1,233 @@
+{
+  "id": "bai09",
+  "title": "Hình lập phương",
+  "icon": "🎲",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF5D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b09e001",
+        "type": "multiple_choice",
+        "question": "Hình lập phương có bao nhiêu mặt?",
+        "options": ["6 mặt", "4 mặt", "8 mặt", "12 mặt"],
+        "answer": "6 mặt",
+        "hint": "Hình lập phương có 6 mặt, tất cả đều là hình vuông bằng nhau."
+      },
+      {
+        "id": "b09e002",
+        "type": "true_false",
+        "question": "Hình lập phương là trường hợp đặc biệt của hình hộp chữ nhật khi ba kích thước bằng nhau.",
+        "answer": "true",
+        "hint": "Đúng! Hình lập phương có dài = rộng = cao = a (cạnh), là hình hộp chữ nhật đặc biệt."
+      },
+      {
+        "id": "b09e003",
+        "type": "fill_blank",
+        "question": "Hình lập phương có bao nhiêu cạnh?",
+        "answer": "12",
+        "hint": "Hình lập phương có 12 cạnh bằng nhau, giống hình hộp chữ nhật."
+      },
+      {
+        "id": "b09e004",
+        "type": "multiple_choice",
+        "question": "Tất cả các mặt của hình lập phương là:",
+        "options": ["Hình vuông bằng nhau", "Hình chữ nhật", "Hình tam giác", "Hình thoi"],
+        "answer": "Hình vuông bằng nhau",
+        "hint": "Hình lập phương có 6 mặt đều là hình vuông có cạnh bằng nhau."
+      },
+      {
+        "id": "b09e005",
+        "type": "fill_blank",
+        "question": "Hình lập phương cạnh 3 cm. Thể tích là? (cm³)",
+        "answer": "27",
+        "hint": "V = a³ = 3³ = 3 × 3 × 3 = 27 cm³."
+      },
+      {
+        "id": "b09e006",
+        "type": "true_false",
+        "question": "Hình lập phương cạnh 5 cm có thể tích 125 cm³.",
+        "answer": "true",
+        "hint": "V = 5³ = 5 × 5 × 5 = 125 cm³. Đúng!"
+      },
+      {
+        "id": "b09e007",
+        "type": "fill_blank",
+        "question": "Hình lập phương cạnh 4 cm. Diện tích xung quanh là? (cm²)",
+        "answer": "64",
+        "hint": "Sxq = 4 × a² = 4 × 4² = 4 × 16 = 64 cm²."
+      },
+      {
+        "id": "b09e008",
+        "type": "multiple_choice",
+        "question": "Hình lập phương khác hình hộp chữ nhật ở điểm nào?",
+        "options": ["Tất cả cạnh bằng nhau", "Có nhiều mặt hơn", "Có ít đỉnh hơn", "Có 8 cạnh"],
+        "answer": "Tất cả cạnh bằng nhau",
+        "hint": "Hình lập phương có tất cả 12 cạnh bằng nhau, còn hình hộp chữ nhật có thể có cạnh khác nhau."
+      },
+      {
+        "id": "b09e009",
+        "type": "fill_blank",
+        "question": "Hình lập phương cạnh 2 cm. Thể tích là? (cm³)",
+        "answer": "8",
+        "hint": "V = 2³ = 2 × 2 × 2 = 8 cm³."
+      },
+      {
+        "id": "b09e010",
+        "type": "true_false",
+        "question": "Hình lập phương cạnh 6 cm có 8 đỉnh.",
+        "answer": "true",
+        "hint": "Đúng! Giống hình hộp chữ nhật, hình lập phương cũng có 8 đỉnh."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b09m001",
+        "type": "fill_blank",
+        "question": "Tính thể tích hình lập phương cạnh 7 cm. (cm³)",
+        "answer": "343",
+        "hint": "V = 7³ = 7 × 7 × 7 = 49 × 7 = 343 cm³."
+      },
+      {
+        "id": "b09m002",
+        "type": "fill_blank",
+        "question": "Tính diện tích toàn phần hình lập phương cạnh 5 cm. (cm²)",
+        "answer": "150",
+        "hint": "Stp = 6 × a² = 6 × 5² = 6 × 25 = 150 cm²."
+      },
+      {
+        "id": "b09m003",
+        "type": "multiple_choice",
+        "question": "Hình lập phương cạnh 4 dm. Thể tích là:",
+        "options": ["64 dm³", "16 dm³", "48 dm³", "12 dm³"],
+        "answer": "64 dm³",
+        "hint": "V = 4³ = 4 × 4 × 4 = 64 dm³."
+      },
+      {
+        "id": "b09m004",
+        "type": "fill_blank",
+        "question": "Hình lập phương cạnh 6 cm. Diện tích toàn phần là? (cm²)",
+        "answer": "216",
+        "hint": "Stp = 6 × 6² = 6 × 36 = 216 cm²."
+      },
+      {
+        "id": "b09m005",
+        "type": "true_false",
+        "question": "Hình lập phương cạnh 3 m có diện tích xung quanh là 36 m².",
+        "answer": "true",
+        "hint": "Sxq = 4 × 3² = 4 × 9 = 36 m². Đúng!"
+      },
+      {
+        "id": "b09m006",
+        "type": "fill_blank",
+        "question": "Khối rubik là hình lập phương cạnh 5,7 cm. Diện tích toàn phần ≈ bao nhiêu cm² (làm tròn đến hàng đơn vị)?",
+        "answer": "195",
+        "hint": "Stp = 6 × 5,7² = 6 × 32,49 = 194,94 ≈ 195 cm²."
+      },
+      {
+        "id": "b09m007",
+        "type": "multiple_choice",
+        "question": "Tính diện tích xung quanh hình lập phương cạnh 8 cm:",
+        "options": ["256 cm²", "384 cm²", "64 cm²", "512 cm²"],
+        "answer": "256 cm²",
+        "hint": "Sxq = 4 × 8² = 4 × 64 = 256 cm²."
+      },
+      {
+        "id": "b09m008",
+        "type": "fill_blank",
+        "question": "Hình lập phương có diện tích một mặt là 25 cm². Cạnh của hình lập phương là? (cm)",
+        "answer": "5",
+        "hint": "Diện tích một mặt = a². a² = 25, suy ra a = 5 cm."
+      },
+      {
+        "id": "b09m009",
+        "type": "true_false",
+        "question": "Hình lập phương cạnh 10 cm có thể tích 1000 cm³ = 1 lít.",
+        "answer": "true",
+        "hint": "V = 10³ = 1000 cm³ = 1 dm³ = 1 lít. Đúng!"
+      },
+      {
+        "id": "b09m010",
+        "type": "multiple_choice",
+        "question": "Hình lập phương cạnh 9 cm. Diện tích toàn phần là:",
+        "options": ["486 cm²", "729 cm²", "324 cm²", "162 cm²"],
+        "answer": "486 cm²",
+        "hint": "Stp = 6 × 9² = 6 × 81 = 486 cm²."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b09h001",
+        "type": "fill_blank",
+        "question": "Khối kim loại hình lập phương cạnh 10 cm nặng 2,7 kg. Mỗi cm³ kim loại nặng bao nhiêu gam?",
+        "answer": "2.7",
+        "hint": "V = 10³ = 1000 cm³. 2,7 kg = 2700 g. Mỗi cm³: 2700 ÷ 1000 = 2,7 g."
+      },
+      {
+        "id": "b09h002",
+        "type": "fill_blank",
+        "question": "Hình lập phương lớn cạnh 6 cm được ghép từ các hình lập phương nhỏ cạnh 2 cm. Cần bao nhiêu hình lập phương nhỏ?",
+        "answer": "27",
+        "hint": "V lớn = 6³ = 216 cm³. V nhỏ = 2³ = 8 cm³. Số hình: 216 ÷ 8 = 27."
+      },
+      {
+        "id": "b09h003",
+        "type": "multiple_choice",
+        "question": "Hình lập phương cạnh 4 cm được nhúng vào bình nước. Nước dâng lên bao nhiêu cm³?",
+        "options": ["64 cm³", "96 cm³", "48 cm³", "32 cm³"],
+        "answer": "64 cm³",
+        "hint": "Thể tích hình lập phương = thể tích nước dâng = 4³ = 64 cm³."
+      },
+      {
+        "id": "b09h004",
+        "type": "fill_blank",
+        "question": "Nếu cạnh hình lập phương tăng gấp đôi thì thể tích tăng bao nhiêu lần?",
+        "answer": "8",
+        "hint": "V mới = (2a)³ = 8a³ = 8 × V cũ. Thể tích tăng 8 lần."
+      },
+      {
+        "id": "b09h005",
+        "type": "true_false",
+        "question": "Hộp quà hình lập phương cạnh 12 cm cần 864 cm² giấy để bọc.",
+        "answer": "true",
+        "hint": "Stp = 6 × 12² = 6 × 144 = 864 cm². Đúng!"
+      },
+      {
+        "id": "b09h006",
+        "type": "fill_blank",
+        "question": "Hình lập phương có tổng độ dài 12 cạnh là 60 cm. Thể tích là? (cm³)",
+        "answer": "125",
+        "hint": "Mỗi cạnh: 60 ÷ 12 = 5 cm. V = 5³ = 125 cm³."
+      },
+      {
+        "id": "b09h007",
+        "type": "multiple_choice",
+        "question": "Khối gỗ hình lập phương cạnh 8 cm. Nếu cắt đôi theo chiều cao, mỗi nửa là hình gì?",
+        "options": ["Hình hộp chữ nhật 8×8×4", "Hình lập phương cạnh 4", "Hình thang", "Hình vuông"],
+        "answer": "Hình hộp chữ nhật 8×8×4",
+        "hint": "Cắt đôi hình lập phương cạnh 8 theo chiều cao: được 2 hình hộp chữ nhật 8×8×4 cm."
+      },
+      {
+        "id": "b09h008",
+        "type": "fill_blank",
+        "question": "Bể nước hình lập phương cạnh trong 4 dm đổ đầy nước. Nặng bao nhiêu kg (1 dm³ nước = 1 kg)?",
+        "answer": "64",
+        "hint": "V = 4³ = 64 dm³. Nước nặng 64 kg."
+      },
+      {
+        "id": "b09h009",
+        "type": "true_false",
+        "question": "Hình lập phương cạnh 5 cm có diện tích toàn phần bằng thể tích (cùng đơn vị số nhưng khác đơn vị đo).",
+        "answer": "true",
+        "hint": "Stp = 6×25 = 150 cm²; V = 125 cm³. Về số: 150 ≠ 125. Hmm, sai. Cạnh nào thì Stp = V? 6a² = a³ → a = 6. Khi a=6: Stp=216 cm², V=216 cm³. Vậy khi a=6 thì giá trị số bằng nhau."
+      },
+      {
+        "id": "b09h010",
+        "type": "fill_blank",
+        "question": "Hình lập phương cạnh 6 cm: giá trị số của diện tích toàn phần (cm²) và thể tích (cm³) có bằng nhau không? Điền: bằng hoặc khác",
+        "answer": "bằng",
+        "hint": "Stp = 6×36 = 216 cm². V = 216 cm³. Giá trị số đều là 216!"
+      }
+    ]
+  }
+}

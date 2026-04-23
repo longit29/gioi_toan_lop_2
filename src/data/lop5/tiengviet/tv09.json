@@ -1,0 +1,289 @@
+{
+  "id": "tv09",
+  "title": "Viết đoạn văn tả người",
+  "icon": "👤",
+  "color": "#FD79A8",
+  "bgColor": "#FFE0EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv09e001",
+        "type": "multiple_choice",
+        "question": "Khi tả người, thứ tự nào dưới đây là phù hợp nhất?",
+        "options": ["Tả tính cách trước, ngoại hình sau", "Tả ngoại hình trước, tính cách sau", "Tả tuổi tác trước, công việc sau", "Tả trang phục trước, khuôn mặt sau"],
+        "answer": "Tả ngoại hình trước, tính cách sau",
+        "hint": "Thường tả từ bề ngoài (dễ thấy) đến bên trong (tính cách, phẩm chất)"
+      },
+      {
+        "id": "tv09e002",
+        "type": "true_false",
+        "question": "Khi tả ngoại hình, cần tả tất cả mọi chi tiết trên người.",
+        "answer": "false",
+        "hint": "Chỉ tả những chi tiết tiêu biểu, nổi bật, không tả hết mọi thứ"
+      },
+      {
+        "id": "tv09e003",
+        "type": "multiple_choice",
+        "question": "Câu nào sau đây tả ngoại hình?",
+        "options": ["Bạn ấy rất hay giúp đỡ người khác.", "Bạn ấy có mái tóc đen dài óng ả.", "Bạn ấy học giỏi nhất lớp.", "Bạn ấy rất vui tính."],
+        "answer": "Bạn ấy có mái tóc đen dài óng ả.",
+        "hint": "Tả ngoại hình là tả những gì mắt thấy được: hình dáng, khuôn mặt, tóc..."
+      },
+      {
+        "id": "tv09e004",
+        "type": "true_false",
+        "question": "Câu mở đầu đoạn văn tả người nên giới thiệu người được tả.",
+        "answer": "true",
+        "hint": "Mở đầu giới thiệu: người đó là ai, mối quan hệ với mình"
+      },
+      {
+        "id": "tv09e005",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây dùng để tả khuôn mặt?",
+        "options": ["Nhanh nhẹn", "Hiền lành", "Tròn trịa", "Chăm chỉ"],
+        "answer": "Tròn trịa",
+        "hint": "Tròn trịa tả hình dáng khuôn mặt; các từ còn lại tả tính cách/hành động"
+      },
+      {
+        "id": "tv09e006",
+        "type": "fill_blank",
+        "question": "Tả người thân của em, câu đầu tiên nên _____ người đó.",
+        "answer": "giới thiệu",
+        "hint": "Câu mở đầu giới thiệu người được tả: tên, mối quan hệ"
+      },
+      {
+        "id": "tv09e007",
+        "type": "multiple_choice",
+        "question": "Đoạn văn tả người gồm mấy phần chính?",
+        "options": ["1 phần", "2 phần", "3 phần", "4 phần"],
+        "answer": "3 phần",
+        "hint": "3 phần: mở đầu (giới thiệu) — thân đoạn (tả chi tiết) — kết (cảm nghĩ)"
+      },
+      {
+        "id": "tv09e008",
+        "type": "true_false",
+        "question": "Từ 'lanh lợi' dùng để tả tính cách của người.",
+        "answer": "true",
+        "hint": "Lanh lợi = nhanh trí, thông minh — đây là từ tả tính cách/phẩm chất"
+      },
+      {
+        "id": "tv09e009",
+        "type": "multiple_choice",
+        "question": "Câu nào tả hành động của người?",
+        "options": ["Bà tôi có mái tóc bạc.", "Bà tôi đang ngồi đan len.", "Bà tôi rất hiền từ.", "Bà tôi đã 70 tuổi."],
+        "answer": "Bà tôi đang ngồi đan len.",
+        "hint": "Tả hành động là tả việc người đó đang làm"
+      },
+      {
+        "id": "tv09e010",
+        "type": "fill_blank",
+        "question": "Câu kết của đoạn văn tả người thường nêu _____ của em đối với người đó.",
+        "answer": "cảm nghĩ",
+        "hint": "Kết đoạn bày tỏ tình cảm, cảm nghĩ của người viết về người được tả"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv09m001",
+        "type": "multiple_choice",
+        "question": "Chi tiết tiêu biểu khi tả một người thợ mộc là:",
+        "options": ["Màu áo anh đang mặc", "Đôi tay khéo léo và chai sần", "Kiểu tóc của anh", "Màu da của anh"],
+        "answer": "Đôi tay khéo léo và chai sần",
+        "hint": "Chi tiết tiêu biểu phải thể hiện đặc trưng nghề nghiệp hoặc tính cách"
+      },
+      {
+        "id": "tv09m002",
+        "type": "true_false",
+        "question": "Đoạn văn tả người nên dùng nhiều từ gợi tả như: bạc phơ, tinh anh, nhân hậu...",
+        "answer": "true",
+        "hint": "Từ gợi tả giúp hình ảnh sinh động, rõ nét hơn"
+      },
+      {
+        "id": "tv09m003",
+        "type": "multiple_choice",
+        "question": "Câu nào SAI khi tả bà nội?",
+        "options": [
+          "Bà tôi có mái tóc bạc trắng như mây.",
+          "Đôi mắt bà luôn ánh lên nụ cười hiền từ.",
+          "Bà tôi cao 1m65 và nặng 55kg.",
+          "Bàn tay bà nhăn nheo nhưng ấm áp vô cùng."
+        ],
+        "answer": "Bà tôi cao 1m65 và nặng 55kg.",
+        "hint": "Số đo cụ thể không phù hợp với văn tả người — cần từ gợi cảm hơn"
+      },
+      {
+        "id": "tv09m004",
+        "type": "drag_drop",
+        "question": "Sắp xếp đoạn văn tả người đúng thứ tự:",
+        "items": [
+          "Em rất yêu quý và kính trọng thầy.",
+          "Thầy Minh là giáo viên chủ nhiệm của em.",
+          "Thầy có giọng nói trầm ấm, cách giảng bài dễ hiểu."
+        ],
+        "answer": [
+          "Thầy Minh là giáo viên chủ nhiệm của em.",
+          "Thầy có giọng nói trầm ấm, cách giảng bài dễ hiểu.",
+          "Em rất yêu quý và kính trọng thầy."
+        ],
+        "hint": "Mở đầu: giới thiệu → Thân: tả chi tiết → Kết: cảm nghĩ"
+      },
+      {
+        "id": "tv09m005",
+        "type": "fill_blank",
+        "question": "Đôi mắt bà _____ nhìn em với ánh mắt yêu thương. (chọn từ: tinh anh / lạnh lùng / hung dữ)",
+        "answer": "tinh anh",
+        "hint": "Tinh anh = sáng, linh hoạt — phù hợp khi tả mắt người thân yêu"
+      },
+      {
+        "id": "tv09m006",
+        "type": "multiple_choice",
+        "question": "Khi tả mẹ đang nấu cơm, nên tập trung vào chi tiết nào?",
+        "options": [
+          "Số tuổi của mẹ",
+          "Bàn tay thoăn thoắt thái rau, mùi thơm của bữa cơm",
+          "Cân nặng của mẹ",
+          "Màu sơn của căn bếp"
+        ],
+        "answer": "Bàn tay thoăn thoắt thái rau, mùi thơm của bữa cơm",
+        "hint": "Tả hành động + cảm giác (mùi, âm thanh) làm đoạn văn sinh động hơn"
+      },
+      {
+        "id": "tv09m007",
+        "type": "true_false",
+        "question": "Từ so sánh giúp đoạn văn tả người thêm sinh động.",
+        "answer": "true",
+        "hint": "Ví dụ: 'nụ cười tươi như hoa' — phép so sánh tạo hình ảnh đẹp"
+      },
+      {
+        "id": "tv09m008",
+        "type": "multiple_choice",
+        "question": "Cụm từ nào dùng phép so sánh để tả người?",
+        "options": [
+          "Bố tôi rất cao",
+          "Bố tôi cao như cây tre",
+          "Bố tôi cao hơn tôi",
+          "Bố tôi không thấp"
+        ],
+        "answer": "Bố tôi cao như cây tre",
+        "hint": "'Cao như cây tre' dùng phép so sánh với hình ảnh cụ thể"
+      },
+      {
+        "id": "tv09m009",
+        "type": "fill_blank",
+        "question": "Khi tả tính cách, dùng từ loại _____. (danh từ / tính từ / động từ)",
+        "answer": "tính từ",
+        "hint": "Tính từ mô tả phẩm chất, đặc điểm: hiền lành, chăm chỉ, vui vẻ..."
+      },
+      {
+        "id": "tv09m010",
+        "type": "multiple_choice",
+        "question": "Câu nào kết hợp tả ngoại hình và tính cách tự nhiên nhất?",
+        "options": [
+          "Bạn ấy cao và hiền.",
+          "Nụ cười rạng rỡ trên gương mặt luôn nói lên tính cách vui vẻ của bạn.",
+          "Bạn ấy có mắt to và học giỏi.",
+          "Tóc bạn đen và bạn chăm chỉ."
+        ],
+        "answer": "Nụ cười rạng rỡ trên gương mặt luôn nói lên tính cách vui vẻ của bạn.",
+        "hint": "Câu hay kết nối ngoại hình với tính cách một cách tự nhiên, không liệt kê cứng nhắc"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv09h001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào tả người đạt chất lượng tốt nhất?",
+        "options": [
+          "Ông tôi 70 tuổi. Ông có tóc bạc. Ông hiền. Tôi yêu ông.",
+          "Ông nội tôi đã ngoài 70 tuổi, mái tóc bạc phơ như mây trắng. Đôi mắt ông vẫn tinh anh, ánh lên nét hiền từ mỗi khi nhìn tôi. Tôi yêu ông vô cùng.",
+          "Ông tôi rất là già và rất hiền và tôi rất yêu ông nội tôi lắm.",
+          "Ông tôi tóc bạc, mắt tinh, hiền từ, tôi yêu ông."
+        ],
+        "answer": "Ông nội tôi đã ngoài 70 tuổi, mái tóc bạc phơ như mây trắng. Đôi mắt ông vẫn tinh anh, ánh lên nét hiền từ mỗi khi nhìn tôi. Tôi yêu ông vô cùng.",
+        "hint": "Đoạn tốt: câu đủ thành phần, có từ gợi tả, dùng phép so sánh, diễn đạt tự nhiên"
+      },
+      {
+        "id": "tv09h002",
+        "type": "fill_blank",
+        "question": "Bàn tay mẹ _____ nhưng ấm áp, gợi nhớ bao năm tháng vất vả nuôi con. (chọn từ: mềm mại / nhăn nheo / trẻ trung)",
+        "answer": "nhăn nheo",
+        "hint": "Nhăn nheo (do tuổi tác, lao động) đối lập với 'ấm áp' tạo nên xúc cảm sâu sắc"
+      },
+      {
+        "id": "tv09h003",
+        "type": "true_false",
+        "question": "Dùng từ ngữ cảm xúc (yêu thương, kính trọng, nhớ mãi...) giúp đoạn văn tả người thêm chân thực.",
+        "answer": "true",
+        "hint": "Cảm xúc của người viết làm bài văn không chỉ là liệt kê mà có hồn, có chiều sâu"
+      },
+      {
+        "id": "tv09h004",
+        "type": "multiple_choice",
+        "question": "Lỗi sai trong đoạn văn tả người dưới đây là gì?\n'Chú Hùng là bộ đội. Chú Hùng cao to. Chú Hùng rất dũng cảm. Chú Hùng hay giúp đỡ mọi người.'",
+        "options": [
+          "Câu quá ngắn",
+          "Lặp lại chủ ngữ 'Chú Hùng' quá nhiều",
+          "Không có câu kết",
+          "Thiếu câu tả ngoại hình"
+        ],
+        "answer": "Lặp lại chủ ngữ 'Chú Hùng' quá nhiều",
+        "hint": "Cần thay bằng đại từ 'chú', 'anh ấy' hoặc đổi cấu trúc câu để tránh lặp"
+      },
+      {
+        "id": "tv09h005",
+        "type": "drag_drop",
+        "question": "Sắp xếp theo thứ tự tả người từ tổng quát đến chi tiết:",
+        "items": ["Nụ cười hiền hậu với hai lúm đồng tiền", "Bà nội em đã ngoài sáu mươi tuổi", "Khuôn mặt tròn trịa, phúc hậu"],
+        "answer": ["Bà nội em đã ngoài sáu mươi tuổi", "Khuôn mặt tròn trịa, phúc hậu", "Nụ cười hiền hậu với hai lúm đồng tiền"],
+        "hint": "Từ tổng quát (giới thiệu, tuổi) → chi tiết lớn (khuôn mặt) → chi tiết nhỏ (nụ cười)"
+      },
+      {
+        "id": "tv09h006",
+        "type": "multiple_choice",
+        "question": "Câu nào kém nhất trong đoạn văn tả người?",
+        "options": [
+          "Giọng thầy trầm ấm như tiếng đàn.",
+          "Thầy giảng bài rất hay và học sinh thích nghe.",
+          "Ánh mắt thầy sáng lên khi học trò hiểu bài.",
+          "Mỗi khi thầy mỉm cười, cả lớp như được tiếp thêm năng lượng."
+        ],
+        "answer": "Thầy giảng bài rất hay và học sinh thích nghe.",
+        "hint": "Câu này quá chung chung, không có từ gợi tả, không tạo được hình ảnh cụ thể"
+      },
+      {
+        "id": "tv09h007",
+        "type": "fill_blank",
+        "question": "Phép tu từ dùng trong câu 'Giọng bà kể chuyện ngọt ngào như dòng suối chảy' là phép _____.",
+        "answer": "so sánh",
+        "hint": "Dùng từ 'như' để so sánh giọng bà với dòng suối — đây là phép so sánh"
+      },
+      {
+        "id": "tv09h008",
+        "type": "true_false",
+        "question": "Khi tả người lao động, nên tập trung vào đặc điểm gắn với công việc của họ.",
+        "answer": "true",
+        "hint": "Ví dụ: tả người nông dân — đôi tay chai, khuôn mặt rám nắng; tả bác sĩ — ánh mắt bình tĩnh, bàn tay nhẹ nhàng"
+      },
+      {
+        "id": "tv09h009",
+        "type": "multiple_choice",
+        "question": "Câu nào hay nhất khi tả tình cảm với người được tả?",
+        "options": [
+          "Em thích bà nội.",
+          "Em rất thích bà nội.",
+          "Mỗi lần được ngồi bên bà, nghe tiếng bà kể chuyện, em thấy lòng mình ấm áp lạ thường.",
+          "Bà nội là người em thích nhất."
+        ],
+        "answer": "Mỗi lần được ngồi bên bà, nghe tiếng bà kể chuyện, em thấy lòng mình ấm áp lạ thường.",
+        "hint": "Câu hay kết hợp hành động cụ thể với cảm xúc chân thật, tạo ấn tượng sâu sắc"
+      },
+      {
+        "id": "tv09h010",
+        "type": "fill_blank",
+        "question": "Câu 'Đôi mắt ông hiền như mắt Bụt' sử dụng phép _____ để làm nổi bật tính cách.",
+        "answer": "so sánh",
+        "hint": "So sánh đôi mắt ông với 'mắt Bụt' (biểu tượng của sự hiền lành, từ bi)"
+      }
+    ]
+  }
+}

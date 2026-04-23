@@ -1,0 +1,45 @@
+{
+  "id": "bai07",
+  "title": "Chia số 2 chữ số ÷ 1 chữ số",
+  "icon": "📐",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      { "id": "b07e001", "type": "multiple_choice", "question": "24 ÷ 2 = ?", "options": ["10", "12", "14", "16"], "answer": "12", "hint": "24 ÷ 2 = 12 vì 2 × 12 = 24" },
+      { "id": "b07e002", "type": "fill_blank", "question": "33 ÷ 3 = ?", "answer": "11", "hint": "33 ÷ 3 = 11 vì 3 × 11 = 33" },
+      { "id": "b07e003", "type": "multiple_choice", "question": "44 ÷ 4 = ?", "options": ["9", "10", "11", "12"], "answer": "11", "hint": "44 ÷ 4 = 11 vì 4 × 11 = 44" },
+      { "id": "b07e004", "type": "true_false", "question": "36 ÷ 3 = 12.", "answer": "true", "hint": "36 ÷ 3 = 12 vì 3 × 12 = 36" },
+      { "id": "b07e005", "type": "fill_blank", "question": "48 ÷ 4 = ?", "answer": "12", "hint": "48 ÷ 4 = 12 vì 4 × 12 = 48" },
+      { "id": "b07e006", "type": "multiple_choice", "question": "60 ÷ 2 = ?", "options": ["25", "30", "35", "40"], "answer": "30", "hint": "60 ÷ 2 = 30 vì 2 × 30 = 60" },
+      { "id": "b07e007", "type": "fill_blank", "question": "66 ÷ 3 = ?", "answer": "22", "hint": "66 ÷ 3 = 22 vì 3 × 22 = 66" },
+      { "id": "b07e008", "type": "true_false", "question": "55 ÷ 5 = 11.", "answer": "true", "hint": "55 ÷ 5 = 11 vì 5 × 11 = 55" },
+      { "id": "b07e009", "type": "multiple_choice", "question": "80 ÷ 4 = ?", "options": ["15", "20", "25", "30"], "answer": "20", "hint": "80 ÷ 4 = 20 vì 4 × 20 = 80" },
+      { "id": "b07e010", "type": "fill_blank", "question": "99 ÷ 9 = ?", "answer": "11", "hint": "99 ÷ 9 = 11 vì 9 × 11 = 99" }
+    ],
+    "medium": [
+      { "id": "b07m001", "type": "multiple_choice", "question": "52 ÷ 4 = ?", "options": ["11", "13", "15", "17"], "answer": "13", "hint": "52 ÷ 4 = 13 vì 4 × 13 = 52" },
+      { "id": "b07m002", "type": "fill_blank", "question": "72 ÷ 6 = ?", "answer": "12", "hint": "72 ÷ 6 = 12 vì 6 × 12 = 72" },
+      { "id": "b07m003", "type": "multiple_choice", "question": "78 ÷ 6 = ?", "options": ["11", "12", "13", "14"], "answer": "13", "hint": "78 ÷ 6 = 13 vì 6 × 13 = 78" },
+      { "id": "b07m004", "type": "true_false", "question": "84 ÷ 7 = 12.", "answer": "true", "hint": "84 ÷ 7 = 12 vì 7 × 12 = 84" },
+      { "id": "b07m005", "type": "fill_blank", "question": "56 ÷ 4 = ?", "answer": "14", "hint": "56 ÷ 4 = 14 vì 4 × 14 = 56" },
+      { "id": "b07m006", "type": "multiple_choice", "question": "96 ÷ 8 = ?", "options": ["10", "11", "12", "14"], "answer": "12", "hint": "96 ÷ 8 = 12 vì 8 × 12 = 96" },
+      { "id": "b07m007", "type": "fill_blank", "question": "75 ÷ 5 = ?", "answer": "15", "hint": "75 ÷ 5 = 15 vì 5 × 15 = 75" },
+      { "id": "b07m008", "type": "true_false", "question": "68 ÷ 4 = 17.", "answer": "true", "hint": "68 ÷ 4 = 17 vì 4 × 17 = 68" },
+      { "id": "b07m009", "type": "multiple_choice", "question": "91 ÷ 7 = ?", "options": ["12", "13", "14", "15"], "answer": "13", "hint": "91 ÷ 7 = 13 vì 7 × 13 = 91" },
+      { "id": "b07m010", "type": "fill_blank", "question": "76 ÷ 4 = ?", "answer": "19", "hint": "76 ÷ 4 = 19 vì 4 × 19 = 76" }
+    ],
+    "hard": [
+      { "id": "b07h001", "type": "multiple_choice", "question": "85 ÷ 5 = ?", "options": ["15", "16", "17", "18"], "answer": "17", "hint": "85 ÷ 5 = 17 vì 5 × 17 = 85" },
+      { "id": "b07h002", "type": "fill_blank", "question": "98 ÷ 7 = ?", "answer": "14", "hint": "98 ÷ 7 = 14 vì 7 × 14 = 98" },
+      { "id": "b07h003", "type": "multiple_choice", "question": "96 ÷ 6 = ?", "options": ["14", "15", "16", "17"], "answer": "16", "hint": "96 ÷ 6 = 16 vì 6 × 16 = 96" },
+      { "id": "b07h004", "type": "true_false", "question": "72 ÷ 4 = 18.", "answer": "true", "hint": "72 ÷ 4 = 18 vì 4 × 18 = 72" },
+      { "id": "b07h005", "type": "fill_blank", "question": "Có 84 bông hoa chia đều vào 6 lọ. Mỗi lọ có mấy bông?", "answer": "14", "hint": "84 ÷ 6 = 14 bông" },
+      { "id": "b07h006", "type": "multiple_choice", "question": "Có 95 quyển sách xếp đều vào 5 kệ. Mỗi kệ có bao nhiêu quyển?", "options": ["17", "18", "19", "20"], "answer": "19", "hint": "95 ÷ 5 = 19 quyển" },
+      { "id": "b07h007", "type": "fill_blank", "question": "88 ÷ 8 = ?", "answer": "11", "hint": "88 ÷ 8 = 11 vì 8 × 11 = 88" },
+      { "id": "b07h008", "type": "multiple_choice", "question": "90 ÷ 6 = ?", "options": ["13", "14", "15", "16"], "answer": "15", "hint": "90 ÷ 6 = 15 vì 6 × 15 = 90" },
+      { "id": "b07h009", "type": "drag_drop", "question": "Sắp xếp từ kết quả bé đến lớn:", "items": ["96÷6", "98÷7", "85÷5", "96÷8"], "answer": ["96÷8", "98÷7", "85÷5", "96÷6"], "hint": "96÷8=12, 98÷7=14, 85÷5=17, 96÷6=16" },
+      { "id": "b07h010", "type": "fill_blank", "question": "Lớp học có 72 học sinh chia đều thành 4 nhóm. Mỗi nhóm có bao nhiêu học sinh?", "answer": "18", "hint": "72 ÷ 4 = 18 học sinh" }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "bai04",
+  "title": "Phân số nâng cao",
+  "icon": "🍕",
+  "color": "#4ECDC4",
+  "bgColor": "#E0F7F5",
+  "levels": {
+    "easy": [
+      {
+        "id": "b04e001",
+        "type": "fill_blank",
+        "question": "Quy đồng mẫu số: 1/2 và 1/3 → mẫu chung là?",
+        "answer": "6",
+        "hint": "BCNN(2, 3) = 6. Quy đồng lên mẫu 6."
+      },
+      {
+        "id": "b04e002",
+        "type": "multiple_choice",
+        "question": "Quy đồng mẫu số 1/2 và 1/3, ta được:",
+        "options": ["3/6 và 2/6", "2/6 và 3/6", "1/6 và 1/6", "3/6 và 3/6"],
+        "answer": "3/6 và 2/6",
+        "hint": "1/2 = 3/6 (nhân cả tử và mẫu với 3). 1/3 = 2/6 (nhân cả tử và mẫu với 2)."
+      },
+      {
+        "id": "b04e003",
+        "type": "fill_blank",
+        "question": "Quy đồng 1/4 và 1/6 → 1/4 = ?/12",
+        "answer": "3",
+        "hint": "Mẫu chung là 12. 1/4 = 3/12 (nhân tử và mẫu với 3)."
+      },
+      {
+        "id": "b04e004",
+        "type": "true_false",
+        "question": "Mẫu chung của 1/3 và 1/4 là 12.",
+        "answer": "true",
+        "hint": "Đúng! BCNN(3, 4) = 12. Đây là mẫu chung nhỏ nhất."
+      },
+      {
+        "id": "b04e005",
+        "type": "multiple_choice",
+        "question": "Quy đồng 1/5 và 2/3, mẫu chung là:",
+        "options": ["15", "8", "10", "6"],
+        "answer": "15",
+        "hint": "BCNN(5, 3) = 15. Mẫu chung là 15."
+      },
+      {
+        "id": "b04e006",
+        "type": "fill_blank",
+        "question": "Quy đồng 2/3 và 1/6 → 2/3 = ?/6",
+        "answer": "4",
+        "hint": "2/3 = 4/6 (nhân tử và mẫu với 2). Mẫu chung là 6 (bội của cả 3 và 6)."
+      },
+      {
+        "id": "b04e007",
+        "type": "true_false",
+        "question": "1/2 = 3/6",
+        "answer": "true",
+        "hint": "Đúng! 1/2 = 3/6 vì nhân cả tử và mẫu với 3."
+      },
+      {
+        "id": "b04e008",
+        "type": "multiple_choice",
+        "question": "Quy đồng 3/4 và 1/2: 1/2 = ?/4",
+        "options": ["2/4", "1/4", "3/4", "4/4"],
+        "answer": "2/4",
+        "hint": "1/2 = 2/4 (nhân tử và mẫu với 2). Mẫu chung là 4."
+      },
+      {
+        "id": "b04e009",
+        "type": "fill_blank",
+        "question": "BCNN của 4 và 6 là?",
+        "answer": "12",
+        "hint": "Bội của 4: 4, 8, 12, 16... Bội của 6: 6, 12, 18... BCNN(4,6) = 12."
+      },
+      {
+        "id": "b04e010",
+        "type": "true_false",
+        "question": "BCNN của 3 và 9 là 9.",
+        "answer": "true",
+        "hint": "Đúng! 9 là bội chung nhỏ nhất của 3 và 9 vì 9 chia hết cho 3 và 9."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b04m001",
+        "type": "multiple_choice",
+        "question": "So sánh 3/4 và 5/6:",
+        "options": ["3/4 < 5/6", "3/4 > 5/6", "3/4 = 5/6", "Không so sánh được"],
+        "answer": "3/4 < 5/6",
+        "hint": "Quy đồng mẫu 12: 3/4 = 9/12; 5/6 = 10/12. Vì 9/12 < 10/12 nên 3/4 < 5/6."
+      },
+      {
+        "id": "b04m002",
+        "type": "fill_blank",
+        "question": "Rút gọn phân số 12/18 về dạng tối giản: ?",
+        "answer": "2/3",
+        "hint": "ƯCLN(12, 18) = 6. Chia cả tử và mẫu cho 6: 12/18 = 2/3."
+      },
+      {
+        "id": "b04m003",
+        "type": "true_false",
+        "question": "Phân số 8/12 rút gọn bằng 2/3.",
+        "answer": "true",
+        "hint": "Đúng! ƯCLN(8, 12) = 4. 8/12 ÷ 4/4 = 2/3."
+      },
+      {
+        "id": "b04m004",
+        "type": "multiple_choice",
+        "question": "Phân số nào bằng 3/5?",
+        "options": ["6/10", "5/9", "4/6", "9/12"],
+        "answer": "6/10",
+        "hint": "3/5 × 2/2 = 6/10. Kiểm tra: 3×10 = 5×6 = 30. ✓"
+      },
+      {
+        "id": "b04m005",
+        "type": "fill_blank",
+        "question": "Rút gọn 15/25 về dạng tối giản: ?",
+        "answer": "3/5",
+        "hint": "ƯCLN(15, 25) = 5. 15/25 ÷ 5/5 = 3/5."
+      },
+      {
+        "id": "b04m006",
+        "type": "multiple_choice",
+        "question": "So sánh 7/9 và 5/6:",
+        "options": ["7/9 < 5/6", "7/9 > 5/6", "7/9 = 5/6", "Không xác định"],
+        "answer": "7/9 < 5/6",
+        "hint": "Mẫu chung 18: 7/9 = 14/18; 5/6 = 15/18. Vì 14 < 15 nên 7/9 < 5/6."
+      },
+      {
+        "id": "b04m007",
+        "type": "true_false",
+        "question": "Phân số 20/30 không tối giản.",
+        "answer": "true",
+        "hint": "Đúng! ƯCLN(20, 30) = 10 ≠ 1, nên phân số chưa tối giản. Dạng tối giản là 2/3."
+      },
+      {
+        "id": "b04m008",
+        "type": "fill_blank",
+        "question": "Điền số vào chỗ trống: 3/5 = ?/20",
+        "answer": "12",
+        "hint": "Mẫu số 20 = 5 × 4, nên tử số = 3 × 4 = 12. Vậy 3/5 = 12/20."
+      },
+      {
+        "id": "b04m009",
+        "type": "multiple_choice",
+        "question": "Phân số tối giản của 24/36 là:",
+        "options": ["2/3", "4/6", "8/12", "6/9"],
+        "answer": "2/3",
+        "hint": "ƯCLN(24, 36) = 12. 24/36 ÷ 12/12 = 2/3."
+      },
+      {
+        "id": "b04m010",
+        "type": "fill_blank",
+        "question": "Rút gọn 18/24 về dạng tối giản: ?",
+        "answer": "3/4",
+        "hint": "ƯCLN(18, 24) = 6. 18/24 ÷ 6/6 = 3/4."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b04h001",
+        "type": "fill_blank",
+        "question": "Bạn An đọc được 2/5 quyển sách buổi sáng và 1/3 quyển sách buổi chiều. Tổng cộng An đọc được bao nhiêu phần quyển sách?",
+        "answer": "11/15",
+        "hint": "2/5 + 1/3. Mẫu chung 15: 6/15 + 5/15 = 11/15."
+      },
+      {
+        "id": "b04h002",
+        "type": "multiple_choice",
+        "question": "Có 3/4 lít sữa, uống hết 1/3 lít. Còn lại bao nhiêu lít?",
+        "options": ["5/12 lít", "1/2 lít", "7/12 lít", "1/4 lít"],
+        "answer": "5/12 lít",
+        "hint": "3/4 - 1/3. Mẫu chung 12: 9/12 - 4/12 = 5/12 lít."
+      },
+      {
+        "id": "b04h003",
+        "type": "fill_blank",
+        "question": "Tính: 2/3 × 3/4 = ?",
+        "answer": "1/2",
+        "hint": "2/3 × 3/4 = (2×3)/(3×4) = 6/12 = 1/2."
+      },
+      {
+        "id": "b04h004",
+        "type": "true_false",
+        "question": "5/6 ÷ 5/3 = 1/2",
+        "answer": "true",
+        "hint": "5/6 ÷ 5/3 = 5/6 × 3/5 = 15/30 = 1/2. Đúng!"
+      },
+      {
+        "id": "b04h005",
+        "type": "multiple_choice",
+        "question": "Một mảnh vải dài 5/6 m được cắt thành 5 đoạn bằng nhau. Mỗi đoạn dài bao nhiêu?",
+        "options": ["1/6 m", "5/30 m", "1/5 m", "25/6 m"],
+        "answer": "1/6 m",
+        "hint": "5/6 ÷ 5 = 5/6 × 1/5 = 5/30 = 1/6 m."
+      },
+      {
+        "id": "b04h006",
+        "type": "fill_blank",
+        "question": "Tính: 7/8 - 1/4 + 1/2 = ?",
+        "answer": "9/8",
+        "hint": "Mẫu chung 8: 7/8 - 2/8 + 4/8 = (7-2+4)/8 = 9/8."
+      },
+      {
+        "id": "b04h007",
+        "type": "multiple_choice",
+        "question": "Tìm phân số tối giản bằng 36/48:",
+        "options": ["3/4", "9/12", "6/8", "18/24"],
+        "answer": "3/4",
+        "hint": "ƯCLN(36, 48) = 12. 36/48 ÷ 12 = 3/4."
+      },
+      {
+        "id": "b04h008",
+        "type": "fill_blank",
+        "question": "Tính: 3/4 ÷ 1/2 = ?",
+        "answer": "3/2",
+        "hint": "3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2."
+      },
+      {
+        "id": "b04h009",
+        "type": "true_false",
+        "question": "2/3 + 3/4 = 17/12",
+        "answer": "true",
+        "hint": "Mẫu chung 12: 8/12 + 9/12 = 17/12. Đúng!"
+      },
+      {
+        "id": "b04h010",
+        "type": "fill_blank",
+        "question": "Lớp có 30 học sinh. Có 2/5 số học sinh thích đá bóng. Hỏi có bao nhiêu học sinh thích đá bóng?",
+        "answer": "12",
+        "hint": "2/5 × 30 = 60/5 = 12 học sinh."
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "id": "tv05",
+  "title": "Thành phần câu: chủ ngữ, vị ngữ",
+  "icon": "📖",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv05e001",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Bạn Nam học rất chăm chỉ\", chủ ngữ là gì?",
+        "options": ["Bạn Nam", "học", "rất chăm chỉ", "chăm chỉ"],
+        "answer": "Bạn Nam",
+        "hint": "Chủ ngữ = người hoặc vật thực hiện hành động; trả lời câu hỏi \"Ai?\" hoặc \"Cái gì?\"."
+      },
+      {
+        "id": "tv05e002",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Con mèo đang ngủ trên ghế\", vị ngữ là gì?",
+        "options": ["Con mèo", "đang ngủ trên ghế", "trên ghế", "đang"],
+        "answer": "đang ngủ trên ghế",
+        "hint": "Vị ngữ = phần nêu hoạt động, trạng thái của chủ ngữ; trả lời câu hỏi \"Làm gì?\", \"Là gì?\", \"Như thế nào?\"."
+      },
+      {
+        "id": "tv05e003",
+        "type": "true_false",
+        "question": "Câu \"Hoa hồng nở rực rỡ trong vườn\" có chủ ngữ là \"Hoa hồng\".",
+        "answer": "true",
+        "hint": "Chủ ngữ là \"Hoa hồng\" — trả lời câu hỏi \"Cái gì nở rực rỡ?\"."
+      },
+      {
+        "id": "tv05e004",
+        "type": "fill_blank",
+        "question": "Trong câu \"Chim hót líu lo\", ___ là chủ ngữ.",
+        "answer": "Chim",
+        "hint": "Chim là chủ ngữ — trả lời câu hỏi \"Con gì hót líu lo?\"."
+      },
+      {
+        "id": "tv05e005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây có chủ ngữ là \"Mặt trời\"?",
+        "options": [
+          "Mặt trời mọc đằng đông.",
+          "Bầu trời xanh trong.",
+          "Mây trắng bay lượn.",
+          "Ánh nắng chiếu rọi."
+        ],
+        "answer": "Mặt trời mọc đằng đông.",
+        "hint": "\"Mặt trời\" là chủ ngữ trong câu \"Mặt trời mọc đằng đông\" — trả lời câu hỏi \"Cái gì mọc đằng đông?\"."
+      },
+      {
+        "id": "tv05e006",
+        "type": "true_false",
+        "question": "Vị ngữ của câu thường do động từ hoặc tính từ đảm nhiệm.",
+        "answer": "true",
+        "hint": "Vị ngữ thường là động từ (chạy, học, ăn...) hoặc tính từ (đẹp, cao, vui...) và bổ ngữ của chúng."
+      },
+      {
+        "id": "tv05e007",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Những bông hoa đẹp rực rỡ khắp vườn\", chủ ngữ là gì?",
+        "options": ["Những bông hoa", "đẹp rực rỡ", "khắp vườn", "Những"],
+        "answer": "Những bông hoa",
+        "hint": "Chủ ngữ = \"Những bông hoa\" — cả cụm danh từ, trả lời câu hỏi \"Cái gì đẹp rực rỡ?\"."
+      },
+      {
+        "id": "tv05e008",
+        "type": "fill_blank",
+        "question": "Trong câu \"Cô giáo giảng bài rất hay\", vị ngữ là \"___\".",
+        "answer": "giảng bài rất hay",
+        "hint": "Vị ngữ = \"giảng bài rất hay\" — trả lời câu hỏi \"Cô giáo làm gì? Như thế nào?\"."
+      },
+      {
+        "id": "tv05e009",
+        "type": "multiple_choice",
+        "question": "Câu nào sau đây THIẾU chủ ngữ?",
+        "options": [
+          "Bạn Lan hát rất hay.",
+          "Chạy nhanh về nhà.",
+          "Trời đang mưa to.",
+          "Con chó sủa ầm ĩ."
+        ],
+        "answer": "Chạy nhanh về nhà.",
+        "hint": "\"Chạy nhanh về nhà\" không có chủ ngữ — không biết ai chạy. Đây là câu thiếu thành phần."
+      },
+      {
+        "id": "tv05e010",
+        "type": "true_false",
+        "question": "Trong câu \"Bầu trời hôm nay xanh ngắt\", vị ngữ là \"xanh ngắt\".",
+        "answer": "true",
+        "hint": "Vị ngữ = \"xanh ngắt\" — tính từ làm vị ngữ, trả lời câu hỏi \"Bầu trời như thế nào?\"."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv05m001",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Những chú chim nhỏ đang hót vui vẻ trên cành cây xanh\", xác định đúng chủ ngữ và vị ngữ?",
+        "options": [
+          "CN: Những chú chim nhỏ / VN: đang hót vui vẻ trên cành cây xanh",
+          "CN: Những / VN: chú chim nhỏ đang hót vui vẻ",
+          "CN: Những chú chim / VN: nhỏ đang hót vui vẻ",
+          "CN: chim nhỏ / VN: đang hót"
+        ],
+        "answer": "CN: Những chú chim nhỏ / VN: đang hót vui vẻ trên cành cây xanh",
+        "hint": "CN = toàn bộ cụm danh từ \"Những chú chim nhỏ\"; VN = phần còn lại nêu hoạt động."
+      },
+      {
+        "id": "tv05m002",
+        "type": "fill_blank",
+        "question": "Câu \"___ là học sinh giỏi nhất lớp\" — điền chủ ngữ phù hợp (người, vật) để câu hoàn chỉnh.",
+        "answer": "Nam",
+        "hint": "Chủ ngữ là danh từ/đại từ/cụm danh từ chỉ người hoặc vật. Ví dụ: Nam, Bạn tôi, Cô bé..."
+      },
+      {
+        "id": "tv05m003",
+        "type": "multiple_choice",
+        "question": "Câu \"Trong vườn, hoa nở rực rỡ\" có phần \"Trong vườn\" là gì?",
+        "options": [
+          "Trạng ngữ (bổ sung thông tin nơi chốn)",
+          "Chủ ngữ",
+          "Vị ngữ",
+          "Bổ ngữ"
+        ],
+        "answer": "Trạng ngữ (bổ sung thông tin nơi chốn)",
+        "hint": "\"Trong vườn\" là trạng ngữ chỉ nơi chốn, đứng đầu câu và ngăn cách bằng dấu phẩy."
+      },
+      {
+        "id": "tv05m004",
+        "type": "true_false",
+        "question": "Một câu có thể có nhiều chủ ngữ, ví dụ: \"Mẹ và con đi chợ\" có hai chủ ngữ là \"Mẹ\" và \"con\".",
+        "answer": "true",
+        "hint": "Câu có chủ ngữ ghép: \"Mẹ và con\" gồm hai thành phần, đều là chủ ngữ của cùng một vị ngữ."
+      },
+      {
+        "id": "tv05m005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây có vị ngữ là cụm tính từ?",
+        "options": [
+          "Con mèo đang chạy.",
+          "Bầu trời rất trong xanh.",
+          "Học sinh học bài.",
+          "Mưa đang rơi nặng hạt."
+        ],
+        "answer": "Bầu trời rất trong xanh.",
+        "hint": "\"Rất trong xanh\" là cụm tính từ làm vị ngữ, trả lời câu hỏi \"Bầu trời như thế nào?\"."
+      },
+      {
+        "id": "tv05m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ để tạo câu có đủ chủ ngữ và vị ngữ: \"chăm chỉ / học bài / hằng ngày / em\"",
+        "items": ["Em", "chăm chỉ", "học bài", "hằng ngày"],
+        "answer": ["Em", "chăm chỉ", "học bài", "hằng ngày"],
+        "hint": "Câu đúng: \"Em chăm chỉ học bài hằng ngày.\" (CN: Em / VN: chăm chỉ học bài hằng ngày)"
+      },
+      {
+        "id": "tv05m007",
+        "type": "fill_blank",
+        "question": "Câu \"Tiếng suối chảy róc rách\" có chủ ngữ là \"___\".",
+        "answer": "Tiếng suối",
+        "hint": "\"Tiếng suối\" là chủ ngữ — cụm danh từ trả lời câu hỏi \"Cái gì chảy róc rách?\"."
+      },
+      {
+        "id": "tv05m008",
+        "type": "true_false",
+        "question": "Câu \"Bạn ơi, học đi thôi!\" có đủ chủ ngữ và vị ngữ.",
+        "answer": "false",
+        "hint": "\"Bạn ơi\" là hô ngữ (gọi), \"học đi thôi\" là câu mệnh lệnh thiếu chủ ngữ rõ ràng (ngầm hiểu là \"bạn\")."
+      },
+      {
+        "id": "tv05m009",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Cậu bé thông minh ấy đã giải được bài toán khó\", vị ngữ là gì?",
+        "options": [
+          "đã giải được bài toán khó",
+          "thông minh ấy đã giải",
+          "giải được bài toán",
+          "đã giải"
+        ],
+        "answer": "đã giải được bài toán khó",
+        "hint": "Vị ngữ = \"đã giải được bài toán khó\" — toàn bộ cụm động từ và bổ ngữ sau chủ ngữ."
+      },
+      {
+        "id": "tv05m010",
+        "type": "multiple_choice",
+        "question": "Câu \"Mùa xuân, hoa đào nở hồng rực\" có bao nhiêu thành phần chính?",
+        "options": [
+          "1 thành phần (chỉ vị ngữ)",
+          "2 thành phần (chủ ngữ + vị ngữ)",
+          "3 thành phần (trạng ngữ + chủ ngữ + vị ngữ)",
+          "4 thành phần"
+        ],
+        "answer": "3 thành phần (trạng ngữ + chủ ngữ + vị ngữ)",
+        "hint": "Mùa xuân (trạng ngữ thời gian) + hoa đào (chủ ngữ) + nở hồng rực (vị ngữ)."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv05h001",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Những học sinh chăm chỉ của lớp 5A đã đoạt giải trong kỳ thi học sinh giỏi toàn thành phố\", phần mở rộng chủ ngữ là gì?",
+        "options": [
+          "chăm chỉ của lớp 5A (bổ sung nghĩa cho \"những học sinh\")",
+          "đã đoạt giải",
+          "trong kỳ thi học sinh giỏi",
+          "toàn thành phố"
+        ],
+        "answer": "chăm chỉ của lớp 5A (bổ sung nghĩa cho \"những học sinh\")",
+        "hint": "Chủ ngữ mở rộng = \"Những học sinh chăm chỉ của lớp 5A\" — phần bổ sung là \"chăm chỉ của lớp 5A\"."
+      },
+      {
+        "id": "tv05h002",
+        "type": "fill_blank",
+        "question": "Câu \"___ những bông hoa dại ven đường nở tươi thắm\" — điền trạng ngữ chỉ thời gian phù hợp.",
+        "answer": "Mùa xuân",
+        "hint": "Trạng ngữ thời gian đứng đầu câu: Mùa xuân, Sáng sớm, Mỗi năm... đều phù hợp."
+      },
+      {
+        "id": "tv05h003",
+        "type": "multiple_choice",
+        "question": "Câu \"Việc học tập chăm chỉ sẽ đem lại kết quả tốt\" có chủ ngữ là?",
+        "options": [
+          "Việc học tập chăm chỉ",
+          "học tập",
+          "chăm chỉ",
+          "kết quả tốt"
+        ],
+        "answer": "Việc học tập chăm chỉ",
+        "hint": "Chủ ngữ = \"Việc học tập chăm chỉ\" — cụm danh từ với danh từ trung tâm \"việc\" được mở rộng."
+      },
+      {
+        "id": "tv05h004",
+        "type": "true_false",
+        "question": "Trong câu \"Ai cũng biết rằng trung thực là đức tính quý giá\", \"Ai\" là đại từ làm chủ ngữ.",
+        "answer": "true",
+        "hint": "\"Ai\" là đại từ phiếm chỉ (chỉ mọi người nói chung), đứng ở vị trí chủ ngữ đầu câu."
+      },
+      {
+        "id": "tv05h005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây có vị ngữ được mở rộng đầy đủ nhất?",
+        "options": [
+          "Em ăn.",
+          "Em ăn cơm.",
+          "Em ăn cơm với mẹ vào buổi tối.",
+          "Ăn."
+        ],
+        "answer": "Em ăn cơm với mẹ vào buổi tối.",
+        "hint": "Vị ngữ mở rộng = động từ + bổ ngữ + trạng ngữ (\"ăn cơm với mẹ vào buổi tối\") cung cấp thông tin đầy đủ nhất."
+      },
+      {
+        "id": "tv05h006",
+        "type": "drag_drop",
+        "question": "Phân tích câu: sắp xếp các phần vào đúng thành phần câu \"Mỗi sáng sớm, tiếng gà gáy vang lên khắp xóm\"",
+        "items": ["Mỗi sáng sớm (trạng ngữ)", "tiếng gà gáy (chủ ngữ)", "vang lên khắp xóm (vị ngữ)"],
+        "answer": ["Mỗi sáng sớm (trạng ngữ)", "tiếng gà gáy (chủ ngữ)", "vang lên khắp xóm (vị ngữ)"],
+        "hint": "Trạng ngữ thời gian → Chủ ngữ → Vị ngữ: đây là cấu trúc câu có trạng ngữ mở đầu."
+      },
+      {
+        "id": "tv05h007",
+        "type": "fill_blank",
+        "question": "Câu \"Những chiếc lá vàng nhẹ nhàng ___ xuống mặt hồ phẳng lặng\" — điền vị ngữ (động từ) phù hợp.",
+        "answer": "rơi",
+        "hint": "Vị ngữ phù hợp: rơi/bay/lướt — \"rơi xuống\" phổ biến và tự nhiên nhất với chủ ngữ \"lá vàng\"."
+      },
+      {
+        "id": "tv05h008",
+        "type": "multiple_choice",
+        "question": "Câu \"Bầu ơi thương lấy bí cùng\" (tục ngữ) — phân tích câu đúng là?",
+        "options": [
+          "Câu mệnh lệnh: CN ngầm hiểu là \"bầu\", VN là \"thương lấy bí cùng\"; \"Bầu ơi\" là hô ngữ",
+          "CN: Bầu ơi / VN: thương lấy bí cùng",
+          "Câu thiếu vị ngữ",
+          "CN: Bầu / VN: ơi thương lấy bí cùng"
+        ],
+        "answer": "Câu mệnh lệnh: CN ngầm hiểu là \"bầu\", VN là \"thương lấy bí cùng\"; \"Bầu ơi\" là hô ngữ",
+        "hint": "\"Bầu ơi\" = hô ngữ (gọi); câu mệnh lệnh có chủ ngữ ngầm; VN = \"thương lấy bí cùng\"."
+      },
+      {
+        "id": "tv05h009",
+        "type": "true_false",
+        "question": "Câu \"Học, học nữa, học mãi\" là câu có đủ chủ ngữ và vị ngữ.",
+        "answer": "false",
+        "hint": "\"Học, học nữa, học mãi\" là câu khuyết chủ ngữ (câu mệnh lệnh/khẩu hiệu), chỉ có vị ngữ."
+      },
+      {
+        "id": "tv05h010",
+        "type": "multiple_choice",
+        "question": "Câu \"Điều khiến tôi tự hào nhất là thành tích học tập của lớp\" có chủ ngữ là?",
+        "options": [
+          "Điều khiến tôi tự hào nhất",
+          "Điều",
+          "tôi",
+          "thành tích học tập của lớp"
+        ],
+        "answer": "Điều khiến tôi tự hào nhất",
+        "hint": "Chủ ngữ = \"Điều khiến tôi tự hào nhất\" — cụm danh từ có mệnh đề quan hệ bổ nghĩa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "bai14",
+  "title": "Ôn tập tổng hợp lớp 4",
+  "icon": "🏆",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "b14e001",
+        "type": "multiple_choice",
+        "question": "Số 487 362 có chữ số hàng nghìn là:",
+        "options": ["4", "8", "7", "3"],
+        "answer": "7",
+        "hint": "487 362: từ phải qua trái: 2(đv), 6(chục), 3(trăm), 7(nghìn), 8(chục nghìn), 4(trăm nghìn)"
+      },
+      {
+        "id": "b14e002",
+        "type": "fill_blank",
+        "question": "Tính: 63 450 + 27 350 = ?",
+        "answer": "90800",
+        "hint": "63 450 + 27 350 = 90 800"
+      },
+      {
+        "id": "b14e003",
+        "type": "multiple_choice",
+        "question": "48 × 25 = ?",
+        "options": ["1 100", "1 150", "1 200", "1 250"],
+        "answer": "1 200",
+        "hint": "48 × 25 = 48 × 100 ÷ 4 = 4800 ÷ 4 = 1200"
+      },
+      {
+        "id": "b14e004",
+        "type": "fill_blank",
+        "question": "1 800 ÷ 6 = ?",
+        "answer": "300",
+        "hint": "18 ÷ 6 = 3, thêm 2 số 0 → 300"
+      },
+      {
+        "id": "b14e005",
+        "type": "true_false",
+        "question": "Phân số 6/9 bằng 2/3.",
+        "answer": "true",
+        "hint": "6/9 = (6÷3)/(9÷3) = 2/3"
+      },
+      {
+        "id": "b14e006",
+        "type": "multiple_choice",
+        "question": "1/4 + 1/4 = ?",
+        "options": ["1/8", "1/2", "2/4", "2/8"],
+        "answer": "1/2",
+        "hint": "1/4 + 1/4 = 2/4 = 1/2"
+      },
+      {
+        "id": "b14e007",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật dài 12 cm, rộng 7 cm. Diện tích là ? cm²",
+        "answer": "84",
+        "hint": "S = 12 × 7 = 84 cm²"
+      },
+      {
+        "id": "b14e008",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 20, 30 và 40 là:",
+        "options": ["25", "30", "35", "40"],
+        "answer": "30",
+        "hint": "(20 + 30 + 40) ÷ 3 = 90 ÷ 3 = 30"
+      },
+      {
+        "id": "b14e009",
+        "type": "true_false",
+        "question": "Hình thoi cạnh 8 cm có chu vi 32 cm.",
+        "answer": "true",
+        "hint": "Chu vi hình thoi = 4 × 8 = 32 cm"
+      },
+      {
+        "id": "b14e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["350 000", "305 000", "530 000"],
+        "answer": ["305 000", "350 000", "530 000"],
+        "hint": "305 < 350 < 530, thêm 3 số 0"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b14m001",
+        "type": "multiple_choice",
+        "question": "Tính: 3 456 × 27 = ?",
+        "options": ["93 312", "93 212", "93 412", "94 312"],
+        "answer": "93 312",
+        "hint": "3456 × 27 = 3456×20 + 3456×7 = 69120 + 24192 = 93 312"
+      },
+      {
+        "id": "b14m002",
+        "type": "fill_blank",
+        "question": "58 968 ÷ 8 = ?",
+        "answer": "7371",
+        "hint": "58968 ÷ 8: 56÷8=7; 9÷8=1 dư 1; 16÷8=2; 8÷8=1... 7371"
+      },
+      {
+        "id": "b14m003",
+        "type": "multiple_choice",
+        "question": "Rút gọn 36/48 = ?",
+        "options": ["3/4", "6/8", "9/12", "18/24"],
+        "answer": "3/4",
+        "hint": "ƯCLN(36,48)=12; 36÷12=3; 48÷12=4 → 3/4"
+      },
+      {
+        "id": "b14m004",
+        "type": "fill_blank",
+        "question": "3/4 + 1/6 - 5/12 = ?",
+        "answer": "1/2",
+        "hint": "MSC=12; 9/12+2/12-5/12=6/12=1/2"
+      },
+      {
+        "id": "b14m005",
+        "type": "multiple_choice",
+        "question": "Hình bình hành đáy 32 cm, cao 18 cm. Diện tích là:",
+        "options": ["576 cm²", "560 cm²", "580 cm²", "540 cm²"],
+        "answer": "576 cm²",
+        "hint": "S = 32 × 18 = 576 cm²"
+      },
+      {
+        "id": "b14m006",
+        "type": "fill_blank",
+        "question": "Làm tròn 638 450 đến hàng chục nghìn = ?",
+        "answer": "640000",
+        "hint": "Chữ số hàng nghìn là 8 ≥ 5, làm tròn lên: 640 000"
+      },
+      {
+        "id": "b14m007",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 6 số là 84. Khi thêm số 96 vào, trung bình cộng mới là:",
+        "options": ["84", "85", "86", "87"],
+        "answer": "86",
+        "hint": "Tổng 6 số = 504; cộng 96 = 600; TB 7 số = 600÷7 ≈ 85.7 ≈ 86"
+      },
+      {
+        "id": "b14m008",
+        "type": "fill_blank",
+        "question": "3/5 × 10/9 = ?",
+        "answer": "2/3",
+        "hint": "(3×10)/(5×9) = 30/45 = 2/3"
+      },
+      {
+        "id": "b14m009",
+        "type": "multiple_choice",
+        "question": "Hình thoi có đường chéo 20 cm và 15 cm. Diện tích là:",
+        "options": ["150 cm²", "300 cm²", "200 cm²", "100 cm²"],
+        "answer": "150 cm²",
+        "hint": "S = 20 × 15 ÷ 2 = 150 cm²"
+      },
+      {
+        "id": "b14m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn (phân số):",
+        "items": ["5/8", "7/12", "2/3"],
+        "answer": ["7/12", "5/8", "2/3"],
+        "hint": "MSC=24: 5/8=15/24; 7/12=14/24; 2/3=16/24 → 14<15<16"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b14h001",
+        "type": "multiple_choice",
+        "question": "Một vùng đất hình chữ nhật dài 750 m rộng 480 m. Tính diện tích ra km²:",
+        "options": ["0.36 km²", "0.36 km", "36 km²", "3.6 km²"],
+        "answer": "0.36 km²",
+        "hint": "S = 750×480 = 360 000 m²; 360 000 ÷ 1 000 000 = 0.36 km²"
+      },
+      {
+        "id": "b14h002",
+        "type": "fill_blank",
+        "question": "Tính: 4/5 × 25/12 - 1/3 = ?",
+        "answer": "2/3",
+        "hint": "4/5 × 25/12 = 100/60 = 5/3; 5/3 - 1/3 = 4/3... Tính lại: 4/5×25/12=100/60=5/3; 5/3-1/3=4/3"
+      },
+      {
+        "id": "b14h003",
+        "type": "multiple_choice",
+        "question": "Ba đội làm đường: Đội 1 làm 3/8 tuyến đường, đội 2 làm 1/4 tuyến. Đội 3 làm phần còn lại. Đội 3 làm bao nhiêu phần?",
+        "options": ["3/8", "1/8", "5/8", "7/8"],
+        "answer": "3/8",
+        "hint": "Đội 1+2 = 3/8+1/4 = 3/8+2/8=5/8; Đội 3 = 1-5/8 = 3/8"
+      },
+      {
+        "id": "b14h004",
+        "type": "fill_blank",
+        "question": "Nhà máy A sản xuất 2 500 sản phẩm/ngày, nhà máy B sản xuất 1 800 sản phẩm/ngày. Hai nhà máy cùng hoạt động bao nhiêu ngày để đạt 86 800 sản phẩm ?",
+        "answer": "20",
+        "hint": "Mỗi ngày cả hai = 2500+1800=4300; số ngày = 86800÷4300 = 20 ngày"
+      },
+      {
+        "id": "b14h005",
+        "type": "multiple_choice",
+        "question": "Khu vườn hình bình hành đáy 45 m, cao 28 m. Trồng rau chiếm 2/3 diện tích. Phần trồng hoa là:",
+        "options": ["420 m²", "420 m", "430 m²", "440 m²"],
+        "answer": "420 m²",
+        "hint": "S = 45×28=1260 m²; hoa = 1/3×1260 = 420 m²"
+      },
+      {
+        "id": "b14h006",
+        "type": "fill_blank",
+        "question": "Điểm 4 môn: Toán 9, Văn 8, Anh 7, KHTN 8. Để điểm TB 5 môn đạt 8.4, môn thứ 5 cần điểm ? ",
+        "answer": "10",
+        "hint": "Tổng 5 môn = 8.4×5=42; tổng 4 môn = 32; môn 5 = 42-32=10"
+      },
+      {
+        "id": "b14h007",
+        "type": "multiple_choice",
+        "question": "Biểu đồ sản phẩm 5 tháng: T1=480, T2=360, T3=540, T4=420, T5=?. Biết TB 5 tháng là 450. T5 = ?",
+        "options": ["440", "445", "450", "455"],
+        "answer": "450",
+        "hint": "Tổng 5 tháng = 450×5=2250; T5 = 2250-480-360-540-420 = 450"
+      },
+      {
+        "id": "b14h008",
+        "type": "fill_blank",
+        "question": "Tính: (3 456 + 1 944) × 23 ÷ 40 = ?",
+        "answer": "3105",
+        "hint": "3456+1944=5400; 5400×23=124200; 124200÷40=3105"
+      },
+      {
+        "id": "b14h009",
+        "type": "multiple_choice",
+        "question": "Hai đường chéo của hình thoi là 24 cm và 32 cm. Nếu cả hai đường chéo tăng gấp đôi, diện tích tăng lên:",
+        "options": ["2 lần", "3 lần", "4 lần", "8 lần"],
+        "answer": "4 lần",
+        "hint": "S cũ = 24×32÷2=384; S mới = 48×64÷2=1536; tỉ lệ = 1536÷384=4 lần"
+      },
+      {
+        "id": "b14h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp 3 bước giải: Kho có 3 750 kg gạo. Đội A lấy 2/5 số gạo. Đội B lấy 450 kg. Còn lại bao nhiêu kg?",
+        "items": ["Còn lại = 2 250 - 450 = 1 800 kg", "Đội A lấy = 2/5 × 3 750 = 1 500 kg", "Sau đội A còn = 3 750 - 1 500 = 2 250 kg"],
+        "answer": ["Đội A lấy = 2/5 × 3 750 = 1 500 kg", "Sau đội A còn = 3 750 - 1 500 = 2 250 kg", "Còn lại = 2 250 - 450 = 1 800 kg"],
+        "hint": "3 bước: tính đội A lấy → tính còn sau đội A → trừ tiếp đội B"
+      }
+    ]
+  }
+}

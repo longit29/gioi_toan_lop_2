@@ -1,0 +1,45 @@
+{
+  "id": "tv05",
+  "title": "Từ đồng âm",
+  "icon": "🔊",
+  "color": "#00B894",
+  "bgColor": "#D8F5EE",
+  "levels": {
+    "easy": [
+      { "id": "tv05e001", "type": "multiple_choice", "question": "\"Ba\" trong \"số ba\" và \"ba\" trong \"ba tôi\" là từ gì?", "options": ["Từ đồng nghĩa", "Từ trái nghĩa", "Từ đồng âm", "Từ nhiều nghĩa"], "answer": "Từ đồng âm", "hint": "Phát âm giống nhau nhưng nghĩa hoàn toàn khác nhau" },
+      { "id": "tv05e002", "type": "fill_blank", "question": "\"Đường\" trong \"đường phèn\" và \"đường\" trong \"con đường\" là từ ___.", "answer": "đồng âm", "hint": "Cùng âm nhưng khác nghĩa hoàn toàn" },
+      { "id": "tv05e003", "type": "multiple_choice", "question": "Cặp từ nào là từ đồng âm?", "options": ["nhà/lều", "bàn (đồ vật)/bàn (thảo luận)", "đẹp/xấu", "to/lớn"], "answer": "bàn (đồ vật)/bàn (thảo luận)", "hint": "Bàn = cái bàn (đồ vật), bàn = thảo luận — cùng âm, khác nghĩa" },
+      { "id": "tv05e004", "type": "true_false", "question": "\"Sao\" trong \"ngôi sao\" và \"sao\" trong \"sao chép\" là từ đồng âm.", "answer": "true", "hint": "Ngôi sao = thiên thể; sao chép = copy — cùng âm, khác nghĩa" },
+      { "id": "tv05e005", "type": "multiple_choice", "question": "\"Cân\" nào là từ đồng âm?", "options": ["cân nặng và cân bằng", "cân và cân lượng", "cân đĩa và cân xách tay", "cân táo và cân thịt"], "answer": "cân nặng và cân bằng", "hint": "Cân (cân đo) và cân (thăng bằng) — khác nghĩa" },
+      { "id": "tv05e006", "type": "fill_blank", "question": "Từ \"kho\" trong \"kho lương thực\" và \"kho\" trong \"cá kho\" là từ ___.", "answer": "đồng âm", "hint": "Kho chứa đồ ≠ kho cá (cách nấu ăn)" },
+      { "id": "tv05e007", "type": "true_false", "question": "Từ đồng âm là từ viết giống nhau và nghĩa giống nhau.", "answer": "false", "hint": "Từ đồng âm: phát âm giống, nghĩa KHÁC nhau hoàn toàn" },
+      { "id": "tv05e008", "type": "multiple_choice", "question": "\"Trong\" nào là từ đồng âm?", "options": ["trong nhà và trong vắt", "trong này và trong kia", "trong lớp và trong phòng", "trong đó và trong đây"], "answer": "trong nhà và trong vắt", "hint": "Trong nhà = ở bên trong; trong vắt = trong suốt, không đục" },
+      { "id": "tv05e009", "type": "fill_blank", "question": "\"Cao\" trong \"người cao\" và \"cao\" trong \"cao su\" là từ ___.", "answer": "đồng âm", "hint": "Cao người = chiều cao; cao su = chất liệu (mủ cây)" },
+      { "id": "tv05e010", "type": "multiple_choice", "question": "Cặp nào KHÔNG phải từ đồng âm?", "options": ["đá (đá cầu) / đá (viên đá)", "hoa (bông hoa) / hoa (hoa mắt)", "chạy (chạy bộ) / chạy (máy chạy)", "nhanh / chậm"], "answer": "nhanh / chậm", "hint": "nhanh/chậm là từ trái nghĩa, không phải đồng âm" }
+    ],
+    "medium": [
+      { "id": "tv05m001", "type": "multiple_choice", "question": "Câu nào dùng từ đồng âm \"bàn\" đúng?", "options": ["Chúng tôi bàn bàn với nhau.", "Chúng tôi bàn kế hoạch trên chiếc bàn gỗ.", "Cái bàn bàn rất đẹp.", "Tôi bàn ngồi bàn."], "answer": "Chúng tôi bàn kế hoạch trên chiếc bàn gỗ.", "hint": "Bàn (thảo luận) và bàn (đồ vật) trong cùng 1 câu" },
+      { "id": "tv05m002", "type": "fill_blank", "question": "Giải thích 2 nghĩa của từ \"vàng\": vàng (kim loại) và vàng ___.", "answer": "màu vàng", "hint": "Vàng (kim loại quý) và vàng (màu sắc) — đồng âm" },
+      { "id": "tv05m003", "type": "multiple_choice", "question": "Câu đố: \"Tôi không phải người nhưng có thể đứng, không có chân nhưng có thể bước. Tôi là gì?\" — Từ nào là từ đồng âm trong câu đố?", "options": ["đứng", "bước", "người", "không"], "answer": "đứng", "hint": "Đứng (người đứng) và đứng (kim đồng hồ đứng) là đồng âm" },
+      { "id": "tv05m004", "type": "true_false", "question": "Câu \"Con ngựa đứng trên đồng\" chơi chữ với từ đồng âm \"đồng\" (cánh đồng) và \"đồng\" (kim loại).", "answer": "true", "hint": "Đây là câu đố chơi chữ nổi tiếng với từ đồng âm" },
+      { "id": "tv05m005", "type": "fill_blank", "question": "Đặt câu dùng 2 nghĩa của từ \"đường\": Cô ấy đi trên con ___ và mua túi ___ về.", "answer": "đường", "hint": "Đường 1 = con đường đi; đường 2 = đường ăn (sugar)" },
+      { "id": "tv05m006", "type": "multiple_choice", "question": "Câu đố về từ đồng âm: \"Vừa là con số, vừa gọi người thân\" — Đó là từ nào?", "options": ["một", "hai", "ba", "bốn"], "answer": "ba", "hint": "Ba = số 3 và ba = bố (cách gọi người cha)" },
+      { "id": "tv05m007", "type": "fill_blank", "question": "\"Mắt\" trong \"mắt người\" và \"mắt\" trong \"mắt lưới\" — Nghĩa của \"mắt lưới\" là ___.", "answer": "ô lưới", "hint": "Mắt lưới = các ô của tấm lưới (giống hình con mắt)" },
+      { "id": "tv05m008", "type": "multiple_choice", "question": "Cặp từ đồng âm nào hay gây nhầm lẫn nhất?", "options": ["nhà/nhà ở", "sao/sao chép", "đẹp/xinh", "to/nhỏ"], "answer": "sao/sao chép", "hint": "Sao (ngôi sao) và sao (copy) — dễ nhầm vì cùng viết" },
+      { "id": "tv05m009", "type": "true_false", "question": "\"Giá\" trong \"giá sách\" và \"giá cả\" là từ đồng âm.", "answer": "true", "hint": "Giá sách = kệ đựng sách; giá cả = giá tiền — cùng âm, khác nghĩa" },
+      { "id": "tv05m010", "type": "fill_blank", "question": "Từ \"la\" trong \"la hét\" và từ \"la\" trong \"nhạc la\" là ___.", "answer": "đồng âm", "hint": "La (kêu to) và la (nốt nhạc La) — cùng âm, khác nghĩa" }
+    ],
+    "hard": [
+      { "id": "tv05h001", "type": "multiple_choice", "question": "Câu chơi chữ \"Bà già đi chợ Cầu Đông / Bói xem một quẻ lấy chồng lợi chăng\" — từ đồng âm nào?", "options": ["già/chợ", "lợi (lợi ích) / lợi (lợi nướu răng)", "chồng/quẻ", "bói/xem"], "answer": "lợi (lợi ích) / lợi (lợi nướu răng)", "hint": "Câu thơ chơi chữ: lợi = có lợi hay lợi (nướu) bà già sắp rụng hết" },
+      { "id": "tv05h002", "type": "fill_blank", "question": "Giải thích câu đố: \"Con ngựa đá con ngựa đá, con ngựa đá không đá con ngựa.\" — Từ đồng âm là ___.", "answer": "đá", "hint": "Đá 1 = đá (đá bằng chân); đá 2 = đá (vật liệu cứng)" },
+      { "id": "tv05h003", "type": "multiple_choice", "question": "Câu nào dùng từ đồng âm sáng tạo nhất?", "options": ["Tôi sao chép bài.", "Bầu trời có nhiều ngôi sao.", "Sao chổi sao qua bầu trời đầy sao.", "Hôm nay có sao."], "answer": "Sao chổi sao qua bầu trời đầy sao.", "hint": "Dùng 2-3 nghĩa của 'sao' trong cùng 1 câu" },
+      { "id": "tv05h004", "type": "true_false", "question": "Trong tiếng Việt, từ đồng âm thường được dùng để chơi chữ trong thơ và câu đố.", "answer": "true", "hint": "Chơi chữ đồng âm là nghệ thuật ngôn ngữ phổ biến trong văn học Việt" },
+      { "id": "tv05h005", "type": "fill_blank", "question": "Tạo câu chơi chữ với \"bàn\": Chúng tôi ngồi ở ___ để ___ về dự án.", "answer": "bàn", "hint": "Bàn (đồ vật) và bàn (thảo luận) trong cùng câu" },
+      { "id": "tv05h006", "type": "multiple_choice", "question": "\"Đường\" nào là từ đồng âm?", "options": ["đường sắt/đường bộ", "đường trắng/đường vàng", "đường đời/con đường nhựa", "đường dài/đường ngắn"], "answer": "đường đời/con đường nhựa", "hint": "Đường đời = cuộc đời (nghĩa bóng); con đường nhựa = đường đi (nghĩa đen)" },
+      { "id": "tv05h007", "type": "fill_blank", "question": "Câu đố: \"Sinh ra đã có mặt rồi / Có tai không nghe, có lời không nói.\" Đó là ___.", "answer": "cái đồng hồ", "hint": "Mặt đồng hồ, tai (núm) đồng hồ — dùng từ nhiều nghĩa/đồng âm" },
+      { "id": "tv05h008", "type": "multiple_choice", "question": "Câu nào KHÔNG dùng từ đồng âm?", "options": ["Con sâu sâu vào trong lòng đất.", "Bầu trời xanh trong.", "Bàn bàn về chiếc bàn.", "Sao sao chép bầu trời đầy sao."], "answer": "Bầu trời xanh trong.", "hint": "Bầu trời xanh trong = không có từ đồng âm, chỉ mô tả thông thường" },
+      { "id": "tv05h009", "type": "drag_drop", "question": "Ghép từ đồng âm theo cặp nghĩa:", "items": ["bàn (đồ vật)", "sao (ngôi sao)", "bàn (thảo luận)", "sao (copy)"], "answer": ["bàn (đồ vật)", "bàn (thảo luận)", "sao (ngôi sao)", "sao (copy)"], "hint": "Ghép từng cặp đồng âm lại với nhau" },
+      { "id": "tv05h010", "type": "fill_blank", "question": "Viết câu chơi chữ với từ đồng âm \"ba\": Bố có ___ con, đó là ___ anh em.", "answer": "ba", "hint": "Ba (số 3) và ba (bố) trong cùng câu" }
+    ]
+  }
+}

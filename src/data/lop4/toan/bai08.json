@@ -1,0 +1,240 @@
+{
+  "id": "bai08",
+  "title": "Cộng và trừ phân số",
+  "icon": "🧮",
+  "color": "#FD79A8",
+  "bgColor": "#FFE0EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "b08e001",
+        "type": "multiple_choice",
+        "question": "1/5 + 2/5 = ?",
+        "options": ["3/10", "3/5", "2/5", "3/25"],
+        "answer": "3/5",
+        "hint": "Cùng mẫu số: cộng tử, giữ mẫu: 1+2=3, mẫu vẫn là 5 → 3/5"
+      },
+      {
+        "id": "b08e002",
+        "type": "fill_blank",
+        "question": "3/7 + 2/7 = ?",
+        "answer": "5/7",
+        "hint": "Cùng mẫu 7: tử 3+2=5 → 5/7"
+      },
+      {
+        "id": "b08e003",
+        "type": "multiple_choice",
+        "question": "5/8 - 2/8 = ?",
+        "options": ["3/8", "3/16", "7/8", "3/0"],
+        "answer": "3/8",
+        "hint": "Cùng mẫu 8: tử 5-2=3 → 3/8"
+      },
+      {
+        "id": "b08e004",
+        "type": "fill_blank",
+        "question": "7/9 - 4/9 = ?",
+        "answer": "3/9",
+        "hint": "Cùng mẫu 9: tử 7-4=3 → 3/9 (có thể rút gọn thành 1/3)"
+      },
+      {
+        "id": "b08e005",
+        "type": "true_false",
+        "question": "4/6 + 1/6 = 5/6.",
+        "answer": "true",
+        "hint": "Cùng mẫu 6: 4+1=5, mẫu vẫn là 6 → 5/6"
+      },
+      {
+        "id": "b08e006",
+        "type": "multiple_choice",
+        "question": "3/10 + 4/10 = ?",
+        "options": ["7/20", "7/10", "7/100", "12/10"],
+        "answer": "7/10",
+        "hint": "Cùng mẫu 10: 3+4=7 → 7/10"
+      },
+      {
+        "id": "b08e007",
+        "type": "fill_blank",
+        "question": "9/12 - 5/12 = ?",
+        "answer": "4/12",
+        "hint": "Cùng mẫu 12: 9-5=4 → 4/12 (= 1/3 khi rút gọn)"
+      },
+      {
+        "id": "b08e008",
+        "type": "true_false",
+        "question": "2/3 + 1/3 = 1.",
+        "answer": "true",
+        "hint": "2/3 + 1/3 = 3/3 = 1"
+      },
+      {
+        "id": "b08e009",
+        "type": "multiple_choice",
+        "question": "Bình ăn 2/8 cái bánh, Lan ăn 3/8 cái bánh. Hai bạn ăn tất cả mấy phần cái bánh?",
+        "options": ["1/8", "5/8", "5/16", "6/8"],
+        "answer": "5/8",
+        "hint": "2/8 + 3/8 = 5/8 cái bánh"
+      },
+      {
+        "id": "b08e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["1/5 + 2/5", "4/5 - 1/5", "2/5 + 2/5"],
+        "answer": ["1/5 + 2/5", "2/5 + 2/5", "4/5 - 1/5"],
+        "hint": "1/5+2/5=3/5; 4/5-1/5=3/5; 2/5+2/5=4/5 → 3/5=3/5 < 4/5"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b08m001",
+        "type": "multiple_choice",
+        "question": "1/3 + 1/4 = ?",
+        "options": ["2/7", "7/12", "2/12", "5/12"],
+        "answer": "7/12",
+        "hint": "Quy đồng: 1/3=4/12; 1/4=3/12; 4/12+3/12=7/12"
+      },
+      {
+        "id": "b08m002",
+        "type": "fill_blank",
+        "question": "3/4 + 1/6 = ?",
+        "answer": "11/12",
+        "hint": "MSC(4,6)=12; 3/4=9/12; 1/6=2/12; 9/12+2/12=11/12"
+      },
+      {
+        "id": "b08m003",
+        "type": "multiple_choice",
+        "question": "5/6 - 1/4 = ?",
+        "options": ["4/2", "7/12", "4/12", "1/2"],
+        "answer": "7/12",
+        "hint": "MSC(6,4)=12; 5/6=10/12; 1/4=3/12; 10/12-3/12=7/12"
+      },
+      {
+        "id": "b08m004",
+        "type": "fill_blank",
+        "question": "2/3 - 1/5 = ?",
+        "answer": "7/15",
+        "hint": "MSC(3,5)=15; 2/3=10/15; 1/5=3/15; 10/15-3/15=7/15"
+      },
+      {
+        "id": "b08m005",
+        "type": "true_false",
+        "question": "3/5 + 1/3 = 14/15.",
+        "answer": "true",
+        "hint": "MSC(5,3)=15; 3/5=9/15; 1/3=5/15; 9/15+5/15=14/15"
+      },
+      {
+        "id": "b08m006",
+        "type": "multiple_choice",
+        "question": "7/8 - 2/3 = ?",
+        "options": ["5/24", "5/5", "5/8", "5/6"],
+        "answer": "5/24",
+        "hint": "MSC(8,3)=24; 7/8=21/24; 2/3=16/24; 21/24-16/24=5/24"
+      },
+      {
+        "id": "b08m007",
+        "type": "fill_blank",
+        "question": "1/2 + 1/3 + 1/6 = ?",
+        "answer": "1",
+        "hint": "MSC=6; 1/2=3/6; 1/3=2/6; 1/6=1/6; 3/6+2/6+1/6=6/6=1"
+      },
+      {
+        "id": "b08m008",
+        "type": "multiple_choice",
+        "question": "Nam đọc 2/5 cuốn sách, Hà đọc 1/3 cuốn sách. Cả hai đọc được mấy phần cuốn sách?",
+        "options": ["3/8", "11/15", "3/15", "11/8"],
+        "answer": "11/15",
+        "hint": "MSC(5,3)=15; 2/5=6/15; 1/3=5/15; 6/15+5/15=11/15"
+      },
+      {
+        "id": "b08m009",
+        "type": "fill_blank",
+        "question": "Tính: 5/6 - 3/4 = ?",
+        "answer": "1/12",
+        "hint": "MSC(6,4)=12; 5/6=10/12; 3/4=9/12; 10/12-9/12=1/12"
+      },
+      {
+        "id": "b08m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp đúng thứ tự tính 2/3 + 1/4:",
+        "items": ["2/3 = 8/12; 1/4 = 3/12", "MSC(3,4) = 12", "8/12 + 3/12 = 11/12"],
+        "answer": ["MSC(3,4) = 12", "2/3 = 8/12; 1/4 = 3/12", "8/12 + 3/12 = 11/12"],
+        "hint": "Để cộng hai phân số khác mẫu: tìm MSC, quy đồng, rồi cộng"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b08h001",
+        "type": "multiple_choice",
+        "question": "Tính: 5/6 + 3/4 - 2/3 = ?",
+        "options": ["5/4", "13/12", "11/12", "7/12"],
+        "answer": "13/12",
+        "hint": "MSC=12; 5/6=10/12; 3/4=9/12; 2/3=8/12; 10+9-8=11 → 11/12... Tính lại: 10/12+9/12=19/12; 19/12-8/12=11/12"
+      },
+      {
+        "id": "b08h002",
+        "type": "fill_blank",
+        "question": "Hộp kẹo có 2/3 kg kẹo cam và 1/4 kg kẹo chanh. Tổng số kẹo là ?",
+        "answer": "11/12",
+        "hint": "2/3 + 1/4 = 8/12 + 3/12 = 11/12 kg"
+      },
+      {
+        "id": "b08h003",
+        "type": "multiple_choice",
+        "question": "An đọc 3/7 cuốn sách. Hỏi còn lại mấy phần cuốn sách chưa đọc?",
+        "options": ["3/7", "4/7", "7/7", "1/7"],
+        "answer": "4/7",
+        "hint": "Chưa đọc = 1 - 3/7 = 7/7 - 3/7 = 4/7"
+      },
+      {
+        "id": "b08h004",
+        "type": "fill_blank",
+        "question": "Tính: 3/5 + 7/10 - 1/2 = ?",
+        "answer": "4/5",
+        "hint": "MSC=10; 3/5=6/10; 7/10=7/10; 1/2=5/10; 6+7-5=8 → 8/10 = 4/5"
+      },
+      {
+        "id": "b08h005",
+        "type": "true_false",
+        "question": "7/9 - 1/3 - 1/9 = 1/3.",
+        "answer": "true",
+        "hint": "MSC=9; 7/9-3/9-1/9 = 3/9 = 1/3"
+      },
+      {
+        "id": "b08h006",
+        "type": "multiple_choice",
+        "question": "Bể nước đầy 4/5. Sau khi dùng đi 1/3 bể, còn lại mấy phần?",
+        "options": ["7/15", "3/5", "1/2", "2/15"],
+        "answer": "7/15",
+        "hint": "4/5 - 1/3 = 12/15 - 5/15 = 7/15"
+      },
+      {
+        "id": "b08h007",
+        "type": "fill_blank",
+        "question": "Tìm x: x + 3/8 = 7/8. x = ?",
+        "answer": "4/8",
+        "hint": "x = 7/8 - 3/8 = 4/8 (= 1/2)"
+      },
+      {
+        "id": "b08h008",
+        "type": "multiple_choice",
+        "question": "Quãng đường từ nhà đến trường: sáng đi 2/5 quãng đường đầu, trưa đi thêm 1/4 quãng đường. Còn lại bao nhiêu phần?",
+        "options": ["7/20", "3/20", "13/20", "7/9"],
+        "answer": "7/20",
+        "hint": "Đã đi = 2/5 + 1/4 = 8/20 + 5/20 = 13/20; còn lại = 1 - 13/20 = 7/20"
+      },
+      {
+        "id": "b08h009",
+        "type": "fill_blank",
+        "question": "Tính: (5/6 - 1/4) + 1/3 = ?",
+        "answer": "11/12",
+        "hint": "5/6-1/4=10/12-3/12=7/12; 7/12+1/3=7/12+4/12=11/12"
+      },
+      {
+        "id": "b08h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước giải: Lan đọc được 2/5 cuốn sách. Hoa đọc nhiều hơn Lan 1/4 cuốn. Hai bạn đọc được bao nhiêu phần cuốn sách?",
+        "items": ["Tổng = 2/5 + 13/20 = 8/20 + 13/20 = 21/20", "Hoa đọc = 2/5 + 1/4 = 8/20 + 5/20 = 13/20", "Đọc đề, xác định phân số của Lan và tính Hoa"],
+        "answer": ["Đọc đề, xác định phân số của Lan và tính Hoa", "Hoa đọc = 2/5 + 1/4 = 8/20 + 5/20 = 13/20", "Tổng = 2/5 + 13/20 = 8/20 + 13/20 = 21/20"],
+        "hint": "Tìm số phần Hoa đọc trước, sau đó cộng với số phần Lan đọc"
+      }
+    ]
+  }
+}

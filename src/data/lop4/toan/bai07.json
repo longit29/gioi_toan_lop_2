@@ -1,0 +1,240 @@
+{
+  "id": "bai07",
+  "title": "Phân số cơ bản",
+  "icon": "🍕",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b07e001",
+        "type": "multiple_choice",
+        "question": "Trong phân số 3/5, tử số là:",
+        "options": ["5", "3", "8", "2"],
+        "answer": "3",
+        "hint": "Phân số 3/5: tử số là số ở trên vạch gạch = 3"
+      },
+      {
+        "id": "b07e002",
+        "type": "fill_blank",
+        "question": "Trong phân số 7/9, mẫu số là ?",
+        "answer": "9",
+        "hint": "Phân số 7/9: mẫu số là số ở dưới vạch gạch = 9"
+      },
+      {
+        "id": "b07e003",
+        "type": "multiple_choice",
+        "question": "Phân số nào biểu thị 2 phần trong 3 phần bằng nhau?",
+        "options": ["3/2", "2/3", "1/3", "2/5"],
+        "answer": "2/3",
+        "hint": "Lấy 2 trong 3 phần bằng nhau → viết 2/3 (tử=2, mẫu=3)"
+      },
+      {
+        "id": "b07e004",
+        "type": "true_false",
+        "question": "Phân số 4/8 bằng 1/2.",
+        "answer": "true",
+        "hint": "4/8 = (4÷4)/(8÷4) = 1/2"
+      },
+      {
+        "id": "b07e005",
+        "type": "fill_blank",
+        "question": "Cắt bánh thành 6 phần bằng nhau, ăn 4 phần. Phần đã ăn là phân số ?",
+        "answer": "4/6",
+        "hint": "Ăn 4 trong 6 phần → phân số là 4/6"
+      },
+      {
+        "id": "b07e006",
+        "type": "multiple_choice",
+        "question": "Phân số 3/4 đọc là:",
+        "options": ["ba nhân bốn", "ba cộng bốn", "ba phần tư", "ba chia bốn"],
+        "answer": "ba phần tư",
+        "hint": "Đọc tử trước, mẫu sau với chữ 'phần': 3/4 = ba phần tư"
+      },
+      {
+        "id": "b07e007",
+        "type": "true_false",
+        "question": "Phân số có tử số bằng mẫu số thì bằng 1.",
+        "answer": "true",
+        "hint": "Ví dụ 5/5 = 1, 8/8 = 1. Mọi phân số tử = mẫu đều bằng 1"
+      },
+      {
+        "id": "b07e008",
+        "type": "fill_blank",
+        "question": "Phân số 1/2 được viết dưới dạng: tử số là 1, mẫu số là ?",
+        "answer": "2",
+        "hint": "1/2: tử = 1, mẫu = 2"
+      },
+      {
+        "id": "b07e009",
+        "type": "multiple_choice",
+        "question": "Phân số nào nhỏ hơn 1?",
+        "options": ["5/4", "7/7", "3/3", "2/5"],
+        "answer": "2/5",
+        "hint": "Phân số nhỏ hơn 1 khi tử số < mẫu số: 2 < 5 nên 2/5 < 1"
+      },
+      {
+        "id": "b07e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp phân số từ nhỏ đến lớn (cùng mẫu số 8):",
+        "items": ["5/8", "3/8", "7/8"],
+        "answer": ["3/8", "5/8", "7/8"],
+        "hint": "Phân số cùng mẫu: so sánh tử số. 3 < 5 < 7 nên 3/8 < 5/8 < 7/8"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b07m001",
+        "type": "multiple_choice",
+        "question": "Rút gọn phân số 12/16 ta được:",
+        "options": ["3/4", "6/8", "4/5", "2/3"],
+        "answer": "3/4",
+        "hint": "ƯCLN(12,16)=4; 12÷4=3, 16÷4=4 → 3/4"
+      },
+      {
+        "id": "b07m002",
+        "type": "fill_blank",
+        "question": "Rút gọn 18/24 = ?",
+        "answer": "3/4",
+        "hint": "ƯCLN(18,24)=6; 18÷6=3, 24÷6=4 → 3/4"
+      },
+      {
+        "id": "b07m003",
+        "type": "multiple_choice",
+        "question": "Quy đồng mẫu số hai phân số 1/3 và 1/4 ta được:",
+        "options": ["4/12 và 3/12", "2/6 và 2/8", "3/12 và 4/12", "1/12 và 1/12"],
+        "answer": "4/12 và 3/12",
+        "hint": "MSC(3,4)=12; 1/3=4/12; 1/4=3/12"
+      },
+      {
+        "id": "b07m004",
+        "type": "fill_blank",
+        "question": "Quy đồng mẫu số 2/5 và 3/4. Phân số 2/5 sau quy đồng là ?",
+        "answer": "8/20",
+        "hint": "MSC(5,4)=20; 2/5 = 8/20; 3/4 = 15/20"
+      },
+      {
+        "id": "b07m005",
+        "type": "true_false",
+        "question": "3/5 > 2/5.",
+        "answer": "true",
+        "hint": "Cùng mẫu số 5, so sánh tử: 3 > 2 nên 3/5 > 2/5"
+      },
+      {
+        "id": "b07m006",
+        "type": "multiple_choice",
+        "question": "So sánh 3/4 và 2/3:",
+        "options": ["3/4 < 2/3", "3/4 = 2/3", "3/4 > 2/3", "Không thể so sánh"],
+        "answer": "3/4 > 2/3",
+        "hint": "Quy đồng: 3/4=9/12, 2/3=8/12. 9/12 > 8/12 nên 3/4 > 2/3"
+      },
+      {
+        "id": "b07m007",
+        "type": "fill_blank",
+        "question": "Rút gọn 30/45 = ?",
+        "answer": "2/3",
+        "hint": "ƯCLN(30,45)=15; 30÷15=2, 45÷15=3 → 2/3"
+      },
+      {
+        "id": "b07m008",
+        "type": "multiple_choice",
+        "question": "Hai phân số bằng nhau trong các cặp sau là:",
+        "options": ["1/2 và 2/3", "3/4 và 6/8", "2/3 và 4/7", "5/6 và 6/7"],
+        "answer": "3/4 và 6/8",
+        "hint": "3/4 = 6/8 vì 3×8 = 4×6 = 24 (tích chéo bằng nhau)"
+      },
+      {
+        "id": "b07m009",
+        "type": "fill_blank",
+        "question": "Tìm x: 4/x = 2/7. x = ?",
+        "answer": "14",
+        "hint": "4/x = 2/7 → 4×7 = 2×x → 28 = 2x → x = 14"
+      },
+      {
+        "id": "b07m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp phân số từ nhỏ đến lớn:",
+        "items": ["3/4", "5/6", "2/3"],
+        "answer": ["2/3", "3/4", "5/6"],
+        "hint": "Quy đồng mẫu 12: 2/3=8/12; 3/4=9/12; 5/6=10/12 → 8/12 < 9/12 < 10/12"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b07h001",
+        "type": "multiple_choice",
+        "question": "Phân số nào bằng 4/5?",
+        "options": ["8/10", "12/14", "16/25", "20/30"],
+        "answer": "8/10",
+        "hint": "4/5 = 8/10 (nhân cả tử và mẫu với 2)"
+      },
+      {
+        "id": "b07h002",
+        "type": "fill_blank",
+        "question": "Tìm phân số bằng 3/7 có mẫu số là 35. Tử số là ?",
+        "answer": "15",
+        "hint": "35 ÷ 7 = 5; tử mới = 3 × 5 = 15 → phân số là 15/35"
+      },
+      {
+        "id": "b07h003",
+        "type": "multiple_choice",
+        "question": "So sánh 5/7 và 7/9:",
+        "options": ["5/7 > 7/9", "5/7 = 7/9", "5/7 < 7/9", "Không so sánh được"],
+        "answer": "5/7 < 7/9",
+        "hint": "Quy đồng: 5/7=45/63; 7/9=49/63. 45 < 49 nên 5/7 < 7/9"
+      },
+      {
+        "id": "b07h004",
+        "type": "fill_blank",
+        "question": "Rút gọn 84/120 = ?",
+        "answer": "7/10",
+        "hint": "ƯCLN(84,120)=12; 84÷12=7; 120÷12=10 → 7/10"
+      },
+      {
+        "id": "b07h005",
+        "type": "true_false",
+        "question": "3/5 là phân số tối giản.",
+        "answer": "true",
+        "hint": "ƯCLN(3,5)=1 → 3/5 đã là phân số tối giản"
+      },
+      {
+        "id": "b07h006",
+        "type": "multiple_choice",
+        "question": "Trong các phân số sau, phân số nào KHÔNG phải phân số tối giản?",
+        "options": ["3/7", "5/9", "6/8", "4/11"],
+        "answer": "6/8",
+        "hint": "ƯCLN(6,8)=2 ≠ 1, nên 6/8 chưa là phân số tối giản"
+      },
+      {
+        "id": "b07h007",
+        "type": "fill_blank",
+        "question": "Sắp xếp 5/6, 7/8, 11/12 từ nhỏ đến lớn. Số nhỏ nhất là phân số ?",
+        "answer": "5/6",
+        "hint": "Quy đồng mẫu 24: 5/6=20/24; 7/8=21/24; 11/12=22/24. Nhỏ nhất là 20/24 = 5/6"
+      },
+      {
+        "id": "b07h008",
+        "type": "multiple_choice",
+        "question": "Tìm x: x/5 = 12/15. x = ?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "4",
+        "hint": "12/15 = 4/5 (rút gọn), nên x = 4"
+      },
+      {
+        "id": "b07h009",
+        "type": "fill_blank",
+        "question": "Một đoạn dây dài 80 cm. Cắt đi 3/8 đoạn dây. Chiều dài còn lại là ?",
+        "answer": "50",
+        "hint": "Cắt đi 3/8 × 80 = 30 cm; còn lại = 80 - 30 = 50 cm"
+      },
+      {
+        "id": "b07h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["7/12", "3/4", "5/8"],
+        "answer": ["7/12", "5/8", "3/4"],
+        "hint": "Quy đồng mẫu 24: 7/12=14/24; 5/8=15/24; 3/4=18/24 → 14<15<18"
+      }
+    ]
+  }
+}

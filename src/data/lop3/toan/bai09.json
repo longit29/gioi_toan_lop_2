@@ -1,0 +1,45 @@
+{
+  "id": "bai09",
+  "title": "Hình học",
+  "icon": "🔷",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF5D8",
+  "levels": {
+    "easy": [
+      {"id": "b09e001", "type": "multiple_choice", "question": "Góc vuông là góc có số đo bằng bao nhiêu độ?", "options": ["45 độ", "90 độ", "120 độ", "180 độ"], "answer": "90 độ", "hint": "Góc vuông = 90°"},
+      {"id": "b09e002", "type": "multiple_choice", "question": "Góc nhọn là góc như thế nào?", "options": ["Bằng 90 độ", "Lớn hơn 90 độ", "Nhỏ hơn 90 độ", "Bằng 180 độ"], "answer": "Nhỏ hơn 90 độ", "hint": "Góc nhọn < 90°"},
+      {"id": "b09e003", "type": "multiple_choice", "question": "Chu vi hình vuông cạnh 5 cm là bao nhiêu?", "options": ["10 cm", "15 cm", "20 cm", "25 cm"], "answer": "20 cm", "hint": "Chu vi hình vuông = 4 × cạnh = 4 × 5 = 20 cm"},
+      {"id": "b09e004", "type": "multiple_choice", "question": "Hình chữ nhật có chiều dài 8 cm, chiều rộng 3 cm. Chu vi là bao nhiêu?", "options": ["11 cm", "22 cm", "24 cm", "32 cm"], "answer": "22 cm", "hint": "Chu vi = (dài + rộng) × 2 = (8 + 3) × 2 = 22 cm"},
+      {"id": "b09e005", "type": "multiple_choice", "question": "Góc tù là góc như thế nào?", "options": ["Bằng 90 độ", "Nhỏ hơn 90 độ", "Lớn hơn 90 độ", "Bằng 0 độ"], "answer": "Lớn hơn 90 độ", "hint": "Góc tù > 90°"},
+      {"id": "b09e006", "type": "fill_blank", "question": "Hình vuông có cạnh 6 cm. Chu vi = ? cm", "answer": "24", "hint": "Chu vi = 4 × 6 = 24 cm"},
+      {"id": "b09e007", "type": "fill_blank", "question": "Hình chữ nhật dài 10 cm, rộng 4 cm. Chu vi = ? cm", "answer": "28", "hint": "Chu vi = (10 + 4) × 2 = 28 cm"},
+      {"id": "b09e008", "type": "fill_blank", "question": "Hình vuông có chu vi 36 cm. Cạnh dài ? cm", "answer": "9", "hint": "Cạnh = chu vi ÷ 4 = 36 ÷ 4 = 9 cm"},
+      {"id": "b09e009", "type": "true_false", "question": "Hình vuông có 4 cạnh bằng nhau.", "answer": "true", "hint": "Hình vuông có 4 cạnh đều bằng nhau"},
+      {"id": "b09e010", "type": "drag_drop", "question": "Sắp xếp các góc theo thứ tự từ nhỏ đến lớn:", "items": ["Góc tù", "Góc nhọn", "Góc vuông"], "answer": ["Góc nhọn", "Góc vuông", "Góc tù"], "hint": "Góc nhọn < 90° < Góc vuông = 90° < Góc tù"}
+    ],
+    "medium": [
+      {"id": "b09m001", "type": "multiple_choice", "question": "Hình chữ nhật có chiều dài 12 cm, chiều rộng 5 cm. Chu vi là bao nhiêu?", "options": ["17 cm", "34 cm", "60 cm", "24 cm"], "answer": "34 cm", "hint": "Chu vi = (12 + 5) × 2 = 34 cm"},
+      {"id": "b09m002", "type": "multiple_choice", "question": "Hình vuông có chu vi 48 cm. Cạnh của hình vuông dài bao nhiêu?", "options": ["8 cm", "10 cm", "12 cm", "16 cm"], "answer": "12 cm", "hint": "Cạnh = 48 ÷ 4 = 12 cm"},
+      {"id": "b09m003", "type": "multiple_choice", "question": "Hình chữ nhật có chu vi 30 cm, chiều dài 9 cm. Chiều rộng là bao nhiêu?", "options": ["6 cm", "7 cm", "8 cm", "21 cm"], "answer": "6 cm", "hint": "Nửa chu vi = 15 cm; chiều rộng = 15 - 9 = 6 cm"},
+      {"id": "b09m004", "type": "multiple_choice", "question": "Góc nào xuất hiện ở góc tờ giấy?", "options": ["Góc nhọn", "Góc vuông", "Góc tù", "Không có góc"], "answer": "Góc vuông", "hint": "Góc ở 4 góc tờ giấy là góc vuông (90°)"},
+      {"id": "b09m005", "type": "multiple_choice", "question": "Hình vuông có cạnh 7 cm. Chu vi là bao nhiêu?", "options": ["14 cm", "21 cm", "28 cm", "49 cm"], "answer": "28 cm", "hint": "Chu vi = 4 × 7 = 28 cm"},
+      {"id": "b09m006", "type": "fill_blank", "question": "Hình chữ nhật dài 15 cm, rộng 6 cm. Chu vi = ? cm", "answer": "42", "hint": "Chu vi = (15 + 6) × 2 = 42 cm"},
+      {"id": "b09m007", "type": "fill_blank", "question": "Hình vuông có cạnh 9 cm. Chu vi = ? cm", "answer": "36", "hint": "Chu vi = 4 × 9 = 36 cm"},
+      {"id": "b09m008", "type": "fill_blank", "question": "Hình chữ nhật có chu vi 40 cm, chiều dài 12 cm. Chiều rộng = ? cm", "answer": "8", "hint": "Nửa chu vi = 20 cm; chiều rộng = 20 - 12 = 8 cm"},
+      {"id": "b09m009", "type": "true_false", "question": "Hình chữ nhật có 2 cặp cạnh đối nhau bằng nhau.", "answer": "true", "hint": "Hình chữ nhật: 2 chiều dài bằng nhau, 2 chiều rộng bằng nhau"},
+      {"id": "b09m010", "type": "drag_drop", "question": "Sắp xếp theo chu vi từ nhỏ đến lớn:", "items": ["Hình vuông cạnh 6 cm", "Hình chữ nhật 4×3 cm", "Hình vuông cạnh 5 cm"], "answer": ["Hình chữ nhật 4×3 cm", "Hình vuông cạnh 5 cm", "Hình vuông cạnh 6 cm"], "hint": "4×3: cv=14; cạnh 5: cv=20; cạnh 6: cv=24"}
+    ],
+    "hard": [
+      {"id": "b09h001", "type": "multiple_choice", "question": "Một hình chữ nhật có chiều dài gấp đôi chiều rộng, chiều rộng 5 cm. Chu vi là bao nhiêu?", "options": ["20 cm", "25 cm", "30 cm", "40 cm"], "answer": "30 cm", "hint": "Dài = 2×5 = 10 cm; chu vi = (10+5)×2 = 30 cm"},
+      {"id": "b09h002", "type": "multiple_choice", "question": "Chu vi hình chữ nhật là 36 cm. Chiều dài 11 cm. Chiều rộng là bao nhiêu?", "options": ["5 cm", "6 cm", "7 cm", "8 cm"], "answer": "7 cm", "hint": "Nửa chu vi = 18 cm; chiều rộng = 18 - 11 = 7 cm"},
+      {"id": "b09h003", "type": "multiple_choice", "question": "Hai hình vuông A (cạnh 4 cm) và B (cạnh 6 cm). Tổng chu vi là bao nhiêu?", "options": ["20 cm", "40 cm", "36 cm", "10 cm"], "answer": "40 cm", "hint": "Chu vi A = 4×4 = 16; chu vi B = 4×6 = 24; tổng = 40 cm"},
+      {"id": "b09h004", "type": "multiple_choice", "question": "Hình chữ nhật có chiều rộng 7 cm, chiều dài hơn chiều rộng 4 cm. Chu vi là bao nhiêu?", "options": ["32 cm", "36 cm", "28 cm", "42 cm"], "answer": "36 cm", "hint": "Dài = 7+4 = 11 cm; chu vi = (11+7)×2 = 36 cm"},
+      {"id": "b09h005", "type": "multiple_choice", "question": "Người ta dùng 52 cm dây để làm khung hình chữ nhật chiều dài 15 cm. Chiều rộng là bao nhiêu?", "options": ["10 cm", "11 cm", "12 cm", "13 cm"], "answer": "11 cm", "hint": "Nửa chu vi = 26 cm; chiều rộng = 26 - 15 = 11 cm"},
+      {"id": "b09h006", "type": "fill_blank", "question": "Hình chữ nhật dài 13 cm, rộng 7 cm. Chu vi = ? cm", "answer": "40", "hint": "Chu vi = (13 + 7) × 2 = 40 cm"},
+      {"id": "b09h007", "type": "fill_blank", "question": "Hình vuông có chu vi 52 cm. Cạnh = ? cm", "answer": "13", "hint": "Cạnh = 52 ÷ 4 = 13 cm"},
+      {"id": "b09h008", "type": "fill_blank", "question": "Hình chữ nhật có dài 20 cm, rộng bằng một nửa chiều dài. Chu vi = ? cm", "answer": "60", "hint": "Rộng = 20÷2 = 10 cm; chu vi = (20+10)×2 = 60 cm"},
+      {"id": "b09h009", "type": "true_false", "question": "Chu vi hình chữ nhật dài 8 cm, rộng 5 cm là 26 cm.", "answer": "true", "hint": "Chu vi = (8 + 5) × 2 = 26 cm"},
+      {"id": "b09h010", "type": "drag_drop", "question": "Sắp xếp hình theo chu vi từ lớn đến nhỏ:", "items": ["Hình vuông cạnh 8 cm", "Hình chữ nhật 10×5 cm", "Hình vuông cạnh 7 cm", "Hình chữ nhật 9×6 cm"], "answer": ["Hình chữ nhật 9×6 cm", "Hình vuông cạnh 8 cm", "Hình chữ nhật 10×5 cm", "Hình vuông cạnh 7 cm"], "hint": "9×6: cv=30; cạnh 8: cv=32; 10×5: cv=30; cạnh 7: cv=28 → 32, 30, 30, 28"}
+    ]
+  }
+}

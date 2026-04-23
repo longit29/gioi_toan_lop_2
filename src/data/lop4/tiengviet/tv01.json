@@ -1,0 +1,271 @@
+{
+  "id": "tv01",
+  "title": "Mở rộng vốn từ: thiên nhiên",
+  "icon": "🌿",
+  "color": "#00B894",
+  "bgColor": "#D8F5EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv01e001",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây chỉ hiện tượng thiên nhiên?",
+        "options": ["mưa", "bánh mì", "xe đạp", "quyển sách"],
+        "answer": "mưa",
+        "hint": "Hiện tượng thiên nhiên là những gì xảy ra trong tự nhiên như mưa, gió, sấm chớp."
+      },
+      {
+        "id": "tv01e002",
+        "type": "true_false",
+        "question": "\"Núi\", \"sông\", \"biển\" đều là các từ chỉ địa hình thiên nhiên.",
+        "answer": "true",
+        "hint": "Núi, sông, biển là các dạng địa hình có trong tự nhiên."
+      },
+      {
+        "id": "tv01e003",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây chỉ cây cối?",
+        "options": ["bướm", "tre", "suối", "mây"],
+        "answer": "tre",
+        "hint": "Tre là loài cây thân gỗ, thường mọc thành bụi ở làng quê Việt Nam."
+      },
+      {
+        "id": "tv01e004",
+        "type": "true_false",
+        "question": "\"Cầu vồng\" là hiện tượng thiên nhiên xuất hiện sau cơn mưa.",
+        "answer": "true",
+        "hint": "Cầu vồng xuất hiện khi ánh sáng mặt trời chiếu qua các giọt nước sau mưa."
+      },
+      {
+        "id": "tv01e005",
+        "type": "multiple_choice",
+        "question": "Trong các từ sau, từ nào KHÔNG phải là tên loài động vật sống trong thiên nhiên?",
+        "options": ["hổ", "voi", "chó nhà", "hươu"],
+        "answer": "chó nhà",
+        "hint": "Chó nhà là động vật được nuôi trong gia đình, không phải động vật hoang dã."
+      },
+      {
+        "id": "tv01e006",
+        "type": "fill_blank",
+        "question": "Điền từ còn thiếu: \"Buổi sáng, những giọt ___ long lanh trên lá cây.\"",
+        "answer": "sương",
+        "hint": "Đây là những giọt nước nhỏ đọng trên lá cây vào buổi sáng sớm."
+      },
+      {
+        "id": "tv01e007",
+        "type": "multiple_choice",
+        "question": "Từ nào miêu tả âm thanh của thiên nhiên?",
+        "options": ["tiếng sóng biển", "tiếng còi xe", "tiếng nhạc cụ", "tiếng máy móc"],
+        "answer": "tiếng sóng biển",
+        "hint": "Tiếng sóng biển là âm thanh do thiên nhiên tạo ra."
+      },
+      {
+        "id": "tv01e008",
+        "type": "true_false",
+        "question": "\"Lá vàng rơi\" là hình ảnh thiên nhiên thường thấy vào mùa thu.",
+        "answer": "true",
+        "hint": "Mùa thu, lá cây chuyển vàng và rụng xuống."
+      },
+      {
+        "id": "tv01e009",
+        "type": "multiple_choice",
+        "question": "Chọn từ chỉ loài hoa trong thiên nhiên:",
+        "options": ["hoa sen", "hoa giấy", "hoa vải", "hoa nhựa"],
+        "answer": "hoa sen",
+        "hint": "Hoa sen là loài hoa thật, mọc dưới nước."
+      },
+      {
+        "id": "tv01e010",
+        "type": "fill_blank",
+        "question": "\"___ xanh, nước biếc\" — điền từ chỉ địa hình tự nhiên vào chỗ trống.",
+        "answer": "núi",
+        "hint": "Đây là từ chỉ địa hình cao, nhọn, thường có màu xanh khi nhìn từ xa."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv01m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng từ về thiên nhiên ĐÚNG nghĩa nhất?",
+        "options": [
+          "Cơn bão thổi làm cây cối rạp xuống.",
+          "Con bão chạy rất nhanh trên đường.",
+          "Cái bão rất đẹp và dễ thương.",
+          "Bão học bài rất chăm chỉ."
+        ],
+        "answer": "Cơn bão thổi làm cây cối rạp xuống.",
+        "hint": "\"Bão\" là hiện tượng thời tiết, dùng kèm từ \"cơn\" và các động từ như thổi, gây ra..."
+      },
+      {
+        "id": "tv01m002",
+        "type": "fill_blank",
+        "question": "Điền từ đúng: \"Mặt trời ___ dần sau rặng núi phía tây.\"",
+        "answer": "lặn",
+        "hint": "Buổi chiều, mặt trời đi xuống dưới đường chân trời — gọi là gì?"
+      },
+      {
+        "id": "tv01m003",
+        "type": "multiple_choice",
+        "question": "Từ \"xanh\" trong cụm từ nào nói về màu sắc của thiên nhiên?",
+        "options": ["trời xanh", "xanh mặt", "xanh chín", "xanh bảng"],
+        "answer": "trời xanh",
+        "hint": "\"Trời xanh\" miêu tả màu sắc của bầu trời trong tự nhiên."
+      },
+      {
+        "id": "tv01m004",
+        "type": "true_false",
+        "question": "Từ \"rừng\" và từ \"vườn\" đều chỉ nơi có nhiều cây cối, nhưng \"rừng\" lớn hơn và hoang dã hơn.",
+        "answer": "true",
+        "hint": "Rừng là khu vực cây cối tự nhiên rộng lớn, vườn là nơi con người trồng và chăm sóc."
+      },
+      {
+        "id": "tv01m005",
+        "type": "fill_blank",
+        "question": "Chọn từ đúng điền vào: \"Đêm hôm qua, ___ sấm sét làm mọi người giật mình.\" (cơn / con / cái)",
+        "answer": "cơn",
+        "hint": "Sấm sét, mưa, bão đều dùng với từ \"cơn\" — đây là từ chỉ đơn vị sự việc thiên nhiên."
+      },
+      {
+        "id": "tv01m006",
+        "type": "multiple_choice",
+        "question": "Câu nào có từ thiên nhiên được dùng theo nghĩa bóng (không phải nghĩa đen)?",
+        "options": [
+          "Lòng em như biển rộng bao la.",
+          "Con thuyền đang đi trên biển.",
+          "Biển có nhiều loài cá.",
+          "Sóng biển vỗ bờ rì rào."
+        ],
+        "answer": "Lòng em như biển rộng bao la.",
+        "hint": "Nghĩa bóng là dùng từ để ví von, so sánh, không nói về thứ đó thật sự."
+      },
+      {
+        "id": "tv01m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ sau để tạo thành câu miêu tả thiên nhiên đúng: [rực rỡ] [mặt trời] [buổi sáng] [chiếu sáng]",
+        "items": ["rực rỡ", "mặt trời", "buổi sáng", "chiếu sáng"],
+        "answer": ["buổi sáng", "mặt trời", "chiếu sáng", "rực rỡ"],
+        "hint": "Sắp xếp theo thứ tự: thời gian — chủ thể — hành động — trạng thái."
+      },
+      {
+        "id": "tv01m008",
+        "type": "multiple_choice",
+        "question": "Từ nào CÙNG nghĩa với \"rừng nhiệt đới\"?",
+        "options": ["rừng xanh nhiệt đới", "vườn hoa", "đồng cỏ", "sa mạc"],
+        "answer": "rừng xanh nhiệt đới",
+        "hint": "Rừng nhiệt đới là rừng ở vùng khí hậu nóng ẩm, cây cối xanh tốt quanh năm."
+      },
+      {
+        "id": "tv01m009",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa: Mặt trời mọc ở phía đông, còn ___ ở phía tây.",
+        "answer": "lặn",
+        "hint": "Khi mặt trời mọc là buổi sáng, khi mặt trời ___ là buổi chiều tối."
+      },
+      {
+        "id": "tv01m010",
+        "type": "true_false",
+        "question": "\"Bầu trời\" và \"không trung\" là hai cách gọi khác nhau của cùng một khái niệm.",
+        "answer": "true",
+        "hint": "Bầu trời và không trung đều chỉ khoảng không gian phía trên đầu chúng ta."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv01h001",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây có cách dùng từ thiên nhiên KHÔNG phù hợp?",
+        "options": [
+          "Dòng sông chảy hiền hòa qua cánh đồng.",
+          "Cánh đồng lúa chín vàng óng ả.",
+          "Con suối đang ngủ say trên núi.",
+          "Bầu trời trong xanh sau cơn mưa."
+        ],
+        "answer": "Con suối đang ngủ say trên núi.",
+        "hint": "Con suối không thể \"ngủ\" — đây là cách nhân hóa không tự nhiên trong ngữ cảnh này."
+      },
+      {
+        "id": "tv01h002",
+        "type": "fill_blank",
+        "question": "Tìm từ chỉ hiện tượng thiên nhiên trong câu sau: \"Sấm vang rền khắp bầu trời, chớp lóe sáng rồi mưa trút xuống.\" — Có bao nhiêu từ chỉ hiện tượng thiên nhiên? Ghi số.",
+        "answer": "3",
+        "hint": "Đọc kỹ câu và đếm: sấm, chớp, mưa — mỗi từ là một hiện tượng thiên nhiên."
+      },
+      {
+        "id": "tv01h003",
+        "type": "multiple_choice",
+        "question": "Từ \"xanh\" trong cụm nào có nghĩa KHÁC với các cụm còn lại?",
+        "options": ["lá xanh", "trời xanh", "biển xanh", "xanh xao vì ốm"],
+        "answer": "xanh xao vì ốm",
+        "hint": "\"Xanh xao\" chỉ trạng thái người bệnh, không phải màu sắc thiên nhiên."
+      },
+      {
+        "id": "tv01h004",
+        "type": "true_false",
+        "question": "Cụm từ \"bầu trời xám xịt\" và \"bầu trời u ám\" có cùng nghĩa là bầu trời nhiều mây, sắp mưa.",
+        "answer": "true",
+        "hint": "Xám xịt và u ám đều miêu tả bầu trời tối, nhiều mây đen."
+      },
+      {
+        "id": "tv01h005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây miêu tả thiên nhiên bằng nghệ thuật nhân hóa?",
+        "options": [
+          "Gió thổi làm tóc em bay.",
+          "Gió rì rầm kể chuyện với lá cây.",
+          "Gió thổi mạnh vào buổi chiều.",
+          "Hôm nay trời có gió."
+        ],
+        "answer": "Gió rì rầm kể chuyện với lá cây.",
+        "hint": "Nhân hóa là gán hành động, cảm xúc của người cho vật. Gió \"kể chuyện\" như người."
+      },
+      {
+        "id": "tv01h006",
+        "type": "fill_blank",
+        "question": "Điền từ phù hợp: \"Dãy núi ___ trước mặt như bức tường thành khổng lồ.\" (sừng sững / nhỏ bé / mờ nhạt)",
+        "answer": "sừng sững",
+        "hint": "\"Sừng sững\" miêu tả thứ gì đó to lớn, đứng thẳng và vững chắc — phù hợp với núi."
+      },
+      {
+        "id": "tv01h007",
+        "type": "drag_drop",
+        "question": "Ghép các từ về thiên nhiên với nhóm phù hợp. Sắp xếp vào hai nhóm: [địa hình] và [hiện tượng thời tiết]:",
+        "items": ["núi", "mưa", "sông", "sấm", "đồng bằng", "bão"],
+        "answer": ["núi", "sông", "đồng bằng", "mưa", "sấm", "bão"],
+        "hint": "Địa hình: núi, sông, đồng bằng. Hiện tượng thời tiết: mưa, sấm, bão."
+      },
+      {
+        "id": "tv01h008",
+        "type": "multiple_choice",
+        "question": "Đọc câu: \"Mùa xuân về, trăm hoa đua nở.\" Cụm từ \"trăm hoa\" có nghĩa là gì?",
+        "options": [
+          "Đúng 100 bông hoa.",
+          "Rất nhiều loài hoa khác nhau.",
+          "Một loài hoa đặc biệt.",
+          "Hoa màu trắng."
+        ],
+        "answer": "Rất nhiều loài hoa khác nhau.",
+        "hint": "\"Trăm\" ở đây không phải con số chính xác mà là cách nói cường điệu để chỉ số lượng rất nhiều."
+      },
+      {
+        "id": "tv01h009",
+        "type": "fill_blank",
+        "question": "Từ nào không cùng nhóm với: rừng già, rừng nhiệt đới, rừng ngập mặn, ___? Điền từ KHÔNG cùng nhóm: \"rừng thưa\" hay \"đồng trống\".",
+        "answer": "đồng trống",
+        "hint": "Tất cả các từ còn lại đều là các loại rừng, chỉ có \"đồng trống\" là không phải rừng."
+      },
+      {
+        "id": "tv01h010",
+        "type": "multiple_choice",
+        "question": "Câu nào miêu tả cảnh thiên nhiên buổi sáng sớm CHÍNH XÁC nhất?",
+        "options": [
+          "Bầu trời tối đen, sao sáng lấp lánh, trăng tròn vành vạnh.",
+          "Sương mù còn lảng đảng, tiếng chim hót líu lo, ánh bình minh le lói.",
+          "Mặt trời đứng bóng trên đầu, nắng đổ xuống gay gắt.",
+          "Bóng chiều buông xuống, mặt trời đỏ rực phía tây."
+        ],
+        "answer": "Sương mù còn lảng đảng, tiếng chim hót líu lo, ánh bình minh le lói.",
+        "hint": "Buổi sáng sớm có: sương mù, tiếng chim, ánh bình minh (mặt trời vừa mọc)."
+      }
+    ]
+  }
+}

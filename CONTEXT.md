@@ -2,38 +2,59 @@
 
 ## Mục tiêu
 
-Giúp bé lớp 2 (7–8 tuổi) học toán tại nhà theo chương trình **Chân Trời Sáng Tạo**.
+Giúp học sinh tiểu học (lớp 2–5, 7–11 tuổi) học Toán và Tiếng Việt tại nhà theo chương trình **Chân Trời Sáng Tạo**.
 Trải nghiệm phải **giống chơi game hơn là học** — bé tự nguyện mở app, không bị ép.
 
 ## Người dùng
 
-- **Bé học**: 7–8 tuổi, cần UI to, màu sắc vui, phản hồi ngay lập tức
-- **Phụ huynh**: Chọn bài cho bé, không cần tài khoản, xem tiến độ qua sao
+- **Bé học**: 7–11 tuổi (lớp 2–5), cần UI to, màu sắc vui, phản hồi ngay lập tức
+- **Phụ huynh**: Chọn lớp + bài cho bé, không cần tài khoản, xem tiến độ qua sao
 
 ## Quyết định thiết kế đã được approve
 
 | Quyết định | Lý do |
 |-----------|-------|
 | Không backend, không đăng nhập | Đơn giản, bé không cần nhớ mật khẩu |
-| localStorage cho tiến độ | Offline hoạt động, không cần internet |
+| **Dexie.js (IndexedDB)** cho tiến độ | Dung lượng lớn hơn localStorage, bền vững hơn |
 | Mascot thỏ SVG | Không cần asset file ngoài, tải nhanh |
 | Bài 1 luôn mở, bài sau cần ≥1 sao | Tạo động lực tiến bộ mà không quá khó |
 | 10 câu/mức, 3 mức/bài | Đủ thách thức mà không quá dài |
 | Combo bonus xu | Khuyến khích streak đúng liên tiếp |
+| Per-grade progress (IndexedDB) | Tiến độ lớp 2 và lớp 3 độc lập nhau |
+| GradeSelect là entry point | Người dùng chọn lớp trước, môn sau |
 
-## Trạng thái hiện tại (2026-04-20)
+## Trạng thái hiện tại (2026-04-23)
 
-- ✅ 10 bài, 300 câu hỏi đầy đủ
-- ✅ 4 dạng câu hỏi hoạt động
-- ✅ Game loop hoàn chỉnh (Home → Level → Game → Result)
-- ✅ Mascot, Confetti, Sao, Xu, Huy hiệu
-- ✅ 65 unit tests pass
-- ✅ Build sạch, audit sạch
+- ✅ **Lớp 2**: 2 môn, 28 bài, 840 câu hỏi — shipped v1.0
+- ✅ **Lớp 3**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.0
+- ✅ **Lớp 4**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.1
+- ✅ **Lớp 5**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.1
+- **Tổng: 112 bài, 3.360 câu hỏi**
+- ✅ 108 unit tests pass
+- ✅ Build sạch (Vite, lazy-loaded per lesson)
+- ✅ GradeSelect → SubjectSelect → Home → Level → Game → Result
 - ⚠️ Sound files là placeholder — cần thay bằng file MP3 thực
 
-## Nếu mở rộng sau này
+## Kiến trúc v2.0
 
-- Thêm bài 11+: chỉ cần thêm JSON + cập nhật `LESSONS_META` trong `src/data/lessons/index.js`
-- Thêm dạng câu hỏi mới: thêm component trong `src/components/game/`, cập nhật switch trong `Game.jsx`
-- Backend/auth: thêm khi có nhiều trẻ dùng chung thiết bị (hiện tại chưa cần)
-- Leaderboard: cần backend, ngoài scope hiện tại
+```
+GradeSelect (/)
+    ↓ chọn lớp
+SubjectSelect (/:grade)
+    ↓ chọn môn
+Home (/:grade/:subject)          ← lessons từ registry.js
+    ↓ chọn bài
+LevelSelect (/:grade/level/:id)  ← stars từ progressStore cache
+    ↓ chọn cấp độ
+Game (/:grade/game/:id/:level)   ← questions từ loadLesson() lazy
+    ↓ hoàn thành
+Result (/:grade/result/:id/:level) ← save Dexie, check badges
+```
+
+## Nếu mở rộng
+
+- **Thêm lớp 6+**: Tạo JSON + index.js → import vào registry.js → `available: true`
+- **Thêm môn mới**: Thêm subject vào REGISTRY + route mới trong App.jsx
+- **Thêm dạng câu hỏi**: Component trong `src/components/game/`, cập nhật switch trong `Game.jsx`
+- **Backend/auth**: Cần khi nhiều trẻ dùng chung thiết bị — hiện chưa cần
+- **Leaderboard**: Cần backend, ngoài scope hiện tại

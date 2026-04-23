@@ -1,0 +1,45 @@
+{
+  "id": "bai14",
+  "title": "Ôn tập tổng hợp lớp 3",
+  "icon": "🏆",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF8E0",
+  "levels": {
+    "easy": [
+      { "id": "b14e001", "type": "multiple_choice", "question": "5678 + 1234 = ?", "options": ["6802", "6902", "7012", "7102"], "answer": "6912", "hint": "5678 + 1234 = 6912" },
+      { "id": "b14e002", "type": "fill_blank", "question": "8 × 7 = ?", "answer": "56", "hint": "Bảng nhân 8: 8×7 = 56" },
+      { "id": "b14e003", "type": "multiple_choice", "question": "63 ÷ 9 = ?", "options": ["6", "7", "8", "9"], "answer": "7", "hint": "63 ÷ 9 = 7 vì 9 × 7 = 63" },
+      { "id": "b14e004", "type": "true_false", "question": "Số 4729 đọc là: Bốn nghìn bảy trăm hai mươi chín.", "answer": "true", "hint": "4729 = 4 nghìn + 7 trăm + 2 chục + 9 đơn vị" },
+      { "id": "b14e005", "type": "fill_blank", "question": "24 × 3 = ?", "answer": "72", "hint": "24 × 3 = 20×3 + 4×3 = 60 + 12 = 72" },
+      { "id": "b14e006", "type": "multiple_choice", "question": "3 m = ? cm", "options": ["30", "300", "3000", "30000"], "answer": "300", "hint": "1 m = 100 cm, vậy 3 m = 300 cm" },
+      { "id": "b14e007", "type": "fill_blank", "question": "Chu vi hình vuông cạnh 5 cm = ? cm", "answer": "20", "hint": "Chu vi hình vuông = 4 × cạnh = 4 × 5 = 20 cm" },
+      { "id": "b14e008", "type": "multiple_choice", "question": "2 kg 500g = ? g", "options": ["250g", "2050g", "2500g", "25000g"], "answer": "2500g", "hint": "2 kg = 2000g; 2000 + 500 = 2500g" },
+      { "id": "b14e009", "type": "true_false", "question": "Hình chữ nhật có chiều dài 8 cm, chiều rộng 4 cm. Chu vi là 24 cm.", "answer": "true", "hint": "Chu vi = 2 × (8 + 4) = 2 × 12 = 24 cm" },
+      { "id": "b14e010", "type": "fill_blank", "question": "56 ÷ 7 = ?", "answer": "8", "hint": "56 ÷ 7 = 8 vì 7 × 8 = 56" }
+    ],
+    "medium": [
+      { "id": "b14m001", "type": "multiple_choice", "question": "9876 - 4328 = ?", "options": ["5448", "5548", "5648", "5748"], "answer": "5548", "hint": "9876 - 4328 = 5548" },
+      { "id": "b14m002", "type": "fill_blank", "question": "36 × 4 = ?", "answer": "144", "hint": "36 × 4 = 30×4 + 6×4 = 120 + 24 = 144" },
+      { "id": "b14m003", "type": "multiple_choice", "question": "Phân số nào bằng 1/2?", "options": ["2/5", "3/6", "4/9", "3/8"], "answer": "3/6", "hint": "3/6 = 3÷3 / 6÷3 = 1/2" },
+      { "id": "b14m004", "type": "true_false", "question": "Góc vuông có số đo 90 độ.", "answer": "true", "hint": "Góc vuông luôn bằng 90°" },
+      { "id": "b14m005", "type": "fill_blank", "question": "Có 72 học sinh xếp thành 8 hàng đều nhau. Mỗi hàng có bao nhiêu học sinh?", "answer": "9", "hint": "72 ÷ 8 = 9 học sinh" },
+      { "id": "b14m006", "type": "multiple_choice", "question": "Biểu đồ cho thấy: Lớp 3A có 35 học sinh đạt loại giỏi, lớp 3B có 28 học sinh. Tổng cộng là bao nhiêu?", "options": ["53", "63", "73", "83"], "answer": "63", "hint": "35 + 28 = 63 học sinh" },
+      { "id": "b14m007", "type": "fill_blank", "question": "1 giờ 30 phút = ? phút", "answer": "90", "hint": "1 giờ = 60 phút; 60 + 30 = 90 phút" },
+      { "id": "b14m008", "type": "multiple_choice", "question": "Mua 5 quyển vở giá 7000đ/quyển, trả 50000đ. Được thối lại bao nhiêu?", "options": ["10000đ", "12000đ", "15000đ", "18000đ"], "answer": "15000đ", "hint": "5×7000=35000; 50000-35000=15000đ" },
+      { "id": "b14m009", "type": "true_false", "question": "Hình tam giác có ba cạnh và ba góc.", "answer": "true", "hint": "Tam giác có 3 cạnh và 3 góc, tổng ba góc = 180°" },
+      { "id": "b14m010", "type": "fill_blank", "question": "85 × 3 = ?", "answer": "255", "hint": "85 × 3 = 80×3 + 5×3 = 240 + 15 = 255" }
+    ],
+    "hard": [
+      { "id": "b14h001", "type": "multiple_choice", "question": "Trại chăn nuôi có 7 chuồng gà, mỗi chuồng 48 con. Bán đi 125 con. Còn lại bao nhiêu con?", "options": ["191", "201", "211", "221"], "answer": "211", "hint": "7×48=336; 336-125=211 con" },
+      { "id": "b14h002", "type": "fill_blank", "question": "Một đoạn đường dài 9 km 450 m = ? m", "answer": "9450", "hint": "9 km = 9000 m; 9000 + 450 = 9450 m" },
+      { "id": "b14h003", "type": "multiple_choice", "question": "Có 4/8 số bánh đã được ăn. Phần còn lại bằng phân số nào?", "options": ["1/4", "1/3", "1/2", "3/4"], "answer": "1/2", "hint": "4/8 đã ăn → còn lại 4/8 = 1/2" },
+      { "id": "b14h004", "type": "fill_blank", "question": "Lớp học 35 bạn. 2/5 số bạn thích Toán. Hỏi có bao nhiêu bạn thích Toán?", "answer": "14", "hint": "35 ÷ 5 × 2 = 7 × 2 = 14 bạn" },
+      { "id": "b14h005", "type": "multiple_choice", "question": "Một hình chữ nhật có chu vi 56 cm, chiều dài 18 cm. Chiều rộng là bao nhiêu?", "options": ["8 cm", "9 cm", "10 cm", "12 cm"], "answer": "10 cm", "hint": "Chiều rộng = (56÷2) - 18 = 28 - 18 = 10 cm" },
+      { "id": "b14h006", "type": "fill_blank", "question": "Một người bán hàng sáng thu 345000đ, chiều thu gấp đôi. Tổng thu cả ngày là bao nhiêu?", "answer": "1035000", "hint": "345000 + 345000×2 = 345000 + 690000 = 1035000đ" },
+      { "id": "b14h007", "type": "multiple_choice", "question": "Số nào chia hết cho cả 6 và 9?", "options": ["24", "36", "42", "48"], "answer": "36", "hint": "36 ÷ 6 = 6 và 36 ÷ 9 = 4, đều chia hết" },
+      { "id": "b14h008", "type": "fill_blank", "question": "An đọc sách 4 ngày, mỗi ngày 35 trang. Bình đọc 3 ngày, mỗi ngày 48 trang. Ai đọc nhiều hơn và hơn bao nhiêu trang?", "answer": "4", "hint": "An: 4×35=140; Bình: 3×48=144; Bình nhiều hơn 144-140=4 trang" },
+      { "id": "b14h009", "type": "drag_drop", "question": "Sắp xếp các phép toán theo kết quả từ nhỏ đến lớn:", "items": ["9876-4328", "5678+1234", "36×4", "72÷8×100"], "answer": ["36×4", "72÷8×100", "5678+1234", "9876-4328"], "hint": "144 < 900 < 6912 > 5548 — kiểm tra lại: 144,900,5548,6912" },
+      { "id": "b14h010", "type": "multiple_choice", "question": "Cửa hàng có 5 loại hàng, mỗi loại 9 thùng, mỗi thùng 36 sản phẩm. Tổng sản phẩm là bao nhiêu?", "options": ["1440", "1550", "1620", "1700"], "answer": "1620", "hint": "5 × 9 × 36 = 45 × 36 = 1620 sản phẩm" }
+    ]
+  }
+}

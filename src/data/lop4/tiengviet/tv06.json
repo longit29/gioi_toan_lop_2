@@ -1,0 +1,286 @@
+{
+  "id": "tv06",
+  "title": "Đại từ",
+  "icon": "👤",
+  "color": "#74B9FF",
+  "bgColor": "#E0EEFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv06e001",
+        "type": "multiple_choice",
+        "question": "Từ nào là đại từ xưng hô chỉ bản thân người nói?",
+        "options": ["tôi", "họ", "nó", "chúng ta"],
+        "answer": "tôi",
+        "hint": "\"Tôi\" là đại từ xưng hô ngôi thứ nhất số ít, chỉ người đang nói."
+      },
+      {
+        "id": "tv06e002",
+        "type": "true_false",
+        "question": "\"Chúng ta\" là đại từ xưng hô số nhiều, bao gồm cả người nói và người nghe.",
+        "answer": "true",
+        "hint": "\"Chúng ta\" = tôi + bạn + mọi người — bao gồm tất cả mọi người trong cuộc trò chuyện."
+      },
+      {
+        "id": "tv06e003",
+        "type": "multiple_choice",
+        "question": "Đại từ nào dùng để chỉ một người khác (người thứ 3) khi nói chuyện?",
+        "options": ["anh ấy", "tôi", "chúng tôi", "bạn"],
+        "answer": "anh ấy",
+        "hint": "Ngôi thứ 3 là người được nhắc đến, không tham gia trực tiếp vào cuộc trò chuyện."
+      },
+      {
+        "id": "tv06e004",
+        "type": "fill_blank",
+        "question": "Điền đại từ phù hợp: \"Em và bạn Lan cùng đi học. ___ đều thích môn Tiếng Việt.\"",
+        "answer": "chúng em",
+        "hint": "Chủ ngữ thay thế cho \"em và bạn Lan\" — dùng đại từ số nhiều ngôi thứ nhất."
+      },
+      {
+        "id": "tv06e005",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Họ đang chơi bóng đá ngoài sân\", \"họ\" thay thế cho ai?",
+        "options": ["Một nhóm người đã được đề cập trước đó.", "Người nói.", "Người nghe.", "Không rõ ai."],
+        "answer": "Một nhóm người đã được đề cập trước đó.",
+        "hint": "\"Họ\" là đại từ ngôi thứ 3 số nhiều — thay thế cho một nhóm người đã được nhắc đến."
+      },
+      {
+        "id": "tv06e006",
+        "type": "true_false",
+        "question": "\"Nó\" là đại từ có thể dùng để chỉ con vật hoặc đồ vật.",
+        "answer": "true",
+        "hint": "\"Nó\" có thể chỉ con vật (con mèo → nó) hoặc đồ vật (quyển sách → nó)."
+      },
+      {
+        "id": "tv06e007",
+        "type": "multiple_choice",
+        "question": "Từ nào trong câu \"Em biết anh ấy rất giỏi\" là đại từ?",
+        "options": ["anh ấy", "em", "biết", "giỏi"],
+        "answer": "anh ấy",
+        "hint": "\"Anh ấy\" thay thế cho tên của một người đàn ông đã được nhắc đến."
+      },
+      {
+        "id": "tv06e008",
+        "type": "fill_blank",
+        "question": "Điền đại từ thay thế: \"Bạn Nam học giỏi. ___ luôn đạt điểm cao.\" (Bạn ấy / Nó / Họ)",
+        "answer": "bạn ấy",
+        "hint": "\"Bạn ấy\" thay thế cho tên \"bạn Nam\" — dùng trong văn viết khi muốn tránh lặp tên."
+      },
+      {
+        "id": "tv06e009",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đại từ xưng hô ĐÚNG trong cuộc trò chuyện với thầy giáo?",
+        "options": [
+          "\"Thưa thầy, em chưa hiểu bài.\"",
+          "\"Này mày, tao chưa hiểu bài.\"",
+          "\"Ê, tôi chưa hiểu bài.\"",
+          "\"Họ chưa hiểu bài.\""
+        ],
+        "answer": "\"Thưa thầy, em chưa hiểu bài.\"",
+        "hint": "Khi nói chuyện với thầy giáo, học sinh xưng \"em\" và gọi thầy là \"thầy\" — lịch sự và đúng mực."
+      },
+      {
+        "id": "tv06e010",
+        "type": "true_false",
+        "question": "\"Chúng tôi\" khác với \"chúng ta\" ở chỗ \"chúng tôi\" KHÔNG bao gồm người nghe.",
+        "answer": "true",
+        "hint": "\"Chúng tôi\" = nhóm người nói (không có người nghe). \"Chúng ta\" = tất cả mọi người bao gồm người nghe."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv06m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đại từ phù hợp khi nói với ông bà?",
+        "options": [
+          "\"Thưa ông, cháu muốn hỏi điều này.\"",
+          "\"Ê mày, tao muốn hỏi.\"",
+          "\"Thưa tôi, anh ấy muốn hỏi.\"",
+          "\"Họ muốn hỏi ông.\""
+        ],
+        "answer": "\"Thưa ông, cháu muốn hỏi điều này.\"",
+        "hint": "Với ông bà, phải dùng đại từ lịch sự: gọi \"ông/bà\", xưng \"cháu\"."
+      },
+      {
+        "id": "tv06m002",
+        "type": "fill_blank",
+        "question": "Thay thế danh từ bằng đại từ: \"Bạn Hoa và bạn Lan đi học cùng nhau. ___ rất thân thiết.\" (Họ / Nó / Chúng tôi)",
+        "answer": "họ",
+        "hint": "\"Bạn Hoa và bạn Lan\" là hai người khác — thay bằng đại từ ngôi thứ 3 số nhiều."
+      },
+      {
+        "id": "tv06m003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đại từ sai đối tượng?",
+        "options": [
+          "Em nói với thầy: \"Em không hiểu bài ạ.\"",
+          "Bạn nói với bạn: \"Tớ không hiểu bài, cậu giải thích cho tớ nhé.\"",
+          "Em nói với mẹ: \"Tôi không hiểu bài.\"",
+          "Bé nói với ông: \"Cháu muốn đi chơi ông ơi.\""
+        ],
+        "answer": "Em nói với mẹ: \"Tôi không hiểu bài.\"",
+        "hint": "Khi nói với mẹ, con cái xưng \"con\" chứ không xưng \"tôi\" — \"tôi\" nghe xa lạ, không phù hợp."
+      },
+      {
+        "id": "tv06m004",
+        "type": "true_false",
+        "question": "Trong văn bản tường thuật, đại từ \"tôi\" thường chỉ nhân vật kể chuyện (người kể chuyện ngôi thứ nhất).",
+        "answer": "true",
+        "hint": "Khi người viết dùng \"tôi\" để kể, họ đang kể chuyện theo ngôi thứ nhất."
+      },
+      {
+        "id": "tv06m005",
+        "type": "fill_blank",
+        "question": "Điền đại từ thay thế để câu không bị lặp từ: \"Bạn Tuấn rất thích đá bóng. Hằng ngày, ___ tập luyện chăm chỉ.\"",
+        "answer": "bạn ấy",
+        "hint": "Câu 2 cần thay \"bạn Tuấn\" bằng đại từ để tránh lặp tên."
+      },
+      {
+        "id": "tv06m006",
+        "type": "multiple_choice",
+        "question": "Đại từ nào phù hợp nhất khi một học sinh giới thiệu cả lớp với khách?",
+        "options": ["Chúng em", "Tôi", "Họ", "Nó"],
+        "answer": "Chúng em",
+        "hint": "Học sinh giới thiệu cả lớp bao gồm bản thân → dùng \"chúng em\" (ngôi thứ nhất số nhiều)."
+      },
+      {
+        "id": "tv06m007",
+        "type": "drag_drop",
+        "question": "Ghép đại từ với đối tượng xưng hô phù hợp:",
+        "items": ["tôi", "chúng ta", "họ", "bạn"],
+        "answer": ["tôi", "bạn", "họ", "chúng ta"],
+        "hint": "tôi → ngôi 1 số ít; bạn → ngôi 2 số ít; họ → ngôi 3 số nhiều; chúng ta → ngôi 1 số nhiều."
+      },
+      {
+        "id": "tv06m008",
+        "type": "true_false",
+        "question": "Khi viết thư cho bạn thân, ta có thể dùng \"tớ\" và \"cậu\" thay cho \"tôi\" và \"bạn\".",
+        "answer": "true",
+        "hint": "\"Tớ\" và \"cậu\" là đại từ dùng giữa bạn bè thân thiết — thoải mái và gần gũi hơn \"tôi/bạn\"."
+      },
+      {
+        "id": "tv06m009",
+        "type": "fill_blank",
+        "question": "Trong đoạn hội thoại: \"- Lan ơi, ___ có biết bài hát này không?\" Điền đại từ phù hợp khi hỏi bạn.",
+        "answer": "bạn",
+        "hint": "Hỏi bạn bè cùng tuổi — dùng \"bạn\" hoặc \"cậu\" là phù hợp."
+      },
+      {
+        "id": "tv06m010",
+        "type": "multiple_choice",
+        "question": "Câu nào thay thế danh từ bằng đại từ ĐÚNG và giúp câu không bị lặp?",
+        "options": [
+          "Con mèo nhà em rất đáng yêu. Nó hay nằm trên ghế sofa.",
+          "Con mèo nhà em rất đáng yêu. Con mèo hay nằm trên ghế sofa.",
+          "Con mèo nhà em rất đáng yêu. Em hay nằm trên ghế sofa.",
+          "Con mèo nhà em rất đáng yêu. Họ hay nằm trên ghế sofa."
+        ],
+        "answer": "Con mèo nhà em rất đáng yêu. Nó hay nằm trên ghế sofa.",
+        "hint": "\"Nó\" thay thế cho \"con mèo\" giúp câu không bị lặp từ — đây là cách dùng đại từ đúng."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv06h001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn văn: \"Bác Hồ rất yêu thiếu nhi. Người luôn dành tình cảm đặc biệt cho các cháu.\" Từ \"Người\" trong đoạn văn này có chức năng gì?",
+        "options": [
+          "Đại từ thay thế cho \"Bác Hồ\" thể hiện sự tôn kính.",
+          "Danh từ chỉ người bình thường.",
+          "Đại từ ngôi thứ hai.",
+          "Không phải đại từ."
+        ],
+        "answer": "Đại từ thay thế cho \"Bác Hồ\" thể hiện sự tôn kính.",
+        "hint": "\"Người\" (viết hoa) dùng để thay thế cho những người được kính trọng như Bác Hồ."
+      },
+      {
+        "id": "tv06h002",
+        "type": "fill_blank",
+        "question": "Thay thế danh từ bằng đại từ hợp lý: \"Sách vở rất quan trọng với học sinh. ___ giúp chúng em tiếp thu kiến thức.\"",
+        "answer": "chúng",
+        "hint": "\"Sách vở\" là danh từ số nhiều — thay bằng đại từ \"chúng\" (hoặc \"chúng nó\")."
+      },
+      {
+        "id": "tv06h003",
+        "type": "multiple_choice",
+        "question": "Tại sao trong văn học, tác giả thường dùng đại từ \"tôi\" để kể chuyện?",
+        "options": [
+          "Để tạo cảm giác câu chuyện có thật và gần gũi với người đọc.",
+          "Vì \"tôi\" là đại từ duy nhất có thể dùng.",
+          "Để thể hiện người viết rất kiêu ngạo.",
+          "Vì quy tắc văn học bắt buộc phải dùng \"tôi\"."
+        ],
+        "answer": "Để tạo cảm giác câu chuyện có thật và gần gũi với người đọc.",
+        "hint": "Kể chuyện ngôi thứ nhất (tôi) giúp người đọc cảm thấy như đang nghe người thật kể lại."
+      },
+      {
+        "id": "tv06h004",
+        "type": "true_false",
+        "question": "Trong câu \"Ai cũng có thể học tốt nếu cố gắng\", từ \"ai\" là đại từ chỉ người không xác định.",
+        "answer": "true",
+        "hint": "\"Ai\" ở đây không chỉ một người cụ thể mà chỉ bất kỳ ai — đây là đại từ chỉ người không xác định."
+      },
+      {
+        "id": "tv06h005",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đại từ phù hợp khi học sinh phát biểu trước lớp về nhóm mình?",
+        "options": [
+          "\"Thưa thầy, nhóm chúng em muốn trình bày kết quả.\"",
+          "\"Thưa thầy, nhóm họ muốn trình bày.\"",
+          "\"Thưa thầy, nhóm tôi muốn trình bày.\"",
+          "\"Thưa thầy, nhóm nó muốn trình bày.\""
+        ],
+        "answer": "\"Thưa thầy, nhóm chúng em muốn trình bày kết quả.\"",
+        "hint": "Học sinh đứng trước thầy xưng \"em\", khi nói về nhóm gồm nhiều học sinh → \"chúng em\"."
+      },
+      {
+        "id": "tv06h006",
+        "type": "fill_blank",
+        "question": "Đoạn văn: \"Ba mẹ em rất chăm chỉ. ___ luôn dậy sớm và làm việc đến tối muộn.\" Điền đại từ thay cho \"ba mẹ em\".",
+        "answer": "các ngài",
+        "hint": "\"Ba mẹ\" là hai người lớn tuổi — có thể dùng \"các ngài\" (trang trọng) hoặc \"họ\" để thay thế."
+      },
+      {
+        "id": "tv06h007",
+        "type": "multiple_choice",
+        "question": "Câu nào thể hiện sự khác biệt giữa \"chúng tôi\" và \"chúng ta\" ĐÚNG nhất?",
+        "options": [
+          "\"Chúng tôi\" không bao gồm người nghe; \"chúng ta\" bao gồm cả người nghe.",
+          "\"Chúng tôi\" và \"chúng ta\" có nghĩa hoàn toàn giống nhau.",
+          "\"Chúng ta\" không bao gồm người nghe.",
+          "\"Chúng tôi\" bao gồm người nghe; \"chúng ta\" thì không."
+        ],
+        "answer": "\"Chúng tôi\" không bao gồm người nghe; \"chúng ta\" bao gồm cả người nghe.",
+        "hint": "Đây là sự khác biệt quan trọng: chúng tôi = nhóm người nói; chúng ta = tất cả mọi người."
+      },
+      {
+        "id": "tv06h008",
+        "type": "drag_drop",
+        "question": "Xếp các đại từ theo nhóm ngôi (từ ngôi 1 đến ngôi 3):",
+        "items": ["tôi", "bạn", "họ", "chúng ta", "anh ấy", "chúng tôi"],
+        "answer": ["tôi", "chúng ta", "chúng tôi", "bạn", "anh ấy", "họ"],
+        "hint": "Ngôi 1: tôi, chúng ta, chúng tôi. Ngôi 2: bạn. Ngôi 3: anh ấy, họ."
+      },
+      {
+        "id": "tv06h009",
+        "type": "true_false",
+        "question": "Câu \"Thứ đó không phải của tôi\" dùng \"thứ đó\" như một đại từ chỉ sự vật không rõ tên.",
+        "answer": "true",
+        "hint": "\"Thứ đó\" thay thế cho tên một đồ vật không biết hoặc không muốn nhắc đến — là đại từ chỉ sự vật."
+      },
+      {
+        "id": "tv06h010",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: \"Khi thấy người già qua đường, các bạn trong lớp em đều dừng lại giúp đỡ. Điều đó khiến thầy rất vui.\" \"Điều đó\" trong câu thứ hai thay thế cho điều gì?",
+        "options": [
+          "Hành động giúp đỡ người già của các bạn trong lớp.",
+          "Người già qua đường.",
+          "Thầy giáo.",
+          "Lớp học."
+        ],
+        "answer": "Hành động giúp đỡ người già của các bạn trong lớp.",
+        "hint": "\"Điều đó\" là đại từ thay thế cho toàn bộ sự việc/hành động vừa được kể ở câu trước."
+      }
+    ]
+  }
+}

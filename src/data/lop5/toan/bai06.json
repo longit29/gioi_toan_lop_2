@@ -1,0 +1,234 @@
+{
+  "id": "bai06",
+  "title": "Hình tam giác: diện tích",
+  "icon": "🔺",
+  "color": "#74B9FF",
+  "bgColor": "#E0EEFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b06e001",
+        "type": "multiple_choice",
+        "question": "Trong hình tam giác, đường cao là:",
+        "options": ["Đường thẳng góc từ đỉnh xuống đáy", "Cạnh dài nhất", "Đường nối hai đỉnh", "Đường phân giác"],
+        "answer": "Đường thẳng góc từ đỉnh xuống đáy",
+        "hint": "Đường cao của tam giác là đường vuông góc hạ từ một đỉnh xuống cạnh đối diện (đáy)."
+      },
+      {
+        "id": "b06e002",
+        "type": "true_false",
+        "question": "Tam giác có 3 cạnh, 3 góc và 3 đỉnh.",
+        "answer": "true",
+        "hint": "Đúng! Tam giác (tiền tố 'tri' = 3) luôn có đúng 3 cạnh, 3 góc, 3 đỉnh."
+      },
+      {
+        "id": "b06e003",
+        "type": "multiple_choice",
+        "question": "Công thức tính diện tích tam giác là:",
+        "options": ["S = a × h ÷ 2", "S = a × h", "S = (a + h) ÷ 2", "S = a × h × 2"],
+        "answer": "S = a × h ÷ 2",
+        "hint": "Diện tích tam giác = (đáy × chiều cao) ÷ 2. Ký hiệu: S = a × h ÷ 2."
+      },
+      {
+        "id": "b06e004",
+        "type": "fill_blank",
+        "question": "Tam giác có đáy 6 cm, chiều cao 4 cm. Diện tích là? (cm²)",
+        "answer": "12",
+        "hint": "S = 6 × 4 ÷ 2 = 24 ÷ 2 = 12 cm²."
+      },
+      {
+        "id": "b06e005",
+        "type": "fill_blank",
+        "question": "Tam giác có đáy 10 cm, chiều cao 5 cm. Diện tích là? (cm²)",
+        "answer": "25",
+        "hint": "S = 10 × 5 ÷ 2 = 50 ÷ 2 = 25 cm²."
+      },
+      {
+        "id": "b06e006",
+        "type": "true_false",
+        "question": "Tam giác có đáy 8 m và chiều cao 3 m thì diện tích bằng 12 m².",
+        "answer": "true",
+        "hint": "S = 8 × 3 ÷ 2 = 24 ÷ 2 = 12 m². Đúng!"
+      },
+      {
+        "id": "b06e007",
+        "type": "multiple_choice",
+        "question": "Chiều cao của tam giác phải vuông góc với:",
+        "options": ["Đáy tương ứng", "Cạnh bên", "Tất cả các cạnh", "Đường phân giác"],
+        "answer": "Đáy tương ứng",
+        "hint": "Chiều cao phải vuông góc với đáy tương ứng của nó."
+      },
+      {
+        "id": "b06e008",
+        "type": "fill_blank",
+        "question": "Tam giác có đáy 4 dm, chiều cao 7 dm. Diện tích là? (dm²)",
+        "answer": "14",
+        "hint": "S = 4 × 7 ÷ 2 = 28 ÷ 2 = 14 dm²."
+      },
+      {
+        "id": "b06e009",
+        "type": "true_false",
+        "question": "Tam giác vuông có chiều cao chính là một cạnh góc vuông.",
+        "answer": "true",
+        "hint": "Đúng! Trong tam giác vuông, hai cạnh góc vuông vuông góc với nhau, một cạnh là đáy và cạnh kia là chiều cao."
+      },
+      {
+        "id": "b06e010",
+        "type": "multiple_choice",
+        "question": "Tam giác đáy 12 cm, chiều cao 5 cm. Diện tích là:",
+        "options": ["30 cm²", "60 cm²", "17 cm²", "35 cm²"],
+        "answer": "30 cm²",
+        "hint": "S = 12 × 5 ÷ 2 = 60 ÷ 2 = 30 cm²."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b06m001",
+        "type": "fill_blank",
+        "question": "Tính diện tích tam giác có đáy 15 cm và chiều cao 8 cm.",
+        "answer": "60",
+        "hint": "S = 15 × 8 ÷ 2 = 120 ÷ 2 = 60 cm²."
+      },
+      {
+        "id": "b06m002",
+        "type": "fill_blank",
+        "question": "Tam giác có diện tích 24 cm², đáy 8 cm. Chiều cao là? (cm)",
+        "answer": "6",
+        "hint": "S = a × h ÷ 2, suy ra h = 2×S ÷ a = 2×24 ÷ 8 = 48 ÷ 8 = 6 cm."
+      },
+      {
+        "id": "b06m003",
+        "type": "multiple_choice",
+        "question": "Tam giác có đáy 2,4 m và chiều cao 5 m. Diện tích là:",
+        "options": ["6 m²", "12 m²", "7,4 m²", "3 m²"],
+        "answer": "6 m²",
+        "hint": "S = 2,4 × 5 ÷ 2 = 12 ÷ 2 = 6 m²."
+      },
+      {
+        "id": "b06m004",
+        "type": "fill_blank",
+        "question": "Tam giác có diện tích 30 m², chiều cao 6 m. Đáy là? (m)",
+        "answer": "10",
+        "hint": "a = 2 × S ÷ h = 2 × 30 ÷ 6 = 60 ÷ 6 = 10 m."
+      },
+      {
+        "id": "b06m005",
+        "type": "true_false",
+        "question": "Hai tam giác có cùng đáy và cùng chiều cao thì có diện tích bằng nhau.",
+        "answer": "true",
+        "hint": "Đúng! Diện tích chỉ phụ thuộc vào đáy và chiều cao, không phụ thuộc hình dạng tam giác."
+      },
+      {
+        "id": "b06m006",
+        "type": "fill_blank",
+        "question": "Tính diện tích tam giác đáy 7,5 cm, chiều cao 4 cm.",
+        "answer": "15",
+        "hint": "S = 7,5 × 4 ÷ 2 = 30 ÷ 2 = 15 cm²."
+      },
+      {
+        "id": "b06m007",
+        "type": "multiple_choice",
+        "question": "Tam giác đáy 20 dm, chiều cao 9 dm. Diện tích là:",
+        "options": ["90 dm²", "180 dm²", "29 dm²", "45 dm²"],
+        "answer": "90 dm²",
+        "hint": "S = 20 × 9 ÷ 2 = 180 ÷ 2 = 90 dm²."
+      },
+      {
+        "id": "b06m008",
+        "type": "true_false",
+        "question": "Tam giác đều có đáy 6 cm và chiều cao 5,196 cm có diện tích khoảng 15,59 cm².",
+        "answer": "true",
+        "hint": "S = 6 × 5,196 ÷ 2 ≈ 15,59 cm². Đúng!"
+      },
+      {
+        "id": "b06m009",
+        "type": "fill_blank",
+        "question": "Tính diện tích tam giác đáy 4,8 m, chiều cao 2,5 m.",
+        "answer": "6",
+        "hint": "S = 4,8 × 2,5 ÷ 2 = 12 ÷ 2 = 6 m²."
+      },
+      {
+        "id": "b06m010",
+        "type": "multiple_choice",
+        "question": "Diện tích tam giác đáy 11 cm, chiều cao 6 cm là:",
+        "options": ["33 cm²", "66 cm²", "17 cm²", "22 cm²"],
+        "answer": "33 cm²",
+        "hint": "S = 11 × 6 ÷ 2 = 66 ÷ 2 = 33 cm²."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b06h001",
+        "type": "fill_blank",
+        "question": "Miếng đất hình tam giác có đáy 30 m, chiều cao 20 m. Diện tích là? (m²)",
+        "answer": "300",
+        "hint": "S = 30 × 20 ÷ 2 = 600 ÷ 2 = 300 m²."
+      },
+      {
+        "id": "b06h002",
+        "type": "fill_blank",
+        "question": "Một tam giác có diện tích bằng 1/2 diện tích hình vuông cạnh 8 cm. Diện tích tam giác là? (cm²)",
+        "answer": "32",
+        "hint": "Diện tích hình vuông: 8² = 64 cm². Diện tích tam giác: 64 ÷ 2 = 32 cm²."
+      },
+      {
+        "id": "b06h003",
+        "type": "multiple_choice",
+        "question": "Tam giác có đáy 12 m, chiều cao gấp đôi đáy. Diện tích là:",
+        "options": ["144 m²", "72 m²", "24 m²", "288 m²"],
+        "answer": "144 m²",
+        "hint": "Chiều cao = 12 × 2 = 24 m. S = 12 × 24 ÷ 2 = 288 ÷ 2 = 144 m²."
+      },
+      {
+        "id": "b06h004",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật dài 10 cm, rộng 6 cm được cắt theo đường chéo thành 2 tam giác. Mỗi tam giác có diện tích là? (cm²)",
+        "answer": "30",
+        "hint": "Diện tích HCN = 10 × 6 = 60 cm². Mỗi tam giác = 60 ÷ 2 = 30 cm²."
+      },
+      {
+        "id": "b06h005",
+        "type": "true_false",
+        "question": "Tam giác có đáy tăng gấp đôi và chiều cao giảm một nửa thì diện tích không thay đổi.",
+        "answer": "true",
+        "hint": "S mới = (2a) × (h/2) ÷ 2 = a × h ÷ 2 = S ban đầu. Đúng!"
+      },
+      {
+        "id": "b06h006",
+        "type": "fill_blank",
+        "question": "Tam giác ABD có đáy AB = 16 cm, chiều cao từ D = 9 cm. Tam giác ACD có đáy AC = 16 cm, chiều cao từ C = 9 cm. Tổng diện tích hai tam giác là? (cm²)",
+        "answer": "144",
+        "hint": "Mỗi tam giác: 16 × 9 ÷ 2 = 72 cm². Tổng: 72 + 72 = 144 cm²."
+      },
+      {
+        "id": "b06h007",
+        "type": "multiple_choice",
+        "question": "Một tam giác có diện tích 45 cm². Nếu tăng chiều cao thêm 2 lần thì diện tích mới là:",
+        "options": ["90 cm²", "135 cm²", "22,5 cm²", "180 cm²"],
+        "answer": "90 cm²",
+        "hint": "Khi chiều cao tăng gấp đôi, diện tích cũng tăng gấp đôi: 45 × 2 = 90 cm²."
+      },
+      {
+        "id": "b06h008",
+        "type": "fill_blank",
+        "question": "Biết tam giác có đáy 14 cm và diện tích gấp đôi diện tích tam giác có đáy 7 cm và chiều cao 4 cm. Chiều cao của tam giác đầu là? (cm)",
+        "answer": "4",
+        "hint": "S nhỏ = 7×4÷2=14 cm². S lớn = 14×2=28 cm². h = 2×28÷14 = 4 cm."
+      },
+      {
+        "id": "b06h009",
+        "type": "true_false",
+        "question": "Mảnh vườn hình tam giác đáy 25 m, chiều cao 16 m có diện tích 200 m².",
+        "answer": "true",
+        "hint": "S = 25 × 16 ÷ 2 = 400 ÷ 2 = 200 m². Đúng!"
+      },
+      {
+        "id": "b06h010",
+        "type": "fill_blank",
+        "question": "Tam giác có chu vi 36 cm và ba cạnh bằng nhau (tam giác đều). Chiều cao là 10,4 cm. Diện tích là? (cm²)",
+        "answer": "62.4",
+        "hint": "Cạnh = 36 ÷ 3 = 12 cm. S = 12 × 10,4 ÷ 2 = 124,8 ÷ 2 = 62,4 cm²."
+      }
+    ]
+  }
+}

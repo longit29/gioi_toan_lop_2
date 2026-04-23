@@ -1,0 +1,45 @@
+{
+  "id": "tv07",
+  "title": "Trạng ngữ chỉ nơi chốn",
+  "icon": "📍",
+  "color": "#E84393",
+  "bgColor": "#FFE0F0",
+  "levels": {
+    "easy": [
+      { "id": "tv07e001", "type": "multiple_choice", "question": "\"Ở trường, em học bài chăm chỉ.\" — Trạng ngữ chỉ nơi chốn là gì?", "options": ["em", "học bài", "ở trường", "chăm chỉ"], "answer": "ở trường", "hint": "Ở trường = nơi diễn ra hành động" },
+      { "id": "tv07e002", "type": "true_false", "question": "Trạng ngữ chỉ nơi chốn trả lời câu hỏi \"Ở đâu?\" hoặc \"Nơi nào?\"", "answer": "true", "hint": "Ở đâu? / Nơi nào? = câu hỏi tìm trạng ngữ nơi chốn" },
+      { "id": "tv07e003", "type": "multiple_choice", "question": "Câu nào có trạng ngữ chỉ nơi chốn?", "options": ["Em học giỏi.", "Sáng nay em đến trường.", "Trên cánh đồng, lúa chín vàng.", "Em rất vui."], "answer": "Trên cánh đồng, lúa chín vàng.", "hint": "Trên cánh đồng = trạng ngữ chỉ nơi chốn" },
+      { "id": "tv07e004", "type": "fill_blank", "question": "Thêm trạng ngữ nơi chốn vào câu: \"___, em gặp bạn An.\" (gợi ý: công viên)", "answer": "Trong công viên", "hint": "Trong công viên, em gặp bạn An." },
+      { "id": "tv07e005", "type": "multiple_choice", "question": "\"Dưới biển\" là trạng ngữ chỉ gì?", "options": ["Thời gian", "Nơi chốn", "Nguyên nhân", "Mục đích"], "answer": "Nơi chốn", "hint": "Dưới biển = nơi (dưới mặt biển)" },
+      { "id": "tv07e006", "type": "true_false", "question": "Câu \"Trong rừng, chim hót vui vẻ\" có trạng ngữ chỉ nơi chốn là \"trong rừng\".", "answer": "true", "hint": "Trong rừng = nơi chim hót" },
+      { "id": "tv07e007", "type": "fill_blank", "question": "Trạng ngữ chỉ nơi chốn thường đứng ở ___ câu.", "answer": "đầu", "hint": "Trạng ngữ thường đứng ở đầu câu, cách chủ ngữ bằng dấu phẩy" },
+      { "id": "tv07e008", "type": "multiple_choice", "question": "Tìm trạng ngữ nơi chốn: \"Trên bầu trời, những đám mây trắng bay nhẹ.\"", "options": ["những đám mây", "trắng", "trên bầu trời", "bay nhẹ"], "answer": "trên bầu trời", "hint": "Trên bầu trời = nơi diễn ra sự việc" },
+      { "id": "tv07e009", "type": "fill_blank", "question": "Đặt câu với trạng ngữ nơi chốn \"Ở nhà\": ___, mẹ nấu cơm.", "answer": "Ở nhà", "hint": "Ở nhà, mẹ nấu cơm." },
+      { "id": "tv07e010", "type": "true_false", "question": "\"Sau vườn nhà\" có thể là trạng ngữ chỉ nơi chốn.", "answer": "true", "hint": "Sau vườn nhà = nơi (phía sau vườn)" }
+    ],
+    "medium": [
+      { "id": "tv07m001", "type": "multiple_choice", "question": "Câu nào dùng trạng ngữ nơi chốn đúng vị trí?", "options": ["Em học ở trường bài.", "Ở trường, em học bài chăm chỉ.", "Em ở trường học bài chăm chỉ em.", "Học ở trường em bài."], "answer": "Ở trường, em học bài chăm chỉ.", "hint": "Trạng ngữ ở đầu câu, cách bằng dấu phẩy" },
+      { "id": "tv07m002", "type": "fill_blank", "question": "Xác định trạng ngữ nơi chốn: \"Dưới ánh nắng ban mai, những bông hoa khoe sắc.\" → Trạng ngữ: ___", "answer": "Dưới ánh nắng ban mai", "hint": "Dưới ánh nắng ban mai = nơi/hoàn cảnh hoa khoe sắc" },
+      { "id": "tv07m003", "type": "multiple_choice", "question": "Câu nào có 2 trạng ngữ (nơi chốn và thời gian)?", "options": ["Em học.", "Sáng nay ở trường, em được khen.", "Em được khen.", "Ở trường em học bài."], "answer": "Sáng nay ở trường, em được khen.", "hint": "Sáng nay (thời gian) + ở trường (nơi chốn)" },
+      { "id": "tv07m004", "type": "true_false", "question": "Trạng ngữ nơi chốn có thể di chuyển ra cuối câu mà vẫn đúng ngữ pháp.", "answer": "true", "hint": "Lúa chín vàng trên cánh đồng — vẫn đúng, chỉ thay đổi nhấn mạnh" },
+      { "id": "tv07m005", "type": "fill_blank", "question": "Chuyển trạng ngữ ra cuối: \"Trong vườn, hoa nở rộ.\" → \"Hoa nở rộ ___.\"", "answer": "trong vườn", "hint": "Hoa nở rộ trong vườn." },
+      { "id": "tv07m006", "type": "multiple_choice", "question": "Trạng ngữ nơi chốn nào mô tả chính xác nhất?", "options": ["Ở đó", "Trong ngôi nhà gỗ nhỏ bên sườn núi", "Đâu đó", "Một nơi"], "answer": "Trong ngôi nhà gỗ nhỏ bên sườn núi", "hint": "Trạng ngữ càng cụ thể, câu càng sinh động" },
+      { "id": "tv07m007", "type": "fill_blank", "question": "Thêm trạng ngữ nơi chốn sinh động cho câu: \"Cá bơi.\" → \"___, đàn cá bơi tung tăng.\"", "answer": "Dưới dòng sông trong xanh", "hint": "Dưới dòng sông trong xanh, đàn cá bơi tung tăng." },
+      { "id": "tv07m008", "type": "multiple_choice", "question": "Câu nào diễn đạt trạng ngữ nơi chốn hay nhất trong văn miêu tả?", "options": ["Ở chỗ kia có cây.", "Giữa cánh đồng bát ngát, cây lúa vàng ươm trĩu bông.", "Cây ở cánh đồng.", "Có cây lúa vàng."], "answer": "Giữa cánh đồng bát ngát, cây lúa vàng ươm trĩu bông.", "hint": "Trạng ngữ cụ thể + hình ảnh sinh động = câu hay" },
+      { "id": "tv07m009", "type": "true_false", "question": "\"Ngoài sân\" và \"trong nhà\" đều là trạng ngữ chỉ nơi chốn.", "answer": "true", "hint": "Cả hai đều trả lời câu hỏi 'Ở đâu?'" },
+      { "id": "tv07m010", "type": "fill_blank", "question": "Đặt câu miêu tả cảnh sáng sớm với trạng ngữ nơi chốn: \"___, mặt trời ___.\"", "answer": "Trên bầu trời", "hint": "Trên bầu trời, mặt trời chiếu sáng rực rỡ." }
+    ],
+    "hard": [
+      { "id": "tv07h001", "type": "multiple_choice", "question": "Câu văn nào dùng trạng ngữ nơi chốn tạo được hình ảnh đẹp nhất?", "options": ["Ở vườn có hoa.", "Trong vườn có hoa đẹp.", "Trong khu vườn nhỏ bên hàng rào trắng, muôn hoa đua nhau khoe sắc.", "Có hoa ở vườn nhà."], "answer": "Trong khu vườn nhỏ bên hàng rào trắng, muôn hoa đua nhau khoe sắc.", "hint": "Trạng ngữ chi tiết, hình ảnh phong phú tạo câu văn đẹp" },
+      { "id": "tv07h002", "type": "fill_blank", "question": "Viết đoạn văn 2 câu miêu tả cảnh sông, mỗi câu có trạng ngữ nơi chốn: \"___, ___. ___, ___.\"", "answer": "Trên mặt sông", "hint": "Trên mặt sông, những con thuyền lướt nhẹ. Dưới lòng sông, cá tung tăng bơi lội." },
+      { "id": "tv07h003", "type": "multiple_choice", "question": "Câu nào có trạng ngữ nơi chốn sai vị trí?", "options": ["Trong lớp, học sinh ôn bài.", "Học sinh ôn bài trong lớp.", "Trong lớp học sinh ôn.", "Học sinh, trong lớp, ôn bài."], "answer": "Học sinh, trong lớp, ôn bài.", "hint": "Trạng ngữ không nên chen vào giữa CN và VN với dấu phẩy thế này" },
+      { "id": "tv07h004", "type": "true_false", "question": "Trạng ngữ nơi chốn giúp người đọc hình dung rõ hơn nơi diễn ra sự việc.", "answer": "true", "hint": "Đúng! Trạng ngữ nơi chốn tạo bối cảnh không gian cho câu" },
+      { "id": "tv07h005", "type": "fill_blank", "question": "Tìm và ghi lại trạng ngữ nơi chốn: \"Trên ngọn cây cao, con chim nhỏ cất tiếng hót líu lo.\"", "answer": "Trên ngọn cây cao", "hint": "Trên ngọn cây cao = nơi chim hót" },
+      { "id": "tv07h006", "type": "multiple_choice", "question": "Câu nào có cả trạng ngữ nơi chốn và trạng ngữ cách thức?", "options": ["Trong rừng sâu, con hổ đi nhẹ nhàng.", "Hổ đi trong rừng.", "Hổ nhẹ nhàng.", "Trong rừng."], "answer": "Trong rừng sâu, con hổ đi nhẹ nhàng.", "hint": "Trong rừng sâu (nơi chốn) + nhẹ nhàng (cách thức)" },
+      { "id": "tv07h007", "type": "fill_blank", "question": "Viết câu miêu tả bãi biển với trạng ngữ nơi chốn: \"___, ___.\"", "answer": "Trên bãi biển", "hint": "Trên bãi biển rộng lớn, sóng vỗ rì rào không ngừng." },
+      { "id": "tv07h008", "type": "multiple_choice", "question": "Trong đoạn văn hay, trạng ngữ nơi chốn nên:", "options": ["Lặp đi lặp lại một từ", "Thay đổi từ ngữ, tạo hình ảnh cụ thể sinh động", "Không cần dùng", "Viết rất ngắn"], "answer": "Thay đổi từ ngữ, tạo hình ảnh cụ thể sinh động", "hint": "Văn hay dùng trạng ngữ phong phú, đa dạng" },
+      { "id": "tv07h009", "type": "drag_drop", "question": "Sắp xếp các bộ phận tạo câu có trạng ngữ nơi chốn:", "items": ["hoa nở rộ", "Trong vườn nhà em,", "khoe sắc", "muôn"], "answer": ["Trong vườn nhà em,", "muôn", "hoa nở rộ", "khoe sắc"], "hint": "Trong vườn nhà em, muôn hoa nở rộ khoe sắc." },
+      { "id": "tv07h010", "type": "fill_blank", "question": "Thêm trạng ngữ nơi chốn làm câu sinh động hơn: \"Chim hót.\" → \"___, ___ chim hót líu lo.\"", "answer": "Trên cành mai vàng", "hint": "Trên cành mai vàng, đàn chim hót líu lo." }
+    ]
+  }
+}

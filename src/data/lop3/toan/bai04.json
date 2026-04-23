@@ -1,0 +1,243 @@
+{
+  "id": "bai04",
+  "title": "Bảng nhân 8, 9",
+  "icon": "⭐",
+  "color": "#4ECDC4",
+  "bgColor": "#E0F7F5",
+  "levels": {
+    "easy": [
+      {
+        "id": "b04e001",
+        "type": "multiple_choice",
+        "question": "8 × 1 = ?",
+        "options": ["1", "8", "9", "16"],
+        "answer": "8",
+        "hint": "Số nào nhân với 1 cũng bằng chính nó: 8 × 1 = 8"
+      },
+      {
+        "id": "b04e002",
+        "type": "fill_blank",
+        "question": "8 × 2 = ?",
+        "answer": "16",
+        "hint": "8 + 8 = 16"
+      },
+      {
+        "id": "b04e003",
+        "type": "multiple_choice",
+        "question": "9 × 2 = ?",
+        "options": ["16", "18", "20", "11"],
+        "answer": "18",
+        "hint": "9 + 9 = 18"
+      },
+      {
+        "id": "b04e004",
+        "type": "fill_blank",
+        "question": "8 × 3 = ?",
+        "answer": "24",
+        "hint": "8 + 8 + 8 = 24"
+      },
+      {
+        "id": "b04e005",
+        "type": "multiple_choice",
+        "question": "9 × 3 = ?",
+        "options": ["24", "27", "30", "21"],
+        "answer": "27",
+        "hint": "9 + 9 + 9 = 27"
+      },
+      {
+        "id": "b04e006",
+        "type": "true_false",
+        "question": "8 × 4 = 32",
+        "answer": "true",
+        "hint": "8 × 4 = 8+8+8+8 = 32"
+      },
+      {
+        "id": "b04e007",
+        "type": "multiple_choice",
+        "question": "9 × 1 = ?",
+        "options": ["1", "9", "10", "18"],
+        "answer": "9",
+        "hint": "Số nào nhân với 1 cũng bằng chính nó"
+      },
+      {
+        "id": "b04e008",
+        "type": "fill_blank",
+        "question": "9 × 4 = ?",
+        "answer": "36",
+        "hint": "9 × 4 = 36 (bảng nhân 9)"
+      },
+      {
+        "id": "b04e009",
+        "type": "drag_drop",
+        "question": "Ghép phép tính với kết quả (sắp xếp theo thứ tự phép tính):",
+        "items": ["8×4", "9×3", "8×3"],
+        "answer": ["32", "27", "24"],
+        "hint": "8×4=32, 9×3=27, 8×3=24"
+      },
+      {
+        "id": "b04e010",
+        "type": "multiple_choice",
+        "question": "8 × 5 = ?",
+        "options": ["35", "40", "45", "48"],
+        "answer": "40",
+        "hint": "8 × 5 = 40 (bảng nhân 8)"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b04m001",
+        "type": "multiple_choice",
+        "question": "8 × 6 = ?",
+        "options": ["42", "48", "54", "56"],
+        "answer": "48",
+        "hint": "8 × 6 = 48 (bảng nhân 8)"
+      },
+      {
+        "id": "b04m002",
+        "type": "fill_blank",
+        "question": "9 × 5 = ?",
+        "answer": "45",
+        "hint": "9 × 5 = 45 (bảng nhân 9)"
+      },
+      {
+        "id": "b04m003",
+        "type": "multiple_choice",
+        "question": "8 × 7 = ?",
+        "options": ["54", "56", "58", "63"],
+        "answer": "56",
+        "hint": "8 × 7 = 56 (bảng nhân 8)"
+      },
+      {
+        "id": "b04m004",
+        "type": "true_false",
+        "question": "9 × 6 = 54",
+        "answer": "true",
+        "hint": "9 × 6 = 54 (bảng nhân 9)"
+      },
+      {
+        "id": "b04m005",
+        "type": "multiple_choice",
+        "question": "Tìm x: x × 8 = 64",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8",
+        "hint": "8 × 8 = 64"
+      },
+      {
+        "id": "b04m006",
+        "type": "fill_blank",
+        "question": "9 × 7 = ?",
+        "answer": "63",
+        "hint": "9 × 7 = 63 (bảng nhân 9)"
+      },
+      {
+        "id": "b04m007",
+        "type": "multiple_choice",
+        "question": "Mỗi hộp có 8 viên kẹo. 9 hộp có bao nhiêu viên kẹo?",
+        "options": ["64", "72", "80", "17"],
+        "answer": "72",
+        "hint": "9 × 8 = 72 viên kẹo"
+      },
+      {
+        "id": "b04m008",
+        "type": "multiple_choice",
+        "question": "9 × 8 = ?",
+        "options": ["63", "72", "81", "80"],
+        "answer": "72",
+        "hint": "9 × 8 = 72 (bảng nhân 9)"
+      },
+      {
+        "id": "b04m009",
+        "type": "drag_drop",
+        "question": "Sắp xếp kết quả từ nhỏ đến lớn:",
+        "items": ["9×7", "8×8", "9×6"],
+        "answer": ["9×6", "9×7", "8×8"],
+        "hint": "9×6=54, 9×7=63, 8×8=64"
+      },
+      {
+        "id": "b04m010",
+        "type": "fill_blank",
+        "question": "8 × 9 = ?",
+        "answer": "72",
+        "hint": "8 × 9 = 72 (cũng giống 9 × 8)"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b04h001",
+        "type": "multiple_choice",
+        "question": "8 × 10 = ?",
+        "options": ["72", "80", "88", "18"],
+        "answer": "80",
+        "hint": "8 × 10 = 80 (thêm một chữ số 0)"
+      },
+      {
+        "id": "b04h002",
+        "type": "fill_blank",
+        "question": "9 × 9 = ?",
+        "answer": "81",
+        "hint": "9 × 9 = 81 (bảng nhân 9)"
+      },
+      {
+        "id": "b04h003",
+        "type": "multiple_choice",
+        "question": "9 × 10 = ?",
+        "options": ["81", "90", "99", "19"],
+        "answer": "90",
+        "hint": "9 × 10 = 90 (thêm một chữ số 0)"
+      },
+      {
+        "id": "b04h004",
+        "type": "true_false",
+        "question": "8 × 9 = 9 × 8",
+        "answer": "true",
+        "hint": "Tính chất giao hoán: 8×9 = 9×8 = 72"
+      },
+      {
+        "id": "b04h005",
+        "type": "multiple_choice",
+        "question": "Kết quả nào không phải là tích trong bảng nhân 9?",
+        "options": ["54", "63", "68", "81"],
+        "answer": "68",
+        "hint": "Bảng nhân 9: 9,18,27,36,45,54,63,72,81,90 — 68 không có trong danh sách"
+      },
+      {
+        "id": "b04h006",
+        "type": "fill_blank",
+        "question": "Một lớp có 9 tổ, mỗi tổ có 8 học sinh. Lớp đó có bao nhiêu học sinh?",
+        "answer": "72",
+        "hint": "9 tổ × 8 học sinh = 9 × 8 = 72 học sinh"
+      },
+      {
+        "id": "b04h007",
+        "type": "multiple_choice",
+        "question": "Tìm x: 9 × x = 81",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9",
+        "hint": "9 × 9 = 81"
+      },
+      {
+        "id": "b04h008",
+        "type": "multiple_choice",
+        "question": "8 × 8 + 8 = 8 × ?",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9",
+        "hint": "8×8+8=64+8=72=8×9"
+      },
+      {
+        "id": "b04h009",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["9×9", "8×10", "9×10"],
+        "answer": ["8×10", "9×9", "9×10"],
+        "hint": "8×10=80, 9×9=81, 9×10=90"
+      },
+      {
+        "id": "b04h010",
+        "type": "fill_blank",
+        "question": "Tổng của 9 × 5 và 8 × 5 là ?",
+        "answer": "85",
+        "hint": "9×5=45, 8×5=40, 45+40=85"
+      }
+    ]
+  }
+}

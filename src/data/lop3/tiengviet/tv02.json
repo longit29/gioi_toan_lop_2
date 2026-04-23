@@ -1,0 +1,256 @@
+{
+  "id": "tv02",
+  "title": "Chính tả l/n",
+  "icon": "📖",
+  "color": "#D63031",
+  "bgColor": "#FFE0E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "t02e001",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng chính tả?",
+        "options": ["nàng xóm", "làng xóm", "lằng xóm", "nằng xóm"],
+        "answer": "làng xóm",
+        "hint": "l đứng trước âm 'àng'"
+      },
+      {
+        "id": "t02e002",
+        "type": "multiple_choice",
+        "question": "Chọn từ viết đúng:",
+        "options": ["lước", "nước", "lướt", "núoc"],
+        "answer": "nước",
+        "hint": "n đứng trước âm 'ước'"
+      },
+      {
+        "id": "t02e003",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: ...úa chín vàng",
+        "answer": "lúa chín vàng",
+        "hint": "Cây lúa bắt đầu bằng 'l'"
+      },
+      {
+        "id": "t02e004",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: ...úi cao",
+        "answer": "núi cao",
+        "hint": "Con núi bắt đầu bằng 'n'"
+      },
+      {
+        "id": "t02e005",
+        "type": "true_false",
+        "question": "Từ 'lớn lên' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "l đứng trước âm 'ớn' và 'ên'"
+      },
+      {
+        "id": "t02e006",
+        "type": "true_false",
+        "question": "Từ 'nằm ngủ' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "n đứng trước âm 'ằm' và 'ủ'"
+      },
+      {
+        "id": "t02e007",
+        "type": "multiple_choice",
+        "question": "Từ nào bắt đầu bằng 'l'?",
+        "options": ["nằm", "nói", "lá", "núi"],
+        "answer": "lá",
+        "hint": "Lá cây bắt đầu bằng 'l'"
+      },
+      {
+        "id": "t02e008",
+        "type": "word_match",
+        "question": "Nối từ với âm đầu đúng:",
+        "pairs": [["...úa", "l"], ["...úi", "n"], ["...ớn", "l"], ["...ằm", "n"]],
+        "answer": [["...úa", "l"], ["...úi", "n"], ["...ớn", "l"], ["...ằm", "n"]],
+        "hint": "lúa, núi, lớn, nằm"
+      },
+      {
+        "id": "t02e009",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Em ...ói chuyện với bạn.",
+        "answer": "nói chuyện với bạn",
+        "hint": "Nói chuyện bắt đầu bằng 'n'"
+      },
+      {
+        "id": "t02e010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["lúa", "Cánh", "vàng", "đồng", "chín"],
+        "answer": ["Cánh", "đồng", "lúa", "chín", "vàng"],
+        "hint": "Chủ ngữ 'Cánh đồng lúa' đứng đầu"
+      }
+    ],
+    "medium": [
+      {
+        "id": "t02m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đúng 'l/n'?",
+        "options": [
+          "Nước làng chảy qua nồng núi.",
+          "Lước làng chảy qua nồng núi.",
+          "Nước làng chảy qua cánh đồng lúa.",
+          "Lước nàng chảy qua cánh đồng lúa."
+        ],
+        "answer": "Nước làng chảy qua cánh đồng lúa.",
+        "hint": "nước (n), làng (l), lúa (l)"
+      },
+      {
+        "id": "t02m002",
+        "type": "multiple_choice",
+        "question": "Từ nào viết SAI chính tả?",
+        "options": ["làng quê", "núi rừng", "lướng thiện", "lúa nước"],
+        "answer": "lướng thiện",
+        "hint": "Phải viết là 'lương thiện' với 'l'"
+      },
+      {
+        "id": "t02m003",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Bạn ...ên học ...ên người.",
+        "answer": "nên học nên người",
+        "hint": "Cả hai đều bắt đầu bằng 'n'"
+      },
+      {
+        "id": "t02m004",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Em bé đang ...ặng ...ẽ ngủ.",
+        "answer": "lặng lẽ ngủ",
+        "hint": "lặng lẽ (l), ngủ (n)"
+      },
+      {
+        "id": "t02m005",
+        "type": "true_false",
+        "question": "Câu 'Lá rừng nằm lặng im dưới nắng' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "Lá (l), nằm (n), lặng (l), nắng (n)"
+      },
+      {
+        "id": "t02m006",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Con ...ít xít ...ên cao.",
+        "answer": "lít xít lên cao",
+        "hint": "lít xít (l), lên (l)"
+      },
+      {
+        "id": "t02m007",
+        "type": "multiple_choice",
+        "question": "Chọn từ thích hợp: 'Mặt trời mọc ở phương ...'",
+        "options": ["nông", "lông", "nọng", "lọng"],
+        "answer": "nông",
+        "hint": "Mặt trời mọc ở phương nông (phương đông) bắt đầu bằng 'n'"
+      },
+      {
+        "id": "t02m008",
+        "type": "word_match",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [["lá", "bộ phận xanh của cây"], ["núi", "địa hình cao lớn"], ["lúa", "cây lương thực"], ["nước", "chất lỏng trong suốt"]],
+        "answer": [["lá", "bộ phận xanh của cây"], ["núi", "địa hình cao lớn"], ["lúa", "cây lương thực"], ["nước", "chất lỏng trong suốt"]],
+        "hint": "Chú ý âm đầu l/n"
+      },
+      {
+        "id": "t02m009",
+        "type": "true_false",
+        "question": "Từ 'nông dân' và 'làng quê' đều viết đúng chính tả.",
+        "answer": "true",
+        "hint": "nông dân (n), làng quê (l)"
+      },
+      {
+        "id": "t02m010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["nước", "làng", "chảy", "Dòng", "trong", "qua"],
+        "answer": ["Dòng", "nước", "trong", "chảy", "qua", "làng"],
+        "hint": "Chủ ngữ 'Dòng nước trong' đứng đầu"
+      }
+    ],
+    "hard": [
+      {
+        "id": "t02h001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng ĐÚNG tất cả l/n?",
+        "options": [
+          "Nông dân làng tôi nặng nhọc làm lúa.",
+          "Lông dân làng tôi nặng nhọc làm lúa.",
+          "Nông dân nàng tôi nặng nhọc làm lúa.",
+          "Nông dân làng tôi lặng nhọc làm lúa."
+        ],
+        "answer": "Nông dân làng tôi nặng nhọc làm lúa.",
+        "hint": "nông (n), làng (l), nặng (n), lúa (l)"
+      },
+      {
+        "id": "t02h002",
+        "type": "multiple_choice",
+        "question": "Tìm từ viết SAI trong câu: 'Lá núi rừng nằm lặng im.'",
+        "options": ["Lá", "núi rừng", "lặng im", "Không có từ sai"],
+        "answer": "Không có từ sai",
+        "hint": "Lá (l), núi (n), nằm (n), lặng (l) - tất cả đúng"
+      },
+      {
+        "id": "t02h003",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: ...ông dân ...àm ...úa trên ...uộng.",
+        "answer": "nông dân làm lúa trên ruộng",
+        "hint": "nông (n), làm (l), lúa (l), ruộng (r - không cần điền)"
+      },
+      {
+        "id": "t02h004",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Bé ...ớn ...ên từng ...gày.",
+        "answer": "lớn lên từng ngày",
+        "hint": "lớn (l), lên (l), ngày (n)"
+      },
+      {
+        "id": "t02h005",
+        "type": "true_false",
+        "question": "Câu 'Nắng lên, lúa ngoài nương chín vàng' viết đúng l/n.",
+        "answer": "true",
+        "hint": "Nắng (n), lên (l), lúa (l), nương (n), vàng (v)"
+      },
+      {
+        "id": "t02h006",
+        "type": "word_match",
+        "question": "Nối từ dễ nhầm với nghĩa đúng:",
+        "pairs": [["lòng", "trái tim, tấm lòng"], ["nòng", "phần trong của ống"], ["lổ", "chỗ trống, khe hở"], ["nổ", "phát ra tiếng lớn đột ngột"]],
+        "answer": [["lòng", "trái tim, tấm lòng"], ["nòng", "phần trong của ống"], ["lổ", "chỗ trống, khe hở"], ["nổ", "phát ra tiếng lớn đột ngột"]],
+        "hint": "Phân biệt lòng/nòng và lổ/nổ theo nghĩa"
+      },
+      {
+        "id": "t02h007",
+        "type": "fill_blank",
+        "question": "Điền l hoặc n: Em ...ên ...ớp học chăm ...àm bài.",
+        "answer": "lên lớp học chăm làm bài",
+        "hint": "lên (l), lớp (l), làm (l)"
+      },
+      {
+        "id": "t02h008",
+        "type": "multiple_choice",
+        "question": "Câu nào có tất cả l/n viết ĐÚNG?",
+        "options": [
+          "Lá lành đùm lá rách, người lành giúp người nạn.",
+          "Ná lành đùm lá rách, người lành giúp người lạn.",
+          "Lá lành đùm lá rách, người lành giúp người lạn.",
+          "Lá nành đùm lá rách, người lành giúp người nạn."
+        ],
+        "answer": "Lá lành đùm lá rách, người lành giúp người nạn.",
+        "hint": "Lá (l), lành (l), nạn (n)"
+      },
+      {
+        "id": "t02h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["lên", "Núi", "nặng", "leo", "cao", "nề"],
+        "answer": ["Leo", "lên", "núi", "cao", "nặng", "nề"],
+        "hint": "Bắt đầu bằng động từ 'Leo'"
+      },
+      {
+        "id": "t02h010",
+        "type": "word_match",
+        "question": "Nối câu với từ l/n điền vào chỗ trống:",
+        "pairs": [["Cánh đồng ... xanh mát", "lúa"], ["Con ... cao vút", "núi"], ["Dòng ... chảy hiền", "nước"], ["Cành ... xào xạc", "lá"]],
+        "answer": [["Cánh đồng ... xanh mát", "lúa"], ["Con ... cao vút", "núi"], ["Dòng ... chảy hiền", "nước"], ["Cành ... xào xạc", "lá"]],
+        "hint": "lúa (l), núi (n), nước (n), lá (l)"
+      }
+    ]
+  }
+}

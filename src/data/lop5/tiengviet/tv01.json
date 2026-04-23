@@ -1,0 +1,287 @@
+{
+  "id": "tv01",
+  "title": "Mở rộng vốn từ: tổ quốc",
+  "icon": "🇻🇳",
+  "color": "#D63031",
+  "bgColor": "#FFE0E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv01e001",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây có nghĩa là \"vùng đất nơi tổ tiên ta sinh sống và để lại cho con cháu\"?",
+        "options": ["Thủ đô", "Tổ quốc", "Tỉnh thành", "Làng xã"],
+        "answer": "Tổ quốc",
+        "hint": "Tổ quốc = đất nước của tổ tiên, nơi dân tộc ta sinh sống qua nhiều thế hệ."
+      },
+      {
+        "id": "tv01e002",
+        "type": "true_false",
+        "question": "\"Quê hương\" và \"đất nước\" là hai từ hoàn toàn khác nghĩa, không thể dùng thay nhau trong bất kỳ trường hợp nào.",
+        "answer": "false",
+        "hint": "Quê hương và đất nước đều chỉ nơi chôn rau cắt rốn, nhưng đất nước rộng hơn, còn quê hương thường chỉ nơi cụ thể."
+      },
+      {
+        "id": "tv01e003",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG thuộc nhóm từ chỉ \"tổ quốc, đất nước\"?",
+        "options": ["Non sông", "Giang sơn", "Ngoại quốc", "Quê hương"],
+        "answer": "Ngoại quốc",
+        "hint": "Ngoại quốc = đất nước khác, không phải tổ quốc mình."
+      },
+      {
+        "id": "tv01e004",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp: \"Sông núi ___ Nam vua Nam ở\" (câu thơ của Lý Thường Kiệt).",
+        "answer": "nước",
+        "hint": "\"Sông núi nước Nam\" — đây là bài thơ thần khẳng định chủ quyền lãnh thổ."
+      },
+      {
+        "id": "tv01e005",
+        "type": "multiple_choice",
+        "question": "Từ \"lãnh thổ\" có nghĩa là gì?",
+        "options": [
+          "Vùng đất thuộc quyền quản lý của một quốc gia",
+          "Cánh đồng rộng lớn",
+          "Vùng biển xa",
+          "Khu rừng nguyên sinh"
+        ],
+        "answer": "Vùng đất thuộc quyền quản lý của một quốc gia",
+        "hint": "Lãnh thổ = phần đất (gồm cả vùng trời, vùng biển) thuộc chủ quyền của một nước."
+      },
+      {
+        "id": "tv01e006",
+        "type": "true_false",
+        "question": "\"Giang sơn\" là từ Hán Việt có nghĩa là sông núi, dùng để chỉ đất nước.",
+        "answer": "true",
+        "hint": "Giang = sông, sơn = núi. Giang sơn là hình ảnh ẩn dụ chỉ đất nước."
+      },
+      {
+        "id": "tv01e007",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây sử dụng từ \"tổ quốc\" đúng nghĩa?",
+        "options": [
+          "Em yêu tổ quốc Việt Nam.",
+          "Tổ quốc nhà em có ba phòng ngủ.",
+          "Bạn Nam đến từ một tổ quốc xa lạ.",
+          "Con mèo chạy ra khỏi tổ quốc."
+        ],
+        "answer": "Em yêu tổ quốc Việt Nam.",
+        "hint": "Tổ quốc chỉ đất nước, dùng để nói về đất nước mình với tình cảm trân trọng."
+      },
+      {
+        "id": "tv01e008",
+        "type": "fill_blank",
+        "question": "Từ \"___ hương\" chỉ nơi sinh ra và lớn lên của một người.",
+        "answer": "quê",
+        "hint": "Quê hương = nơi chôn rau cắt rốn, nơi ta được sinh ra và lớn lên."
+      },
+      {
+        "id": "tv01e009",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây là từ ghép chỉ đất nước?",
+        "options": ["Núi rừng", "Non sông", "Biển cả", "Ruộng đồng"],
+        "answer": "Non sông",
+        "hint": "Non sông (non = núi, sông = sông) là từ ghép dùng để chỉ đất nước theo nghĩa bóng."
+      },
+      {
+        "id": "tv01e010",
+        "type": "true_false",
+        "question": "\"Biên giới\" là đường ranh giới phân chia lãnh thổ giữa các quốc gia.",
+        "answer": "true",
+        "hint": "Biên giới là đường hoặc vùng phân chia lãnh thổ của hai quốc gia với nhau."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv01m001",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng của mỗi công dân\", từ \"thiêng liêng\" có nghĩa gì?",
+        "options": [
+          "Rất quan trọng, đáng kính trọng và không thể xâm phạm",
+          "Rất khó khăn và nguy hiểm",
+          "Bắt buộc phải thực hiện theo luật",
+          "Mang lại nhiều lợi ích vật chất"
+        ],
+        "answer": "Rất quan trọng, đáng kính trọng và không thể xâm phạm",
+        "hint": "Thiêng liêng = cao cả, đáng trân trọng đặc biệt, gợi cảm xúc trang nghiêm."
+      },
+      {
+        "id": "tv01m002",
+        "type": "fill_blank",
+        "question": "\"___ nước\" là từ ghép chỉ quốc gia, dân tộc trong đó thành phần thứ nhất chỉ người và thứ hai chỉ nơi ở.",
+        "answer": "đất",
+        "hint": "Đất nước = đất (nơi ở) + nước (cộng đồng người). Cả hai thành phần hợp lại chỉ quốc gia."
+      },
+      {
+        "id": "tv01m003",
+        "type": "multiple_choice",
+        "question": "Từ \"quê hương\" và \"tổ quốc\" khác nhau ở điểm nào?",
+        "options": [
+          "Quê hương chỉ nơi cụ thể ta sinh ra, tổ quốc chỉ toàn bộ đất nước",
+          "Quê hương chỉ dùng trong thơ, tổ quốc dùng trong văn xuôi",
+          "Quê hương chỉ miền quê, tổ quốc chỉ thành thị",
+          "Hai từ này hoàn toàn đồng nghĩa"
+        ],
+        "answer": "Quê hương chỉ nơi cụ thể ta sinh ra, tổ quốc chỉ toàn bộ đất nước",
+        "hint": "Quê hương có phạm vi hẹp hơn (làng, xã, tỉnh), tổ quốc có phạm vi toàn quốc."
+      },
+      {
+        "id": "tv01m004",
+        "type": "true_false",
+        "question": "Trong câu \"Non sông gấm vóc bao đời cha ông gìn giữ\", \"non sông gấm vóc\" có nghĩa là đất nước giàu đẹp.",
+        "answer": "true",
+        "hint": "Gấm vóc = vải quý, đẹp. Non sông gấm vóc = đất nước đẹp như gấm vóc."
+      },
+      {
+        "id": "tv01m005",
+        "type": "multiple_choice",
+        "question": "Từ \"chủ quyền\" trong cụm từ \"chủ quyền lãnh thổ\" có nghĩa là?",
+        "options": [
+          "Quyền làm chủ, tự quyết định và quản lý",
+          "Người đứng đầu nhà nước",
+          "Ranh giới địa lý",
+          "Vùng đất rộng lớn"
+        ],
+        "answer": "Quyền làm chủ, tự quyết định và quản lý",
+        "hint": "Chủ quyền = quyền tối cao của một quốc gia trên lãnh thổ của mình."
+      },
+      {
+        "id": "tv01m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ sau theo thứ tự từ phạm vi nhỏ đến lớn: đất nước, làng xã, tỉnh thành, quê hương",
+        "items": ["đất nước", "làng xã", "tỉnh thành", "quê hương"],
+        "answer": ["làng xã", "quê hương", "tỉnh thành", "đất nước"],
+        "hint": "Làng xã < quê hương (thường là huyện/tỉnh) < tỉnh thành < đất nước (toàn quốc)."
+      },
+      {
+        "id": "tv01m007",
+        "type": "fill_blank",
+        "question": "Điền từ Hán Việt: \"Yêu ___ là yêu từ những điều nhỏ nhất\" — từ cần điền có nghĩa là đất nước.",
+        "answer": "nước",
+        "hint": "Trong ngữ cảnh này có thể điền: nước, quê hương, tổ quốc. Đáp án ngắn gọn nhất là \"nước\"."
+      },
+      {
+        "id": "tv01m008",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây diễn đạt đúng nghĩa \"tình yêu đất nước\"?",
+        "options": [
+          "Lòng yêu nước xuất phát từ tình yêu những điều bình dị xung quanh ta.",
+          "Yêu đất nước là phải đến tất cả mọi nơi trên đất nước.",
+          "Lòng yêu nước chỉ cần thể hiện khi có chiến tranh.",
+          "Yêu đất nước chỉ dành cho người lớn."
+        ],
+        "answer": "Lòng yêu nước xuất phát từ tình yêu những điều bình dị xung quanh ta.",
+        "hint": "Lòng yêu nước bắt đầu từ tình yêu gia đình, làng xóm, những điều nhỏ bé thân quen."
+      },
+      {
+        "id": "tv01m009",
+        "type": "true_false",
+        "question": "Từ \"dân tộc\" chỉ có thể dùng để chỉ các tộc người thiểu số, không dùng để chỉ toàn thể người Việt Nam.",
+        "answer": "false",
+        "hint": "Dân tộc có thể chỉ cả dân tộc Việt Nam (toàn thể) hoặc từng tộc người cụ thể (Kinh, Tày, Mường...)."
+      },
+      {
+        "id": "tv01m010",
+        "type": "multiple_choice",
+        "question": "Từ nào trong câu \"Chúng ta phải giữ gìn bờ cõi thiêng liêng của tổ quốc\" có nghĩa là lãnh thổ?",
+        "options": ["Giữ gìn", "Bờ cõi", "Thiêng liêng", "Tổ quốc"],
+        "answer": "Bờ cõi",
+        "hint": "Bờ cõi = ranh giới lãnh thổ, dùng để chỉ vùng đất có chủ quyền của đất nước."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv01h001",
+        "type": "multiple_choice",
+        "question": "Sắc thái nghĩa nào phân biệt \"tổ quốc\" với \"đất nước\"?",
+        "options": [
+          "Tổ quốc mang sắc thái trang trọng, thiêng liêng hơn đất nước",
+          "Đất nước mang sắc thái trang trọng hơn tổ quốc",
+          "Tổ quốc chỉ dùng trong văn viết, đất nước dùng trong văn nói",
+          "Hai từ hoàn toàn giống nhau về sắc thái"
+        ],
+        "answer": "Tổ quốc mang sắc thái trang trọng, thiêng liêng hơn đất nước",
+        "hint": "Tổ quốc (Hán Việt) trang trọng hơn đất nước (thuần Việt); đất nước gần gũi, thân mật hơn."
+      },
+      {
+        "id": "tv01h002",
+        "type": "fill_blank",
+        "question": "Điền từ phù hợp: Trong diễn văn chính thức tại lễ kỷ niệm quốc khánh, người ta thường dùng \"___ quốc\" thay vì \"đất nước\" vì sắc thái trang trọng hơn.",
+        "answer": "tổ",
+        "hint": "Tổ quốc dùng trong văn phong trang trọng, chính luận; đất nước dùng phổ biến hơn trong mọi hoàn cảnh."
+      },
+      {
+        "id": "tv01h003",
+        "type": "multiple_choice",
+        "question": "Trong đoạn thơ \"Ôi Tổ quốc ta yêu như máu thịt / Như mẹ cha ta, như vợ như chồng\", tác giả sử dụng biện pháp tu từ gì?",
+        "options": ["So sánh", "Nhân hóa", "Điệp ngữ", "Ẩn dụ"],
+        "answer": "So sánh",
+        "hint": "\"Yêu như máu thịt, như mẹ cha\" — dùng từ \"như\" để so sánh tình yêu tổ quốc với tình cảm thân thương nhất."
+      },
+      {
+        "id": "tv01h004",
+        "type": "true_false",
+        "question": "Trong câu \"Mỗi tấc đất của tổ quốc đều thấm máu xương của cha ông\", \"tấc đất\" là cách nói cường điệu để nhấn mạnh từng phần nhỏ nhất của lãnh thổ.",
+        "answer": "true",
+        "hint": "Tấc đất = một đơn vị đo rất nhỏ, dùng để nhấn mạnh: dù nhỏ bé đến đâu cũng quý giá."
+      },
+      {
+        "id": "tv01h005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây dùng từ \"quê hương\" KHÔNG phù hợp ngữ cảnh?",
+        "options": [
+          "Lòng nhớ quê hương da diết trong những ngày xa cách.",
+          "Quê hương em là vùng đất đỏ miền Đông.",
+          "Chiến sĩ bảo vệ quê hương trước kẻ thù xâm lược.",
+          "Đại diện quê hương ký kết hiệp ước quốc tế."
+        ],
+        "answer": "Đại diện quê hương ký kết hiệp ước quốc tế.",
+        "hint": "Ký kết hiệp ước quốc tế là việc của quốc gia/đất nước/tổ quốc, không phải quê hương (phạm vi nhỏ)."
+      },
+      {
+        "id": "tv01h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ/cụm từ để tạo câu có nghĩa: \"thiêng liêng / tổ quốc / bảo vệ / là / của / mỗi / nghĩa vụ / công dân\"",
+        "items": ["Bảo vệ", "tổ quốc", "là", "nghĩa vụ", "thiêng liêng", "của mỗi", "công dân"],
+        "answer": ["Bảo vệ", "tổ quốc", "là", "nghĩa vụ", "thiêng liêng", "của mỗi", "công dân"],
+        "hint": "Câu đúng: \"Bảo vệ tổ quốc là nghĩa vụ thiêng liêng của mỗi công dân.\""
+      },
+      {
+        "id": "tv01h007",
+        "type": "fill_blank",
+        "question": "Điền từ: \"Người Việt Nam dù ở bất kỳ đâu trên thế giới cũng luôn hướng về ___ quốc.\" (Chọn: tổ / đất / quê)",
+        "answer": "tổ",
+        "hint": "\"Hướng về tổ quốc\" là thành ngữ dùng để diễn đạt tình cảm trang trọng, thiêng liêng với đất nước."
+      },
+      {
+        "id": "tv01h008",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào dưới đây dùng từ chỉ tổ quốc PHÙ HỢP với phong cách?",
+        "options": [
+          "Trong bài diễn văn, Chủ tịch nước nhấn mạnh: \"Độc lập, tự do của Tổ quốc là tài sản vô giá.\"",
+          "Mình đi chơi với đất nước một tuần nhé!",
+          "Con tổ quốc của mình dạo này học hành thế nào rồi?",
+          "Tổ quốc ơi, hôm nay trời đẹp quá!"
+        ],
+        "answer": "Trong bài diễn văn, Chủ tịch nước nhấn mạnh: \"Độc lập, tự do của Tổ quốc là tài sản vô giá.\"",
+        "hint": "Tổ quốc (viết hoa) dùng trong văn phong trang trọng, chính thức như diễn văn, tuyên ngôn."
+      },
+      {
+        "id": "tv01h009",
+        "type": "true_false",
+        "question": "Từ \"giang sơn\" trong câu \"Giang sơn này là của nhân dân\" có thể thay bằng \"đất nước\" mà không làm thay đổi nghĩa cơ bản của câu.",
+        "answer": "true",
+        "hint": "Giang sơn và đất nước cùng nghĩa chỉ quốc gia, lãnh thổ. Thay thế được nhưng sắc thái văn phong có thể khác."
+      },
+      {
+        "id": "tv01h010",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây vừa chỉ \"tổ quốc\" vừa thể hiện sắc thái tự hào, kiêu hãnh nhất trong văn chương?",
+        "options": ["Đất nước", "Non sông gấm vóc", "Lãnh thổ", "Vùng đất"],
+        "answer": "Non sông gấm vóc",
+        "hint": "Non sông gấm vóc = đất nước đẹp như gấm vóc, thể hiện niềm tự hào về vẻ đẹp và giá trị của tổ quốc."
+      }
+    ]
+  }
+}

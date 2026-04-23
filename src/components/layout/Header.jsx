@@ -31,7 +31,7 @@ export default function Header({ title, breadcrumbs, showBack = false, showCoins
               </span>
             </span>
           ) : (
-            <span className="text-lg truncate">{title || '🐰 Giỏi Toán Lớp 2'}</span>
+            <span className="text-lg truncate">{title || '🐰 Giỏi Tiểu Học'}</span>
           )}
         </h1>
       </div>

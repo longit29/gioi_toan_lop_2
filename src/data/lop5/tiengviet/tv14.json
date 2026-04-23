@@ -1,0 +1,290 @@
+{
+  "id": "tv14",
+  "title": "Ôn tập tổng hợp lớp 5",
+  "icon": "🏅",
+  "color": "#F9CA24",
+  "bgColor": "#FFFBE0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv14e001",
+        "type": "multiple_choice",
+        "question": "Từ 'tổ quốc' và 'đất nước' là:",
+        "options": ["Từ trái nghĩa", "Từ đồng nghĩa", "Từ đồng âm", "Từ nhiều nghĩa"],
+        "answer": "Từ đồng nghĩa",
+        "hint": "Tổ quốc = đất nước — cùng nghĩa, đều chỉ đất nước của mình"
+      },
+      {
+        "id": "tv14e002",
+        "type": "true_false",
+        "question": "Câu 'Bầu trời xanh như gương' sử dụng phép so sánh.",
+        "answer": "true",
+        "hint": "Phép so sánh dùng từ 'như', 'tựa', 'giống' để so sánh hai sự vật"
+      },
+      {
+        "id": "tv14e003",
+        "type": "multiple_choice",
+        "question": "Chủ ngữ trong câu 'Những bông hoa đang nở rộ trong vườn' là:",
+        "options": ["Những bông hoa", "Đang nở rộ", "Trong vườn", "Nở rộ trong vườn"],
+        "answer": "Những bông hoa",
+        "hint": "Chủ ngữ trả lời câu hỏi 'Ai? Cái gì?' — ở đây là 'Những bông hoa'"
+      },
+      {
+        "id": "tv14e004",
+        "type": "fill_blank",
+        "question": "Câu 'Em học giỏi nên thầy khen' là câu _____. (đơn/ghép)",
+        "answer": "ghép",
+        "hint": "Câu ghép có từ 2 vế trở lên: 'Em học giỏi' + 'thầy khen', nối bằng 'nên'"
+      },
+      {
+        "id": "tv14e005",
+        "type": "multiple_choice",
+        "question": "Dấu câu nào kết thúc câu cảm thán?",
+        "options": [".", "?", "!", "..."],
+        "answer": "!",
+        "hint": "Dấu chấm than (!) kết thúc câu cảm thán: 'Đẹp quá!', 'Ôi chao!'"
+      },
+      {
+        "id": "tv14e006",
+        "type": "true_false",
+        "question": "Phép lặp từ trong văn bản giúp liên kết các câu với nhau.",
+        "answer": "true",
+        "hint": "Lặp từ = dùng lại từ đã xuất hiện ở câu trước để tạo liên kết"
+      },
+      {
+        "id": "tv14e007",
+        "type": "multiple_choice",
+        "question": "Từ 'họ' trong văn bản dùng để:",
+        "options": ["Hỏi về người", "Thay thế cho danh từ chỉ người đã nói trước đó", "Thể hiện sự lịch sự", "Chỉ người không quen"],
+        "answer": "Thay thế cho danh từ chỉ người đã nói trước đó",
+        "hint": "Đại từ 'họ' thay cho nhóm người đã được đề cập — tránh lặp từ"
+      },
+      {
+        "id": "tv14e008",
+        "type": "fill_blank",
+        "question": "Mục đích chính của văn bản nghị luận là _____ người đọc về một ý kiến.",
+        "answer": "thuyết phục",
+        "hint": "Nghị luận = bảo vệ ý kiến bằng lý lẽ và dẫn chứng để thuyết phục"
+      },
+      {
+        "id": "tv14e009",
+        "type": "multiple_choice",
+        "question": "Từ nào là quan hệ từ?",
+        "options": ["Học", "Đẹp", "Mặc dù", "Bầu trời"],
+        "answer": "Mặc dù",
+        "hint": "'Mặc dù' là quan hệ từ chỉ sự nhượng bộ, đứng đầu vế phụ"
+      },
+      {
+        "id": "tv14e010",
+        "type": "true_false",
+        "question": "Văn bản thông tin dùng ngôn ngữ chính xác, ít dùng hình ảnh tu từ.",
+        "answer": "true",
+        "hint": "Văn bản thông tin: ưu tiên chính xác, rõ ràng — khác văn học nghệ thuật"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv14m001",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng phép nhân hóa?",
+        "options": [
+          "Mặt trời to như quả bóng.",
+          "Những chiếc lá vàng nhảy múa trong gió.",
+          "Cánh đồng lúa rộng mênh mông.",
+          "Dòng sông chảy êm đềm."
+        ],
+        "answer": "Những chiếc lá vàng nhảy múa trong gió.",
+        "hint": "Nhân hóa: gán hành động của người ('nhảy múa') cho vật ('lá')"
+      },
+      {
+        "id": "tv14m002",
+        "type": "fill_blank",
+        "question": "Trong câu ghép 'Vì trời mưa nên em không đi học', vế chính là '_____ không đi học'.",
+        "answer": "em",
+        "hint": "'Vì trời mưa' = vế phụ (nguyên nhân); 'em không đi học' = vế chính (kết quả)"
+      },
+      {
+        "id": "tv14m003",
+        "type": "multiple_choice",
+        "question": "Lỗi nào có trong câu: 'Bạn Nam, bạn Hoa và bạn Minh. Họ rất chăm chỉ học tập.'?",
+        "options": [
+          "Câu 1 không có vị ngữ",
+          "Câu 2 dùng sai đại từ",
+          "Hai câu không liên kết",
+          "Không có lỗi"
+        ],
+        "answer": "Câu 1 không có vị ngữ",
+        "hint": "'Bạn Nam, bạn Hoa và bạn Minh.' — chỉ có chủ ngữ, không có vị ngữ → câu thiếu"
+      },
+      {
+        "id": "tv14m004",
+        "type": "true_false",
+        "question": "Câu 'Hãy bảo vệ môi trường!' là câu khiến (yêu cầu, đề nghị).",
+        "answer": "true",
+        "hint": "Câu khiến dùng 'hãy', 'đừng', 'nên' — thể hiện yêu cầu, mệnh lệnh, đề nghị"
+      },
+      {
+        "id": "tv14m005",
+        "type": "multiple_choice",
+        "question": "Cặp từ trái nghĩa nào SAI?",
+        "options": ["Sáng — tối", "Vui — buồn", "Cao — thấp", "Nhanh — chậm"],
+        "answer": "Nhanh — chậm",
+        "hint": "Thực ra nhanh — chậm LÀ cặp trái nghĩa đúng. Tất cả 4 cặp đều đúng — câu hỏi đánh lừa!"
+      },
+      {
+        "id": "tv14m006",
+        "type": "fill_blank",
+        "question": "Trong câu 'Tuy trời mưa nhưng chúng tôi vẫn đi học', quan hệ từ 'tuy...nhưng' chỉ quan hệ _____.",
+        "answer": "nhượng bộ",
+        "hint": "'Tuy...nhưng' = mặc dù có cản trở vẫn thực hiện — quan hệ nhượng bộ"
+      },
+      {
+        "id": "tv14m007",
+        "type": "multiple_choice",
+        "question": "Từ 'sửa' trong 'sửa xe' và 'sửa bài' thuộc loại từ:",
+        "options": ["Từ đồng nghĩa", "Từ đồng âm", "Từ nhiều nghĩa", "Từ trái nghĩa"],
+        "answer": "Từ nhiều nghĩa",
+        "hint": "Cùng từ 'sửa' nhưng nghĩa khác nhau theo ngữ cảnh → từ nhiều nghĩa"
+      },
+      {
+        "id": "tv14m008",
+        "type": "true_false",
+        "question": "Đoạn văn hay cần có từ nối để liên kết các câu.",
+        "answer": "true",
+        "hint": "Từ nối: tuy nhiên, ngoài ra, do đó, vì vậy — giúp đoạn văn mạch lạc"
+      },
+      {
+        "id": "tv14m009",
+        "type": "multiple_choice",
+        "question": "Vị ngữ trong câu 'Học sinh lớp 5A học giỏi và ngoan' là:",
+        "options": [
+          "Học sinh lớp 5A",
+          "Học giỏi và ngoan",
+          "Lớp 5A học giỏi",
+          "Ngoan"
+        ],
+        "answer": "Học giỏi và ngoan",
+        "hint": "Vị ngữ trả lời 'Làm gì? Như thế nào?' — 'học giỏi và ngoan' mô tả trạng thái"
+      },
+      {
+        "id": "tv14m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp câu theo thứ tự logic để tạo đoạn văn nghị luận:",
+        "items": [
+          "Chúng ta cần giảm rác thải nhựa.",
+          "Vì vậy, hãy dùng túi vải thay túi nylon.",
+          "Rác nhựa mất hàng trăm năm để phân hủy và gây ô nhiễm nặng nề."
+        ],
+        "answer": [
+          "Chúng ta cần giảm rác thải nhựa.",
+          "Rác nhựa mất hàng trăm năm để phân hủy và gây ô nhiễm nặng nề.",
+          "Vì vậy, hãy dùng túi vải thay túi nylon."
+        ],
+        "hint": "Luận điểm → Lý lẽ/dẫn chứng → Kết luận/kêu gọi"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv14h001",
+        "type": "multiple_choice",
+        "question": "Phân tích đúng nhất cấu trúc câu: 'Những chú chim nhỏ đang hót líu lo trên ngọn cây xanh.'",
+        "options": [
+          "CN: Những chú chim nhỏ / VN: đang hót líu lo trên ngọn cây xanh",
+          "CN: Những chú chim / VN: nhỏ đang hót líu lo trên ngọn cây xanh",
+          "CN: Những / VN: chú chim nhỏ đang hót líu lo",
+          "CN: Những chú chim nhỏ đang hót / VN: líu lo trên ngọn cây xanh"
+        ],
+        "answer": "CN: Những chú chim nhỏ / VN: đang hót líu lo trên ngọn cây xanh",
+        "hint": "CN = danh từ + phụ từ: 'Những chú chim nhỏ'; VN = động từ + bổ ngữ: 'đang hót líu lo trên ngọn cây xanh'"
+      },
+      {
+        "id": "tv14h002",
+        "type": "fill_blank",
+        "question": "Câu 'Trời ơi, sao mà đẹp thế!' sử dụng hai biện pháp tu từ: _____ và cảm thán.",
+        "answer": "thán từ",
+        "hint": "'Trời ơi' là thán từ (biểu cảm); toàn câu là câu cảm thán"
+      },
+      {
+        "id": "tv14h003",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào thể hiện đầy đủ kỹ năng viết tả người lớp 5?",
+        "options": [
+          "Bà tôi già. Bà có tóc bạc. Bà hiền.",
+          "Bà nội tôi đã ngoài bảy mươi tuổi, mái tóc bạc phơ như mây trắng. Đôi mắt bà vẫn tinh anh, ánh lên nét hiền từ mỗi khi bà kể chuyện cho tôi nghe. Mỗi buổi tối bên bà, tôi như được tắm trong dòng suối yêu thương.",
+          "Bà tôi rất già và bà ấy có mái tóc màu trắng và bà ấy rất hiền và tôi rất yêu bà tôi.",
+          "Bà nội: tóc bạc, mắt hiền, hay kể chuyện."
+        ],
+        "answer": "Bà nội tôi đã ngoài bảy mươi tuổi, mái tóc bạc phơ như mây trắng. Đôi mắt bà vẫn tinh anh, ánh lên nét hiền từ mỗi khi bà kể chuyện cho tôi nghe. Mỗi buổi tối bên bà, tôi như được tắm trong dòng suối yêu thương.",
+        "hint": "Đoạn tốt: câu đủ thành phần, dùng phép so sánh hay, có cảm xúc chân thật, liên kết tốt"
+      },
+      {
+        "id": "tv14h004",
+        "type": "true_false",
+        "question": "Câu 'Mặt trời mọc ở đằng đông' có thể là cả câu tả và câu cung cấp thông tin tùy theo ngữ cảnh.",
+        "answer": "true",
+        "hint": "Cùng một câu, nếu trong bài văn miêu tả → câu tả; nếu trong bài khoa học → cung cấp thông tin"
+      },
+      {
+        "id": "tv14h005",
+        "type": "multiple_choice",
+        "question": "Xác định phép liên kết trong đoạn: 'Nam học rất giỏi. Bạn ấy luôn đứng đầu lớp. Điều đó khiến cả lớp ngưỡng mộ.'",
+        "options": [
+          "Chỉ phép lặp từ",
+          "Phép thế (bạn ấy thay Nam) và phép thế (điều đó thay ý câu trước)",
+          "Chỉ phép nối",
+          "Không có phép liên kết"
+        ],
+        "answer": "Phép thế (bạn ấy thay Nam) và phép thế (điều đó thay ý câu trước)",
+        "hint": "'Bạn ấy' thay 'Nam'; 'Điều đó' thay ý 'Nam luôn đứng đầu lớp' — đều là phép thế"
+      },
+      {
+        "id": "tv14h006",
+        "type": "fill_blank",
+        "question": "Câu 'Học sinh không nên vứt rác bừa bãi' là câu _____ (trần thuật/phủ định/nghi vấn).",
+        "answer": "phủ định",
+        "hint": "Câu có 'không' phủ nhận hành động — đây là câu phủ định"
+      },
+      {
+        "id": "tv14h007",
+        "type": "multiple_choice",
+        "question": "Sắc thái nghĩa của 'hi sinh' và 'chết' khác nhau như thế nào?",
+        "options": [
+          "Hi sinh trang trọng, mang ý nghĩa cao cả; chết trung tính hơn",
+          "Hi sinh là từ thông thường; chết trang trọng hơn",
+          "Hai từ hoàn toàn giống nhau",
+          "Hi sinh chỉ dùng cho động vật; chết chỉ dùng cho người"
+        ],
+        "answer": "Hi sinh trang trọng, mang ý nghĩa cao cả; chết trung tính hơn",
+        "hint": "'Hi sinh' mang sắc thái cao cả, anh hùng (hi sinh vì tổ quốc); 'chết' trung tính hơn"
+      },
+      {
+        "id": "tv14h008",
+        "type": "true_false",
+        "question": "Câu 'Ai cũng biết Trái Đất hình cầu' có thể là câu trần thuật chứa đại từ phiếm chỉ.",
+        "answer": "true",
+        "hint": "'Ai' = đại từ phiếm chỉ (bất kỳ ai); 'cũng' = phó từ; toàn câu là câu trần thuật"
+      },
+      {
+        "id": "tv14h009",
+        "type": "multiple_choice",
+        "question": "Lỗi nào làm bài văn kém hay nhất?",
+        "options": [
+          "Dùng từ gợi tả",
+          "Lặp từ quá nhiều mà không có ý đồ nghệ thuật",
+          "Có câu mở đầu ấn tượng",
+          "Kết bài bày tỏ cảm xúc"
+        ],
+        "answer": "Lặp từ quá nhiều mà không có ý đồ nghệ thuật",
+        "hint": "Lặp từ vô ý tạo cảm giác đơn điệu, thiếu từ vựng"
+      },
+      {
+        "id": "tv14h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các yếu tố theo thứ tự quan trọng trong bài văn tả người hay:",
+        "items": ["Cảm xúc chân thật của người viết", "Chi tiết tiêu biểu, nổi bật", "Từ ngữ gợi tả, biện pháp tu từ"],
+        "answer": ["Chi tiết tiêu biểu, nổi bật", "Từ ngữ gợi tả, biện pháp tu từ", "Cảm xúc chân thật của người viết"],
+        "hint": "Chi tiết hay → Ngôn từ đẹp → Cảm xúc sâu — ba yếu tố đều quan trọng"
+      }
+    ]
+  }
+}

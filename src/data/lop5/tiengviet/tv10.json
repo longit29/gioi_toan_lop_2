@@ -1,0 +1,323 @@
+{
+  "id": "tv10",
+  "title": "Đọc hiểu văn bản nghị luận",
+  "icon": "💬",
+  "color": "#55EFC4",
+  "bgColor": "#E0FFF6",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv10e001",
+        "type": "multiple_choice",
+        "question": "Văn bản nghị luận có mục đích chính là:",
+        "options": ["Kể lại một câu chuyện", "Trình bày và bảo vệ một ý kiến", "Miêu tả cảnh vật", "Hướng dẫn cách làm việc gì đó"],
+        "answer": "Trình bày và bảo vệ một ý kiến",
+        "hint": "Nghị luận = bàn luận, thuyết phục người đọc về một quan điểm"
+      },
+      {
+        "id": "tv10e002",
+        "type": "true_false",
+        "question": "Trong văn bản nghị luận, luận điểm là ý kiến chính mà người viết muốn bảo vệ.",
+        "answer": "true",
+        "hint": "Luận điểm = ý kiến, quan điểm chủ yếu; luận cứ = dẫn chứng, lý lẽ để bảo vệ luận điểm"
+      },
+      {
+        "id": "tv10e003",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn sau: 'Đọc sách mang lại nhiều lợi ích. Sách giúp chúng ta mở rộng kiến thức và phát triển trí tưởng tượng.' Luận điểm của đoạn văn là:",
+        "options": [
+          "Sách giúp phát triển trí tưởng tượng",
+          "Đọc sách mang lại nhiều lợi ích",
+          "Chúng ta nên đọc sách",
+          "Sách mở rộng kiến thức"
+        ],
+        "answer": "Đọc sách mang lại nhiều lợi ích",
+        "hint": "Luận điểm thường ở câu đầu đoạn văn, nêu ý kiến khái quát"
+      },
+      {
+        "id": "tv10e004",
+        "type": "true_false",
+        "question": "Lý lẽ và dẫn chứng dùng để làm rõ và thuyết phục cho luận điểm.",
+        "answer": "true",
+        "hint": "Lý lẽ = giải thích tại sao; dẫn chứng = ví dụ thực tế, số liệu"
+      },
+      {
+        "id": "tv10e005",
+        "type": "multiple_choice",
+        "question": "Câu nào là luận điểm (ý kiến, quan điểm)?",
+        "options": [
+          "Hôm nay trời nắng.",
+          "Học sinh lớp 5A có 32 bạn.",
+          "Bảo vệ môi trường là trách nhiệm của mọi người.",
+          "Mỗi ngày em học 2 giờ."
+        ],
+        "answer": "Bảo vệ môi trường là trách nhiệm của mọi người.",
+        "hint": "Luận điểm là câu nêu ý kiến, quan điểm — cần được bảo vệ bằng lý lẽ, dẫn chứng"
+      },
+      {
+        "id": "tv10e006",
+        "type": "fill_blank",
+        "question": "Phần đưa ra ví dụ thực tế để chứng minh cho luận điểm gọi là _____.",
+        "answer": "dẫn chứng",
+        "hint": "Dẫn chứng = ví dụ cụ thể, số liệu, sự kiện thực tế"
+      },
+      {
+        "id": "tv10e007",
+        "type": "multiple_choice",
+        "question": "Văn bản nghị luận thường KẾT THÚC bằng:",
+        "options": [
+          "Một câu hỏi bỏ ngỏ",
+          "Khẳng định lại luận điểm và kêu gọi hành động",
+          "Một câu chuyện kể",
+          "Danh sách các số liệu"
+        ],
+        "answer": "Khẳng định lại luận điểm và kêu gọi hành động",
+        "hint": "Kết bài nghị luận: tóm tắt ý kiến và có thể kêu gọi người đọc thực hiện"
+      },
+      {
+        "id": "tv10e008",
+        "type": "true_false",
+        "question": "Văn bản nghị luận không cần dẫn chứng, chỉ cần nêu ý kiến.",
+        "answer": "false",
+        "hint": "Không có dẫn chứng, lý lẽ thì ý kiến không thuyết phục"
+      },
+      {
+        "id": "tv10e009",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Thiếu nhi cần rèn luyện thể dục thể thao. Thể dục giúp cơ thể khỏe mạnh, tinh thần sảng khoái.' Câu nào là lý lẽ?",
+        "options": [
+          "Thiếu nhi cần rèn luyện thể dục thể thao.",
+          "Thể dục giúp cơ thể khỏe mạnh, tinh thần sảng khoái.",
+          "Cả hai câu đều là luận điểm.",
+          "Cả hai câu đều là dẫn chứng."
+        ],
+        "answer": "Thể dục giúp cơ thể khỏe mạnh, tinh thần sảng khoái.",
+        "hint": "Câu 2 giải thích TẠI SAO cần thể dục — đó là lý lẽ"
+      },
+      {
+        "id": "tv10e010",
+        "type": "fill_blank",
+        "question": "Trong văn bản nghị luận, ý kiến chính cần được bảo vệ gọi là _____.",
+        "answer": "luận điểm",
+        "hint": "Luận điểm là ý kiến trung tâm, xuyên suốt toàn văn bản"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv10m001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Học sinh không nên dùng điện thoại trong giờ học vì điện thoại làm mất tập trung. Nhiều nghiên cứu cho thấy học sinh dùng điện thoại trong lớp có kết quả học tập kém hơn.' Dẫn chứng trong đoạn là:",
+        "options": [
+          "Học sinh không nên dùng điện thoại trong giờ học",
+          "Điện thoại làm mất tập trung",
+          "Nhiều nghiên cứu cho thấy học sinh dùng điện thoại trong lớp có kết quả học tập kém hơn",
+          "Cả ba câu đều là dẫn chứng"
+        ],
+        "answer": "Nhiều nghiên cứu cho thấy học sinh dùng điện thoại trong lớp có kết quả học tập kém hơn",
+        "hint": "Dẫn chứng = ví dụ cụ thể, số liệu, nghiên cứu — câu 3 trích dẫn 'nghiên cứu'"
+      },
+      {
+        "id": "tv10m002",
+        "type": "true_false",
+        "question": "Một văn bản nghị luận hay chỉ cần một lý lẽ thật hay là đủ.",
+        "answer": "false",
+        "hint": "Văn bản nghị luận thuyết phục cần nhiều lý lẽ và dẫn chứng để làm rõ nhiều khía cạnh"
+      },
+      {
+        "id": "tv10m003",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Chúng ta cần giữ gìn vệ sinh môi trường. Rác thải làm ô nhiễm đất, nước và không khí. Ô nhiễm gây ra nhiều bệnh nguy hiểm cho con người.' Ý kiến CHÍNH của đoạn là:",
+        "options": [
+          "Rác thải làm ô nhiễm đất, nước và không khí",
+          "Chúng ta cần giữ gìn vệ sinh môi trường",
+          "Ô nhiễm gây ra nhiều bệnh nguy hiểm",
+          "Con người bị nhiều bệnh do môi trường"
+        ],
+        "answer": "Chúng ta cần giữ gìn vệ sinh môi trường",
+        "hint": "Ý kiến chính (luận điểm) thường ở câu đầu, khái quát nhất"
+      },
+      {
+        "id": "tv10m004",
+        "type": "fill_blank",
+        "question": "Câu 'Vì vậy, mỗi học sinh hãy tích cực tham gia bảo vệ môi trường' thường xuất hiện ở phần _____ của văn bản nghị luận.",
+        "answer": "kết bài",
+        "hint": "Câu kêu gọi hành động thường ở phần kết, sau khi đã trình bày lý lẽ"
+      },
+      {
+        "id": "tv10m005",
+        "type": "multiple_choice",
+        "question": "Lý lẽ nào thuyết phục nhất cho luận điểm 'Đọc sách rất có ích'?",
+        "options": [
+          "Sách có nhiều trang giấy.",
+          "Nhiều người nổi tiếng đều đọc nhiều sách.",
+          "Đọc sách giúp mở rộng kiến thức, phát triển tư duy sáng tạo và làm giàu vốn ngôn ngữ.",
+          "Sách được bán ở nhiều nơi."
+        ],
+        "answer": "Đọc sách giúp mở rộng kiến thức, phát triển tư duy sáng tạo và làm giàu vốn ngôn ngữ.",
+        "hint": "Lý lẽ tốt phải giải thích cụ thể TẠI SAO — nêu rõ lợi ích"
+      },
+      {
+        "id": "tv10m006",
+        "type": "true_false",
+        "question": "Câu 'Tôi thích đọc sách' có thể dùng làm luận điểm trong bài nghị luận.",
+        "answer": "false",
+        "hint": "Luận điểm phải có tính khái quát, không phải ý kiến cá nhân đơn thuần"
+      },
+      {
+        "id": "tv10m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các phần văn bản nghị luận theo thứ tự đúng:",
+        "items": [
+          "Kết luận: khẳng định lại và kêu gọi",
+          "Mở đầu: nêu vấn đề, luận điểm",
+          "Thân bài: lý lẽ và dẫn chứng"
+        ],
+        "answer": [
+          "Mở đầu: nêu vấn đề, luận điểm",
+          "Thân bài: lý lẽ và dẫn chứng",
+          "Kết luận: khẳng định lại và kêu gọi"
+        ],
+        "hint": "Cấu trúc 3 phần: Mở → Thân → Kết"
+      },
+      {
+        "id": "tv10m008",
+        "type": "multiple_choice",
+        "question": "Đoạn văn thiếu yếu tố nào? 'Học sinh cần siêng năng học tập. Siêng năng mang lại thành công.'",
+        "options": [
+          "Thiếu luận điểm",
+          "Thiếu dẫn chứng cụ thể",
+          "Thiếu lý lẽ",
+          "Đoạn văn đã đầy đủ"
+        ],
+        "answer": "Thiếu dẫn chứng cụ thể",
+        "hint": "Có luận điểm và lý lẽ nhưng chưa có dẫn chứng thực tế (ví dụ, số liệu)"
+      },
+      {
+        "id": "tv10m009",
+        "type": "fill_blank",
+        "question": "Trong câu 'Vì điện thoại làm mất tập trung, nên học sinh không nên dùng trong giờ học', từ 'vì...nên' cho biết đây là quan hệ _____.",
+        "answer": "nguyên nhân - kết quả",
+        "hint": "'Vì...nên' = quan hệ nhân quả (nguyên nhân → kết quả)"
+      },
+      {
+        "id": "tv10m010",
+        "type": "multiple_choice",
+        "question": "Câu nào là dẫn chứng (không phải lý lẽ)?",
+        "options": [
+          "Tập thể dục giúp tăng cường sức khỏe.",
+          "Theo thống kê, người tập thể dục đều đặn ít bệnh hơn 30% so với người không tập.",
+          "Sức khỏe tốt giúp học tập và làm việc hiệu quả hơn.",
+          "Vì vậy, chúng ta nên duy trì thói quen tập thể dục."
+        ],
+        "answer": "Theo thống kê, người tập thể dục đều đặn ít bệnh hơn 30% so với người không tập.",
+        "hint": "Dẫn chứng = số liệu cụ thể, nghiên cứu — câu này có số liệu '30%'"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv10h001",
+        "type": "multiple_choice",
+        "question": "Văn bản: 'Chơi game quá nhiều gây hại cho học sinh. Thứ nhất, game làm học sinh xao nhãng việc học. Thứ hai, ngồi lâu trước màn hình hại mắt. Vì vậy, phụ huynh cần kiểm soát thời gian chơi game của con.' Văn bản này có mấy luận cứ?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "hint": "Luận cứ 1: xao nhãng việc học; Luận cứ 2: hại mắt — có 2 lý lẽ"
+      },
+      {
+        "id": "tv10h002",
+        "type": "true_false",
+        "question": "Văn bản nghị luận chỉ trình bày một phía của vấn đề là đủ thuyết phục.",
+        "answer": "false",
+        "hint": "Văn bản thuyết phục tốt hơn khi thừa nhận ý kiến trái chiều rồi phản bác — tạo sự khách quan"
+      },
+      {
+        "id": "tv10h003",
+        "type": "fill_blank",
+        "question": "Từ 'Tuy nhiên' trong văn bản nghị luận thường báo hiệu tác giả sắp _____ ý kiến trái chiều.",
+        "answer": "phản bác",
+        "hint": "'Tuy nhiên' = nhưng, song — dùng để nêu ý kiến ngược lại rồi bác bỏ"
+      },
+      {
+        "id": "tv10h004",
+        "type": "multiple_choice",
+        "question": "Lập luận nào chặt chẽ nhất?",
+        "options": [
+          "Nên học tiếng Anh vì tiếng Anh hay.",
+          "Học tiếng Anh giúp em xem phim không cần phụ đề.",
+          "Tiếng Anh là ngôn ngữ quốc tế, giúp giao tiếp với hàng tỉ người và mở ra nhiều cơ hội học tập, làm việc toàn cầu.",
+          "Mọi người đều học tiếng Anh nên em cũng phải học."
+        ],
+        "answer": "Tiếng Anh là ngôn ngữ quốc tế, giúp giao tiếp với hàng tỉ người và mở ra nhiều cơ hội học tập, làm việc toàn cầu.",
+        "hint": "Lập luận tốt: nêu lý do cụ thể, có chiều rộng (tỉ người) và chiều sâu (cơ hội)"
+      },
+      {
+        "id": "tv10h005",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Một số bạn cho rằng chơi game không có hại. Tuy nhiên, nếu không kiểm soát, game sẽ chiếm quá nhiều thời gian học tập và nghỉ ngơi.' Tác giả dùng biện pháp lập luận nào?",
+        "options": [
+          "Chỉ đưa ra ý kiến của mình",
+          "Liệt kê dẫn chứng",
+          "Nêu ý kiến trái chiều rồi phản bác",
+          "Kể chuyện minh họa"
+        ],
+        "answer": "Nêu ý kiến trái chiều rồi phản bác",
+        "hint": "'Một số bạn cho rằng...' (ý kiến trái chiều) + 'Tuy nhiên...' (phản bác)"
+      },
+      {
+        "id": "tv10h006",
+        "type": "true_false",
+        "question": "Trong văn bản nghị luận, câu 'Chắc chắn rằng việc đọc sách đem lại nhiều lợi ích' thuyết phục hơn câu 'Có thể đọc sách đem lại lợi ích'.",
+        "answer": "true",
+        "hint": "Từ ngữ khẳng định (chắc chắn, luôn luôn) tạo sức thuyết phục mạnh hơn từ ngữ phỏng đoán (có thể, có lẽ)"
+      },
+      {
+        "id": "tv10h007",
+        "type": "fill_blank",
+        "question": "Câu 'Tóm lại, bảo vệ môi trường là nhiệm vụ của tất cả mọi người' thường xuất hiện ở _____ văn bản nghị luận.",
+        "answer": "kết bài",
+        "hint": "'Tóm lại' = tổng kết — đây là dấu hiệu của câu kết"
+      },
+      {
+        "id": "tv10h008",
+        "type": "multiple_choice",
+        "question": "Lỗi nào sau đây làm yếu đi sức thuyết phục của văn bản nghị luận?",
+        "options": [
+          "Dùng nhiều dẫn chứng",
+          "Lý lẽ mâu thuẫn nhau",
+          "Kết bài có kêu gọi hành động",
+          "Luận điểm rõ ràng"
+        ],
+        "answer": "Lý lẽ mâu thuẫn nhau",
+        "hint": "Lý lẽ mâu thuẫn = lập luận không nhất quán — làm người đọc mất tin tưởng"
+      },
+      {
+        "id": "tv10h009",
+        "type": "drag_drop",
+        "question": "Sắp xếp đoạn nghị luận theo thứ tự logic:",
+        "items": [
+          "Cụ thể, theo khảo sát, học sinh tập thể dục đều đặn học giỏi hơn 20%.",
+          "Do đó, chúng ta cần duy trì thói quen tập thể dục mỗi ngày.",
+          "Tập thể dục giúp học sinh học tốt hơn."
+        ],
+        "answer": [
+          "Tập thể dục giúp học sinh học tốt hơn.",
+          "Cụ thể, theo khảo sát, học sinh tập thể dục đều đặn học giỏi hơn 20%.",
+          "Do đó, chúng ta cần duy trì thói quen tập thể dục mỗi ngày."
+        ],
+        "hint": "Luận điểm → Dẫn chứng → Kết luận/Kêu gọi"
+      },
+      {
+        "id": "tv10h010",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Tiết kiệm điện rất quan trọng. Việt Nam cần nhiều điện để phát triển. Điện đắt tiền.' Đoạn này yếu vì:",
+        "options": [
+          "Thiếu luận điểm",
+          "Các lý lẽ không liên kết chặt chẽ với nhau và với luận điểm",
+          "Không có câu kết",
+          "Câu văn quá dài"
+        ],
+        "answer": "Các lý lẽ không liên kết chặt chẽ với nhau và với luận điểm",
+        "hint": "Ba câu không có kết nối logic: tại sao tiết kiệm điện quan trọng? Lý do chưa rõ ràng"
+      }
+    ]
+  }
+}

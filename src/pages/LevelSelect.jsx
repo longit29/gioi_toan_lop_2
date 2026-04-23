@@ -1,9 +1,6 @@
 import { useNavigate, useParams } from 'react-router-dom'
-import { LESSONS_META as TOAN_META } from '../data/lessons/index'
-import { LESSONS_META as TV_META } from '../data/tiengviet/index'
 import { getLessonStars } from '../utils/progressStore'
-
-const ALL_META = [...TOAN_META, ...TV_META]
+import { REGISTRY, GRADE_LABELS, SUBJECT_LABELS } from '../data/registry'
 import { useSound } from '../hooks/useSound'
 import Header from '../components/layout/Header'
 import StarRating from '../components/ui/StarRating'
@@ -33,7 +30,7 @@ const LEVELS = [
     id: 'hard',
     label: 'Khó',
     emoji: '🔥',
-    desc: 'Dành cho siêu nhân toán!',
+    desc: '',
     bg: 'bg-red-100',
     border: 'border-red-400',
     text: 'text-red-700',
@@ -42,46 +39,52 @@ const LEVELS = [
 ]
 
 export default function LevelSelect() {
-  const { lessonId } = useParams()
+  const { grade, lessonId } = useParams()
   const navigate = useNavigate()
   const { play, muted, toggleMute } = useSound()
-  const lesson = ALL_META.find(l => l.id === lessonId)
+
+  const subject = lessonId.startsWith('tv') ? 'tiengviet' : 'toan'
+  const gradeLabel = GRADE_LABELS[grade] ?? grade
+  const subjectLabel = SUBJECT_LABELS[subject]
+
+  const allMeta = [
+    ...(REGISTRY[grade]?.toan?.meta ?? []),
+    ...(REGISTRY[grade]?.tiengviet?.meta ?? []),
+  ]
+  const lesson = allMeta.find(l => l.id === lessonId)
 
   if (!lesson) return <div className="p-8 text-center">Bài không tồn tại</div>
 
-  const isTiengViet = lessonId.startsWith('tv')
   const levels = LEVELS.map(l =>
     l.id === 'hard'
-      ? { ...l, desc: isTiengViet ? 'Dành cho siêu nhân Tiếng Việt!' : 'Dành cho siêu nhân toán!' }
+      ? { ...l, desc: `Dành cho siêu nhân ${subjectLabel}!` }
       : l
   )
 
   function handleLevel(level) {
     play('click')
-    navigate(`/game/${lessonId}/${level}`)
+    navigate(`/${grade}/game/${lessonId}/${level}`)
   }
 
   return (
     <div className="min-h-screen font-nunito bg-gradient-to-b from-purple-50 to-blue-50">
       <Header
-        breadcrumbs={['Lớp 2', isTiengViet ? 'Tiếng Việt' : 'Toán', lesson.title]}
+        breadcrumbs={[gradeLabel, subjectLabel, lesson.title]}
         showBack
         muted={muted}
         onToggleMute={toggleMute}
       />
 
       <div className="max-w-md mx-auto px-4 pt-8">
-        {/* Lesson header */}
         <div className="text-center mb-8">
           <div className="text-6xl mb-3">{lesson.icon}</div>
           <h2 className="text-2xl font-extrabold text-gray-800">{lesson.title}</h2>
           <p className="text-gray-500 mt-1">Chọn mức độ để bắt đầu nhé!</p>
         </div>
 
-        {/* Level cards */}
         <div className="space-y-4">
           {levels.map(level => {
-            const stars = getLessonStars(lessonId, level.id)
+            const stars = getLessonStars(lessonId, level.id, grade)
             return (
               <button
                 key={level.id}

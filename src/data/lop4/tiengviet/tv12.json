@@ -1,0 +1,321 @@
+{
+  "id": "tv12",
+  "title": "Biên bản họp nhóm",
+  "icon": "📋",
+  "color": "#636E72",
+  "bgColor": "#F0F0F0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv12e001",
+        "type": "multiple_choice",
+        "question": "Biên bản họp nhóm thường có bao nhiêu phần chính?",
+        "options": ["3 phần", "1 phần", "5 phần", "7 phần"],
+        "answer": "3 phần",
+        "hint": "Biên bản gồm 3 phần: tiêu đề (tên, ngày giờ, thành phần), nội dung (diễn biến cuộc họp), kết thúc (ký tên)."
+      },
+      {
+        "id": "tv12e002",
+        "type": "true_false",
+        "question": "Phần tiêu đề của biên bản cần ghi rõ tên cuộc họp, ngày giờ và thành phần tham dự.",
+        "answer": "true",
+        "hint": "Tiêu đề biên bản cần đủ các thông tin: tên, ngày giờ, địa điểm, thành phần tham dự."
+      },
+      {
+        "id": "tv12e003",
+        "type": "multiple_choice",
+        "question": "Mục đích chính của biên bản họp nhóm là gì?",
+        "options": [
+          "Ghi lại nội dung và kết quả của cuộc họp để lưu trữ.",
+          "Kể chuyện về buổi họp.",
+          "Viết thư mời họp.",
+          "Thông báo kết quả học tập."
+        ],
+        "answer": "Ghi lại nội dung và kết quả của cuộc họp để lưu trữ.",
+        "hint": "Biên bản là tài liệu chính thức ghi lại những gì đã thảo luận và quyết định trong cuộc họp."
+      },
+      {
+        "id": "tv12e004",
+        "type": "fill_blank",
+        "question": "Điền từ còn thiếu vào tiêu đề biên bản: \"BIÊN BẢN ___ NHÓM\" (họp / chơi / ăn)",
+        "answer": "họp",
+        "hint": "Biên bản ghi lại nội dung buổi họp — tên gọi là \"biên bản họp nhóm\"."
+      },
+      {
+        "id": "tv12e005",
+        "type": "multiple_choice",
+        "question": "Thông tin nào KHÔNG cần thiết trong tiêu đề biên bản?",
+        "options": [
+          "Màu sắc yêu thích của người dự họp.",
+          "Ngày giờ cuộc họp.",
+          "Địa điểm họp.",
+          "Thành phần tham dự."
+        ],
+        "answer": "Màu sắc yêu thích của người dự họp.",
+        "hint": "Biên bản chỉ cần thông tin liên quan đến cuộc họp — màu sắc yêu thích không liên quan."
+      },
+      {
+        "id": "tv12e006",
+        "type": "true_false",
+        "question": "Cuối biên bản cần có chữ ký của người ghi biên bản và chủ tọa cuộc họp.",
+        "answer": "true",
+        "hint": "Chữ ký xác nhận biên bản là chính xác và được phê duyệt bởi người có trách nhiệm."
+      },
+      {
+        "id": "tv12e007",
+        "type": "fill_blank",
+        "question": "Điền từ: Người ghi lại nội dung cuộc họp vào biên bản được gọi là ___ biên bản.",
+        "answer": "thư ký",
+        "hint": "Người ghi biên bản thường được gọi là \"thư ký\" cuộc họp."
+      },
+      {
+        "id": "tv12e008",
+        "type": "multiple_choice",
+        "question": "Trong biên bản, phần \"Nội dung\" nên ghi những gì?",
+        "options": [
+          "Các ý kiến thảo luận và quyết định được thông qua.",
+          "Danh sách tên mọi người trong nhóm.",
+          "Địa chỉ nhà của từng thành viên.",
+          "Điểm số học tập của từng người."
+        ],
+        "answer": "Các ý kiến thảo luận và quyết định được thông qua.",
+        "hint": "Phần nội dung ghi lại những gì đã được thảo luận và quyết định trong cuộc họp."
+      },
+      {
+        "id": "tv12e009",
+        "type": "true_false",
+        "question": "Biên bản họp nhóm cần viết bằng ngôn ngữ chính xác, rõ ràng và khách quan.",
+        "answer": "true",
+        "hint": "Biên bản là tài liệu chính thức — cần chính xác, rõ ràng, không viết theo cảm xúc."
+      },
+      {
+        "id": "tv12e010",
+        "type": "multiple_choice",
+        "question": "Thứ tự ĐÚNG của các phần trong biên bản họp nhóm là:",
+        "options": [
+          "Tiêu đề → Nội dung → Ký tên",
+          "Nội dung → Tiêu đề → Ký tên",
+          "Ký tên → Tiêu đề → Nội dung",
+          "Tiêu đề → Ký tên → Nội dung"
+        ],
+        "answer": "Tiêu đề → Nội dung → Ký tên",
+        "hint": "Biên bản bắt đầu từ tiêu đề (ai, khi nào, ở đâu), qua nội dung, kết thúc bằng ký tên."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv12m001",
+        "type": "multiple_choice",
+        "question": "Đọc phần biên bản: \"Thành phần: 5 thành viên nhóm 3. Vắng: bạn Hoa (lý do: bệnh).\" Thông tin này thuộc phần nào của biên bản?",
+        "options": ["Tiêu đề/Thông tin cuộc họp", "Nội dung thảo luận", "Kết luận", "Ký tên"],
+        "answer": "Tiêu đề/Thông tin cuộc họp",
+        "hint": "Thông tin về thành phần tham dự thuộc phần đầu biên bản — thông tin về cuộc họp."
+      },
+      {
+        "id": "tv12m002",
+        "type": "fill_blank",
+        "question": "Điền từ phù hợp vào mẫu biên bản: \"Chủ trì cuộc họp: ___ Minh (nhóm trưởng)\" (bạn / anh / thầy)",
+        "answer": "bạn",
+        "hint": "Trong biên bản họp nhóm học sinh, nên gọi nhau là \"bạn\"."
+      },
+      {
+        "id": "tv12m003",
+        "type": "multiple_choice",
+        "question": "Câu nào viết đúng cách ghi nội dung biên bản?",
+        "options": [
+          "\"Bạn Nam đề xuất: Nhóm nên phân công mỗi người phụ trách một phần của bài thuyết trình.\"",
+          "\"Nam nói lung tung về việc phân công.\"",
+          "\"Ai đó đề xuất làm bài.\"",
+          "\"Cuộc họp rất vui và mọi người nói nhiều.\""
+        ],
+        "answer": "\"Bạn Nam đề xuất: Nhóm nên phân công mỗi người phụ trách một phần của bài thuyết trình.\"",
+        "hint": "Biên bản cần ghi rõ: ai đề xuất gì — cụ thể, rõ ràng, không đánh giá cảm xúc."
+      },
+      {
+        "id": "tv12m004",
+        "type": "true_false",
+        "question": "Trong biên bản, ta nên ghi cả ý kiến đồng ý lẫn ý kiến không đồng ý để phản ánh đúng thực tế cuộc họp.",
+        "answer": "true",
+        "hint": "Biên bản cần khách quan — ghi lại tất cả các ý kiến, không chỉ ghi những điều được đồng thuận."
+      },
+      {
+        "id": "tv12m005",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp: \"Cuộc họp ___ vào lúc 16h30 ngày 20/4/2026.\" (bắt đầu / kết thúc / dừng)",
+        "answer": "bắt đầu",
+        "hint": "Biên bản thường ghi giờ bắt đầu và giờ kết thúc cuộc họp."
+      },
+      {
+        "id": "tv12m006",
+        "type": "multiple_choice",
+        "question": "Phần kết luận biên bản nên ghi gì?",
+        "options": [
+          "Các quyết định đã được thông qua và phân công nhiệm vụ.",
+          "Cảm nghĩ của từng người về cuộc họp.",
+          "Danh sách điểm số của thành viên.",
+          "Kế hoạch du lịch của nhóm."
+        ],
+        "answer": "Các quyết định đã được thông qua và phân công nhiệm vụ.",
+        "hint": "Kết luận biên bản tóm tắt kết quả cuộc họp: quyết định gì, ai làm gì."
+      },
+      {
+        "id": "tv12m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các phần sau vào đúng vị trí trong biên bản:",
+        "items": [
+          "Ký tên: Nhóm trưởng và Thư ký",
+          "BIÊN BẢN HỌP NHÓM - Ngày 20/4/2026",
+          "Kết luận: Phân công xong, họp kết thúc lúc 17h",
+          "Nội dung thảo luận: Nhóm bàn về đề tài thuyết trình"
+        ],
+        "answer": [
+          "BIÊN BẢN HỌP NHÓM - Ngày 20/4/2026",
+          "Nội dung thảo luận: Nhóm bàn về đề tài thuyết trình",
+          "Kết luận: Phân công xong, họp kết thúc lúc 17h",
+          "Ký tên: Nhóm trưởng và Thư ký"
+        ],
+        "hint": "Thứ tự biên bản: tiêu đề → nội dung → kết luận → ký tên."
+      },
+      {
+        "id": "tv12m008",
+        "type": "true_false",
+        "question": "Biên bản cần được viết NGAY TRONG cuộc họp, không phải sau khi họp xong.",
+        "answer": "true",
+        "hint": "Thư ký cần ghi biên bản ngay lúc họp để không bỏ sót thông tin và đảm bảo chính xác."
+      },
+      {
+        "id": "tv12m009",
+        "type": "fill_blank",
+        "question": "Điền vào mẫu biên bản: \"Địa điểm: ___ số 5A, trường Tiểu học Nguyễn Trãi.\" (Phòng / Nhà / Sân)",
+        "answer": "phòng",
+        "hint": "Cuộc họp nhóm học sinh thường diễn ra trong phòng học."
+      },
+      {
+        "id": "tv12m010",
+        "type": "multiple_choice",
+        "question": "Phần biên bản nào sẽ bị thiếu nếu ta quên không ghi giờ kết thúc cuộc họp?",
+        "options": [
+          "Thông tin về thời gian cuộc họp không đầy đủ.",
+          "Thiếu phần nội dung thảo luận.",
+          "Thiếu phần ký tên.",
+          "Không thiếu gì cả."
+        ],
+        "answer": "Thông tin về thời gian cuộc họp không đầy đủ.",
+        "hint": "Biên bản cần ghi đầy đủ thời gian: giờ bắt đầu và giờ kết thúc — để biết cuộc họp kéo dài bao lâu."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv12h001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn biên bản: \"Bạn Lan đề xuất tổ chức bán sách cũ gây quỹ. Bạn Hùng không đồng ý vì không có thời gian. Sau thảo luận, nhóm quyết định bán sách vào cuối tuần.\" — Đánh giá đoạn biên bản này:",
+        "options": [
+          "Tốt — ghi đủ ý kiến các bên và ghi rõ quyết định cuối cùng.",
+          "Thiếu — chưa ghi tên người đề xuất.",
+          "Sai — không nên ghi ý kiến không đồng ý.",
+          "Thừa — chỉ cần ghi quyết định cuối."
+        ],
+        "answer": "Tốt — ghi đủ ý kiến các bên và ghi rõ quyết định cuối cùng.",
+        "hint": "Biên bản tốt ghi lại ý kiến của tất cả các bên và kết quả cuối cùng."
+      },
+      {
+        "id": "tv12h002",
+        "type": "fill_blank",
+        "question": "Trong biên bản, câu \"___ nhóm đồng ý với đề xuất của bạn Minh\" — điền từ chỉ số đông thành viên.",
+        "answer": "đa số",
+        "hint": "Trong biên bản họp, kết quả biểu quyết thường dùng: \"đa số\", \"tất cả\", \"nhất trí\"..."
+      },
+      {
+        "id": "tv12h003",
+        "type": "multiple_choice",
+        "question": "Câu nào trong biên bản có LỖI về cách diễn đạt?",
+        "options": [
+          "\"Bạn Nam nói: Tôi nghĩ nên làm dự án về môi trường.\"",
+          "\"Bạn Nam đề xuất thực hiện dự án về môi trường.\"",
+          "\"Bạn Nam đề nghị: nhóm nên chọn chủ đề môi trường.\"",
+          "\"Bạn Nam kiến nghị: thực hiện dự án bảo vệ môi trường.\""
+        ],
+        "answer": "\"Bạn Nam nói: Tôi nghĩ nên làm dự án về môi trường.\"",
+        "hint": "Trong biên bản, không nên ghi \"Tôi\" khi trích dẫn lời của người khác — nên dùng ngôi thứ 3 hoặc tóm tắt nội dung."
+      },
+      {
+        "id": "tv12h004",
+        "type": "true_false",
+        "question": "Biên bản họp nhóm là tài liệu quan trọng vì nó giúp các thành viên nhớ lại những gì đã được thảo luận và quyết định.",
+        "answer": "true",
+        "hint": "Biên bản như một \"bộ nhớ\" cho nhóm — giúp không quên các quyết định và phân công."
+      },
+      {
+        "id": "tv12h005",
+        "type": "multiple_choice",
+        "question": "Nếu một thành viên không đồng ý với quyết định trong biên bản, họ nên làm gì?",
+        "options": [
+          "Ghi chú phản đối vào biên bản trước khi ký tên.",
+          "Không ký tên vào biên bản.",
+          "Xé biên bản đi.",
+          "Không làm gì, tự mình hành động khác."
+        ],
+        "answer": "Ghi chú phản đối vào biên bản trước khi ký tên.",
+        "hint": "Có thể ký biên bản nhưng ghi rõ ý kiến bảo lưu hoặc không đồng ý — điều này được thể hiện trong biên bản."
+      },
+      {
+        "id": "tv12h006",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp vào mục phân công: \"Bạn Lan ___ phần giới thiệu; bạn Nam phụ trách phần nội dung chính.\" (phụ trách / nghỉ / quên)",
+        "answer": "phụ trách",
+        "hint": "Phân công trong biên bản dùng \"phụ trách\", \"đảm nhận\", \"chịu trách nhiệm\"."
+      },
+      {
+        "id": "tv12h007",
+        "type": "multiple_choice",
+        "question": "Đọc hai câu ghi biên bản. Câu nào ĐÚNG cách hơn? (A) \"Buổi họp vui và mọi người nói chuyện rôm rả.\" (B) \"Cuộc họp diễn ra từ 15h đến 16h30. Nhóm thảo luận về kế hoạch dự án và đạt được sự đồng thuận về phân công.\"",
+        "options": [
+          "Câu B — khách quan, có số liệu và nội dung cụ thể.",
+          "Câu A — sinh động và thú vị hơn.",
+          "Cả hai đều tốt như nhau.",
+          "Câu A — ngắn gọn hơn."
+        ],
+        "answer": "Câu B — khách quan, có số liệu và nội dung cụ thể.",
+        "hint": "Biên bản cần khách quan, cụ thể (thời gian, nội dung, kết quả) — không mô tả cảm xúc."
+      },
+      {
+        "id": "tv12h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp nội dung họp nhóm theo thứ tự logic trong biên bản:",
+        "items": [
+          "Quyết định: nhóm chọn chủ đề 'Bảo vệ rừng'",
+          "Khai mạc: nhóm trưởng nêu mục đích họp",
+          "Thảo luận: các bạn đề xuất chủ đề dự án",
+          "Kết thúc: phân công và hẹn gặp lại"
+        ],
+        "answer": [
+          "Khai mạc: nhóm trưởng nêu mục đích họp",
+          "Thảo luận: các bạn đề xuất chủ đề dự án",
+          "Quyết định: nhóm chọn chủ đề 'Bảo vệ rừng'",
+          "Kết thúc: phân công và hẹn gặp lại"
+        ],
+        "hint": "Cuộc họp theo thứ tự: khai mạc → thảo luận → ra quyết định → kết thúc."
+      },
+      {
+        "id": "tv12h009",
+        "type": "true_false",
+        "question": "Sau khi hoàn thành, biên bản nên được đọc lại cho cả nhóm nghe để xác nhận tính chính xác.",
+        "answer": "true",
+        "hint": "Đọc lại biên bản trước khi ký giúp phát hiện lỗi và đảm bảo mọi người đồng ý với nội dung."
+      },
+      {
+        "id": "tv12h010",
+        "type": "multiple_choice",
+        "question": "Câu nào là phần KẾT LUẬN biên bản đúng cách?",
+        "options": [
+          "\"Cuộc họp kết thúc lúc 17h. Nhóm trưởng: ký tên. Thư ký: ký tên.\"",
+          "\"Cuộc họp vui vẻ và thú vị, mọi người đều hài lòng.\"",
+          "\"Nhóm hứa sẽ họp lại vào tuần sau.\"",
+          "\"Tất cả các bạn đều về nhà.\""
+        ],
+        "answer": "\"Cuộc họp kết thúc lúc 17h. Nhóm trưởng: ký tên. Thư ký: ký tên.\"",
+        "hint": "Kết biên bản cần: giờ kết thúc, chữ ký của người có trách nhiệm."
+      }
+    ]
+  }
+}

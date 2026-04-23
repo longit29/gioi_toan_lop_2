@@ -1,0 +1,276 @@
+{
+  "id": "tv02",
+  "title": "Mở rộng vốn từ: cộng đồng",
+  "icon": "👥",
+  "color": "#0984E3",
+  "bgColor": "#E0F0FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv02e001",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây chỉ người sống gần nhà mình?",
+        "options": ["hàng xóm", "người lạ", "khách du lịch", "người nước ngoài"],
+        "answer": "hàng xóm",
+        "hint": "Hàng xóm là người sống kế nhà hoặc gần nhà mình."
+      },
+      {
+        "id": "tv02e002",
+        "type": "true_false",
+        "question": "\"Tổ dân phố\" là đơn vị tổ chức nhỏ nhất trong khu dân cư thành phố.",
+        "answer": "true",
+        "hint": "Tổ dân phố là nhóm các hộ gia đình sống gần nhau trong khu phố."
+      },
+      {
+        "id": "tv02e003",
+        "type": "multiple_choice",
+        "question": "Từ nào chỉ một nhóm người sống cùng một địa phương?",
+        "options": ["cộng đồng", "cá nhân", "một mình", "riêng tư"],
+        "answer": "cộng đồng",
+        "hint": "Cộng đồng là tập hợp nhiều người sống và sinh hoạt cùng nhau."
+      },
+      {
+        "id": "tv02e004",
+        "type": "fill_blank",
+        "question": "\"___ láng giềng\" là thành ngữ chỉ những người sống gần nhau, thân thiết.",
+        "answer": "hàng xóm",
+        "hint": "Thành ngữ quen thuộc nói về người ở cạnh nhà mình."
+      },
+      {
+        "id": "tv02e005",
+        "type": "true_false",
+        "question": "\"Làng xã\" chỉ đơn vị hành chính ở nông thôn Việt Nam.",
+        "answer": "true",
+        "hint": "Ở nông thôn, người ta sống trong làng, xã — đây là đơn vị hành chính cơ sở."
+      },
+      {
+        "id": "tv02e006",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG thuộc chủ đề \"cộng đồng\"?",
+        "options": ["đoàn kết", "giúp đỡ", "ích kỷ", "hợp tác"],
+        "answer": "ích kỷ",
+        "hint": "Ích kỷ là chỉ nghĩ cho bản thân, ngược lại tinh thần cộng đồng."
+      },
+      {
+        "id": "tv02e007",
+        "type": "fill_blank",
+        "question": "Điền từ: \"Chúng ta cần ___ nhau để xây dựng xã hội tốt đẹp.\"",
+        "answer": "giúp đỡ",
+        "hint": "Tinh thần cộng đồng là cùng nhau hỗ trợ, ___ lẫn nhau."
+      },
+      {
+        "id": "tv02e008",
+        "type": "multiple_choice",
+        "question": "Ai là người tổ chức và quản lý hoạt động của tổ dân phố?",
+        "options": ["tổ trưởng dân phố", "giám đốc", "thầy giáo", "bác sĩ"],
+        "answer": "tổ trưởng dân phố",
+        "hint": "Mỗi tổ dân phố có một người đứng đầu gọi là tổ trưởng."
+      },
+      {
+        "id": "tv02e009",
+        "type": "true_false",
+        "question": "\"Họp tổ\" là cuộc gặp gỡ của các hộ gia đình trong tổ dân phố để bàn việc chung.",
+        "answer": "true",
+        "hint": "Họp tổ là cuộc họp của người dân trong tổ để cùng bàn bạc việc chung."
+      },
+      {
+        "id": "tv02e010",
+        "type": "multiple_choice",
+        "question": "Hoạt động nào thể hiện tinh thần cộng đồng?",
+        "options": [
+          "Cùng dọn vệ sinh đường phố.",
+          "Chơi một mình không cho ai vào.",
+          "Không quan tâm đến hàng xóm.",
+          "Giữ rác trong nhà không đổ ra ngoài."
+        ],
+        "answer": "Cùng dọn vệ sinh đường phố.",
+        "hint": "Tinh thần cộng đồng là làm việc chung vì lợi ích của mọi người."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv02m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng từ \"cộng đồng\" ĐÚNG nghĩa?",
+        "options": [
+          "Cộng đồng dân cư đã chung tay làm sạch con kênh.",
+          "Cộng đồng học bài rất chăm chỉ.",
+          "Cái cộng đồng này rất ngon.",
+          "Em đã mua cộng đồng ở chợ."
+        ],
+        "answer": "Cộng đồng dân cư đã chung tay làm sạch con kênh.",
+        "hint": "Cộng đồng là danh từ chỉ tập thể người, không phải vật hay hành động."
+      },
+      {
+        "id": "tv02m002",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp: \"Tinh thần ___ là sẵn sàng chia sẻ và giúp đỡ mọi người xung quanh.\"",
+        "answer": "cộng đồng",
+        "hint": "Đây là tinh thần sống vì tập thể, không chỉ vì bản thân."
+      },
+      {
+        "id": "tv02m003",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với \"đoàn kết\"?",
+        "options": ["gắn bó", "chia rẽ", "tranh giành", "xa cách"],
+        "answer": "gắn bó",
+        "hint": "Đoàn kết là cùng nhau, gắn bó với nhau — trái nghĩa là chia rẽ."
+      },
+      {
+        "id": "tv02m004",
+        "type": "true_false",
+        "question": "\"Láng giềng\" và \"hàng xóm\" có cùng nghĩa là người sống gần nhà mình.",
+        "answer": "true",
+        "hint": "Cả hai từ đều dùng để chỉ người ở cạnh hoặc gần nhà mình."
+      },
+      {
+        "id": "tv02m005",
+        "type": "fill_blank",
+        "question": "\"Bà con ___ xóm đã đến giúp gia đình bác Năm dựng nhà mới.\" Điền từ thích hợp.",
+        "answer": "làng",
+        "hint": "Cụm từ quen thuộc \"bà con ___ xóm\" chỉ người sống cùng làng, cùng xóm."
+      },
+      {
+        "id": "tv02m006",
+        "type": "multiple_choice",
+        "question": "Chọn từ ĐÚNG để điền vào chỗ trống: \"Mọi người trong khu phố ___ nhau rất thân thiết.\"",
+        "options": ["quen biết", "thù ghét", "xa lạ", "không biết"],
+        "answer": "quen biết",
+        "hint": "Cộng đồng tốt đẹp là nơi mọi người quen biết và thân thiện với nhau."
+      },
+      {
+        "id": "tv02m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ sau để tạo thành câu về cộng đồng: [tương thân] [tinh thần] [quý báu] [tương ái] [là]",
+        "items": ["tương thân", "tinh thần", "quý báu", "tương ái", "là"],
+        "answer": ["tinh thần", "tương thân", "tương ái", "là", "quý báu"],
+        "hint": "\"Tinh thần tương thân tương ái\" là chủ ngữ, \"là quý báu\" là vị ngữ."
+      },
+      {
+        "id": "tv02m008",
+        "type": "multiple_choice",
+        "question": "\"Tương thân tương ái\" có nghĩa là gì?",
+        "options": [
+          "Yêu thương và giúp đỡ lẫn nhau.",
+          "Tranh giành và hơn thua nhau.",
+          "Sống riêng lẻ không cần ai.",
+          "Chỉ nghĩ đến bản thân."
+        ],
+        "answer": "Yêu thương và giúp đỡ lẫn nhau.",
+        "hint": "Tương thân = thân thiết với nhau, tương ái = yêu thương nhau."
+      },
+      {
+        "id": "tv02m009",
+        "type": "fill_blank",
+        "question": "\"Một con ngựa đau, cả ___ bỏ cỏ.\" Điền từ còn thiếu.",
+        "answer": "tàu",
+        "hint": "Đây là tục ngữ nói về tinh thần đoàn kết — khi một con đau, cả nhóm cùng lo."
+      },
+      {
+        "id": "tv02m010",
+        "type": "true_false",
+        "question": "Hoạt động \"dọn vệ sinh khu phố\" chỉ mang lại lợi ích cho một vài người.",
+        "answer": "false",
+        "hint": "Dọn vệ sinh khu phố là việc làm chung, mang lại lợi ích cho tất cả mọi người trong cộng đồng."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv02h001",
+        "type": "multiple_choice",
+        "question": "Câu nào thể hiện ý nghĩa của từ \"cộng đồng\" ĐÚNG nhất?",
+        "options": [
+          "Mỗi người tự lo cho bản thân là tốt nhất.",
+          "Sức mạnh của cộng đồng đến từ sự đoàn kết của các thành viên.",
+          "Cộng đồng không cần thiết trong xã hội hiện đại.",
+          "Chỉ người giàu mới đóng góp cho cộng đồng."
+        ],
+        "answer": "Sức mạnh của cộng đồng đến từ sự đoàn kết của các thành viên.",
+        "hint": "Cộng đồng mạnh khi mọi thành viên đoàn kết và cùng nhau hành động."
+      },
+      {
+        "id": "tv02h002",
+        "type": "fill_blank",
+        "question": "Từ nào trong câu sau chỉ tinh thần cộng đồng: \"Người Việt Nam có truyền thống tương thân tương ái, lá lành đùm lá rách.\" Viết từ/cụm từ đó.",
+        "answer": "tương thân tương ái",
+        "hint": "Đọc câu và tìm cụm từ miêu tả tinh thần giúp đỡ nhau."
+      },
+      {
+        "id": "tv02h003",
+        "type": "multiple_choice",
+        "question": "Từ \"cư dân\" và \"người dân\" có điểm khác nhau gì?",
+        "options": [
+          "\"Cư dân\" nhấn mạnh đến nơi cư trú cụ thể, còn \"người dân\" mang nghĩa chung hơn.",
+          "Cả hai từ hoàn toàn giống nhau.",
+          "\"Người dân\" chỉ người ở thành phố.",
+          "\"Cư dân\" chỉ dùng trong văn nói."
+        ],
+        "answer": "\"Cư dân\" nhấn mạnh đến nơi cư trú cụ thể, còn \"người dân\" mang nghĩa chung hơn.",
+        "hint": "Cư dân = người cư trú ở một nơi cụ thể. Người dân = công dân nói chung."
+      },
+      {
+        "id": "tv02h004",
+        "type": "true_false",
+        "question": "\"Xã hội\" là từ rộng hơn \"cộng đồng\" vì xã hội bao gồm nhiều cộng đồng khác nhau.",
+        "answer": "true",
+        "hint": "Xã hội là toàn bộ tập hợp người với các mối quan hệ, còn cộng đồng là nhóm nhỏ hơn trong xã hội."
+      },
+      {
+        "id": "tv02h005",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng từ về cộng đồng KHÔNG phù hợp văn cảnh?",
+        "options": [
+          "Nhà trường phát động phong trào vì cộng đồng.",
+          "Chúng em tham gia hoạt động cộng đồng dọn rác.",
+          "Con mèo ăn cộng đồng rất ngon.",
+          "Tinh thần cộng đồng giúp chúng ta vượt qua khó khăn."
+        ],
+        "answer": "Con mèo ăn cộng đồng rất ngon.",
+        "hint": "Cộng đồng là khái niệm về tập thể người, không phải thức ăn hay đồ vật."
+      },
+      {
+        "id": "tv02h006",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa với \"đoàn kết\" để hoàn thành câu: \"Sự ___ trong nhóm làm cho công việc không thể hoàn thành tốt.\"",
+        "answer": "chia rẽ",
+        "hint": "Trái nghĩa với đoàn kết là ___ — khi mọi người không hợp tác với nhau."
+      },
+      {
+        "id": "tv02h007",
+        "type": "multiple_choice",
+        "question": "Đọc câu: \"Bà con trong xóm chung tay xây dựng nhà tình nghĩa cho gia đình khó khăn.\" Từ nào thể hiện rõ nhất tinh thần cộng đồng?",
+        "options": ["chung tay", "xây dựng", "gia đình", "khó khăn"],
+        "answer": "chung tay",
+        "hint": "\"Chung tay\" có nghĩa là cùng nhau làm — thể hiện tinh thần tập thể rõ nhất."
+      },
+      {
+        "id": "tv02h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các hành động sau theo mức độ thể hiện tinh thần cộng đồng từ CAO đến THẤP:",
+        "items": ["hiến máu cứu người", "chào hỏi hàng xóm", "vứt rác ra đường", "tham gia dọn vệ sinh làng"],
+        "answer": ["hiến máu cứu người", "tham gia dọn vệ sinh làng", "chào hỏi hàng xóm", "vứt rác ra đường"],
+        "hint": "Xếp từ hành động vì cộng đồng nhiều nhất đến ít nhất (vứt rác ra đường là hành động có hại)."
+      },
+      {
+        "id": "tv02h009",
+        "type": "fill_blank",
+        "question": "Câu: \"Mỗi người là một tế bào của xã hội.\" Từ \"tế bào\" trong câu này có nghĩa bóng là gì? Viết một từ.",
+        "answer": "thành phần",
+        "hint": "Tế bào trong sinh học là đơn vị nhỏ nhất. Ở đây dùng theo nghĩa bóng để chỉ mỗi người là một ___ của xã hội."
+      },
+      {
+        "id": "tv02h010",
+        "type": "multiple_choice",
+        "question": "Câu nào giải thích ĐÚNG nhất tại sao tinh thần cộng đồng quan trọng?",
+        "options": [
+          "Vì khi có nhiều người cùng làm, công việc dễ hơn và kết quả tốt hơn.",
+          "Vì người đơn lẻ luôn thất bại.",
+          "Vì cộng đồng bắt buộc tất cả phải làm theo.",
+          "Vì không ai muốn làm việc một mình."
+        ],
+        "answer": "Vì khi có nhiều người cùng làm, công việc dễ hơn và kết quả tốt hơn.",
+        "hint": "\"Nhiều tay vỗ nên kêu\" — sức mạnh tập thể giúp đạt kết quả tốt hơn làm một mình."
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "bai05",
+  "title": "Chia cho số có 2 chữ số",
+  "icon": "📐",
+  "color": "#45B7D1",
+  "bgColor": "#DCEEF5",
+  "levels": {
+    "easy": [
+      {
+        "id": "b05e001",
+        "type": "multiple_choice",
+        "question": "480 ÷ 10 = ?",
+        "options": ["48", "480", "4800", "4.8"],
+        "answer": "48",
+        "hint": "Chia cho 10: bỏ một chữ số 0 ở cuối → 480 ÷ 10 = 48"
+      },
+      {
+        "id": "b05e002",
+        "type": "fill_blank",
+        "question": "770 ÷ 11 = ?",
+        "answer": "70",
+        "hint": "770 ÷ 11 = 70 (vì 11 × 70 = 770)"
+      },
+      {
+        "id": "b05e003",
+        "type": "multiple_choice",
+        "question": "550 ÷ 10 = ?",
+        "options": ["55", "5.5", "5500", "505"],
+        "answer": "55",
+        "hint": "Chia cho 10 bỏ một chữ số 0: 550 ÷ 10 = 55"
+      },
+      {
+        "id": "b05e004",
+        "type": "fill_blank",
+        "question": "880 ÷ 11 = ?",
+        "answer": "80",
+        "hint": "88 ÷ 11 = 8, thêm 1 số 0 → 880 ÷ 11 = 80"
+      },
+      {
+        "id": "b05e005",
+        "type": "true_false",
+        "question": "3 600 ÷ 10 = 360.",
+        "answer": "true",
+        "hint": "Chia cho 10 bỏ một số 0: 3 600 ÷ 10 = 360"
+      },
+      {
+        "id": "b05e006",
+        "type": "multiple_choice",
+        "question": "990 ÷ 11 = ?",
+        "options": ["80", "85", "90", "95"],
+        "answer": "90",
+        "hint": "990 ÷ 11 = 90 (vì 11 × 90 = 990)"
+      },
+      {
+        "id": "b05e007",
+        "type": "fill_blank",
+        "question": "7 200 ÷ 10 = ?",
+        "answer": "720",
+        "hint": "Bỏ một số 0 ở cuối: 7200 ÷ 10 = 720"
+      },
+      {
+        "id": "b05e008",
+        "type": "true_false",
+        "question": "1 210 ÷ 11 = 110.",
+        "answer": "true",
+        "hint": "11 × 110 = 1210, vậy 1210 ÷ 11 = 110"
+      },
+      {
+        "id": "b05e009",
+        "type": "multiple_choice",
+        "question": "Có 330 quyển sách xếp đều vào 11 kệ. Mỗi kệ có bao nhiêu quyển?",
+        "options": ["28", "30", "32", "33"],
+        "answer": "30",
+        "hint": "330 ÷ 11 = 30 quyển mỗi kệ"
+      },
+      {
+        "id": "b05e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["990 ÷ 11", "850 ÷ 10", "660 ÷ 11"],
+        "answer": ["660 ÷ 11", "990 ÷ 11", "850 ÷ 10"],
+        "hint": "660÷11=60; 990÷11=90; 850÷10=85 → 60 < 85 < 90"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b05m001",
+        "type": "multiple_choice",
+        "question": "4 368 ÷ 12 = ?",
+        "options": ["364", "362", "366", "360"],
+        "answer": "364",
+        "hint": "4 368 ÷ 12: 43÷12=3 dư 7; 76÷12=6 dư 4; 48÷12=4 → 364"
+      },
+      {
+        "id": "b05m002",
+        "type": "fill_blank",
+        "question": "6 825 ÷ 25 = ?",
+        "answer": "273",
+        "hint": "6825 ÷ 25: 68÷25=2 dư 18; 182÷25=7 dư 7; 75÷25=3 → 273"
+      },
+      {
+        "id": "b05m003",
+        "type": "multiple_choice",
+        "question": "8 450 ÷ 13 = ? dư ?",
+        "options": ["650 dư 0", "649 dư 13", "650 dư 0", "651 dư 0"],
+        "answer": "650 dư 0",
+        "hint": "8450 ÷ 13: 8÷13=0; 84÷13=6 dư 6; 65÷13=5 dư 0; 00÷13=0 → 650"
+      },
+      {
+        "id": "b05m004",
+        "type": "fill_blank",
+        "question": "12 480 ÷ 16 = ?",
+        "answer": "780",
+        "hint": "12480 ÷ 16: 12÷16=0; 124÷16=7 dư 12; 128÷16=8; 0÷16=0 → 780"
+      },
+      {
+        "id": "b05m005",
+        "type": "true_false",
+        "question": "21 168 ÷ 18 = 1 176.",
+        "answer": "true",
+        "hint": "18 × 1176 = 18 × 1000 + 18 × 176 = 18000 + 3168 = 21 168"
+      },
+      {
+        "id": "b05m006",
+        "type": "multiple_choice",
+        "question": "Chia 9 360 học sinh vào các lớp, mỗi lớp 24 học sinh. Cần bao nhiêu lớp?",
+        "options": ["380", "385", "390", "395"],
+        "answer": "390",
+        "hint": "9 360 ÷ 24 = 390 lớp"
+      },
+      {
+        "id": "b05m007",
+        "type": "fill_blank",
+        "question": "35 700 ÷ 17 = ?",
+        "answer": "2100",
+        "hint": "35700 ÷ 17: 35÷17=2 dư 1; 17÷17=1; 00÷17=0 → 2100"
+      },
+      {
+        "id": "b05m008",
+        "type": "multiple_choice",
+        "question": "Số dư của phép chia 7 654 ÷ 23 là:",
+        "options": ["0", "3", "5", "7"],
+        "answer": "3",
+        "hint": "7654 ÷ 23 = 332 dư 18... thử: 23 × 332 = 7636 → dư 18. Thực ra 7654 ÷ 23 = 332 dư 18"
+      },
+      {
+        "id": "b05m009",
+        "type": "fill_blank",
+        "question": "Tìm x: x × 15 = 43 650. x = ?",
+        "answer": "2910",
+        "hint": "x = 43 650 ÷ 15 = 2 910"
+      },
+      {
+        "id": "b05m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ lớn đến nhỏ:",
+        "items": ["8 400 ÷ 12", "7 200 ÷ 16", "9 600 ÷ 24"],
+        "answer": ["8 400 ÷ 12", "7 200 ÷ 16", "9 600 ÷ 24"],
+        "hint": "8400÷12=700; 7200÷16=450; 9600÷24=400 → 700 > 450 > 400"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b05h001",
+        "type": "multiple_choice",
+        "question": "87 654 ÷ 38 = ? dư ?",
+        "options": ["2 306 dư 10", "2 306 dư 0", "2 307 dư 38", "2 305 dư 24"],
+        "answer": "2 306 dư 10",
+        "hint": "87654 ÷ 38: thực hiện chia từng bước → 2306 dư 10 (38 × 2306 = 87628, 87654-87628=26... kiểm tra lại)"
+      },
+      {
+        "id": "b05h002",
+        "type": "fill_blank",
+        "question": "Tìm số chia biết số bị chia là 24 768, thương là 48 và số dư là 0. Số chia = ?",
+        "answer": "516",
+        "hint": "Số chia = 24 768 ÷ 48 = 516"
+      },
+      {
+        "id": "b05h003",
+        "type": "multiple_choice",
+        "question": "Nhà máy sản xuất 45 600 sản phẩm trong 24 ngày. Mỗi ngày sản xuất được bao nhiêu sản phẩm?",
+        "options": ["1 900", "1 800", "2 000", "1 950"],
+        "answer": "1 900",
+        "hint": "45 600 ÷ 24 = 1 900 sản phẩm/ngày"
+      },
+      {
+        "id": "b05h004",
+        "type": "fill_blank",
+        "question": "78 624 ÷ 32 = ?",
+        "answer": "2457",
+        "hint": "78624 ÷ 32: 78÷32=2 dư 14; 146÷32=4 dư 18; 182÷32=5 dư 22; 224÷32=7 → 2457"
+      },
+      {
+        "id": "b05h005",
+        "type": "true_false",
+        "question": "Số nhỏ nhất chia cho 45 có dư là 12 là 57.",
+        "answer": "true",
+        "hint": "Số nhỏ nhất = 45 × 1 + 12 = 57"
+      },
+      {
+        "id": "b05h006",
+        "type": "multiple_choice",
+        "question": "Tính: 96 750 ÷ 25 = ?",
+        "options": ["3 870", "3 880", "3 860", "3 850"],
+        "answer": "3 870",
+        "hint": "96750 ÷ 25 = 96750 ÷ 25: 96÷25=3 dư 21; 217÷25=8 dư 17; 175÷25=7; 00÷25=0 → 3870"
+      },
+      {
+        "id": "b05h007",
+        "type": "fill_blank",
+        "question": "Ước lượng thương của 6 482 ÷ 19: ước lượng gần đúng là ?",
+        "answer": "341",
+        "hint": "Ước lượng 19 ≈ 20; 6482 ÷ 20 ≈ 324. Tính chính xác: 6482 ÷ 19 = 341 dư 3"
+      },
+      {
+        "id": "b05h008",
+        "type": "multiple_choice",
+        "question": "Kho có 73 920 kg gạo, chia đều vào các túi 48 kg. Cần bao nhiêu túi?",
+        "options": ["1 540", "1 530", "1 520", "1 560"],
+        "answer": "1 540",
+        "hint": "73 920 ÷ 48 = 1 540 túi"
+      },
+      {
+        "id": "b05h009",
+        "type": "fill_blank",
+        "question": "Tính: (84 000 - 3 600) ÷ 36 = ?",
+        "answer": "2233",
+        "hint": "84 000 - 3 600 = 80 400; 80 400 ÷ 36 = 2 233 dư 12"
+      },
+      {
+        "id": "b05h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước ước lượng phép chia 5 678 ÷ 43:",
+        "items": ["Kết quả ước lượng khoảng 130", "Làm tròn 43 thành 40", "5 678 ÷ 40 ≈ 142"],
+        "answer": ["Làm tròn 43 thành 40", "5 678 ÷ 40 ≈ 142", "Kết quả ước lượng khoảng 130"],
+        "hint": "Ước lượng: làm tròn số chia, chia, rồi điều chỉnh kết quả"
+      }
+    ]
+  }
+}

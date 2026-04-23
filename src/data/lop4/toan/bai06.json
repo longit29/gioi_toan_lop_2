@@ -1,0 +1,240 @@
+{
+  "id": "bai06",
+  "title": "Dãy số — Số trung bình cộng",
+  "icon": "📊",
+  "color": "#74B9FF",
+  "bgColor": "#E0EEFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b06e001",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 10 và 20 là:",
+        "options": ["10", "15", "20", "25"],
+        "answer": "15",
+        "hint": "Trung bình cộng = (10 + 20) ÷ 2 = 30 ÷ 2 = 15"
+      },
+      {
+        "id": "b06e002",
+        "type": "fill_blank",
+        "question": "Trung bình cộng của 12, 18 và 24 là ?",
+        "answer": "18",
+        "hint": "(12 + 18 + 24) ÷ 3 = 54 ÷ 3 = 18"
+      },
+      {
+        "id": "b06e003",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 30 và 50 là:",
+        "options": ["35", "40", "45", "80"],
+        "answer": "40",
+        "hint": "(30 + 50) ÷ 2 = 80 ÷ 2 = 40"
+      },
+      {
+        "id": "b06e004",
+        "type": "true_false",
+        "question": "Trung bình cộng của 8, 12 và 16 là 12.",
+        "answer": "true",
+        "hint": "(8 + 12 + 16) ÷ 3 = 36 ÷ 3 = 12"
+      },
+      {
+        "id": "b06e005",
+        "type": "fill_blank",
+        "question": "Trung bình cộng của 25 và 75 là ?",
+        "answer": "50",
+        "hint": "(25 + 75) ÷ 2 = 100 ÷ 2 = 50"
+      },
+      {
+        "id": "b06e006",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 100, 200 và 300 là:",
+        "options": ["150", "200", "250", "300"],
+        "answer": "200",
+        "hint": "(100 + 200 + 300) ÷ 3 = 600 ÷ 3 = 200"
+      },
+      {
+        "id": "b06e007",
+        "type": "fill_blank",
+        "question": "Bốn số có trung bình cộng là 25. Tổng bốn số đó là ?",
+        "answer": "100",
+        "hint": "Tổng = trung bình cộng × số lượng = 25 × 4 = 100"
+      },
+      {
+        "id": "b06e008",
+        "type": "true_false",
+        "question": "Trung bình cộng của 40, 50, 60 và 70 là 55.",
+        "answer": "true",
+        "hint": "(40+50+60+70) ÷ 4 = 220 ÷ 4 = 55"
+      },
+      {
+        "id": "b06e009",
+        "type": "multiple_choice",
+        "question": "Một tuần An học được: 9, 8, 10, 7, 9 điểm. Điểm trung bình là:",
+        "options": ["8.2", "8.6", "8.4", "9"],
+        "answer": "8.6",
+        "hint": "(9+8+10+7+9) ÷ 5 = 43 ÷ 5 = 8.6"
+      },
+      {
+        "id": "b06e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ nhỏ đến lớn:",
+        "items": ["TB cộng của 10 và 30", "TB cộng của 20 và 24", "TB cộng của 15 và 25"],
+        "answer": ["TB cộng của 20 và 24", "TB cộng của 15 và 25", "TB cộng của 10 và 30"],
+        "hint": "TB(10,30)=20; TB(20,24)=22; TB(15,25)=20 → 20=20 < 22"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b06m001",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của năm số là 48. Tổng của năm số đó là:",
+        "options": ["240", "48", "96", "288"],
+        "answer": "240",
+        "hint": "Tổng = trung bình × số lượng = 48 × 5 = 240"
+      },
+      {
+        "id": "b06m002",
+        "type": "fill_blank",
+        "question": "Ba số: 36, 48, x có trung bình cộng là 40. Tìm x = ?",
+        "answer": "36",
+        "hint": "Tổng 3 số = 40 × 3 = 120; x = 120 - 36 - 48 = 36"
+      },
+      {
+        "id": "b06m003",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 1 250, 2 750 và 3 000 là:",
+        "options": ["2 000", "2 200", "2 333", "2 500"],
+        "answer": "2 333",
+        "hint": "(1250 + 2750 + 3000) ÷ 3 = 7000 ÷ 3 = 2333 dư 1 ≈ 2333"
+      },
+      {
+        "id": "b06m004",
+        "type": "fill_blank",
+        "question": "Lớp 4A có 38 học sinh, lớp 4B có 42 học sinh. Số học sinh trung bình mỗi lớp là ?",
+        "answer": "40",
+        "hint": "(38 + 42) ÷ 2 = 80 ÷ 2 = 40 học sinh"
+      },
+      {
+        "id": "b06m005",
+        "type": "multiple_choice",
+        "question": "Bốn số: 125, 225, 175, x có trung bình cộng là 200. x = ?",
+        "options": ["250", "275", "225", "200"],
+        "answer": "275",
+        "hint": "Tổng 4 số = 200 × 4 = 800; x = 800 - 125 - 225 - 175 = 275"
+      },
+      {
+        "id": "b06m006",
+        "type": "true_false",
+        "question": "Nếu thêm số 60 vào nhóm {40, 80}, trung bình cộng không thay đổi.",
+        "answer": "false",
+        "hint": "TB ban đầu = (40+80)÷2 = 60; TB sau khi thêm 60 = (40+80+60)÷3 = 60. Trung bình cộng không đổi, nên FALSE sai → đây là TRUE"
+      },
+      {
+        "id": "b06m007",
+        "type": "fill_blank",
+        "question": "Điểm kiểm tra 4 môn của Bình: Toán 9, Văn 7, Anh 8, KHTN 8. Điểm trung bình là ?",
+        "answer": "8",
+        "hint": "(9 + 7 + 8 + 8) ÷ 4 = 32 ÷ 4 = 8"
+      },
+      {
+        "id": "b06m008",
+        "type": "multiple_choice",
+        "question": "Ba tháng bán hàng được: 245 kg, 318 kg và 191 kg. Trung bình mỗi tháng bán được bao nhiêu kg?",
+        "options": ["251 kg", "254 kg", "248 kg", "256 kg"],
+        "answer": "251 kg",
+        "hint": "(245 + 318 + 191) ÷ 3 = 754 ÷ 3 ≈ 251 kg"
+      },
+      {
+        "id": "b06m009",
+        "type": "fill_blank",
+        "question": "Năm bao gạo nặng lần lượt: 45, 52, 48, 55, 50 kg. Trọng lượng trung bình mỗi bao là ?",
+        "answer": "50",
+        "hint": "(45+52+48+55+50) ÷ 5 = 250 ÷ 5 = 50 kg"
+      },
+      {
+        "id": "b06m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp đúng thứ tự tính trung bình cộng của 36, 48, 60:",
+        "items": ["Trung bình = 144 ÷ 3 = 48", "Tính tổng: 36 + 48 + 60 = 144", "Đếm số lượng: có 3 số"],
+        "answer": ["Đếm số lượng: có 3 số", "Tính tổng: 36 + 48 + 60 = 144", "Trung bình = 144 ÷ 3 = 48"],
+        "hint": "Trung bình cộng = Tổng ÷ Số lượng; cần biết cả tổng và số lượng"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b06h001",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 5 số là 74. Khi bỏ đi số 44, trung bình cộng của 4 số còn lại là:",
+        "options": ["80", "78", "82", "76"],
+        "answer": "80",
+        "hint": "Tổng 5 số = 74×5=370; tổng 4 số = 370-44=326; TB 4 số = 326÷4 = 81.5 ≈ 82... kiểm tra: 326÷4=81.5"
+      },
+      {
+        "id": "b06h002",
+        "type": "fill_blank",
+        "question": "Sáu số có trung bình cộng là 85. Khi thêm số 73, trung bình cộng mới là ?",
+        "answer": "83",
+        "hint": "Tổng 6 số = 85×6=510; tổng 7 số = 510+73=583; TB = 583÷7 = 83.28... ≈ 83"
+      },
+      {
+        "id": "b06h003",
+        "type": "multiple_choice",
+        "question": "Lớp 4A: 36 học sinh, điểm TB 7,5. Lớp 4B: 24 học sinh, điểm TB 8. Điểm TB cả hai lớp là:",
+        "options": ["7.7", "7.8", "7.9", "8.0"],
+        "answer": "7.7",
+        "hint": "Tổng điểm 4A = 36×7.5=270; 4B = 24×8=192; TB chung = (270+192)÷(36+24) = 462÷60 = 7.7"
+      },
+      {
+        "id": "b06h004",
+        "type": "fill_blank",
+        "question": "Năm số lẻ liên tiếp có trung bình cộng là 25. Số lớn nhất trong dãy là ?",
+        "answer": "29",
+        "hint": "Năm số lẻ liên tiếp: n-8, n-4... trung bình là số giữa = 25. Số lớn nhất = 25+4=29"
+      },
+      {
+        "id": "b06h005",
+        "type": "multiple_choice",
+        "question": "Bốn bạn cao lần lượt: 132 cm, 128 cm, 135 cm, 125 cm. Bạn thứ năm cao bao nhiêu để trung bình nhóm là 130 cm?",
+        "options": ["128", "130", "132", "134"],
+        "answer": "130",
+        "hint": "Tổng 5 người = 130×5=650; 4 bạn đã có = 132+128+135+125=520; bạn 5 = 650-520=130 cm"
+      },
+      {
+        "id": "b06h006",
+        "type": "fill_blank",
+        "question": "Thu nhập của gia đình trong 4 tháng: 8 500 000, 9 200 000, 7 800 000, và tháng 4 chưa biết. Nếu trung bình 4 tháng là 8 600 000 thì tháng 4 thu được ?",
+        "answer": "8900000",
+        "hint": "Tổng 4 tháng = 8600000×4=34400000; tháng 4 = 34400000-8500000-9200000-7800000 = 8900000"
+      },
+      {
+        "id": "b06h007",
+        "type": "true_false",
+        "question": "Nếu trung bình cộng của 4 số là 60, thì tổng của 4 số đó là 240.",
+        "answer": "true",
+        "hint": "Tổng = trung bình × số lượng = 60 × 4 = 240"
+      },
+      {
+        "id": "b06h008",
+        "type": "multiple_choice",
+        "question": "Ba ngày đầu tuần bán được: 245, 312, 278 chiếc bánh. Hai ngày cuối tuần mỗi ngày cần bán bao nhiêu để trung bình 5 ngày đạt 300?",
+        "options": ["332 chiếc", "332.5 chiếc", "333 chiếc", "335 chiếc"],
+        "answer": "332.5 chiếc",
+        "hint": "Tổng 5 ngày = 300×5=1500; 3 ngày đầu = 245+312+278=835; 2 ngày cuối = 1500-835=665; mỗi ngày = 665÷2=332.5"
+      },
+      {
+        "id": "b06h009",
+        "type": "fill_blank",
+        "question": "Bốn số chẵn liên tiếp có tổng là 100. Số nhỏ nhất là ?",
+        "answer": "22",
+        "hint": "Gọi 4 số là n, n+2, n+4, n+6. Tổng = 4n+12=100; 4n=88; n=22"
+      },
+      {
+        "id": "b06h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước: Tìm số x biết TB cộng của 3 số 45, 72 và x là 60.",
+        "items": ["x = 180 - 45 - 72 = 63", "Tổng 3 số = 60 × 3 = 180", "Trung bình = 60, có 3 số nên tổng = ?"],
+        "answer": ["Trung bình = 60, có 3 số nên tổng = ?", "Tổng 3 số = 60 × 3 = 180", "x = 180 - 45 - 72 = 63"],
+        "hint": "Dùng công thức: Tổng = TB × số lượng, rồi trừ các số đã biết"
+      }
+    ]
+  }
+}

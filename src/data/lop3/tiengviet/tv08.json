@@ -1,0 +1,306 @@
+{
+  "id": "tv08",
+  "title": "Trạng ngữ chỉ thời gian",
+  "icon": "⏰",
+  "color": "#55EFC4",
+  "bgColor": "#E0FFF6",
+  "levels": {
+    "easy": [
+      {
+        "id": "t08e001",
+        "type": "multiple_choice",
+        "question": "Câu nào có trạng ngữ chỉ thời gian?",
+        "options": ["Em đi học.", "Hôm nay, em đi học.", "Em học bài chăm chỉ.", "Trường em rất đẹp."],
+        "answer": "Hôm nay, em đi học.",
+        "hint": "Trạng ngữ chỉ thời gian thường đứng đầu câu và trả lời câu hỏi 'Khi nào?'"
+      },
+      {
+        "id": "t08e002",
+        "type": "multiple_choice",
+        "question": "Từ nào là trạng ngữ chỉ thời gian trong câu: 'Buổi sáng, chim hót líu lo.'?",
+        "options": ["chim", "hót", "Buổi sáng", "líu lo"],
+        "answer": "Buổi sáng",
+        "hint": "Trạng ngữ đứng trước dấu phẩy ở đầu câu."
+      },
+      {
+        "id": "t08e003",
+        "type": "true_false",
+        "question": "Câu 'Mùa xuân đến, hoa đào nở rộ.' có trạng ngữ chỉ thời gian là 'Mùa xuân đến'.",
+        "answer": "true",
+        "hint": "Mùa xuân đến cho biết thời điểm xảy ra sự việc."
+      },
+      {
+        "id": "t08e004",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: '_______, em thức dậy sớm để tập thể dục.' (chọn trạng ngữ phù hợp: Buổi sáng / Buổi tối)",
+        "answer": "Buổi sáng",
+        "hint": "Tập thể dục thường diễn ra vào buổi sáng."
+      },
+      {
+        "id": "t08e005",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: '_______, cả gia đình em quây quần bên nhau.' (Tối qua / Ngày mai)",
+        "answer": "Tối qua",
+        "hint": "Sự việc đã xảy ra nên dùng từ chỉ thời gian trong quá khứ."
+      },
+      {
+        "id": "t08e006",
+        "type": "word_match",
+        "question": "Nối trạng ngữ chỉ thời gian với hoạt động phù hợp:",
+        "pairs": [
+          ["Buổi sáng", "em ăn sáng rồi đi học"],
+          ["Buổi trưa", "em nghỉ ngơi sau khi ăn cơm"],
+          ["Buổi tối", "cả nhà xem phim cùng nhau"]
+        ],
+        "answer": [
+          ["Buổi sáng", "em ăn sáng rồi đi học"],
+          ["Buổi trưa", "em nghỉ ngơi sau khi ăn cơm"],
+          ["Buổi tối", "cả nhà xem phim cùng nhau"]
+        ],
+        "hint": "Ghép thời gian với hoạt động thường làm vào thời điểm đó."
+      },
+      {
+        "id": "t08e007",
+        "type": "word_match",
+        "question": "Nối từ chỉ thời gian với loại thời gian tương ứng:",
+        "pairs": [
+          ["Hôm nay", "ngày hiện tại"],
+          ["Ngày mai", "ngày tiếp theo"],
+          ["Hôm qua", "ngày đã qua"]
+        ],
+        "answer": [
+          ["Hôm nay", "ngày hiện tại"],
+          ["Ngày mai", "ngày tiếp theo"],
+          ["Hôm qua", "ngày đã qua"]
+        ],
+        "hint": "Các từ chỉ ngày trong mối quan hệ với hiện tại."
+      },
+      {
+        "id": "t08e008",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: '_______, lớp em tổ chức đi tham quan.' (Ngày mai / Hôm qua)",
+        "answer": "Ngày mai",
+        "hint": "'Tổ chức' thường chỉ sự kiện sắp diễn ra."
+      },
+      {
+        "id": "t08e009",
+        "type": "multiple_choice",
+        "question": "Câu nào KHÔNG có trạng ngữ chỉ thời gian?",
+        "options": ["Mùa hè, em được nghỉ học.", "Chiều nay, trời mưa to.", "Em rất thích đọc sách.", "Đêm qua, trăng sáng lắm."],
+        "answer": "Em rất thích đọc sách.",
+        "hint": "Câu không có trạng ngữ thì không có từ chỉ thời gian ở đầu câu."
+      },
+      {
+        "id": "t08e010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["em", "Hôm nay", "điểm mười", "được"],
+        "answer": ["Hôm nay", "em", "được", "điểm mười"],
+        "hint": "Trạng ngữ chỉ thời gian đứng đầu câu."
+      }
+    ],
+    "medium": [
+      {
+        "id": "t08m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng trạng ngữ chỉ thời gian ĐÚNG vị trí?",
+        "options": ["Em hôm nay đi học.", "Hôm nay em đi học.", "Em đi học hôm nay.", "Đi học em hôm nay."],
+        "answer": "Hôm nay em đi học.",
+        "hint": "Trạng ngữ chỉ thời gian thường đứng đầu câu, trước chủ ngữ."
+      },
+      {
+        "id": "t08m002",
+        "type": "multiple_choice",
+        "question": "Trạng ngữ chỉ thời gian trả lời cho câu hỏi nào?",
+        "options": ["Ai? Cái gì?", "Làm gì?", "Khi nào? Bao giờ?", "Ở đâu?"],
+        "answer": "Khi nào? Bao giờ?",
+        "hint": "Trạng ngữ chỉ thời gian cho biết thời điểm xảy ra sự việc."
+      },
+      {
+        "id": "t08m003",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: 'Vào mùa đông, _______ thổi lạnh buốt.' (gió / mưa / nắng)",
+        "answer": "gió",
+        "hint": "Mùa đông có gió lạnh là đặc trưng."
+      },
+      {
+        "id": "t08m004",
+        "type": "fill_blank",
+        "question": "Điền trạng ngữ chỉ thời gian vào chỗ trống: '_______, bạn Lan sinh nhật và cả lớp cùng chúc mừng.'",
+        "answer": "Hôm nay",
+        "hint": "Dùng trạng ngữ chỉ thời gian hiện tại."
+      },
+      {
+        "id": "t08m005",
+        "type": "true_false",
+        "question": "Câu 'Vào buổi chiều, nắng nhẹ và gió mát.' — trạng ngữ chỉ thời gian là 'nắng nhẹ'.",
+        "answer": "false",
+        "hint": "Trạng ngữ đứng trước dấu phẩy ở đầu câu: 'Vào buổi chiều'."
+      },
+      {
+        "id": "t08m006",
+        "type": "word_match",
+        "question": "Nối trạng ngữ với câu hoàn chỉnh phù hợp:",
+        "pairs": [
+          ["Mùa xuân", "hoa nở rộ khắp nơi"],
+          ["Mùa hè", "học sinh được nghỉ hè vui vẻ"],
+          ["Mùa thu", "lá vàng rơi đầy đường"]
+        ],
+        "answer": [
+          ["Mùa xuân", "hoa nở rộ khắp nơi"],
+          ["Mùa hè", "học sinh được nghỉ hè vui vẻ"],
+          ["Mùa thu", "lá vàng rơi đầy đường"]
+        ],
+        "hint": "Mỗi mùa có đặc điểm riêng."
+      },
+      {
+        "id": "t08m007",
+        "type": "word_match",
+        "question": "Nối từ chỉ thời gian với ý nghĩa:",
+        "pairs": [
+          ["Thỉnh thoảng", "không thường xuyên, đôi khi"],
+          ["Thường xuyên", "hay làm, nhiều lần"],
+          ["Đột nhiên", "xảy ra bất ngờ, không báo trước"]
+        ],
+        "answer": [
+          ["Thỉnh thoảng", "không thường xuyên, đôi khi"],
+          ["Thường xuyên", "hay làm, nhiều lần"],
+          ["Đột nhiên", "xảy ra bất ngờ, không báo trước"]
+        ],
+        "hint": "Các trạng ngữ này chỉ tần suất hoặc cách thức xảy ra theo thời gian."
+      },
+      {
+        "id": "t08m008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu có trạng ngữ chỉ thời gian đúng:",
+        "words": ["Vào mùa hè", "đi tắm biển", "em", "cùng gia đình"],
+        "answer": ["Vào mùa hè", "em", "cùng gia đình", "đi tắm biển"],
+        "hint": "Trạng ngữ đứng trước, sau đó đến chủ ngữ rồi vị ngữ."
+      },
+      {
+        "id": "t08m009",
+        "type": "multiple_choice",
+        "question": "Câu nào có trạng ngữ chỉ thời gian dài nhất?",
+        "options": ["Sáng nay, em ăn cháo.", "Vào buổi sáng mùa đông, trời rất lạnh.", "Hôm qua trời mưa.", "Chiều nay nắng đẹp."],
+        "answer": "Vào buổi sáng mùa đông, trời rất lạnh.",
+        "hint": "Trạng ngữ có thể gồm nhiều từ kết hợp."
+      },
+      {
+        "id": "t08m010",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: '_______ học kỳ này, em cố gắng học thật tốt.' (Trong / Ngoài)",
+        "answer": "Trong",
+        "hint": "'Trong' dùng để chỉ khoảng thời gian diễn ra."
+      }
+    ],
+    "hard": [
+      {
+        "id": "t08h001",
+        "type": "multiple_choice",
+        "question": "Câu nào có cả trạng ngữ chỉ thời gian VÀ trạng ngữ chỉ nơi chốn?",
+        "options": [
+          "Buổi sáng, em đến trường.",
+          "Buổi sáng tại sân trường, các bạn chơi đùa vui vẻ.",
+          "Em đến trường mỗi ngày.",
+          "Tại sân trường, các bạn chơi đùa."
+        ],
+        "answer": "Buổi sáng tại sân trường, các bạn chơi đùa vui vẻ.",
+        "hint": "Câu có cả từ chỉ thời gian (Buổi sáng) và nơi chốn (tại sân trường)."
+      },
+      {
+        "id": "t08h002",
+        "type": "multiple_choice",
+        "question": "Câu nào đặt trạng ngữ chỉ thời gian SAI vị trí theo văn phong chuẩn?",
+        "options": [
+          "Hôm nay, lớp em được nghỉ học.",
+          "Vào mùa xuân, hoa đào nở rộ.",
+          "Lớp em hôm nay được nghỉ học.",
+          "Buổi chiều, gió thổi mát lành."
+        ],
+        "answer": "Lớp em hôm nay được nghỉ học.",
+        "hint": "Trạng ngữ chỉ thời gian chuẩn nên đứng đầu câu."
+      },
+      {
+        "id": "t08h003",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống để tạo câu có trạng ngữ chỉ thời gian: '_______ năm học mới, em hứa sẽ cố gắng hơn.'",
+        "answer": "Đầu",
+        "hint": "Dùng từ chỉ thời điểm bắt đầu của năm học."
+      },
+      {
+        "id": "t08h004",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: 'Sau khi ăn cơm tối, _______ cả nhà ngồi xem tivi.' (thường thì / rất là)",
+        "answer": "thường thì",
+        "hint": "Từ chỉ thói quen, tần suất xảy ra."
+      },
+      {
+        "id": "t08h005",
+        "type": "true_false",
+        "question": "Câu 'Từ khi vào lớp 3, em đã học thêm nhiều từ mới.' — 'Từ khi vào lớp 3' là trạng ngữ chỉ thời gian.",
+        "answer": "true",
+        "hint": "'Từ khi' chỉ điểm khởi đầu của một khoảng thời gian."
+      },
+      {
+        "id": "t08h006",
+        "type": "word_match",
+        "question": "Nối trạng ngữ chỉ thời gian với câu hoàn chỉnh:",
+        "pairs": [
+          ["Từ sáng sớm", "bác nông dân đã ra đồng làm việc"],
+          ["Mãi đến chiều tối", "bác mới trở về nhà nghỉ ngơi"],
+          ["Suốt cả ngày", "bác làm việc không nghỉ tay"]
+        ],
+        "answer": [
+          ["Từ sáng sớm", "bác nông dân đã ra đồng làm việc"],
+          ["Mãi đến chiều tối", "bác mới trở về nhà nghỉ ngơi"],
+          ["Suốt cả ngày", "bác làm việc không nghỉ tay"]
+        ],
+        "hint": "Xếp theo trình tự thời gian trong ngày."
+      },
+      {
+        "id": "t08h007",
+        "type": "word_match",
+        "question": "Nối trạng ngữ chỉ thời gian với loại ý nghĩa:",
+        "pairs": [
+          ["Ngay lập tức", "thời điểm tức thì, không trì hoãn"],
+          ["Dần dần", "thay đổi từ từ theo thời gian"],
+          ["Cuối cùng", "thời điểm kết thúc sau một quá trình"]
+        ],
+        "answer": [
+          ["Ngay lập tức", "thời điểm tức thì, không trì hoãn"],
+          ["Dần dần", "thay đổi từ từ theo thời gian"],
+          ["Cuối cùng", "thời điểm kết thúc sau một quá trình"]
+        ],
+        "hint": "Phân biệt ý nghĩa về tốc độ và trình tự thời gian."
+      },
+      {
+        "id": "t08h008",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng có trạng ngữ chỉ thời gian:",
+        "words": ["Sau khi tan học", "về nhà", "em", "ăn cơm", "rồi mới"],
+        "answer": ["Sau khi tan học", "em", "về nhà", "rồi mới", "ăn cơm"],
+        "hint": "Trạng ngữ thời gian đầu câu, sau đó chủ ngữ, vị ngữ theo thứ tự hành động."
+      },
+      {
+        "id": "t08h009",
+        "type": "multiple_choice",
+        "question": "Chọn câu sử dụng trạng ngữ chỉ thời gian HAY NHẤT để mô tả thói quen:",
+        "options": [
+          "Em học bài.",
+          "Em học bài mỗi ngày.",
+          "Mỗi buổi tối, em ngồi vào bàn học bài trước khi đi ngủ.",
+          "Tối nay em học bài."
+        ],
+        "answer": "Mỗi buổi tối, em ngồi vào bàn học bài trước khi đi ngủ.",
+        "hint": "Câu hay nhất có trạng ngữ thời gian rõ ràng và mô tả chi tiết thói quen."
+      },
+      {
+        "id": "t08h010",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: '_______ ba năm miệt mài tập luyện, bạn ấy đã đạt được huy chương vàng.'",
+        "answer": "Sau",
+        "hint": "Dùng giới từ chỉ khoảng thời gian đã qua sau một quá trình."
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "id": "tv11",
+  "title": "Nghị luận đơn giản",
+  "icon": "💬",
+  "color": "#D63031",
+  "bgColor": "#FFE0E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv11e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là ý kiến có lý do?",
+        "options": [
+          "\"Em nghĩ nên đọc sách mỗi ngày vì đọc sách giúp mở rộng kiến thức.\"",
+          "\"Em thích đọc sách.\"",
+          "\"Đọc sách.\"",
+          "\"Sách hay lắm.\""
+        ],
+        "answer": "\"Em nghĩ nên đọc sách mỗi ngày vì đọc sách giúp mở rộng kiến thức.\"",
+        "hint": "Ý kiến có lý do gồm 2 phần: ý kiến (nên đọc sách) + lý do (giúp mở rộng kiến thức)."
+      },
+      {
+        "id": "tv11e002",
+        "type": "true_false",
+        "question": "\"Tôi thích màu xanh\" là ý kiến CÓ lý do.",
+        "answer": "false",
+        "hint": "Câu này chỉ nêu ý kiến (thích màu xanh) mà không có lý do — chưa phải nghị luận."
+      },
+      {
+        "id": "tv11e003",
+        "type": "multiple_choice",
+        "question": "Đâu là ý kiến có lý do rõ ràng?",
+        "options": [
+          "\"Học toán quan trọng vì toán học được dùng trong cuộc sống hàng ngày.\"",
+          "\"Toán khó.\"",
+          "\"Em học toán.\"",
+          "\"Toán là môn học.\""
+        ],
+        "answer": "\"Học toán quan trọng vì toán học được dùng trong cuộc sống hàng ngày.\"",
+        "hint": "Ý kiến: học toán quan trọng. Lý do: vì toán dùng trong cuộc sống hàng ngày."
+      },
+      {
+        "id": "tv11e004",
+        "type": "fill_blank",
+        "question": "Hoàn thành ý kiến có lý do: \"Em nghĩ cần bảo vệ môi trường ___ môi trường sạch giúp chúng ta sống khỏe mạnh.\"",
+        "answer": "vì",
+        "hint": "Từ nào nối ý kiến với lý do? \"Vì\", \"bởi vì\" là từ thường dùng."
+      },
+      {
+        "id": "tv11e005",
+        "type": "multiple_choice",
+        "question": "Lý do nào phù hợp để bảo vệ ý kiến \"Chúng ta nên tập thể dục mỗi ngày\"?",
+        "options": [
+          "Vì tập thể dục giúp cơ thể khỏe mạnh và tinh thần sảng khoái.",
+          "Vì thể dục rất khó.",
+          "Vì thể dục mất nhiều thời gian.",
+          "Vì không ai thích thể dục."
+        ],
+        "answer": "Vì tập thể dục giúp cơ thể khỏe mạnh và tinh thần sảng khoái.",
+        "hint": "Lý do phải hỗ trợ ý kiến, không mâu thuẫn với nó."
+      },
+      {
+        "id": "tv11e006",
+        "type": "true_false",
+        "question": "Một ý kiến nghị luận tốt cần có ít nhất một lý do để giải thích tại sao.",
+        "answer": "true",
+        "hint": "Ý kiến không có lý do thì người khác không biết tại sao lại như vậy — cần có lý do."
+      },
+      {
+        "id": "tv11e007",
+        "type": "fill_blank",
+        "question": "Điền từ để tạo ý kiến có lý do: \"Nên uống nhiều nước ___ nước cần thiết cho sức khỏe của cơ thể.\"",
+        "answer": "vì",
+        "hint": "Từ nối ý kiến (nên uống nước) và lý do (nước cần thiết) thường là \"vì\"."
+      },
+      {
+        "id": "tv11e008",
+        "type": "multiple_choice",
+        "question": "Câu nào chỉ là ý kiến KHÔNG có lý do?",
+        "options": [
+          "\"Bạn bè thật tuyệt.\"",
+          "\"Bạn bè quan trọng vì họ giúp ta trong lúc khó khăn.\"",
+          "\"Nên có bạn bè vì cuộc sống sẽ vui hơn.\"",
+          "\"Bạn bè giúp ta học tốt hơn vì cùng nhau học sẽ hiệu quả.\""
+        ],
+        "answer": "\"Bạn bè thật tuyệt.\"",
+        "hint": "Câu này chỉ bày tỏ cảm xúc, không có lý do giải thích."
+      },
+      {
+        "id": "tv11e009",
+        "type": "true_false",
+        "question": "\"Nên giúp đỡ người già vì đó là việc tốt\" là một ý kiến nghị luận có lý do.",
+        "answer": "true",
+        "hint": "Ý kiến: nên giúp người già. Lý do: vì đó là việc tốt — có cả hai phần."
+      },
+      {
+        "id": "tv11e010",
+        "type": "multiple_choice",
+        "question": "Để thuyết phục bạn cùng lớp giữ gìn trường lớp sạch đẹp, em nên nói gì?",
+        "options": [
+          "\"Giữ trường sạch vì trường sạch thì học tập sẽ tốt hơn và mọi người đều thích.\"",
+          "\"Phải giữ sạch.\"",
+          "\"Trường bẩn xấu lắm.\"",
+          "\"Ai mà bẩn thì bị phạt.\""
+        ],
+        "answer": "\"Giữ trường sạch vì trường sạch thì học tập sẽ tốt hơn và mọi người đều thích.\"",
+        "hint": "Câu thuyết phục tốt cần: ý kiến + lý do có ích cho người nghe."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv11m001",
+        "type": "multiple_choice",
+        "question": "Ý kiến nào có LÝ DO MẠNH nhất?",
+        "options": [
+          "\"Nên học ngoại ngữ vì ngoại ngữ giúp mở ra nhiều cơ hội việc làm và giao tiếp với thế giới.\"",
+          "\"Nên học ngoại ngữ vì mọi người đều học.\"",
+          "\"Nên học ngoại ngữ vì thầy cô bảo học.\"",
+          "\"Nên học ngoại ngữ vì hay hay.\""
+        ],
+        "answer": "\"Nên học ngoại ngữ vì ngoại ngữ giúp mở ra nhiều cơ hội việc làm và giao tiếp với thế giới.\"",
+        "hint": "Lý do mạnh là lý do cụ thể, có ích, thuyết phục — không chỉ theo số đông hay cảm tính."
+      },
+      {
+        "id": "tv11m002",
+        "type": "fill_blank",
+        "question": "Chọn lý do PHÙ HỢP nhất: \"Nên ăn nhiều rau xanh ___\" (vì rau cung cấp vitamin / vì rau màu xanh đẹp / vì rau rẻ hơn thịt)",
+        "answer": "vì rau cung cấp vitamin",
+        "hint": "Lý do phù hợp nhất là lý do liên quan đến sức khỏe — mục đích chính của việc ăn rau."
+      },
+      {
+        "id": "tv11m003",
+        "type": "multiple_choice",
+        "question": "Đánh giá lập luận sau: \"Không nên xem TV nhiều vì xem TV làm hỏng mắt và mất thời gian học bài.\" Lập luận này như thế nào?",
+        "options": [
+          "Đúng và có lý do cụ thể, thuyết phục.",
+          "Sai vì xem TV không hại gì.",
+          "Ý kiến đúng nhưng lý do yếu.",
+          "Không có ý kiến nào rõ ràng."
+        ],
+        "answer": "Đúng và có lý do cụ thể, thuyết phục.",
+        "hint": "Ý kiến: không nên xem TV nhiều. Lý do: hỏng mắt + mất thời gian học — cụ thể và thuyết phục."
+      },
+      {
+        "id": "tv11m004",
+        "type": "true_false",
+        "question": "\"Mọi người đều làm vậy nên chắc là đúng\" là một lý do MẠNH trong nghị luận.",
+        "answer": "false",
+        "hint": "\"Mọi người đều làm\" không phải lý do tốt — số đông không phải lúc nào cũng đúng."
+      },
+      {
+        "id": "tv11m005",
+        "type": "multiple_choice",
+        "question": "Sắp xếp lý do từ MẠNH nhất đến YẾU nhất để bảo vệ ý kiến \"Nên đội mũ bảo hiểm khi đi xe máy\":",
+        "options": [
+          "1. Mũ bảo vệ đầu khi tai nạn; 2. Luật giao thông bắt buộc; 3. Mũ trông đẹp",
+          "1. Mũ trông đẹp; 2. Luật bắt buộc; 3. Bảo vệ đầu",
+          "1. Luật bắt buộc; 2. Mũ đẹp; 3. Bảo vệ đầu",
+          "Ba lý do quan trọng như nhau"
+        ],
+        "answer": "1. Mũ bảo vệ đầu khi tai nạn; 2. Luật giao thông bắt buộc; 3. Mũ trông đẹp",
+        "hint": "Lý do liên quan đến an toàn tính mạng mạnh nhất, tiếp theo là pháp luật, cuối là thẩm mỹ."
+      },
+      {
+        "id": "tv11m006",
+        "type": "fill_blank",
+        "question": "Viết thêm một lý do: \"Nên tắt điện khi ra khỏi phòng. Lý do 1: Tiết kiệm điện. Lý do 2: ___.\"",
+        "answer": "bảo vệ môi trường",
+        "hint": "Khi tiết kiệm điện, ta cũng đang giảm lượng CO2 thải ra môi trường."
+      },
+      {
+        "id": "tv11m007",
+        "type": "multiple_choice",
+        "question": "Lập luận nào CÓ LỖI logic?",
+        "options": [
+          "\"Bạn A học giỏi vì bạn ấy chăm chỉ học bài mỗi ngày.\"",
+          "\"Nên ngủ đủ giấc vì ngủ đủ giúp não hoạt động tốt.\"",
+          "\"Trời mưa nên đất ướt.\"",
+          "\"Bạn B thông minh vì bạn B có mắt đen.\""
+        ],
+        "answer": "\"Bạn B thông minh vì bạn B có mắt đen.\"",
+        "hint": "Màu mắt không liên quan đến trí thông minh — đây là lý do không có căn cứ, sai logic."
+      },
+      {
+        "id": "tv11m008",
+        "type": "true_false",
+        "question": "Trong nghị luận, ta có thể đưa ra nhiều lý do để ý kiến thêm thuyết phục.",
+        "answer": "true",
+        "hint": "Càng nhiều lý do tốt → lập luận càng vững chắc và thuyết phục hơn."
+      },
+      {
+        "id": "tv11m009",
+        "type": "fill_blank",
+        "question": "Hoàn thành lập luận: \"Nên học bơi sớm ___ bơi lội giúp an toàn gần nước và tốt cho sức khỏe.\"",
+        "answer": "vì",
+        "hint": "Từ nối ý kiến và lý do trong câu nghị luận là \"vì\" hoặc \"bởi vì\"."
+      },
+      {
+        "id": "tv11m010",
+        "type": "multiple_choice",
+        "question": "Câu nào thể hiện ý kiến có lý do VÀ có ví dụ cụ thể?",
+        "options": [
+          "\"Nên tiết kiệm nước vì nước sạch ngày càng khan hiếm — ở nhiều vùng, người dân phải đi xa lấy nước.\"",
+          "\"Nên tiết kiệm nước.\"",
+          "\"Nước rất quan trọng.\"",
+          "\"Tiết kiệm nước là tốt vì tốt.\""
+        ],
+        "answer": "\"Nên tiết kiệm nước vì nước sạch ngày càng khan hiếm — ở nhiều vùng, người dân phải đi xa lấy nước.\"",
+        "hint": "Lập luận tốt nhất: ý kiến + lý do + ví dụ cụ thể minh họa."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv11h001",
+        "type": "multiple_choice",
+        "question": "Đọc lập luận: \"Em nghĩ học sinh nên được nghỉ hè dài hơn vì học cả năm rất mệt mỏi. Hơn nữa, thời gian nghỉ giúp học sinh phục hồi và chuẩn bị tốt hơn cho năm học mới.\" Đánh giá lập luận này:",
+        "options": [
+          "Lập luận tốt: có ý kiến rõ ràng và hai lý do cụ thể.",
+          "Lập luận yếu vì thiếu ý kiến.",
+          "Lập luận sai vì học sinh không nên nghỉ nhiều.",
+          "Lập luận chưa có lý do nào."
+        ],
+        "answer": "Lập luận tốt: có ý kiến rõ ràng và hai lý do cụ thể.",
+        "hint": "Đánh giá cấu trúc: ý kiến (nghỉ dài hơn) + lý do 1 (mệt mỏi) + lý do 2 (phục hồi và chuẩn bị)."
+      },
+      {
+        "id": "tv11h002",
+        "type": "fill_blank",
+        "question": "Viết lý do phản bác: \"Người ta nói: 'Học sinh không nên dùng điện thoại ở trường.' Nhưng em nghĩ có thể dùng vì điện thoại giúp ___ nhanh hơn trong giờ tự học.\"",
+        "answer": "tra cứu thông tin",
+        "hint": "Lý do ủng hộ dùng điện thoại ở trường: có thể dùng để học tập, như tra cứu thông tin."
+      },
+      {
+        "id": "tv11h003",
+        "type": "multiple_choice",
+        "question": "Lập luận nào thể hiện suy nghĩ PHẢN BIỆN tốt?",
+        "options": [
+          "\"Tuy nhiều người cho rằng trò chơi điện tử xấu, nhưng nếu chơi có giới hạn, nó có thể rèn luyện phản xạ và tư duy.\"",
+          "\"Trò chơi điện tử xấu vì mọi người nói vậy.\"",
+          "\"Trò chơi điện tử rất vui.\"",
+          "\"Không nên chơi điện tử vì thầy cô không cho.\""
+        ],
+        "answer": "\"Tuy nhiều người cho rằng trò chơi điện tử xấu, nhưng nếu chơi có giới hạn, nó có thể rèn luyện phản xạ và tư duy.\"",
+        "hint": "Phản biện tốt: thừa nhận ý kiến đối lập → đưa ra quan điểm riêng với điều kiện cụ thể."
+      },
+      {
+        "id": "tv11h004",
+        "type": "true_false",
+        "question": "Khi có người phản bác ý kiến của mình, ta nên lắng nghe và xem xét lý do của họ trước khi phản hồi.",
+        "answer": "true",
+        "hint": "Nghị luận tốt là lắng nghe và tôn trọng ý kiến khác — không bác bỏ ngay mà chưa suy nghĩ."
+      },
+      {
+        "id": "tv11h005",
+        "type": "multiple_choice",
+        "question": "Xác định LỖI trong lập luận sau: \"Không nên ăn rau vì một người ăn nhiều rau vẫn bị bệnh. Vậy rau không tốt cho sức khỏe.\"",
+        "options": [
+          "Dùng một ví dụ đặc biệt để kết luận chung — lỗi khái quát hóa vội vàng.",
+          "Không có lý do cụ thể.",
+          "Không có ý kiến rõ ràng.",
+          "Lập luận này đúng hoàn toàn."
+        ],
+        "answer": "Dùng một ví dụ đặc biệt để kết luận chung — lỗi khái quát hóa vội vàng.",
+        "hint": "Chỉ vì MỘT người ăn rau vẫn bệnh không có nghĩa rau không tốt — đây là lỗi suy luận."
+      },
+      {
+        "id": "tv11h006",
+        "type": "fill_blank",
+        "question": "Hoàn thành câu phản bác: \"Có người nói 'đọc sách không cần thiết vì có internet.' Nhưng em không đồng ý vì sách giúp ta ___ tốt hơn và không bị phân tán bởi mạng xã hội.\"",
+        "answer": "tập trung",
+        "hint": "Ưu điểm của đọc sách so với internet là giúp ta tập trung, không bị phân tâm."
+      },
+      {
+        "id": "tv11h007",
+        "type": "multiple_choice",
+        "question": "Sắp xếp lý do theo tầm quan trọng cho ý kiến \"Nên đeo khẩu trang khi ra đường\":",
+        "options": [
+          "1. Bảo vệ sức khỏe khỏi ô nhiễm và bệnh tật; 2. Theo quy định phòng dịch; 3. Tránh bụi bẩn",
+          "1. Tránh bụi bẩn; 2. Bảo vệ sức khỏe; 3. Quy định phòng dịch",
+          "1. Quy định phòng dịch; 2. Tránh bụi; 3. Bảo vệ sức khỏe",
+          "Cả ba lý do quan trọng như nhau"
+        ],
+        "answer": "1. Bảo vệ sức khỏe khỏi ô nhiễm và bệnh tật; 2. Theo quy định phòng dịch; 3. Tránh bụi bẩn",
+        "hint": "Lý do liên quan đến sức khỏe và an toàn luôn quan trọng nhất trong lập luận về y tế."
+      },
+      {
+        "id": "tv11h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các phần để tạo lập luận hoàn chỉnh:",
+        "items": [
+          "Hơn nữa, học nhóm giúp bổ sung kiến thức cho nhau.",
+          "Vì vậy, em nghĩ học sinh nên tổ chức học nhóm.",
+          "Thứ nhất, học nhóm giúp giải đáp thắc mắc nhanh hơn.",
+          "Em nghĩ học sinh nên học nhóm."
+        ],
+        "answer": [
+          "Em nghĩ học sinh nên học nhóm.",
+          "Thứ nhất, học nhóm giúp giải đáp thắc mắc nhanh hơn.",
+          "Hơn nữa, học nhóm giúp bổ sung kiến thức cho nhau.",
+          "Vì vậy, em nghĩ học sinh nên tổ chức học nhóm."
+        ],
+        "hint": "Cấu trúc nghị luận: ý kiến → lý do 1 → lý do 2 → kết luận."
+      },
+      {
+        "id": "tv11h009",
+        "type": "true_false",
+        "question": "Lập luận mạnh là lập luận chỉ dựa trên cảm xúc của người nói, không cần lý do khách quan.",
+        "answer": "false",
+        "hint": "Lập luận mạnh dựa trên lý do khách quan, bằng chứng — không chỉ dựa vào cảm xúc cá nhân."
+      },
+      {
+        "id": "tv11h010",
+        "type": "multiple_choice",
+        "question": "Lập luận nào THUYẾT PHỤC nhất cho ý kiến \"Nên trồng nhiều cây xanh trong thành phố\"?",
+        "options": [
+          "\"Cây xanh hấp thụ CO2, tạo bóng mát, giảm ô nhiễm không khí, và làm đẹp cảnh quan thành phố.\"",
+          "\"Cây xanh đẹp và em thích cây.\"",
+          "\"Mọi thành phố đều có cây xanh.\"",
+          "\"Trồng cây là việc tốt.\""
+        ],
+        "answer": "\"Cây xanh hấp thụ CO2, tạo bóng mát, giảm ô nhiễm không khí, và làm đẹp cảnh quan thành phố.\"",
+        "hint": "Lập luận thuyết phục nhất là lập luận có nhiều lý do cụ thể, rõ ràng và có ích."
+      }
+    ]
+  }
+}

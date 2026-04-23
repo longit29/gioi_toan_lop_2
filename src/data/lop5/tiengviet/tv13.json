@@ -1,0 +1,272 @@
+{
+  "id": "tv13",
+  "title": "Ôn tập từ loại",
+  "icon": "📚",
+  "color": "#2D3436",
+  "bgColor": "#EFEFEF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv13e001",
+        "type": "multiple_choice",
+        "question": "Từ loại nào chỉ người, vật, hiện tượng?",
+        "options": ["Động từ", "Danh từ", "Tính từ", "Số từ"],
+        "answer": "Danh từ",
+        "hint": "Danh từ: bàn, học sinh, mưa, tình yêu — chỉ người, vật, khái niệm"
+      },
+      {
+        "id": "tv13e002",
+        "type": "multiple_choice",
+        "question": "Từ nào là động từ?",
+        "options": ["Đẹp", "Chạy", "Sách", "Nhanh"],
+        "answer": "Chạy",
+        "hint": "Động từ chỉ hành động hoặc trạng thái: chạy, học, ngủ, yêu..."
+      },
+      {
+        "id": "tv13e003",
+        "type": "true_false",
+        "question": "Từ 'xanh lá' là tính từ.",
+        "answer": "true",
+        "hint": "Tính từ chỉ đặc điểm, tính chất: xanh lá, cao lớn, chăm chỉ..."
+      },
+      {
+        "id": "tv13e004",
+        "type": "fill_blank",
+        "question": "Trong câu 'Ba con bướm đang bay', từ 'ba' là _____ từ.",
+        "answer": "số",
+        "hint": "Số từ chỉ số lượng: ba, năm, mười, vài..."
+      },
+      {
+        "id": "tv13e005",
+        "type": "multiple_choice",
+        "question": "Từ nào là đại từ nhân xưng?",
+        "options": ["Học sinh", "Chúng tôi", "Học giỏi", "Vui vẻ"],
+        "answer": "Chúng tôi",
+        "hint": "Đại từ nhân xưng: tôi, chúng tôi, bạn, họ, nó — thay thế cho danh từ chỉ người"
+      },
+      {
+        "id": "tv13e006",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Con mèo ngủ trên ghế', từ nào là danh từ?",
+        "options": ["Ngủ", "Trên", "Mèo", "Rất"],
+        "answer": "Mèo",
+        "hint": "Mèo = con vật → danh từ; ngủ = hành động → động từ; trên = từ chỉ vị trí → quan hệ từ"
+      },
+      {
+        "id": "tv13e007",
+        "type": "true_false",
+        "question": "Quan hệ từ (và, hoặc, nhưng, vì) dùng để nối các từ, cụm từ hoặc câu.",
+        "answer": "true",
+        "hint": "Quan hệ từ = từ nối: Nam và Hoa, chạy hoặc đi, học giỏi nhưng lười"
+      },
+      {
+        "id": "tv13e008",
+        "type": "fill_blank",
+        "question": "Từ 'rất' trong câu 'Bông hoa rất đẹp' là _____ từ.",
+        "answer": "phó",
+        "hint": "Phó từ bổ nghĩa cho tính từ hoặc động từ: rất, quá, lắm, đã, đang, sẽ..."
+      },
+      {
+        "id": "tv13e009",
+        "type": "multiple_choice",
+        "question": "Từ nào KHÔNG phải là tính từ?",
+        "options": ["Thông minh", "Lười biếng", "Học bài", "Xinh đẹp"],
+        "answer": "Học bài",
+        "hint": "'Học bài' là cụm động từ (học = động từ, bài = danh từ)"
+      },
+      {
+        "id": "tv13e010",
+        "type": "true_false",
+        "question": "Từ 'này', 'kia', 'đó' là đại từ chỉ định.",
+        "answer": "true",
+        "hint": "Đại từ chỉ định: này, kia, đó, ấy — dùng để trỏ vào người/vật đã biết"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv13m001",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Mẹ đang nấu cơm thơm ngon', xác định đúng từ loại:",
+        "options": [
+          "Mẹ (đại từ), nấu (động từ), thơm ngon (tính từ)",
+          "Mẹ (danh từ), nấu (động từ), thơm ngon (tính từ)",
+          "Mẹ (danh từ), nấu (tính từ), thơm ngon (động từ)",
+          "Mẹ (tính từ), nấu (danh từ), thơm ngon (tính từ)"
+        ],
+        "answer": "Mẹ (danh từ), nấu (động từ), thơm ngon (tính từ)",
+        "hint": "Mẹ = người → danh từ; nấu = hành động → động từ; thơm ngon = tính chất → tính từ"
+      },
+      {
+        "id": "tv13m002",
+        "type": "fill_blank",
+        "question": "Từ 'vì...nên' là loại _____.",
+        "answer": "quan hệ từ",
+        "hint": "Quan hệ từ ghép: vì...nên (nguyên nhân-kết quả), nếu...thì (điều kiện-kết quả)"
+      },
+      {
+        "id": "tv13m003",
+        "type": "multiple_choice",
+        "question": "Từ 'ai' trong câu 'Ai đó gõ cửa' thuộc từ loại:",
+        "options": ["Danh từ", "Động từ", "Đại từ", "Tính từ"],
+        "answer": "Đại từ",
+        "hint": "'Ai' là đại từ phiếm chỉ — chỉ người không xác định"
+      },
+      {
+        "id": "tv13m004",
+        "type": "true_false",
+        "question": "Một từ có thể thuộc nhiều từ loại tùy theo ngữ cảnh.",
+        "answer": "true",
+        "hint": "Ví dụ: 'học' có thể là động từ ('Em học bài') hoặc danh từ ('Việc học rất quan trọng')"
+      },
+      {
+        "id": "tv13m005",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Ba em học sinh chăm chỉ đã đạt giải', từ 'ba' và 'chăm chỉ' thuộc từ loại:",
+        "options": [
+          "Ba (số từ), chăm chỉ (tính từ)",
+          "Ba (danh từ), chăm chỉ (động từ)",
+          "Ba (tính từ), chăm chỉ (tính từ)",
+          "Ba (quan hệ từ), chăm chỉ (phó từ)"
+        ],
+        "answer": "Ba (số từ), chăm chỉ (tính từ)",
+        "hint": "Ba = số lượng → số từ; chăm chỉ = đức tính → tính từ"
+      },
+      {
+        "id": "tv13m006",
+        "type": "multiple_choice",
+        "question": "Từ nào là phó từ chỉ thời gian?",
+        "options": ["Rất", "Cũng", "Đang", "Hơn"],
+        "answer": "Đang",
+        "hint": "Phó từ thời gian: đã (quá khứ), đang (hiện tại), sẽ (tương lai)"
+      },
+      {
+        "id": "tv13m007",
+        "type": "fill_blank",
+        "question": "Thay từ 'Nam và Lan' bằng đại từ phù hợp: 'Nam và Lan học giỏi. _____ luôn giúp đỡ bạn bè.'",
+        "answer": "họ",
+        "hint": "'Họ' là đại từ nhân xưng số nhiều, ngôi thứ ba — thay cho 'Nam và Lan'"
+      },
+      {
+        "id": "tv13m008",
+        "type": "drag_drop",
+        "question": "Phân loại từ theo từ loại:",
+        "items": ["chạy (động từ)", "mưa (danh từ)", "vui (tính từ)"],
+        "answer": ["mưa (danh từ)", "chạy (động từ)", "vui (tính từ)"],
+        "hint": "Sắp xếp theo thứ tự: Danh từ → Động từ → Tính từ"
+      },
+      {
+        "id": "tv13m009",
+        "type": "multiple_choice",
+        "question": "Trong 'Chiếc xe đạp màu đỏ của em', 'của' là:",
+        "options": ["Danh từ", "Tính từ", "Quan hệ từ chỉ sở hữu", "Động từ"],
+        "answer": "Quan hệ từ chỉ sở hữu",
+        "hint": "'Của' là quan hệ từ chỉ quan hệ sở hữu (xe đạp của ai? của em)"
+      },
+      {
+        "id": "tv13m010",
+        "type": "true_false",
+        "question": "Từ 'quá' trong 'Bài khó quá!' là phó từ chỉ mức độ.",
+        "answer": "true",
+        "hint": "Phó từ mức độ: rất, quá, lắm, hơi — bổ nghĩa cho tính từ/động từ"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv13h001",
+        "type": "multiple_choice",
+        "question": "Trong câu 'Học sinh giỏi cần chăm chỉ và sáng tạo', xác định đúng từ loại của TẤT CẢ các từ:",
+        "options": [
+          "Học sinh (DT), giỏi (TT), cần (ĐT), chăm chỉ (TT), và (QHT), sáng tạo (TT)",
+          "Học sinh (ĐT), giỏi (TT), cần (DT), chăm chỉ (TT), và (QHT), sáng tạo (TT)",
+          "Học sinh (DT), giỏi (ĐT), cần (TT), chăm chỉ (TT), và (QHT), sáng tạo (TT)",
+          "Học sinh (DT), giỏi (TT), cần (QHT), chăm chỉ (TT), và (ĐT), sáng tạo (TT)"
+        ],
+        "answer": "Học sinh (DT), giỏi (TT), cần (ĐT), chăm chỉ (TT), và (QHT), sáng tạo (TT)",
+        "hint": "học sinh=DT; giỏi=TT; cần=ĐT (cần thiết/phải có); chăm chỉ=TT; và=QHT; sáng tạo=TT"
+      },
+      {
+        "id": "tv13h002",
+        "type": "fill_blank",
+        "question": "Biến danh từ 'yêu thương' thành động từ trong câu: 'Mọi người cần _____ lẫn nhau.'",
+        "answer": "yêu thương",
+        "hint": "Từ 'yêu thương' vừa là DT ('tình yêu thương') vừa là ĐT ('yêu thương nhau')"
+      },
+      {
+        "id": "tv13h003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng sai từ loại?",
+        "options": [
+          "Em học chăm chỉ.",
+          "Bông hoa đẹp ngát hương.",
+          "Mẹ nấu cơm thơm.",
+          "Con mèo chạy nhanh chóng."
+        ],
+        "answer": "Bông hoa đẹp ngát hương.",
+        "hint": "'Đẹp ngát hương' — 'ngát' là tính từ chỉ mùi hương, 'đẹp' chỉ thị giác — dùng cùng nghe không tự nhiên; 'ngát hương' đúng hơn"
+      },
+      {
+        "id": "tv13h004",
+        "type": "true_false",
+        "question": "Trong câu 'Nó học giỏi hơn tôi', 'hơn' là phó từ so sánh.",
+        "answer": "true",
+        "hint": "'Hơn' so sánh mức độ tính chất: giỏi hơn, cao hơn, đẹp hơn"
+      },
+      {
+        "id": "tv13h005",
+        "type": "multiple_choice",
+        "question": "Từ 'mình' trong 'Tôi tự làm bài một mình' và 'Mình ơi, đi thôi!' thuộc từ loại gì?",
+        "options": [
+          "Đại từ trong cả hai câu",
+          "Danh từ trong câu 1, đại từ trong câu 2",
+          "Đại từ trong câu 1, danh từ trong câu 2",
+          "Tính từ trong cả hai câu"
+        ],
+        "answer": "Đại từ trong cả hai câu",
+        "hint": "Câu 1: 'một mình' = một bản thân (đại từ phản thân); Câu 2: 'Mình' = cách xưng hô thân mật (đại từ)"
+      },
+      {
+        "id": "tv13h006",
+        "type": "fill_blank",
+        "question": "Chuyển 'Cô ấy vui' thành câu có danh từ hóa tính từ: 'Niềm _____ của cô ấy lan tỏa khắp phòng.'",
+        "answer": "vui",
+        "hint": "'Niềm vui' = danh từ hóa tính từ 'vui' — hiện tượng chuyển loại từ"
+      },
+      {
+        "id": "tv13h007",
+        "type": "multiple_choice",
+        "question": "Từ loại nào KHÔNG có trong câu 'Hai chú chim nhỏ đang hót vui vẻ trên cành'?",
+        "options": ["Số từ", "Danh từ", "Tính từ", "Quan hệ từ"],
+        "answer": "Quan hệ từ",
+        "hint": "Hai(ST) chú chim(DT) nhỏ(TT) đang(phó từ) hót(ĐT) vui vẻ(TT) trên(giới từ) cành(DT) — không có QHT"
+      },
+      {
+        "id": "tv13h008",
+        "type": "true_false",
+        "question": "Trong tiếng Việt, danh từ có thể làm vị ngữ trong câu.",
+        "answer": "true",
+        "hint": "Ví dụ: 'Anh ấy là giáo viên' — 'giáo viên' là DT làm vị ngữ (cùng với 'là')"
+      },
+      {
+        "id": "tv13h009",
+        "type": "multiple_choice",
+        "question": "Từ 'nào' trong 'Bạn nào biết?' và 'Hãy làm theo cách nào bạn muốn' thuộc từ loại gì?",
+        "options": [
+          "Đại từ nghi vấn trong câu 1, đại từ phiếm chỉ trong câu 2",
+          "Tính từ trong cả hai câu",
+          "Quan hệ từ trong cả hai câu",
+          "Đại từ trong câu 1, tính từ trong câu 2"
+        ],
+        "answer": "Đại từ nghi vấn trong câu 1, đại từ phiếm chỉ trong câu 2",
+        "hint": "Câu 1: 'nào' hỏi (nghi vấn); Câu 2: 'nào' chỉ bất kỳ (phiếm chỉ)"
+      },
+      {
+        "id": "tv13h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ loại theo thứ tự thường xuất hiện trong cụm danh từ:",
+        "items": ["Danh từ trung tâm", "Số từ / lượng từ", "Tính từ bổ nghĩa"],
+        "answer": ["Số từ / lượng từ", "Danh từ trung tâm", "Tính từ bổ nghĩa"],
+        "hint": "Ví dụ: 'ba (ST) con mèo (DT) đen (TT)' — ST đứng trước DT, TT đứng sau"
+      }
+    ]
+  }
+}

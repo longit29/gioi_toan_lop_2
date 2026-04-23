@@ -1,37 +1,60 @@
-import { describe, it, expect, beforeEach } from 'vitest'
+import { describe, it, expect, beforeEach, vi } from 'vitest'
+
+// Mock Dexie before importing progressStore
+vi.mock('dexie', () => {
+  const makeTable = () => ({
+    toArray: vi.fn(async () => []),
+    put: vi.fn(async () => {}),
+    clear: vi.fn(async () => {}),
+  })
+
+  return {
+    default: class Dexie {
+      constructor() {
+        this.progress = makeTable()
+        this.coins = makeTable()
+        this.badges = makeTable()
+        this.settings = makeTable()
+      }
+      version() { return { stores: () => this } }
+    },
+  }
+})
+
 import {
-  getProgress,
-  saveProgress,
+  initProgress,
   getLessonStars,
-  saveLessonResult,
-  getTotalCoins,
   getBestStars,
   isLessonUnlocked,
+  getTotalCoins,
+  getTotalStars,
+  saveLessonResult,
   saveBadge,
   hasBadge,
   resetProgress,
+  getGradeProgress,
 } from '../utils/progressStore'
 
-beforeEach(() => {
-  localStorage.clear()
+beforeEach(async () => {
+  resetProgress()
+  await initProgress() // loads empty data from mocked Dexie
 })
 
-// ─── getProgress ──────────────────────────────────────────────────────────────
-describe('getProgress', () => {
-  it('trả về state mặc định khi localStorage rỗng', () => {
-    const p = getProgress()
-    expect(p).toMatchObject({ lessons: {}, coins: 0, badges: [] })
+// ─── getLessonStars ────────────────────────────────────────────────────────────
+describe('getLessonStars', () => {
+  it('trả về 0 khi chưa chơi', () => {
+    expect(getLessonStars('bai01', 'easy')).toBe(0)
   })
 
-  it('trả về dữ liệu đã lưu', () => {
-    const data = { lessons: { bai01: { easy: 3 } }, coins: 50, badges: [] }
-    localStorage.setItem('gioi_toan_lop2_progress', JSON.stringify(data))
-    expect(getProgress()).toMatchObject(data)
+  it('trả về sao đã lưu cho lesson + level', () => {
+    saveLessonResult('bai01', 'easy', 3, 0)
+    expect(getLessonStars('bai01', 'easy')).toBe(3)
   })
 
-  it('trả về default nếu JSON hỏng', () => {
-    localStorage.setItem('gioi_toan_lop2_progress', 'INVALID_JSON{{{')
-    expect(getProgress()).toMatchObject({ lessons: {}, coins: 0, badges: [] })
+  it('tách biệt theo grade', () => {
+    saveLessonResult('bai01', 'easy', 3, 0, 'lop2')
+    expect(getLessonStars('bai01', 'easy', 'lop3')).toBe(0)
+    expect(getLessonStars('bai01', 'easy', 'lop2')).toBe(3)
   })
 })
 
@@ -55,7 +78,7 @@ describe('saveLessonResult', () => {
 
   it('chỉ lưu sao tốt hơn — không ghi đè sao cao hơn', () => {
     saveLessonResult('bai01', 'easy', 3, 0)
-    saveLessonResult('bai01', 'easy', 1, 0) // thấp hơn → không ghi đè
+    saveLessonResult('bai01', 'easy', 1, 0)
     expect(getLessonStars('bai01', 'easy')).toBe(3)
   })
 
@@ -63,6 +86,13 @@ describe('saveLessonResult', () => {
     saveLessonResult('bai01', 'easy', 1, 0)
     saveLessonResult('bai01', 'easy', 3, 0)
     expect(getLessonStars('bai01', 'easy')).toBe(3)
+  })
+
+  it('TV lesson lưu vào subject tiengviet', () => {
+    saveLessonResult('tv01', 'easy', 2, 0)
+    expect(getLessonStars('tv01', 'easy')).toBe(2)
+    const prog = getGradeProgress('lop2')
+    expect(prog.tiengviet?.tv01?.easy).toBe(2)
   })
 })
 
@@ -77,6 +107,26 @@ describe('getBestStars', () => {
     saveLessonResult('bai01', 'medium', 3, 0)
     saveLessonResult('bai01', 'hard', 2, 0)
     expect(getBestStars('bai01')).toBe(3)
+  })
+})
+
+// ─── getTotalStars ────────────────────────────────────────────────────────────
+describe('getTotalStars', () => {
+  it('tổng sao cho subject', () => {
+    saveLessonResult('bai01', 'easy', 3, 0)
+    saveLessonResult('bai02', 'easy', 2, 0)
+    expect(getTotalStars('lop2', 'toan')).toBe(5)
+  })
+
+  it('0 khi chưa chơi', () => {
+    expect(getTotalStars('lop2', 'toan')).toBe(0)
+  })
+
+  it('tách biệt giữa Toán và Tiếng Việt', () => {
+    saveLessonResult('bai01', 'easy', 3, 0)
+    saveLessonResult('tv01', 'easy', 2, 0)
+    expect(getTotalStars('lop2', 'toan')).toBe(3)
+    expect(getTotalStars('lop2', 'tiengviet')).toBe(2)
   })
 })
 
@@ -103,6 +153,17 @@ describe('isLessonUnlocked', () => {
   it('bài 5 khóa khi bài 4 chưa chơi', () => {
     expect(isLessonUnlocked('bai05')).toBe(false)
   })
+
+  it('TV: tv01 luôn mở, tv02 khóa khi tv01 chưa có sao', () => {
+    expect(isLessonUnlocked('tv01')).toBe(true)
+    expect(isLessonUnlocked('tv02')).toBe(false)
+  })
+
+  it('tách biệt unlock theo grade', () => {
+    saveLessonResult('bai01', 'easy', 1, 0, 'lop2')
+    expect(isLessonUnlocked('bai02', 'lop2')).toBe(true)
+    expect(isLessonUnlocked('bai02', 'lop3')).toBe(false)
+  })
 })
 
 // ─── saveBadge / hasBadge ─────────────────────────────────────────────────────
@@ -127,6 +188,12 @@ describe('saveBadge / hasBadge', () => {
     expect(hasBadge('badge_a')).toBe(true)
     expect(hasBadge('badge_b')).toBe(true)
   })
+
+  it('badge tách biệt theo grade', () => {
+    saveBadge('badge_lop2', 'lop2')
+    expect(hasBadge('badge_lop2', 'lop2')).toBe(true)
+    expect(hasBadge('badge_lop2', 'lop3')).toBe(false)
+  })
 })
 
 // ─── resetProgress ────────────────────────────────────────────────────────────
@@ -135,6 +202,17 @@ describe('resetProgress', () => {
     saveLessonResult('bai01', 'easy', 3, 100)
     saveBadge('badge_test')
     resetProgress()
-    expect(getProgress()).toMatchObject({ lessons: {}, coins: 0, badges: [] })
+    expect(getLessonStars('bai01', 'easy')).toBe(0)
+    expect(getTotalCoins()).toBe(0)
+    expect(hasBadge('badge_test')).toBe(false)
+  })
+})
+
+// ─── initProgress (loads from Dexie) ─────────────────────────────────────────
+describe('initProgress', () => {
+  it('khởi tạo cache rỗng khi Dexie trả về mảng rỗng', async () => {
+    await initProgress()
+    expect(getLessonStars('bai01', 'easy')).toBe(0)
+    expect(getTotalCoins()).toBe(0)
   })
 })

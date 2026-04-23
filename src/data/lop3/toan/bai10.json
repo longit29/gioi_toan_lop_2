@@ -1,0 +1,45 @@
+{
+  "id": "bai10",
+  "title": "Phân số cơ bản",
+  "icon": "🍕",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {"id": "b10e001", "type": "multiple_choice", "question": "Phân số 1/2 đọc là gì?", "options": ["Một phần hai", "Hai phần một", "Một phần ba", "Hai phần ba"], "answer": "Một phần hai", "hint": "1/2: tử số là 1, mẫu số là 2 → đọc là một phần hai"},
+      {"id": "b10e002", "type": "multiple_choice", "question": "Cắt một cái bánh thành 4 phần bằng nhau, lấy 1 phần. Phần đó là bao nhiêu?", "options": ["1/2", "1/3", "1/4", "1/5"], "answer": "1/4", "hint": "Chia thành 4 phần đều, lấy 1 phần = 1/4"},
+      {"id": "b10e003", "type": "multiple_choice", "question": "Phân số nào bằng một nửa?", "options": ["1/3", "1/4", "1/2", "2/4"], "answer": "1/2", "hint": "Một nửa = 1/2"},
+      {"id": "b10e004", "type": "multiple_choice", "question": "Hình tròn chia 3 phần bằng nhau, tô màu 2 phần. Phần được tô là phân số nào?", "options": ["1/3", "2/3", "3/2", "1/2"], "answer": "2/3", "hint": "Chia 3 phần, tô 2 phần = 2/3"},
+      {"id": "b10e005", "type": "multiple_choice", "question": "Phân số 3/4 nghĩa là gì?", "options": ["Chia 4 phần lấy 3", "Chia 3 phần lấy 4", "Chia 3 phần lấy 3", "Chia 4 phần lấy 1"], "answer": "Chia 4 phần lấy 3", "hint": "3/4: mẫu số 4 (số phần bằng nhau), tử số 3 (phần được lấy)"},
+      {"id": "b10e006", "type": "fill_blank", "question": "Viết phân số: Chia đều 2 phần, lấy 1 phần. Phân số là ?", "answer": "1/2", "hint": "1 trên 2 = 1/2"},
+      {"id": "b10e007", "type": "fill_blank", "question": "Phân số có tử số là 1, mẫu số là 3. Phân số là ?", "answer": "1/3", "hint": "Tử số trên mẫu số = 1/3"},
+      {"id": "b10e008", "type": "fill_blank", "question": "Hình vuông chia 4 phần đều, tô 3 phần. Phân số phần tô màu là ?", "answer": "3/4", "hint": "3 phần trên 4 phần = 3/4"},
+      {"id": "b10e009", "type": "true_false", "question": "Phân số 1/4 nhỏ hơn phân số 1/2.", "answer": "true", "hint": "1/4 = 0,25 và 1/2 = 0,5, nên 1/4 < 1/2"},
+      {"id": "b10e010", "type": "drag_drop", "question": "Sắp xếp các phân số từ nhỏ đến lớn:", "items": ["1/2", "1/4", "1/3"], "answer": ["1/4", "1/3", "1/2"], "hint": "Cùng tử số 1: mẫu càng lớn thì phân số càng nhỏ"}
+    ],
+    "medium": [
+      {"id": "b10m001", "type": "multiple_choice", "question": "Phân số nào lớn hơn 1/2?", "options": ["1/3", "1/4", "3/4", "1/5"], "answer": "3/4", "hint": "3/4 = 0,75 > 1/2 = 0,5"},
+      {"id": "b10m002", "type": "multiple_choice", "question": "So sánh 2/3 và 1/3:", "options": ["2/3 < 1/3", "2/3 = 1/3", "2/3 > 1/3", "Không so sánh được"], "answer": "2/3 > 1/3", "hint": "Cùng mẫu số 3: tử số 2 > 1 nên 2/3 > 1/3"},
+      {"id": "b10m003", "type": "multiple_choice", "question": "Lớp có 12 học sinh, 1/4 lớp thích đá bóng. Bao nhiêu em thích đá bóng?", "options": ["2 em", "3 em", "4 em", "6 em"], "answer": "3 em", "hint": "1/4 của 12 = 12 ÷ 4 = 3 em"},
+      {"id": "b10m004", "type": "multiple_choice", "question": "Phân số nào bằng 2/4?", "options": ["1/4", "1/2", "3/4", "2/3"], "answer": "1/2", "hint": "2/4 = 1/2 (cùng chia đôi tử và mẫu)"},
+      {"id": "b10m005", "type": "multiple_choice", "question": "Túi có 8 kẹo, ăn 1/2 túi. Còn lại bao nhiêu cái?", "options": ["2 cái", "4 cái", "6 cái", "8 cái"], "answer": "4 cái", "hint": "1/2 của 8 = 4, còn lại 8 - 4 = 4 cái"},
+      {"id": "b10m006", "type": "fill_blank", "question": "1/2 của 16 = ?", "answer": "8", "hint": "16 ÷ 2 = 8"},
+      {"id": "b10m007", "type": "fill_blank", "question": "1/3 của 9 = ?", "answer": "3", "hint": "9 ÷ 3 = 3"},
+      {"id": "b10m008", "type": "fill_blank", "question": "1/4 của 20 = ?", "answer": "5", "hint": "20 ÷ 4 = 5"},
+      {"id": "b10m009", "type": "true_false", "question": "3/4 lớn hơn 1/2.", "answer": "true", "hint": "3/4 = 0,75 và 1/2 = 0,5, nên 3/4 > 1/2"},
+      {"id": "b10m010", "type": "drag_drop", "question": "Sắp xếp các phân số từ lớn đến nhỏ:", "items": ["1/4", "3/4", "1/2", "2/3"], "answer": ["3/4", "2/3", "1/2", "1/4"], "hint": "3/4=0,75; 2/3≈0,67; 1/2=0,5; 1/4=0,25"}
+    ],
+    "hard": [
+      {"id": "b10h001", "type": "multiple_choice", "question": "Có 24 quả táo, bán 1/3 số táo. Còn lại bao nhiêu quả?", "options": ["8 quả", "12 quả", "16 quả", "18 quả"], "answer": "16 quả", "hint": "1/3 của 24 = 8; còn lại = 24 - 8 = 16 quả"},
+      {"id": "b10h002", "type": "multiple_choice", "question": "Bạn An đọc được 1/4 cuốn sách 40 trang trong ngày thứ nhất, 1/2 cuốn trong ngày thứ hai. Còn lại bao nhiêu trang?", "options": ["10 trang", "15 trang", "20 trang", "5 trang"], "answer": "10 trang", "hint": "Ngày 1: 40÷4=10 trang; Ngày 2: 40÷2=20 trang; Còn 40-10-20=10 trang"},
+      {"id": "b10h003", "type": "multiple_choice", "question": "Phân số nào nhỏ nhất?", "options": ["2/3", "3/4", "1/2", "1/4"], "answer": "1/4", "hint": "1/4=0,25; 1/2=0,5; 2/3≈0,67; 3/4=0,75 → nhỏ nhất là 1/4"},
+      {"id": "b10h004", "type": "multiple_choice", "question": "Lớp có 30 học sinh. 1/3 thích toán, 1/2 thích văn. Bao nhiêu học sinh thích cả hai hoặc môn khác?", "options": ["5 em", "10 em", "15 em", "5 hoặc nhiều hơn"], "answer": "5 hoặc nhiều hơn", "hint": "Toán: 10 em; Văn: 15 em; Tổng tối thiểu = 25 em → còn ít nhất 5 em môn khác"},
+      {"id": "b10h005", "type": "multiple_choice", "question": "3/4 của 36 = ?", "options": ["9", "18", "27", "12"], "answer": "27", "hint": "1/4 của 36 = 9; 3/4 = 3 × 9 = 27"},
+      {"id": "b10h006", "type": "fill_blank", "question": "2/3 của 18 = ?", "answer": "12", "hint": "1/3 của 18 = 6; 2/3 = 2 × 6 = 12"},
+      {"id": "b10h007", "type": "fill_blank", "question": "3/4 của 20 = ?", "answer": "15", "hint": "1/4 của 20 = 5; 3/4 = 3 × 5 = 15"},
+      {"id": "b10h008", "type": "fill_blank", "question": "Có 36 học sinh, 1/4 mặc áo trắng. Số em mặc áo trắng = ?", "answer": "9", "hint": "1/4 của 36 = 36 ÷ 4 = 9 em"},
+      {"id": "b10h009", "type": "true_false", "question": "2/3 của 12 = 8", "answer": "true", "hint": "1/3 của 12 = 4; 2/3 = 2 × 4 = 8"},
+      {"id": "b10h010", "type": "drag_drop", "question": "Sắp xếp kết quả từ nhỏ đến lớn:", "items": ["1/2 của 24", "1/3 của 24", "3/4 của 24", "1/4 của 24"], "answer": ["1/4 của 24", "1/3 của 24", "1/2 của 24", "3/4 của 24"], "hint": "1/4×24=6; 1/3×24=8; 1/2×24=12; 3/4×24=18"}
+    ]
+  }
+}

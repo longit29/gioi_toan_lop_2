@@ -1,0 +1,287 @@
+{
+  "id": "tv06",
+  "title": "Câu ghép nâng cao",
+  "icon": "🔗",
+  "color": "#FDCB6E",
+  "bgColor": "#FFF5D8",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv06e001",
+        "type": "multiple_choice",
+        "question": "Câu ghép là câu như thế nào?",
+        "options": [
+          "Câu có hai vế trở lên, mỗi vế có chủ ngữ và vị ngữ riêng",
+          "Câu rất dài, có nhiều từ",
+          "Câu có nhiều chủ ngữ nhưng chỉ một vị ngữ",
+          "Câu không có dấu phẩy"
+        ],
+        "answer": "Câu có hai vế trở lên, mỗi vế có chủ ngữ và vị ngữ riêng",
+        "hint": "Câu ghép = câu có 2 hoặc nhiều vế, mỗi vế đều có cấu trúc CN+VN riêng, nối với nhau bằng quan hệ từ."
+      },
+      {
+        "id": "tv06e002",
+        "type": "true_false",
+        "question": "Câu \"Vì trời mưa nên đường trơn\" là câu ghép chính phụ.",
+        "answer": "true",
+        "hint": "Cặp quan hệ từ \"vì...nên\" nối hai vế: vế nguyên nhân (vì trời mưa) và vế kết quả (nên đường trơn)."
+      },
+      {
+        "id": "tv06e003",
+        "type": "multiple_choice",
+        "question": "Câu \"Nếu em chăm học thì em sẽ giỏi\" là câu ghép biểu thị quan hệ gì?",
+        "options": [
+          "Điều kiện - kết quả",
+          "Nguyên nhân - kết quả",
+          "Tương phản",
+          "Nối tiếp"
+        ],
+        "answer": "Điều kiện - kết quả",
+        "hint": "\"Nếu...thì\" biểu thị quan hệ điều kiện: nếu (điều kiện đặt ra) → thì (kết quả xảy ra)."
+      },
+      {
+        "id": "tv06e004",
+        "type": "fill_blank",
+        "question": "\"___ trời nắng to nên em mang ô theo.\" Điền quan hệ từ còn thiếu.",
+        "answer": "Vì",
+        "hint": "\"Vì...nên\" là cặp quan hệ từ chỉ nguyên nhân - kết quả trong câu ghép chính phụ."
+      },
+      {
+        "id": "tv06e005",
+        "type": "multiple_choice",
+        "question": "Câu \"Em học bài và anh đọc sách\" thuộc loại câu ghép nào?",
+        "options": [
+          "Câu ghép đẳng lập (nối tiếp)",
+          "Câu ghép chính phụ nguyên nhân",
+          "Câu ghép chính phụ điều kiện",
+          "Câu đơn"
+        ],
+        "answer": "Câu ghép đẳng lập (nối tiếp)",
+        "hint": "\"Và\" là quan hệ từ đẳng lập nối hai vế ngang bằng nhau về ý nghĩa và cấu trúc."
+      },
+      {
+        "id": "tv06e006",
+        "type": "true_false",
+        "question": "\"Tuy nghèo nhưng bạn ấy rất vui vẻ\" là câu ghép biểu thị sự tương phản.",
+        "answer": "true",
+        "hint": "\"Tuy...nhưng\" = quan hệ từ chỉ sự nhượng bộ/tương phản; hai vế có ý nghĩa đối lập nhau."
+      },
+      {
+        "id": "tv06e007",
+        "type": "multiple_choice",
+        "question": "Quan hệ từ nào điền vào chỗ trống: \"___ trời tối ___ em chưa về.\"",
+        "options": ["Vì...nên", "Nếu...thì", "Tuy...nhưng", "Vừa...vừa"],
+        "answer": "Tuy...nhưng",
+        "hint": "Tuy (trời tối) nhưng (em chưa về) — hai vế trái chiều, dùng \"tuy...nhưng\"."
+      },
+      {
+        "id": "tv06e008",
+        "type": "fill_blank",
+        "question": "\"___ em học tốt ___ bố mẹ sẽ thưởng.\" Điền cặp quan hệ từ điều kiện.",
+        "answer": "Nếu",
+        "hint": "\"Nếu...thì\" là cặp quan hệ từ điều kiện - kết quả."
+      },
+      {
+        "id": "tv06e009",
+        "type": "multiple_choice",
+        "question": "Câu \"Em vừa đi vừa hát\" có quan hệ gì giữa hai vế?",
+        "options": ["Nối tiếp đồng thời", "Nguyên nhân - kết quả", "Điều kiện", "Tương phản"],
+        "answer": "Nối tiếp đồng thời",
+        "hint": "\"Vừa...vừa\" = hai hành động xảy ra cùng lúc: đi và hát diễn ra song song."
+      },
+      {
+        "id": "tv06e010",
+        "type": "true_false",
+        "question": "Câu \"Mẹ nấu cơm, con rửa bát\" là câu ghép đẳng lập không dùng quan hệ từ.",
+        "answer": "true",
+        "hint": "Câu ghép không dùng quan hệ từ, hai vế chỉ ngăn cách bằng dấu phẩy, nối tiếp nhau."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv06m001",
+        "type": "multiple_choice",
+        "question": "Câu ghép đẳng lập khác câu ghép chính phụ ở điểm nào?",
+        "options": [
+          "Đẳng lập: hai vế ngang bằng nhau; Chính phụ: một vế chính, một vế phụ phụ thuộc",
+          "Đẳng lập dùng nhiều quan hệ từ hơn",
+          "Chính phụ có câu dài hơn đẳng lập",
+          "Chính phụ dùng dấu phẩy, đẳng lập dùng dấu chấm phẩy"
+        ],
+        "answer": "Đẳng lập: hai vế ngang bằng nhau; Chính phụ: một vế chính, một vế phụ phụ thuộc",
+        "hint": "Đẳng lập: và, hoặc, nhưng... (hai vế bình đẳng); Chính phụ: vì...nên, nếu...thì... (vế phụ phụ thuộc vế chính)."
+      },
+      {
+        "id": "tv06m002",
+        "type": "fill_blank",
+        "question": "\"___ bạn không cẩn thận ___ bạn sẽ mắc lỗi.\" Điền cặp quan hệ từ.",
+        "answer": "Nếu",
+        "hint": "Nếu (bạn không cẩn thận) thì (bạn sẽ mắc lỗi) — quan hệ điều kiện - hệ quả."
+      },
+      {
+        "id": "tv06m003",
+        "type": "multiple_choice",
+        "question": "Câu \"Mặc dù đường xa, cô giáo vẫn đến trường đúng giờ\" biểu thị quan hệ gì?",
+        "options": ["Nhượng bộ - tương phản", "Nguyên nhân - kết quả", "Điều kiện - kết quả", "Nối tiếp"],
+        "answer": "Nhượng bộ - tương phản",
+        "hint": "\"Mặc dù...vẫn\" = nhượng bộ; vế 1 nêu trở ngại, vế 2 nêu sự thật ngược với dự kiến."
+      },
+      {
+        "id": "tv06m004",
+        "type": "true_false",
+        "question": "Câu \"Hoặc bạn làm bài hoặc thầy giáo phạt\" là câu ghép lựa chọn.",
+        "answer": "true",
+        "hint": "\"Hoặc...hoặc\" = quan hệ lựa chọn: một trong hai điều xảy ra."
+      },
+      {
+        "id": "tv06m005",
+        "type": "multiple_choice",
+        "question": "Câu \"Do trời mưa lớn, con đường bị ngập\" dùng quan hệ từ nào?",
+        "options": ["Do (nguyên nhân)", "Nếu (điều kiện)", "Tuy (nhượng bộ)", "Và (nối tiếp)"],
+        "answer": "Do (nguyên nhân)",
+        "hint": "\"Do\" = vì, bởi; chỉ nguyên nhân dẫn đến kết quả \"con đường bị ngập\"."
+      },
+      {
+        "id": "tv06m006",
+        "type": "drag_drop",
+        "question": "Ghép đúng loại câu ghép với ví dụ: \"Vì...nên / Nếu...thì / Tuy...nhưng / Và\"",
+        "items": ["Vì...nên (nguyên nhân-kết quả)", "Nếu...thì (điều kiện-kết quả)", "Tuy...nhưng (nhượng bộ)", "Và (đẳng lập nối tiếp)"],
+        "answer": ["Vì...nên (nguyên nhân-kết quả)", "Nếu...thì (điều kiện-kết quả)", "Tuy...nhưng (nhượng bộ)", "Và (đẳng lập nối tiếp)"],
+        "hint": "Mỗi cặp quan hệ từ thể hiện một kiểu quan hệ ngữ nghĩa giữa hai vế câu ghép."
+      },
+      {
+        "id": "tv06m007",
+        "type": "fill_blank",
+        "question": "Điền từ còn thiếu: \"Vì bạn ấy siêng năng ___ bạn ấy luôn đứng đầu lớp.\"",
+        "answer": "nên",
+        "hint": "Vì (nguyên nhân) nên (kết quả) — cặp quan hệ từ cố định trong câu ghép nguyên nhân-kết quả."
+      },
+      {
+        "id": "tv06m008",
+        "type": "multiple_choice",
+        "question": "Câu \"Mưa to nhưng trẻ em vẫn ra đường chơi\" có thể diễn đạt lại bằng cặp quan hệ từ nào?",
+        "options": ["Tuy...nhưng", "Vì...nên", "Nếu...thì", "Vừa...vừa"],
+        "answer": "Tuy...nhưng",
+        "hint": "\"Tuy mưa to nhưng trẻ em vẫn ra đường chơi\" — nhượng bộ: dù có trở ngại vẫn xảy ra."
+      },
+      {
+        "id": "tv06m009",
+        "type": "true_false",
+        "question": "Câu ghép \"Em học toán, chị học văn, bố xem báo\" có ba vế đẳng lập.",
+        "answer": "true",
+        "hint": "Ba vế nối tiếp bằng dấu phẩy, ngang bằng nhau về cấu trúc và ý nghĩa — câu ghép đẳng lập 3 vế."
+      },
+      {
+        "id": "tv06m010",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây là câu ghép chính phụ chỉ MỤC ĐÍCH?",
+        "options": [
+          "Em học chăm để thi đỗ.",
+          "Em học chăm và đạt điểm cao.",
+          "Vì em học chăm nên đạt điểm cao.",
+          "Tuy em học chăm nhưng chưa đỗ."
+        ],
+        "answer": "Em học chăm để thi đỗ.",
+        "hint": "\"Để\" = quan hệ từ chỉ mục đích: hành động ở vế 1 nhằm đạt mục tiêu ở vế 2."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv06h001",
+        "type": "multiple_choice",
+        "question": "Câu \"Không những Nam học giỏi toán mà còn giỏi văn\" — quan hệ từ \"không những...mà còn\" biểu thị điều gì?",
+        "options": [
+          "Tăng tiến: nêu thêm điều tốt hơn điều đã nói",
+          "Tương phản: hai điều ngược chiều nhau",
+          "Điều kiện: nếu một điều xảy ra thì điều kia xảy ra",
+          "Nguyên nhân: một điều dẫn đến điều kia"
+        ],
+        "answer": "Tăng tiến: nêu thêm điều tốt hơn điều đã nói",
+        "hint": "\"Không những...mà còn\" = tăng tiến, bổ sung thêm ý tích cực, đi từ ít đến nhiều hơn."
+      },
+      {
+        "id": "tv06h002",
+        "type": "fill_blank",
+        "question": "Chuyển câu đơn \"Em học chăm chỉ để đạt kết quả tốt\" thành câu ghép nguyên nhân-kết quả: \"___ em học chăm chỉ ___ em đạt kết quả tốt.\"",
+        "answer": "Vì",
+        "hint": "Vì (nguyên nhân: học chăm chỉ) nên (kết quả: đạt kết quả tốt)."
+      },
+      {
+        "id": "tv06h003",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây dùng quan hệ từ KHÔNG phù hợp với quan hệ nghĩa?",
+        "options": [
+          "Vì trời nắng nên em mang ô đi học.",
+          "Tuy trời nắng nên em mang ô đi học.",
+          "Nếu trời nắng thì em sẽ mang ô đi học.",
+          "Bởi vì trời nắng cho nên em mang ô đi học."
+        ],
+        "answer": "Tuy trời nắng nên em mang ô đi học.",
+        "hint": "\"Tuy...nên\" là lỗi phối hợp quan hệ từ sai; \"tuy\" chỉ nhượng bộ phải kết hợp với \"nhưng\", không kết hợp với \"nên\"."
+      },
+      {
+        "id": "tv06h004",
+        "type": "true_false",
+        "question": "Câu \"Vừa thấy bóng người, con chó đã sủa ầm ĩ\" là câu ghép có quan hệ thời gian.",
+        "answer": "true",
+        "hint": "\"Vừa...đã\" = hai sự việc xảy ra liên tiếp rất nhanh; thể hiện quan hệ thời gian nối tiếp tức thì."
+      },
+      {
+        "id": "tv06h005",
+        "type": "multiple_choice",
+        "question": "Chuyển câu ghép \"Vì bạo lực học đường gây hại nên chúng ta phải ngăn chặn\" sang dạng tương phản là?",
+        "options": [
+          "Mặc dù bạo lực học đường gây hại nhưng chúng ta vẫn chưa ngăn chặn được.",
+          "Nếu bạo lực học đường gây hại thì chúng ta phải ngăn chặn.",
+          "Bạo lực học đường gây hại và chúng ta phải ngăn chặn.",
+          "Do bạo lực học đường gây hại chúng ta mới ngăn chặn."
+        ],
+        "answer": "Mặc dù bạo lực học đường gây hại nhưng chúng ta vẫn chưa ngăn chặn được.",
+        "hint": "Chuyển sang tương phản dùng \"mặc dù...nhưng\"; ý nghĩa thay đổi: dù biết hại vẫn chưa ngăn được."
+      },
+      {
+        "id": "tv06h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo câu ghép đẳng lập đúng: \"nấu cơm / bố / rửa bát / mẹ / và / còn\"",
+        "items": ["Mẹ", "nấu cơm", "còn", "bố", "rửa bát"],
+        "answer": ["Mẹ", "nấu cơm", "còn", "bố", "rửa bát"],
+        "hint": "Câu đúng: \"Mẹ nấu cơm còn bố rửa bát.\" — câu ghép đẳng lập dùng \"còn\" để nối."
+      },
+      {
+        "id": "tv06h007",
+        "type": "fill_blank",
+        "question": "Điền từ còn thiếu: \"___ những em học giỏi ___ còn tham gia nhiều hoạt động ngoại khóa.\" (quan hệ tăng tiến)",
+        "answer": "Không",
+        "hint": "\"Không những...mà còn\" = tăng tiến. Điền \"Không\" vào đầu câu để hoàn chỉnh cặp quan hệ từ."
+      },
+      {
+        "id": "tv06h008",
+        "type": "multiple_choice",
+        "question": "Câu \"Học sinh giỏi không chỉ học tốt mà còn có đạo đức tốt\" phân tích đúng là?",
+        "options": [
+          "Câu ghép tăng tiến: vế 1 (học tốt) - vế 2 (đạo đức tốt), tăng thêm yêu cầu",
+          "Câu ghép nguyên nhân - kết quả",
+          "Câu ghép đẳng lập đơn giản",
+          "Câu đơn có nhiều vị ngữ"
+        ],
+        "answer": "Câu ghép tăng tiến: vế 1 (học tốt) - vế 2 (đạo đức tốt), tăng thêm yêu cầu",
+        "hint": "\"Không chỉ...mà còn\" = tăng tiến, nhấn mạnh sự bổ sung điều quan trọng hơn vào điều đã nêu."
+      },
+      {
+        "id": "tv06h009",
+        "type": "true_false",
+        "question": "Câu \"Bạn làm thì bạn biết\" dùng cặp quan hệ từ điều kiện rút gọn (không có \"nếu\").",
+        "answer": "true",
+        "hint": "\"Làm thì biết\" = \"Nếu làm thì biết\" — câu ghép điều kiện rút gọn bỏ từ \"nếu\" ở đầu."
+      },
+      {
+        "id": "tv06h010",
+        "type": "multiple_choice",
+        "question": "Câu \"Cô giáo giảng bài, học sinh lắng nghe, không khí lớp học rất nghiêm túc\" có bao nhiêu vế câu?",
+        "options": ["2 vế", "3 vế", "4 vế", "1 vế"],
+        "answer": "3 vế",
+        "hint": "Ba vế: (1) Cô giáo giảng bài / (2) học sinh lắng nghe / (3) không khí lớp học rất nghiêm túc."
+      }
+    ]
+  }
+}

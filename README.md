@@ -1,40 +1,43 @@
-# 🐰 Giỏi Toán Lớp 2
+# 🐰 Giỏi Tiểu Học — Toán & Tiếng Việt
 
-Website học toán lớp 2 dạng game — theo chương trình **Chân Trời Sáng Tạo**.
+Website học **Toán và Tiếng Việt lớp 2–5** dạng game — theo chương trình **Chân Trời Sáng Tạo**.
 
 ## Tính năng
 
-- **10 bài học** bám sát chương trình lớp 2 (300 câu hỏi)
-- **3 mức độ**: Dễ / Trung bình / Khó
-- **4 dạng câu hỏi**: Trắc nghiệm, Điền số, Đúng/Sai, Kéo thả
-- **Hệ thống game**: Sao vàng, Xu, Huy hiệu, Mascot thỏ
+- **4 lớp học**: Lớp 2 ✅ · Lớp 3 ✅ · Lớp 4 ✅ · Lớp 5 ✅
+- **112 bài học** (28 bài/lớp × 4 lớp), 3.360 câu hỏi
+- **3 mức độ**: Dễ / Trung bình / Khó (10 câu/mức)
+- **6 dạng câu hỏi**: Trắc nghiệm, Điền chỗ trống, Đúng/Sai, Kéo thả, Nối từ, Sắp xếp câu
+- **Hệ thống game**: Sao vàng, Xu, Combo, Huy hiệu, Mascot thỏ
 - **Âm thanh + Hiệu ứng**: Confetti, TTS đọc đề bài (Web Speech API)
-- **Lưu tiến độ**: localStorage — không cần đăng nhập
+- **Lưu tiến độ**: IndexedDB (Dexie.js) — không cần đăng nhập, offline hoạt động
+- **Per-grade progress**: Tiến độ lớp 2 và lớp 3 độc lập nhau
 - **Responsive**: Hỗ trợ mobile, tablet, desktop
 
-## Chủ đề bài học
+## Bài học Lớp 2
 
-| # | Bài | Nội dung |
-|---|-----|----------|
-| 1 | Số trong phạm vi 1000 | Đọc, viết, so sánh số |
-| 2 | Cộng trong phạm vi 1000 | Không nhớ và có nhớ |
-| 3 | Trừ trong phạm vi 1000 | Không nhớ và có nhớ |
-| 4 | Làm quen phép nhân | Ý nghĩa, viết phép nhân |
-| 5 | Bảng nhân 2, 3 | Ghi nhớ và áp dụng |
-| 6 | Bảng nhân 4, 5 | Ghi nhớ và áp dụng |
-| 7 | Làm quen phép chia | Ý nghĩa, viết phép chia |
-| 8 | Bảng chia 2, 3, 4, 5 | Ghi nhớ và áp dụng |
-| 9 | Đo lường | cm, dm, m, kg, lít |
-| 10 | Hình học cơ bản | Hình vuông, chữ nhật, tam giác, tứ giác |
+| # | Toán | # | Tiếng Việt |
+|---|------|---|------------|
+| 1 | Số trong phạm vi 1000 | 1 | Chính tả ch/tr |
+| 2 | Cộng trong phạm vi 1000 | 2 | Chính tả s/x |
+| … | … (14 bài) | … | … (14 bài) |
+
+## Bài học Lớp 3
+
+| # | Toán | # | Tiếng Việt |
+|---|------|---|------------|
+| 1 | Số trong phạm vi 10000 | 1 | Chính tả ch/tr nâng cao |
+| 2 | Cộng trừ trong phạm vi 10000 | 2 | Chính tả s/x nâng cao |
+| … | … (14 bài) | … | … (14 bài) |
 
 ## Cài đặt & Chạy
 
 ```bash
 npm install
-npm run dev        # Chạy development server → http://localhost:5173
-npm run build      # Build production
+npm run dev        # Development server → http://localhost:5173
+npm run build      # Production build → dist/
 npm run preview    # Preview production build
-npm test           # Chạy test suite (65 tests)
+npm test           # Unit tests (108 tests)
 ```
 
 ## Cấu trúc thư mục
@@ -42,17 +45,25 @@ npm test           # Chạy test suite (65 tests)
 ```
 src/
 ├── components/
-│   ├── game/      # MultipleChoice, FillBlank, TrueFalse, DragDrop
-│   ├── layout/    # Header
-│   ├── mascot/    # Mascot (SVG thỏ)
+│   ├── game/      # MultipleChoice, FillBlank, TrueFalse, DragDrop, WordMatch, SentenceArrange
+│   ├── layout/    # Header (breadcrumbs)
+│   ├── mascot/    # Mascot SVG thỏ
 │   └── ui/        # ProgressBar, StarRating, CoinCounter, Badge, Confetti
 ├── data/
-│   ├── lessons/   # bai01.json … bai10.json (300 câu hỏi)
+│   ├── registry.js          # Central registry: grade+subject → meta+loadLesson
+│   ├── lop2/toan/           # 14 JSON + index.js
+│   ├── lop2/tiengviet/      # 14 JSON + index.js
+│   ├── lop3/toan/           # 14 JSON + index.js
+│   ├── lop3/tiengviet/      # 14 JSON + index.js
+│   ├── lop4/toan/           # 14 JSON + index.js
+│   ├── lop4/tiengviet/      # 14 JSON + index.js
+│   ├── lop5/toan/           # 14 JSON + index.js
+│   ├── lop5/tiengviet/      # 14 JSON + index.js
 │   └── badges.json
 ├── hooks/         # useGame, useSound, useProgress
-├── pages/         # Home, LevelSelect, Game, Result
-├── test/          # 65 unit tests (Vitest)
-└── utils/         # questionEngine, progressStore, badgeEngine
+├── pages/         # GradeSelect, SubjectSelect, Home, LevelSelect, Game, Result
+├── test/          # 108 unit tests (Vitest)
+└── utils/         # progressStore (Dexie), badgeEngine, questionEngine
 public/
 └── sounds/        # correct.mp3, wrong.mp3, levelup.mp3, coin.mp3, click.mp3
 ```
@@ -68,19 +79,29 @@ Thay thế các file placeholder trong `public/sounds/` bằng file MP3 thực:
 
 ## Tech Stack
 
-- React 18 + Vite
-- Tailwind CSS + Framer Motion
-- Howler.js (audio)
-- localStorage (lưu tiến độ)
-- Vitest (testing)
+| Layer | Thư viện |
+|-------|----------|
+| UI | React 18 + Vite + Tailwind CSS |
+| Animation | Framer Motion |
+| Audio | Howler.js |
+| Storage | Dexie.js (IndexedDB) |
+| Testing | Vitest + Testing Library |
+| Deploy | Vercel (SPA rewrite via `vercel.json`) |
 
-## Deploy (Vercel / Netlify)
+## Deploy
 
 ```bash
 npm run build
-# Upload thư mục dist/ lên hosting tĩnh
-# Không cần backend, không cần database
+vercel --prod
 ```
 
-**Vercel:** `vercel --prod`
-**Netlify:** Kéo thả thư mục `dist/` lên netlify.com/drop
+`vercel.json` đã có SPA rewrite — không cần cấu hình thêm.
+
+## Hệ thống sao
+
+| % đúng | Sao |
+|--------|-----|
+| ≥ 90%  | ⭐⭐⭐ |
+| 70–89% | ⭐⭐ |
+| 50–69% | ⭐ |
+| < 50%  | 0 (chơi lại) |

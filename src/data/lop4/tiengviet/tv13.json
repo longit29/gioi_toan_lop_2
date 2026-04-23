@@ -1,0 +1,316 @@
+{
+  "id": "tv13",
+  "title": "Dấu gạch ngang, dấu chấm lửng",
+  "icon": "🖋️",
+  "color": "#2D3436",
+  "bgColor": "#EFEFEF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv13e001",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang trông như thế nào?",
+        "options": ["—", "...", "-", "–"],
+        "answer": "—",
+        "hint": "Dấu gạch ngang (—) dài hơn dấu gạch nối (-) và thường đứng một mình ở đầu dòng hoặc giữa câu."
+      },
+      {
+        "id": "tv13e002",
+        "type": "true_false",
+        "question": "Dấu chấm lửng được ký hiệu bằng ba dấu chấm liên tiếp (...).",
+        "answer": "true",
+        "hint": "Dấu chấm lửng gồm ba dấu chấm (...) đặt liền nhau."
+      },
+      {
+        "id": "tv13e003",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang đứng đầu dòng thường dùng để làm gì?",
+        "options": [
+          "Đánh dấu lời thoại của nhân vật.",
+          "Kết thúc câu.",
+          "Hỏi.",
+          "Liệt kê."
+        ],
+        "answer": "Đánh dấu lời thoại của nhân vật.",
+        "hint": "Trong truyện, lời nhân vật thường bắt đầu bằng dấu gạch ngang (—)."
+      },
+      {
+        "id": "tv13e004",
+        "type": "true_false",
+        "question": "Câu \"Trên bàn có sách vở, bút, thước...\" dùng dấu chấm lửng để thể hiện còn nhiều thứ khác nữa.",
+        "answer": "true",
+        "hint": "Dấu ... sau liệt kê cho biết danh sách chưa hết — còn nhiều thứ khác không kể hết."
+      },
+      {
+        "id": "tv13e005",
+        "type": "multiple_choice",
+        "question": "Trong đoạn hội thoại sau, dấu gạch ngang dùng để làm gì? \"— Bạn ơi, hôm nay bạn có đi học không?\"",
+        "options": [
+          "Đánh dấu lời nói của nhân vật.",
+          "Kết thúc đoạn văn.",
+          "Liệt kê các vật.",
+          "Giải thích thêm."
+        ],
+        "answer": "Đánh dấu lời nói của nhân vật.",
+        "hint": "Dấu — đầu dòng trong hội thoại cho biết đây là lời nói trực tiếp của nhân vật."
+      },
+      {
+        "id": "tv13e006",
+        "type": "fill_blank",
+        "question": "Điền dấu câu phù hợp: \"Trong vườn có hoa hồng, hoa cúc, hoa lan___\" để thể hiện còn nhiều loài hoa khác.",
+        "answer": "...",
+        "hint": "Dùng dấu chấm lửng (...) khi muốn nói là còn nhiều thứ nữa không kể hết."
+      },
+      {
+        "id": "tv13e007",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu gạch ngang ĐÚNG để đánh dấu lời thoại?",
+        "options": [
+          "— Bạn tên gì vậy?",
+          "... Bạn tên gì vậy?",
+          "( Bạn tên gì vậy?",
+          ") Bạn tên gì vậy?"
+        ],
+        "answer": "— Bạn tên gì vậy?",
+        "hint": "Lời thoại trực tiếp trong văn học Việt Nam bắt đầu bằng dấu gạch ngang (—) đứng đầu dòng."
+      },
+      {
+        "id": "tv13e008",
+        "type": "true_false",
+        "question": "Dấu chấm lửng (...) có thể dùng để thể hiện câu nói bị ngắt quãng, chưa nói hết.",
+        "answer": "true",
+        "hint": "\"Tôi muốn nói rằng...\" — dấu ... cho thấy người nói chưa nói hết hoặc đang dừng lại."
+      },
+      {
+        "id": "tv13e009",
+        "type": "multiple_choice",
+        "question": "Dấu gạch ngang trong câu \"Hà Nội — thủ đô của Việt Nam — là thành phố ngàn năm tuổi\" dùng để làm gì?",
+        "options": [
+          "Giải thích thêm cho chủ ngữ.",
+          "Đánh dấu lời thoại.",
+          "Liệt kê.",
+          "Kết thúc câu."
+        ],
+        "answer": "Giải thích thêm cho chủ ngữ.",
+        "hint": "Hai dấu — bao quanh \"thủ đô của Việt Nam\" là để giải thích thêm cho \"Hà Nội\"."
+      },
+      {
+        "id": "tv13e010",
+        "type": "fill_blank",
+        "question": "Điền dấu câu: Đoạn hội thoại: \"___ Chào bạn!\" để đánh dấu đây là lời nói nhân vật.",
+        "answer": "—",
+        "hint": "Lời thoại trực tiếp trong văn học Việt Nam dùng dấu gạch ngang (—) đứng đầu dòng."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv13m001",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Các môn học bắt buộc — Toán, Tiếng Việt, Khoa học — đều quan trọng\", dấu gạch ngang có công dụng gì?",
+        "options": [
+          "Giải thích và liệt kê các môn học bắt buộc.",
+          "Đánh dấu lời thoại.",
+          "Thể hiện câu chưa hết.",
+          "Tạo khoảng ngắt."
+        ],
+        "answer": "Giải thích và liệt kê các môn học bắt buộc.",
+        "hint": "Hai dấu — bao quanh phần liệt kê các môn — đây là giải thích cho cụm \"các môn học bắt buộc\"."
+      },
+      {
+        "id": "tv13m002",
+        "type": "fill_blank",
+        "question": "Điền dấu câu đúng: \"Bạn ơi, tôi muốn nói với bạn điều này___ nhưng tôi không biết bắt đầu từ đâu.\" (dùng dấu chấm lửng)",
+        "answer": "...",
+        "hint": "Dấu ... thể hiện sự do dự, ngập ngừng — người nói chưa biết tiếp tục thế nào."
+      },
+      {
+        "id": "tv13m003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu chấm lửng ĐÚNG công dụng?",
+        "options": [
+          "\"Trời bỗng tối dần, gió thổi mạnh, sấm nổ... cơn mưa ập đến.\"",
+          "\"Hôm nay... em đi học về.\"",
+          "\"Bạn tên... gì?\"",
+          "\"Số... hai cộng... ba bằng năm.\""
+        ],
+        "answer": "\"Trời bỗng tối dần, gió thổi mạnh, sấm nổ... cơn mưa ập đến.\"",
+        "hint": "Dấu ... ở đây tạo sự chờ đợi, căng thẳng trước khi mưa đến — dùng đúng để tạo hiệu ứng."
+      },
+      {
+        "id": "tv13m004",
+        "type": "true_false",
+        "question": "Dấu gạch ngang và dấu gạch nối (-) là hai dấu câu hoàn toàn giống nhau.",
+        "answer": "false",
+        "hint": "Gạch ngang (—) dài hơn gạch nối (-). Gạch nối dùng để nối các từ ghép hoặc từ vay mượn."
+      },
+      {
+        "id": "tv13m005",
+        "type": "multiple_choice",
+        "question": "Chọn câu dùng dấu gạch ngang ĐÚNG để giải thích:",
+        "options": [
+          "\"Bác Hồ — lãnh tụ kính yêu của dân tộc — sinh năm 1890.\"",
+          "\"Bác Hồ — sinh — năm — 1890.\"",
+          "\"— Bác Hồ sinh năm 1890.\"",
+          "\"Bác Hồ sinh năm — 1890.\""
+        ],
+        "answer": "\"Bác Hồ — lãnh tụ kính yêu của dân tộc — sinh năm 1890.\"",
+        "hint": "Hai dấu — bao quanh phần giải thích cho \"Bác Hồ\" — đây là dùng đúng dấu gạch ngang giải thích."
+      },
+      {
+        "id": "tv13m006",
+        "type": "fill_blank",
+        "question": "Điền dấu câu thích hợp vào đoạn hội thoại: \"___ Mẹ ơi, con đói quá! ___ Mẹ sẽ nấu cơm ngay cho con.\"",
+        "answer": "—",
+        "hint": "Mỗi lượt nói trong hội thoại bắt đầu bằng dấu gạch ngang (—) đứng đầu dòng."
+      },
+      {
+        "id": "tv13m007",
+        "type": "multiple_choice",
+        "question": "Dấu chấm lửng trong câu \"Anh ấy bước vào... và mọi người im lặng\" tạo ra hiệu ứng gì?",
+        "options": [
+          "Sự chờ đợi, căng thẳng trước sự kiện xảy ra.",
+          "Thể hiện còn nhiều người nữa.",
+          "Câu chưa được viết xong.",
+          "Liệt kê nhiều việc."
+        ],
+        "answer": "Sự chờ đợi, căng thẳng trước sự kiện xảy ra.",
+        "hint": "Dấu ... giữa câu tạo khoảng dừng, sự căng thẳng — người đọc tự tưởng tượng điều gì sắp xảy ra."
+      },
+      {
+        "id": "tv13m008",
+        "type": "drag_drop",
+        "question": "Phân loại các công dụng: dấu — và dấu ... dùng trong trường hợp nào?",
+        "items": ["lời thoại nhân vật", "câu chưa nói hết", "giải thích thêm", "liệt kê chưa hết"],
+        "answer": ["lời thoại nhân vật", "giải thích thêm", "câu chưa nói hết", "liệt kê chưa hết"],
+        "hint": "Dấu —: lời thoại, giải thích. Dấu ...: câu chưa hết, liệt kê chưa hết, do dự."
+      },
+      {
+        "id": "tv13m009",
+        "type": "true_false",
+        "question": "Câu \"Em học các môn: Toán, Tiếng Việt, Anh văn...\" dùng dấu ... để cho thấy còn học thêm nhiều môn khác.",
+        "answer": "true",
+        "hint": "Dấu ... sau danh sách chưa đầy đủ cho biết còn nhiều mục nữa không kể hết."
+      },
+      {
+        "id": "tv13m010",
+        "type": "fill_blank",
+        "question": "Điền dấu câu đúng: \"Trên bàn học của em có sách, vở, bút, thước___ thứ nào cũng được xếp gọn gàng.\"",
+        "answer": "...",
+        "hint": "Dùng dấu ... sau danh sách để thể hiện còn nhiều đồ vật khác, rồi nhận xét chung."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv13h001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn văn và chọn câu phân tích dấu câu ĐÚNG: \"— Bạn đã ăn sáng chưa? — hỏi bạn Minh với giọng quan tâm. — Rồi — Lan trả lời ngắn gọn.\"",
+        "options": [
+          "Dấu — đầu dòng đánh dấu lời thoại, dấu — sau \"Rồi\" đánh dấu chú thích người nói.",
+          "Tất cả dấu — đều đánh dấu lời thoại.",
+          "Dấu — đầu dòng là dấu gạch nối.",
+          "Không có dấu — nào dùng đúng."
+        ],
+        "answer": "Dấu — đầu dòng đánh dấu lời thoại, dấu — sau \"Rồi\" đánh dấu chú thích người nói.",
+        "hint": "Dấu — có hai công dụng: đầu dòng (lời thoại) và giữa câu (chú thích/giải thích)."
+      },
+      {
+        "id": "tv13h002",
+        "type": "fill_blank",
+        "question": "Điền dấu câu còn thiếu: \"Các loại trái cây nhiệt đới___ xoài, dứa, thanh long, mãng cầu___ đều rất ngon.\"",
+        "answer": "—",
+        "hint": "Dùng hai dấu — để bao quanh phần liệt kê/giải thích cho \"các loại trái cây nhiệt đới\"."
+      },
+      {
+        "id": "tv13h003",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng dấu chấm lửng sai?",
+        "options": [
+          "\"Mùa đông... mùa hè... đều có vẻ đẹp riêng.\" (thể hiện đang kể tiếp)",
+          "\"Bạn... ơi, đợi tớ với!\" (thể hiện do dự/ngập ngừng)",
+          "\"Còn nhiều điều thú vị nữa...\" (liệt kê chưa hết)",
+          "\"Bài toán này... thật khó.\" (chèn vào giữa chủ ngữ và vị ngữ không lý do)"
+        ],
+        "answer": "\"Bài toán này... thật khó.\" (chèn vào giữa chủ ngữ và vị ngữ không lý do)",
+        "hint": "Dấu ... giữa chủ ngữ và vị ngữ không có lý do hợp lệ — làm câu bị ngắt quãng không tự nhiên."
+      },
+      {
+        "id": "tv13h004",
+        "type": "true_false",
+        "question": "Trong văn học, dấu chấm lửng (...) đôi khi dùng để tạo sự bí ẩn, hồi hộp cho người đọc.",
+        "answer": "true",
+        "hint": "Dấu ... tạo khoảng lặng trong câu — người đọc phải tự tưởng tượng tiếp, tạo cảm giác hồi hộp."
+      },
+      {
+        "id": "tv13h005",
+        "type": "multiple_choice",
+        "question": "Đọc câu: \"Cuộc sống — dù có lúc khó khăn, thử thách — vẫn luôn đáng trân trọng.\" Dấu gạch ngang dùng để làm gì?",
+        "options": [
+          "Ngăn cách phần chú thích/bổ sung khỏi ý chính.",
+          "Đánh dấu lời thoại.",
+          "Liệt kê.",
+          "Kết thúc câu."
+        ],
+        "answer": "Ngăn cách phần chú thích/bổ sung khỏi ý chính.",
+        "hint": "Hai dấu — bao quanh \"dù có lúc khó khăn, thử thách\" — đây là phần bổ sung, không phải ý chính."
+      },
+      {
+        "id": "tv13h006",
+        "type": "fill_blank",
+        "question": "Điền dấu câu ĐÚNG để hoàn thành đoạn hội thoại: \"___ Con đã hiểu chưa? ___ mẹ hỏi nhẹ nhàng.\"",
+        "answer": "—",
+        "hint": "Lời thoại \"Con đã hiểu chưa?\" bắt đầu bằng — . Sau đó — thứ hai ngăn cách lời thoại với chú thích người nói."
+      },
+      {
+        "id": "tv13h007",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng kết hợp dấu gạch ngang và dấu chấm lửng ĐÚNG và HAY?",
+        "options": [
+          "\"— Anh ơi... em muốn nói với anh rằng... em rất nhớ nhà.\" — cô bé thì thầm.\"",
+          "\"— Anh ơi em muốn nói với anh... — cô bé thì thầm.\"",
+          "\"...Anh ơi em muốn nói...\" cô bé thì thầm.",
+          "\"Anh ơi — em muốn nói — với anh.\" cô bé thì thầm."
+        ],
+        "answer": "\"— Anh ơi... em muốn nói với anh rằng... em rất nhớ nhà.\" — cô bé thì thầm.\"",
+        "hint": "— đánh dấu lời thoại; ... thể hiện sự do dự, cảm xúc đang dâng trào — kết hợp đúng và tạo hiệu ứng tốt."
+      },
+      {
+        "id": "tv13h008",
+        "type": "drag_drop",
+        "question": "Xếp các ví dụ vào đúng công dụng của dấu chấm lửng:",
+        "items": [
+          "\"Trong nhà có bàn, ghế, tủ...\"",
+          "\"Tôi... không biết nói thế nào.\"",
+          "\"Gió thổi... mưa rơi... rồi im lặng.\"",
+          "\"Anh ấy bước vào... mọi người sửng sốt.\""
+        ],
+        "answer": [
+          "\"Trong nhà có bàn, ghế, tủ...\"",
+          "\"Tôi... không biết nói thế nào.\"",
+          "\"Gió thổi... mưa rơi... rồi im lặng.\"",
+          "\"Anh ấy bước vào... mọi người sửng sốt.\""
+        ],
+        "hint": "Liệt kê chưa hết → Do dự/ngập ngừng → Ngắt quãng tự nhiên → Tạo hồi hộp."
+      },
+      {
+        "id": "tv13h009",
+        "type": "true_false",
+        "question": "Câu \"Bạn Minh — học sinh giỏi nhất lớp — đã đại diện trường tham dự hội thi.\" dùng dấu gạch ngang đúng để nhấn mạnh và giải thích về Bạn Minh.",
+        "answer": "true",
+        "hint": "Hai dấu — bao quanh \"học sinh giỏi nhất lớp\" — giải thích và nhấn mạnh về bạn Minh — dùng đúng."
+      },
+      {
+        "id": "tv13h010",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn văn: \"Cánh cửa mở ra... Một làn gió mát thổi vào. Trước mắt tôi — biển xanh, trời xanh, cát trắng — hiện ra đẹp như tranh.\" Tác giả dùng dấu câu như vậy để tạo hiệu ứng gì?",
+        "options": [
+          "Dấu ... tạo sự chờ đợi; dấu — làm nổi bật cảnh đẹp; kết hợp tạo trải nghiệm sống động.",
+          "Chỉ để phân tách các câu.",
+          "Dấu câu đặt sai vị trí.",
+          "Tạo sự hài hước."
+        ],
+        "answer": "Dấu ... tạo sự chờ đợi; dấu — làm nổi bật cảnh đẹp; kết hợp tạo trải nghiệm sống động.",
+        "hint": "Sự kết hợp ... (chờ đợi, bí ẩn) và — (nhấn mạnh, nổi bật) tạo cảm giác như người đọc đang cùng khám phá."
+      }
+    ]
+  }
+}

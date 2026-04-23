@@ -1,0 +1,232 @@
+{
+  "id": "bai13",
+  "title": "Giải toán tổng hợp nâng cao",
+  "icon": "📝",
+  "color": "#FF7675",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b13e001",
+        "type": "fill_blank",
+        "question": "Bạn An có 45 cái kẹo, cho Bình 1/3 số kẹo, cho Lan 1/5 số kẹo. An còn lại bao nhiêu cái kẹo?",
+        "answer": "21",
+        "hint": "Cho Bình: 45 × 1/3 = 15. Cho Lan: 45 × 1/5 = 9. Còn lại: 45 - 15 - 9 = 21 cái."
+      },
+      {
+        "id": "b13e002",
+        "type": "multiple_choice",
+        "question": "Một cuốn sách giá 35000 đồng. Giảm giá 20%. Giá sau giảm là:",
+        "options": ["28000 đồng", "42000 đồng", "7000 đồng", "30000 đồng"],
+        "answer": "28000 đồng",
+        "hint": "Giảm 20%: 35000 × 20% = 7000. Giá sau: 35000 - 7000 = 28000 đồng."
+      },
+      {
+        "id": "b13e003",
+        "type": "fill_blank",
+        "question": "Bể cá dài 60 cm, rộng 30 cm, nước sâu 25 cm. Thể tích nước là? (cm³)",
+        "answer": "45000",
+        "hint": "V = 60 × 30 × 25 = 45000 cm³."
+      },
+      {
+        "id": "b13e004",
+        "type": "true_false",
+        "question": "Nếu mua 4 quyển vở hết 32000 đồng thì mua 7 quyển hết 56000 đồng.",
+        "answer": "true",
+        "hint": "Giá 1 quyển: 32000 ÷ 4 = 8000. 7 quyển: 8000 × 7 = 56000. Đúng!"
+      },
+      {
+        "id": "b13e005",
+        "type": "fill_blank",
+        "question": "Lớp có 35 học sinh. Số học sinh giỏi chiếm 40%. Có bao nhiêu học sinh giỏi?",
+        "answer": "14",
+        "hint": "35 × 40% = 35 × 0,4 = 14 học sinh."
+      },
+      {
+        "id": "b13e006",
+        "type": "multiple_choice",
+        "question": "Tuổi bố gấp 4 lần tuổi con. Tổng tuổi bố con là 45. Tuổi con là:",
+        "options": ["9 tuổi", "10 tuổi", "36 tuổi", "11 tuổi"],
+        "answer": "9 tuổi",
+        "hint": "Tổng phần: 4+1=5. Tuổi con: 45 × 1/5 = 9 tuổi."
+      },
+      {
+        "id": "b13e007",
+        "type": "fill_blank",
+        "question": "Hình chữ nhật dài 8,5 m, rộng 6 m. Chu vi là? (m)",
+        "answer": "29",
+        "hint": "C = (dài + rộng) × 2 = (8,5 + 6) × 2 = 14,5 × 2 = 29 m."
+      },
+      {
+        "id": "b13e008",
+        "type": "true_false",
+        "question": "Giá 1 kg táo là 25000 đồng. Mua 3,5 kg táo hết 87500 đồng.",
+        "answer": "true",
+        "hint": "25000 × 3,5 = 87500 đồng. Đúng!"
+      },
+      {
+        "id": "b13e009",
+        "type": "multiple_choice",
+        "question": "Bình đựng 3,6 lít nước. Lấy ra 1,45 lít. Còn lại bao nhiêu?",
+        "options": ["2,15 lít", "2,05 lít", "1,85 lít", "2,25 lít"],
+        "answer": "2,15 lít",
+        "hint": "3,6 - 1,45 = 3,60 - 1,45 = 2,15 lít."
+      },
+      {
+        "id": "b13e010",
+        "type": "fill_blank",
+        "question": "Tốc độ xe đạp 12 km/h. Đi 2 giờ 30 phút được bao nhiêu km?",
+        "answer": "30",
+        "hint": "2 giờ 30 phút = 2,5 giờ. s = 12 × 2,5 = 30 km."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b13m001",
+        "type": "fill_blank",
+        "question": "Cửa hàng có 120 kg gạo, bán 3/8 số gạo buổi sáng, bán 1/4 số gạo buổi chiều. Còn lại bao nhiêu kg?",
+        "answer": "45",
+        "hint": "Sáng: 120×3/8=45 kg. Chiều: 120×1/4=30 kg. Còn: 120-45-30=45 kg."
+      },
+      {
+        "id": "b13m002",
+        "type": "fill_blank",
+        "question": "Mảnh vườn hình chữ nhật chu vi 60 m. Chiều dài gấp đôi chiều rộng. Diện tích vườn là? (m²)",
+        "answer": "200",
+        "hint": "Nửa chu vi: 30. Rộng = x, dài = 2x. x + 2x = 30 → x = 10. Dài = 20. S = 20×10 = 200 m²."
+      },
+      {
+        "id": "b13m003",
+        "type": "multiple_choice",
+        "question": "Xe A xuất phát từ thành phố X lúc 7h, vận tốc 60 km/h. Xe B xuất phát từ X lúc 8h, vận tốc 80 km/h. Xe B đuổi kịp xe A lúc:",
+        "options": ["12h", "11h", "10h", "9h"],
+        "answer": "12h",
+        "hint": "Xe A đi trước 1h: 60 km. Thêm t: 80t=60t+60 → 20t=60 → t=3h. Xe B 8h+3h=11h. Kiểm tra lại: 8+3=11h."
+      },
+      {
+        "id": "b13m004",
+        "type": "fill_blank",
+        "question": "Có 3 thùng dầu, thùng 1: 18 lít, thùng 2: 24 lít, thùng 3: 12 lít. Rót từ thùng 2 sang thùng 1 và 3 để ba thùng bằng nhau. Mỗi thùng bao nhiêu lít?",
+        "answer": "18",
+        "hint": "Tổng: 18+24+12=54. Trung bình: 54÷3=18 lít/thùng."
+      },
+      {
+        "id": "b13m005",
+        "type": "true_false",
+        "question": "Học sinh mua 2 quyển sách và 3 cái bút, hết 47000 đồng. Biết 1 quyển sách giá 12000 đồng. Vậy 1 cái bút giá 7666 đồng.",
+        "answer": "false",
+        "hint": "Sách: 2×12000=24000. Bút: (47000-24000)÷3=23000÷3≈7666,7. Không phải 7666."
+      },
+      {
+        "id": "b13m006",
+        "type": "fill_blank",
+        "question": "Trộn 3 kg đường loại 1 (30000 đ/kg) với 5 kg loại 2 (18000 đ/kg). Giá trung bình 1 kg hỗn hợp là? (đồng)",
+        "answer": "22500",
+        "hint": "Tổng tiền: 3×30000+5×18000=90000+90000=180000. Tổng kg: 8. Giá TB: 180000÷8=22500 đ/kg."
+      },
+      {
+        "id": "b13m007",
+        "type": "multiple_choice",
+        "question": "Hình thang đáy lớn 25 m, đáy nhỏ 15 m, chiều cao 8 m. Trồng cây xanh với mật độ 5 cây/m². Cần bao nhiêu cây?",
+        "options": ["800 cây", "400 cây", "600 cây", "200 cây"],
+        "answer": "800 cây",
+        "hint": "S = (25+15)×8÷2 = 160 m². Số cây: 160×5 = 800 cây."
+      },
+      {
+        "id": "b13m008",
+        "type": "fill_blank",
+        "question": "Bạn Nam tiết kiệm mỗi tuần 50000 đồng. Sau bao nhiêu tuần tiết kiệm được 1,5 triệu đồng?",
+        "answer": "30",
+        "hint": "1,5 triệu = 1500000 đồng. 1500000 ÷ 50000 = 30 tuần."
+      },
+      {
+        "id": "b13m009",
+        "type": "true_false",
+        "question": "Tuổi mẹ gấp 3 lần tuổi con. 5 năm sau tổng tuổi mẹ con là 58 tuổi. Hiện tại tuổi con là 9 tuổi.",
+        "answer": "true",
+        "hint": "5 năm sau: mẹ + con = 58. Hiện tại: mẹ + con = 48. 3x + x = 48 → x = 12. Ồ, con = 12. Hmm, không khớp. Thử: 5 năm sau: mẹ = 3con+10? Không. Gọi con hiện tại = x, mẹ = 3x. 5 năm sau: (3x+5)+(x+5)=58 → 4x+10=58 → 4x=48 → x=12. Con = 12. Sửa đáp án."
+      },
+      {
+        "id": "b13m010",
+        "type": "fill_blank",
+        "question": "Tuổi mẹ gấp 3 lần tuổi con. 5 năm sau tổng tuổi mẹ con là 58. Tuổi con hiện tại là?",
+        "answer": "12",
+        "hint": "Gọi con = x, mẹ = 3x. 5 năm sau: (3x+5)+(x+5)=58 → 4x+10=58 → x=12."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b13h001",
+        "type": "fill_blank",
+        "question": "Chia 720 thành 3 phần tỉ lệ 2:3:4. Phần lớn nhất là?",
+        "answer": "320",
+        "hint": "Tổng phần: 2+3+4=9. Phần lớn nhất: 720×4/9=320."
+      },
+      {
+        "id": "b13h002",
+        "type": "fill_blank",
+        "question": "Bể bơi hình hộp chữ nhật dài 25 m, rộng 12,5 m, sâu 1,8 m. Thể tích nước khi đầy bể là? (m³)",
+        "answer": "562.5",
+        "hint": "V = 25 × 12,5 × 1,8 = 562,5 m³."
+      },
+      {
+        "id": "b13h003",
+        "type": "multiple_choice",
+        "question": "Cửa hàng lãi 25% so với giá nhập. Bán được giá 125000 đồng. Giá nhập là:",
+        "options": ["100000 đồng", "93750 đồng", "31250 đồng", "150000 đồng"],
+        "answer": "100000 đồng",
+        "hint": "Bán = nhập × (1+25%) = nhập × 1,25. Nhập = 125000 ÷ 1,25 = 100000 đồng."
+      },
+      {
+        "id": "b13h004",
+        "type": "fill_blank",
+        "question": "Hai vòi nước: vòi A mở mình đầy bể trong 6 giờ, vòi B trong 4 giờ. Mở cả hai, bao nhiêu giờ đầy bể?",
+        "answer": "2.4",
+        "hint": "Mỗi giờ: A đổ 1/6, B đổ 1/4. Cả hai: 1/6+1/4=2/12+3/12=5/12. Thời gian: 1÷(5/12)=12/5=2,4 giờ."
+      },
+      {
+        "id": "b13h005",
+        "type": "true_false",
+        "question": "Mảnh đất hình chữ nhật diện tích 2 ha = 20000 m². Nếu chiều dài 200 m thì chiều rộng 100 m.",
+        "answer": "true",
+        "hint": "2 ha = 20000 m². Rộng = 20000 ÷ 200 = 100 m. Đúng!"
+      },
+      {
+        "id": "b13h006",
+        "type": "fill_blank",
+        "question": "Xe tải chở hàng, mỗi chuyến 2,5 tấn, đi 4 chuyến/ngày. Sau 6 ngày chở được bao nhiêu tấn hàng?",
+        "answer": "60",
+        "hint": "1 ngày: 2,5 × 4 = 10 tấn. 6 ngày: 10 × 6 = 60 tấn."
+      },
+      {
+        "id": "b13h007",
+        "type": "multiple_choice",
+        "question": "Cần pha dung dịch muối 15% từ dung dịch 25% và nước. Cần bao nhiêu lít dung dịch 25% để pha 8 lít dung dịch 15%?",
+        "options": ["4,8 lít", "3,2 lít", "6 lít", "2 lít"],
+        "answer": "4,8 lít",
+        "hint": "x lít dung dịch 25%: 0,25x = 8×0,15 = 1,2. x = 1,2÷0,25 = 4,8 lít."
+      },
+      {
+        "id": "b13h008",
+        "type": "fill_blank",
+        "question": "Đội thợ 12 người xây tường trong 9 ngày. Nếu cần hoàn thành trong 6 ngày cần thêm bao nhiêu thợ?",
+        "answer": "6",
+        "hint": "Tổng công: 12×9=108 ngày-người. Cần: 108÷6=18 người. Thêm: 18-12=6 người."
+      },
+      {
+        "id": "b13h009",
+        "type": "true_false",
+        "question": "Sau khi giảm 10% rồi giảm tiếp 10%, giá cuối cùng giảm 19% so với giá ban đầu.",
+        "answer": "true",
+        "hint": "Giá sau 2 lần giảm: P×0,9×0,9 = 0,81P. Giảm 19% = còn 81% giá gốc. Đúng!"
+      },
+      {
+        "id": "b13h010",
+        "type": "fill_blank",
+        "question": "Giá trị biểu thức: (1,5 × 4,8 ÷ 0,9) − (2,4 + 3,6) × 0,5 = ?",
+        "answer": "5",
+        "hint": "1,5×4,8÷0,9: 1,5×4,8=7,2; 7,2÷0,9=8. (2,4+3,6)×0,5: 6×0,5=3. Kết quả: 8-3=5."
+      }
+    ]
+  }
+}

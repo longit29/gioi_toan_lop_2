@@ -1,0 +1,286 @@
+{
+  "id": "tv04",
+  "title": "Câu ghép và quan hệ từ",
+  "icon": "🔗",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv04e001",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu ghép?",
+        "options": [
+          "Trời mưa to nên chúng em không ra chơi.",
+          "Em học bài.",
+          "Con mèo đang ngủ.",
+          "Bạn Nam đi học."
+        ],
+        "answer": "Trời mưa to nên chúng em không ra chơi.",
+        "hint": "Câu ghép có hai vế, mỗi vế có chủ ngữ và vị ngữ riêng, nối bằng quan hệ từ."
+      },
+      {
+        "id": "tv04e002",
+        "type": "true_false",
+        "question": "Câu \"Vì trời nắng to nên em mang ô đi học\" là câu ghép.",
+        "answer": "true",
+        "hint": "Câu có hai vế: \"trời nắng to\" và \"em mang ô đi học\", nối bằng \"vì...nên\"."
+      },
+      {
+        "id": "tv04e003",
+        "type": "multiple_choice",
+        "question": "Từ nào là quan hệ từ trong câu \"Nếu trời tạnh mưa thì chúng ta sẽ đi dã ngoại\"?",
+        "options": ["nếu...thì", "trời", "chúng ta", "dã ngoại"],
+        "answer": "nếu...thì",
+        "hint": "Quan hệ từ nối hai vế câu, thể hiện mối quan hệ điều kiện-kết quả."
+      },
+      {
+        "id": "tv04e004",
+        "type": "true_false",
+        "question": "Câu đơn chỉ có một vế với một chủ ngữ và một vị ngữ.",
+        "answer": "true",
+        "hint": "Câu đơn: \"Em học bài.\" — một chủ ngữ (em), một vị ngữ (học bài)."
+      },
+      {
+        "id": "tv04e005",
+        "type": "multiple_choice",
+        "question": "Cặp quan hệ từ nào thể hiện quan hệ nguyên nhân - kết quả?",
+        "options": ["vì...nên", "nếu...thì", "tuy...nhưng", "không những...mà còn"],
+        "answer": "vì...nên",
+        "hint": "\"Vì\" nêu nguyên nhân, \"nên\" nêu kết quả — đây là quan hệ nguyên nhân - kết quả."
+      },
+      {
+        "id": "tv04e006",
+        "type": "fill_blank",
+        "question": "Điền quan hệ từ thích hợp: \"___ Nam học chăm, ___ bạn ấy luôn đứng đầu lớp.\"",
+        "answer": "vì",
+        "hint": "Câu nêu nguyên nhân (học chăm) và kết quả (đứng đầu lớp) — dùng cặp \"vì...nên\"."
+      },
+      {
+        "id": "tv04e007",
+        "type": "multiple_choice",
+        "question": "Câu \"Tuy trời mưa nhưng bạn Lan vẫn đi học đúng giờ\" thể hiện quan hệ gì?",
+        "options": ["tương phản", "nguyên nhân-kết quả", "điều kiện", "tăng tiến"],
+        "answer": "tương phản",
+        "hint": "\"Tuy...nhưng\" nối hai vế có ý trái ngược nhau — đây là quan hệ tương phản."
+      },
+      {
+        "id": "tv04e008",
+        "type": "true_false",
+        "question": "Trong câu ghép, hai vế câu được nối bằng quan hệ từ hoặc dấu phẩy.",
+        "answer": "true",
+        "hint": "Câu ghép có thể nối bằng quan hệ từ hoặc chỉ bằng dấu phẩy, chấm phẩy."
+      },
+      {
+        "id": "tv04e009",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp: \"___ trời mưa to, em vẫn đến trường đúng giờ.\" (Tuy / Vì / Nếu)",
+        "answer": "tuy",
+        "hint": "Câu thể hiện sự tương phản — dù trời mưa nhưng vẫn đến trường — dùng từ nào?"
+      },
+      {
+        "id": "tv04e010",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu ĐƠN (không phải câu ghép)?",
+        "options": [
+          "Chim hót líu lo trên cành cây xanh.",
+          "Vì trời nóng nên em không muốn ra ngoài.",
+          "Nếu em chăm học thì kết quả sẽ tốt.",
+          "Tuy khó nhưng em vẫn cố gắng làm."
+        ],
+        "answer": "Chim hót líu lo trên cành cây xanh.",
+        "hint": "Câu đơn chỉ có một chủ ngữ và một vị ngữ, không có quan hệ từ nối vế."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv04m001",
+        "type": "fill_blank",
+        "question": "Điền quan hệ từ đúng: \"___ bạn cố gắng ___ bạn sẽ thành công.\" (Nếu/thì)",
+        "answer": "nếu",
+        "hint": "Đây là quan hệ điều kiện-kết quả. Vế 1 là điều kiện, vế 2 là kết quả."
+      },
+      {
+        "id": "tv04m002",
+        "type": "multiple_choice",
+        "question": "Chọn quan hệ từ đúng: \"___ Nam học rất giỏi, ___ bạn ấy chưa bao giờ kiêu ngạo.\"",
+        "options": ["Tuy...nhưng", "Vì...nên", "Nếu...thì", "Không những...mà còn"],
+        "answer": "Tuy...nhưng",
+        "hint": "Hai vế tương phản nhau: giỏi nhưng không kiêu ngạo."
+      },
+      {
+        "id": "tv04m003",
+        "type": "true_false",
+        "question": "Câu \"Bạn Hoa không những hát hay mà còn múa đẹp\" dùng cặp quan hệ từ chỉ sự tăng tiến.",
+        "answer": "true",
+        "hint": "\"Không những...mà còn\" thể hiện ý nghĩa tăng thêm — hai điều cùng tốt."
+      },
+      {
+        "id": "tv04m004",
+        "type": "multiple_choice",
+        "question": "Câu ghép nào được tạo thành từ hai câu: \"Trời tối.\" và \"Chúng tôi về nhà.\"?",
+        "options": [
+          "Trời tối nên chúng tôi về nhà.",
+          "Trời tối chúng tôi.",
+          "Về nhà vì trời tối.",
+          "Chúng tôi tối về nhà."
+        ],
+        "answer": "Trời tối nên chúng tôi về nhà.",
+        "hint": "Nối hai câu bằng quan hệ từ \"nên\" thể hiện nguyên nhân-kết quả."
+      },
+      {
+        "id": "tv04m005",
+        "type": "fill_blank",
+        "question": "Nối hai câu thành câu ghép: \"Em học bài xong.\" + \"Em đi ngủ.\" → \"Em học bài xong ___ em đi ngủ.\"",
+        "answer": "rồi",
+        "hint": "Hai việc xảy ra lần lượt — dùng từ gì để nối theo thứ tự thời gian?"
+      },
+      {
+        "id": "tv04m006",
+        "type": "multiple_choice",
+        "question": "Câu \"Mặc dù trời mưa, nhưng bạn Minh vẫn đi tập thể dục\" thuộc loại câu ghép nào?",
+        "options": [
+          "Câu ghép tương phản.",
+          "Câu ghép nguyên nhân-kết quả.",
+          "Câu ghép điều kiện.",
+          "Câu ghép tăng tiến."
+        ],
+        "answer": "Câu ghép tương phản.",
+        "hint": "\"Mặc dù...nhưng\" thể hiện sự tương phản giữa hai vế câu."
+      },
+      {
+        "id": "tv04m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo câu ghép đúng với \"nếu...thì\":",
+        "items": ["em chăm học", "nếu", "thì", "em sẽ đạt điểm cao"],
+        "answer": ["nếu", "em chăm học", "thì", "em sẽ đạt điểm cao"],
+        "hint": "Cấu trúc: Nếu [điều kiện] thì [kết quả]."
+      },
+      {
+        "id": "tv04m008",
+        "type": "true_false",
+        "question": "Trong câu \"Vì em ốm nên em phải nghỉ học\", từ \"vì\" nêu kết quả và \"nên\" nêu nguyên nhân.",
+        "answer": "false",
+        "hint": "\"Vì\" nêu NGUYÊN NHÂN (em ốm), \"nên\" nêu KẾT QUẢ (phải nghỉ học) — không phải ngược lại."
+      },
+      {
+        "id": "tv04m009",
+        "type": "fill_blank",
+        "question": "Điền quan hệ từ phù hợp: \"___ em học toán ___ em cũng học tiếng Anh rất tốt.\"",
+        "answer": "không những",
+        "hint": "Câu nói về hai điều cùng tốt — dùng cặp \"không những...mà còn\"."
+      },
+      {
+        "id": "tv04m010",
+        "type": "multiple_choice",
+        "question": "Câu \"Hễ trời mưa là đường ngập nước\" dùng cặp quan hệ từ nào?",
+        "options": ["hễ...là", "vì...nên", "tuy...nhưng", "nếu...thì"],
+        "answer": "hễ...là",
+        "hint": "\"Hễ...là\" có nghĩa tương tự \"nếu...thì\" — thể hiện điều kiện và kết quả thường xuyên."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv04h001",
+        "type": "multiple_choice",
+        "question": "Câu nào là câu ghép CÓ LỖI về quan hệ từ?",
+        "options": [
+          "Vì em chăm học nên em đạt học sinh giỏi.",
+          "Tuy trời mưa nhưng em đi học.",
+          "Nếu em học bài vì em sẽ làm bài tốt.",
+          "Mặc dù khó nhưng em vẫn cố gắng."
+        ],
+        "answer": "Nếu em học bài vì em sẽ làm bài tốt.",
+        "hint": "\"Nếu\" đi với \"thì\", không đi với \"vì\" — câu này dùng sai quan hệ từ."
+      },
+      {
+        "id": "tv04h002",
+        "type": "fill_blank",
+        "question": "Chuyển hai câu sau thành một câu ghép: \"Bạn An chăm chỉ.\" + \"Bạn An đạt thành tích cao.\" Viết câu ghép hoàn chỉnh bắt đầu bằng \"Vì\".",
+        "answer": "vì bạn an chăm chỉ nên bạn an đạt thành tích cao",
+        "hint": "Dùng cặp \"vì...nên\" để nối. Vế 1: nguyên nhân. Vế 2: kết quả."
+      },
+      {
+        "id": "tv04h003",
+        "type": "multiple_choice",
+        "question": "Câu ghép nào thể hiện đúng quan hệ điều kiện - kết quả?",
+        "options": [
+          "Nếu em ôn bài kỹ thì em sẽ làm bài tốt.",
+          "Tuy em ôn bài kỹ nhưng em làm bài tốt.",
+          "Vì em ôn bài kỹ thì em làm bài tốt.",
+          "Mặc dù em ôn bài kỹ nên em làm bài tốt."
+        ],
+        "answer": "Nếu em ôn bài kỹ thì em sẽ làm bài tốt.",
+        "hint": "Quan hệ điều kiện dùng \"nếu...thì\". Các cặp khác dùng sai vị trí."
+      },
+      {
+        "id": "tv04h004",
+        "type": "true_false",
+        "question": "Câu \"Không những bạn Lan học giỏi, mà bạn ấy còn giúp đỡ bạn bè nhiệt tình\" có hai vế nối bằng quan hệ từ tăng tiến.",
+        "answer": "true",
+        "hint": "\"Không những...mà còn\" thể hiện ý nghĩa tăng thêm — giỏi + còn tốt bụng."
+      },
+      {
+        "id": "tv04h005",
+        "type": "multiple_choice",
+        "question": "Trong hai câu sau, câu nào có nghĩa khác với câu còn lại? (1) \"Vì Nam bệnh nên Nam nghỉ học.\" (2) \"Nam nghỉ học vì Nam bệnh.\"",
+        "options": [
+          "Hai câu có cùng nghĩa, chỉ khác trật tự.",
+          "Câu 1 nói về nguyên nhân, câu 2 nói về kết quả.",
+          "Câu 1 đúng, câu 2 sai.",
+          "Hai câu hoàn toàn khác nhau về nghĩa."
+        ],
+        "answer": "Hai câu có cùng nghĩa, chỉ khác trật tự.",
+        "hint": "Cả hai câu đều nói: Nam bệnh (nguyên nhân) → Nam nghỉ học (kết quả). Chỉ đổi vị trí vế."
+      },
+      {
+        "id": "tv04h006",
+        "type": "fill_blank",
+        "question": "Điền quan hệ từ đúng vào chỗ trống: \"___ bạn Minh rất nghịch ngợm, ___ bạn ấy học rất giỏi.\"",
+        "answer": "tuy",
+        "hint": "Hai vế tương phản nhau (nghịch nhưng giỏi) — dùng cặp \"tuy...nhưng\"."
+      },
+      {
+        "id": "tv04h007",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo câu ghép tương phản đúng:",
+        "items": ["học bài chăm", "tuy", "nhưng", "bạn Hùng", "thi vẫn trượt"],
+        "answer": ["tuy", "bạn Hùng", "học bài chăm", "nhưng", "thi vẫn trượt"],
+        "hint": "Cấu trúc: Tuy [vế 1] nhưng [vế 2]. Vế 1 tích cực, vế 2 kết quả ngược lại."
+      },
+      {
+        "id": "tv04h008",
+        "type": "multiple_choice",
+        "question": "Câu ghép nào có quan hệ từ được dùng KHÔNG phù hợp?",
+        "options": [
+          "Vì trời nắng nên em mang theo nón.",
+          "Tuy em mệt nhưng em vẫn học bài.",
+          "Nếu em học giỏi nên ba mẹ sẽ vui.",
+          "Không những em học tốt mà em còn chơi thể thao giỏi."
+        ],
+        "answer": "Nếu em học giỏi nên ba mẹ sẽ vui.",
+        "hint": "\"Nếu\" phải đi với \"thì\", không đi với \"nên\" — đây là cặp quan hệ từ sai."
+      },
+      {
+        "id": "tv04h009",
+        "type": "true_false",
+        "question": "Câu \"Trời mưa, tôi ở nhà đọc sách\" là câu ghép không có quan hệ từ, hai vế nối bằng dấu phẩy.",
+        "answer": "true",
+        "hint": "Câu ghép có thể không dùng quan hệ từ — hai vế nối bằng dấu phẩy, người đọc tự hiểu quan hệ."
+      },
+      {
+        "id": "tv04h010",
+        "type": "multiple_choice",
+        "question": "Chọn câu ghép diễn đạt ĐÚNG và HAY nhất cho ý: \"Bạn cố gắng học → bạn sẽ thành công\":",
+        "options": [
+          "Nếu bạn kiên trì nỗ lực học tập thì bạn nhất định sẽ thành công.",
+          "Bạn học bài xong thì bạn thành công.",
+          "Vì bạn thành công nên bạn học tập.",
+          "Tuy bạn học bài nhưng bạn thành công."
+        ],
+        "answer": "Nếu bạn kiên trì nỗ lực học tập thì bạn nhất định sẽ thành công.",
+        "hint": "Câu diễn đạt đúng quan hệ điều kiện-kết quả và dùng từ ngữ phù hợp."
+      }
+    ]
+  }
+}

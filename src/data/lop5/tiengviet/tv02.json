@@ -1,0 +1,297 @@
+{
+  "id": "tv02",
+  "title": "Mở rộng vốn từ: nhân dân",
+  "icon": "👨‍👩‍👧‍👦",
+  "color": "#0984E3",
+  "bgColor": "#E0F0FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv02e001",
+        "type": "multiple_choice",
+        "question": "Từ \"nhân dân\" có nghĩa là gì?",
+        "options": [
+          "Toàn thể người dân trong một nước",
+          "Những người giàu có trong xã hội",
+          "Những người làm việc trong nhà nước",
+          "Trẻ em và người cao tuổi"
+        ],
+        "answer": "Toàn thể người dân trong một nước",
+        "hint": "Nhân dân = toàn thể mọi người dân sống trong một đất nước, không phân biệt giàu nghèo, địa vị."
+      },
+      {
+        "id": "tv02e002",
+        "type": "true_false",
+        "question": "\"Cộng đồng\" có nghĩa là một nhóm người sống và sinh hoạt cùng nhau, có chung lợi ích hoặc mục tiêu.",
+        "answer": "true",
+        "hint": "Cộng đồng = tập thể người có chung hoàn cảnh, lợi ích, mục tiêu sống cùng nhau."
+      },
+      {
+        "id": "tv02e003",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây KHÔNG thuộc nhóm từ chỉ \"người dân, cộng đồng\"?",
+        "options": ["Nhân dân", "Bà con", "Thiên nhiên", "Dân chúng"],
+        "answer": "Thiên nhiên",
+        "hint": "Thiên nhiên chỉ môi trường tự nhiên, không phải con người hay cộng đồng."
+      },
+      {
+        "id": "tv02e004",
+        "type": "fill_blank",
+        "question": "\"___ làng\" là cách nói thân mật chỉ những người dân trong cùng một làng.",
+        "answer": "dân",
+        "hint": "Dân làng = những người dân cùng sinh sống trong một làng."
+      },
+      {
+        "id": "tv02e005",
+        "type": "multiple_choice",
+        "question": "\"Xã hội\" trong câu \"Mỗi người đều có trách nhiệm với xã hội\" có nghĩa là?",
+        "options": [
+          "Tập hợp người sống cùng nhau theo những quy tắc chung",
+          "Một tỉnh hoặc thành phố cụ thể",
+          "Một trường học",
+          "Một gia đình lớn"
+        ],
+        "answer": "Tập hợp người sống cùng nhau theo những quy tắc chung",
+        "hint": "Xã hội = tập thể người có tổ chức, sống theo quy tắc và cùng hướng tới mục tiêu chung."
+      },
+      {
+        "id": "tv02e006",
+        "type": "true_false",
+        "question": "\"Dân tộc\" chỉ có một nghĩa duy nhất là chỉ dân tộc Kinh (người Việt).",
+        "answer": "false",
+        "hint": "Dân tộc có thể chỉ toàn thể dân tộc Việt Nam hoặc từng tộc người cụ thể (54 dân tộc anh em)."
+      },
+      {
+        "id": "tv02e007",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Bà con lối xóm đến giúp gia đình bị hỏa hoạn\", \"bà con lối xóm\" chỉ ai?",
+        "options": [
+          "Những người hàng xóm xung quanh",
+          "Họ hàng ruột thịt",
+          "Bạn bè cùng lớp",
+          "Những người xa lạ"
+        ],
+        "answer": "Những người hàng xóm xung quanh",
+        "hint": "Bà con lối xóm = những người sống xung quanh, hàng xóm láng giềng."
+      },
+      {
+        "id": "tv02e008",
+        "type": "fill_blank",
+        "question": "\"___ bào\" là từ Hán Việt chỉ những người cùng dân tộc, cùng tổ tiên.",
+        "answer": "đồng",
+        "hint": "Đồng bào = cùng bào thai, ý nói những người cùng một dân tộc, cùng tổ tiên (theo truyền thuyết cùng từ bọc trăm trứng)."
+      },
+      {
+        "id": "tv02e009",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây là từ ghép chỉ người dân?",
+        "options": ["Dân cư", "Biển cả", "Rừng núi", "Trời đất"],
+        "answer": "Dân cư",
+        "hint": "Dân cư = những người dân sinh sống trong một vùng, khu vực nhất định."
+      },
+      {
+        "id": "tv02e010",
+        "type": "true_false",
+        "question": "\"Công dân\" là người dân có quốc tịch của một nước và có các quyền, nghĩa vụ theo luật pháp nước đó.",
+        "answer": "true",
+        "hint": "Công dân = người thuộc về một quốc gia, được pháp luật công nhận và có quyền, nghĩa vụ cụ thể."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv02m001",
+        "type": "multiple_choice",
+        "question": "Sự khác nhau giữa \"nhân dân\" và \"dân chúng\" là gì?",
+        "options": [
+          "Nhân dân trang trọng hơn, dân chúng thông thường hơn",
+          "Dân chúng trang trọng hơn nhân dân",
+          "Nhân dân chỉ người thành thị, dân chúng chỉ người nông thôn",
+          "Hai từ hoàn toàn giống nhau"
+        ],
+        "answer": "Nhân dân trang trọng hơn, dân chúng thông thường hơn",
+        "hint": "Nhân dân (Hán Việt) dùng trong văn phong trang trọng; dân chúng dùng thông thường hơn, đôi khi mang sắc thái số đông."
+      },
+      {
+        "id": "tv02m002",
+        "type": "fill_blank",
+        "question": "\"___ chúng\" là từ chỉ đông đảo người dân, thường dùng trong văn phong thông thường.",
+        "answer": "dân",
+        "hint": "Dân chúng = đông đảo người dân, quần chúng nhân dân."
+      },
+      {
+        "id": "tv02m003",
+        "type": "multiple_choice",
+        "question": "Từ \"đồng bào\" mang sắc thái tình cảm như thế nào?",
+        "options": [
+          "Thể hiện sự gắn bó, ruột thịt giữa những người cùng dân tộc",
+          "Chỉ sự xa cách giữa các vùng miền",
+          "Mang nghĩa trung tính, không có tình cảm",
+          "Thể hiện sự khác biệt giữa các tộc người"
+        ],
+        "answer": "Thể hiện sự gắn bó, ruột thịt giữa những người cùng dân tộc",
+        "hint": "Đồng bào xuất phát từ truyền thuyết cùng bọc trứng, thể hiện tình ruột thịt giữa người Việt."
+      },
+      {
+        "id": "tv02m004",
+        "type": "true_false",
+        "question": "Từ \"quần chúng\" trong câu \"Nghệ thuật phục vụ quần chúng\" chỉ có thể hiểu là người nghèo.",
+        "answer": "false",
+        "hint": "Quần chúng = đông đảo mọi người, không phân biệt giàu nghèo, địa vị xã hội."
+      },
+      {
+        "id": "tv02m005",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây dùng từ \"nhân dân\" PHÙ HỢP?",
+        "options": [
+          "Nhà nước của dân, do dân, vì nhân dân.",
+          "Nhân dân nhà tôi có năm người.",
+          "Chiếc xe nhân dân bị hỏng giữa đường.",
+          "Nhân dân ơi, bạn có khỏe không?"
+        ],
+        "answer": "Nhà nước của dân, do dân, vì nhân dân.",
+        "hint": "Nhân dân dùng để chỉ toàn thể người dân trong nước, phù hợp với ngữ cảnh chính trị, xã hội."
+      },
+      {
+        "id": "tv02m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ sau theo mức độ gắn bó (từ gần gũi đến rộng hơn): đồng bào, bà con lối xóm, nhân dân, cộng đồng",
+        "items": ["đồng bào", "bà con lối xóm", "nhân dân", "cộng đồng"],
+        "answer": ["bà con lối xóm", "cộng đồng", "đồng bào", "nhân dân"],
+        "hint": "Bà con lối xóm (xóm nhỏ) → cộng đồng (nhóm chung lợi ích) → đồng bào (cùng dân tộc) → nhân dân (toàn quốc)."
+      },
+      {
+        "id": "tv02m007",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp: \"Mọi ___ dân đều có quyền bình đẳng trước pháp luật.\" (công / tư / thường)",
+        "answer": "công",
+        "hint": "Công dân = người dân có quốc tịch, được pháp luật công nhận quyền và nghĩa vụ."
+      },
+      {
+        "id": "tv02m008",
+        "type": "multiple_choice",
+        "question": "Từ \"dân tộc\" trong câu \"Việt Nam là quốc gia đa dân tộc\" có nghĩa là?",
+        "options": [
+          "Các tộc người khác nhau cùng sống trên lãnh thổ Việt Nam",
+          "Toàn thể người Việt Nam",
+          "Chỉ người Kinh",
+          "Người sống ở vùng núi"
+        ],
+        "answer": "Các tộc người khác nhau cùng sống trên lãnh thổ Việt Nam",
+        "hint": "Việt Nam có 54 dân tộc anh em; \"đa dân tộc\" = nhiều tộc người cùng sinh sống."
+      },
+      {
+        "id": "tv02m009",
+        "type": "true_false",
+        "question": "\"Hàng xóm\" và \"láng giềng\" là hai từ có thể dùng thay thế nhau để chỉ những người sống gần nhau.",
+        "answer": "true",
+        "hint": "Hàng xóm và láng giềng cùng chỉ những người sống gần, bên cạnh nhà nhau."
+      },
+      {
+        "id": "tv02m010",
+        "type": "multiple_choice",
+        "question": "Từ \"dân sinh\" trong cụm từ \"vấn đề dân sinh\" có nghĩa là?",
+        "options": [
+          "Đời sống, cuộc sống của người dân",
+          "Số lượng người dân",
+          "Tên một địa danh",
+          "Tên một chức vụ"
+        ],
+        "answer": "Đời sống, cuộc sống của người dân",
+        "hint": "Dân sinh = đời sống của nhân dân; vấn đề dân sinh = vấn đề liên quan đến cuộc sống người dân."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv02h001",
+        "type": "multiple_choice",
+        "question": "Từ ghép \"nhân dân\" gồm hai yếu tố Hán Việt. Nghĩa của từng yếu tố là?",
+        "options": [
+          "Nhân = người, dân = người dân",
+          "Nhân = nhân từ, dân = dân số",
+          "Nhân = nhân loại, dân = dân chủ",
+          "Nhân = nhân vật, dân = dân tộc"
+        ],
+        "answer": "Nhân = người, dân = người dân",
+        "hint": "Nhân (仁/人) = người; dân (民) = dân, người dân. Nhân dân = toàn thể người dân."
+      },
+      {
+        "id": "tv02h002",
+        "type": "fill_blank",
+        "question": "Trong câu \"___ dân là gốc của nước\" (câu tục ngữ), điền từ Hán Việt có nghĩa là người dân.",
+        "answer": "nhân",
+        "hint": "\"Nhân dân là gốc của nước\" — tư tưởng lấy dân làm gốc trong triết học Á Đông."
+      },
+      {
+        "id": "tv02h003",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây là từ láy chỉ cảm xúc gắn bó với cộng đồng?",
+        "options": ["Đùm bọc", "Thương thương", "Đoàn kết", "Bà con"],
+        "answer": "Thương thương",
+        "hint": "Thương thương là từ láy (thương-thương), thể hiện tình cảm trìu mến, gắn bó. Các từ khác là từ ghép."
+      },
+      {
+        "id": "tv02h004",
+        "type": "true_false",
+        "question": "Trong câu \"Nhân dân ta có lòng yêu nước nồng nàn\", \"nồng nàn\" là từ láy bổ sung ý nghĩa mức độ cho tính từ \"yêu\".",
+        "answer": "true",
+        "hint": "Nồng nàn là từ láy chỉ mức độ mãnh liệt, sâu sắc; bổ sung nghĩa cho \"lòng yêu nước\"."
+      },
+      {
+        "id": "tv02h005",
+        "type": "multiple_choice",
+        "question": "Đoạn nào dưới đây dùng từ về \"nhân dân\" có sắc thái PHÙ HỢP nhất với văn nghị luận?",
+        "options": [
+          "Nhân dân luôn là nguồn sức mạnh vô tận của cách mạng.",
+          "Dân chúng hôm nay ăn gì thế?",
+          "Mấy bà con đi đâu vậy?",
+          "Người ta đông quá, chen chúc lắm."
+        ],
+        "answer": "Nhân dân luôn là nguồn sức mạnh vô tận của cách mạng.",
+        "hint": "Văn nghị luận dùng từ Hán Việt trang trọng như \"nhân dân\", \"nguồn sức mạnh\", \"cách mạng\"."
+      },
+      {
+        "id": "tv02h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ thành câu đúng: \"ta / đồng bào / giúp đỡ / lẫn nhau / hãy / cùng\"",
+        "items": ["Hãy", "cùng", "đồng bào", "ta", "giúp đỡ", "lẫn nhau"],
+        "answer": ["Hãy", "cùng", "đồng bào", "ta", "giúp đỡ", "lẫn nhau"],
+        "hint": "Câu đúng: \"Hãy cùng đồng bào ta giúp đỡ lẫn nhau.\""
+      },
+      {
+        "id": "tv02h007",
+        "type": "fill_blank",
+        "question": "Điền từ ghép phù hợp: \"Chính sách ___ sinh của nhà nước đảm bảo cuộc sống người dân ngày càng tốt hơn.\"",
+        "answer": "dân",
+        "hint": "Dân sinh = đời sống nhân dân; chính sách dân sinh = các chủ trương cải thiện đời sống người dân."
+      },
+      {
+        "id": "tv02h008",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây dùng cả \"đồng bào\" và \"dân tộc\" ĐÚNG nghĩa và phong cách?",
+        "options": [
+          "Các đồng bào dân tộc thiểu số sinh sống hòa thuận trên mảnh đất hình chữ S.",
+          "Đồng bào dân tộc tôi học bài rất chăm chỉ.",
+          "Dân tộc đồng bào ơi, đến ăn cơm thôi!",
+          "Tôi và đồng bào dân tộc đi xem phim."
+        ],
+        "answer": "Các đồng bào dân tộc thiểu số sinh sống hòa thuận trên mảnh đất hình chữ S.",
+        "hint": "Đồng bào dân tộc thiểu số = các tộc người thiểu số trên đất nước Việt Nam; phong cách trang trọng, đúng nghĩa."
+      },
+      {
+        "id": "tv02h009",
+        "type": "true_false",
+        "question": "Từ \"quần chúng\" và \"nhân dân\" đều có thể dùng trong câu \"___ là chủ nhân của đất nước\" mà không làm thay đổi nghĩa cơ bản.",
+        "answer": "true",
+        "hint": "Cả hai từ đều chỉ toàn thể người dân. Nhân dân trang trọng hơn nhưng nghĩa cơ bản giống nhau."
+      },
+      {
+        "id": "tv02h010",
+        "type": "multiple_choice",
+        "question": "Từ láy nào dưới đây thường đi kèm với \"nhân dân\" để diễn đạt sức mạnh đoàn kết?",
+        "options": ["Đoàn kết một lòng", "Lơ là", "Rời rạc", "Tản mát"],
+        "answer": "Đoàn kết một lòng",
+        "hint": "\"Nhân dân đoàn kết một lòng\" = toàn thể nhân dân cùng chí hướng, thống nhất ý chí."
+      }
+    ]
+  }
+}

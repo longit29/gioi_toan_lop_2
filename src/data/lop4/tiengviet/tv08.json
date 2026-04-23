@@ -1,0 +1,301 @@
+{
+  "id": "tv08",
+  "title": "Viết thư",
+  "icon": "✉️",
+  "color": "#FD79A8",
+  "bgColor": "#FFE0EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv08e001",
+        "type": "multiple_choice",
+        "question": "Một lá thư thường có bao nhiêu phần chính?",
+        "options": ["3 phần", "2 phần", "5 phần", "1 phần"],
+        "answer": "3 phần",
+        "hint": "Thư gồm 3 phần: đầu thư (địa điểm, ngày tháng, lời chào), thân thư (nội dung), cuối thư (lời chào kết, ký tên)."
+      },
+      {
+        "id": "tv08e002",
+        "type": "true_false",
+        "question": "Phần đầu thư thường ghi ngày tháng năm và địa điểm viết thư.",
+        "answer": "true",
+        "hint": "Đầu thư ghi: nơi viết, ngày tháng năm, sau đó là lời chào người nhận."
+      },
+      {
+        "id": "tv08e003",
+        "type": "multiple_choice",
+        "question": "Phần nào của lá thư ghi nội dung chính mà người viết muốn truyền đạt?",
+        "options": ["Thân thư", "Đầu thư", "Cuối thư", "Phong bì"],
+        "answer": "Thân thư",
+        "hint": "Thân thư là phần chứa nội dung chính: thông tin, kể chuyện, hỏi thăm..."
+      },
+      {
+        "id": "tv08e004",
+        "type": "fill_blank",
+        "question": "Hoàn thành phần đầu thư: \"Hà Nội, ngày 20 tháng 11 năm 2026. ___ bạn Minh thân mến!\"",
+        "answer": "kính",
+        "hint": "Lời chào đầu thư thường dùng: \"Kính gửi\" (trang trọng) hoặc \"Gửi\" (thân mật)."
+      },
+      {
+        "id": "tv08e005",
+        "type": "multiple_choice",
+        "question": "Khi viết thư cho thầy giáo, em nên dùng cách xưng hô nào?",
+        "options": [
+          "\"Kính thưa thầy\" — xưng \"em\"",
+          "\"Ê mày\" — xưng \"tao\"",
+          "\"Này bạn\" — xưng \"tôi\"",
+          "\"Cậu ơi\" — xưng \"tớ\""
+        ],
+        "answer": "\"Kính thưa thầy\" — xưng \"em\"",
+        "hint": "Viết thư cho người lớn/thầy cô cần dùng ngôn ngữ lịch sự, trang trọng."
+      },
+      {
+        "id": "tv08e006",
+        "type": "true_false",
+        "question": "Cuối thư cần có chữ ký của người viết.",
+        "answer": "true",
+        "hint": "Chữ ký cuối thư cho người nhận biết thư này của ai."
+      },
+      {
+        "id": "tv08e007",
+        "type": "multiple_choice",
+        "question": "Câu nào phù hợp để kết thúc thư gửi bạn bè?",
+        "options": [
+          "Thân mến gửi bạn, mong sớm nhận được thư của bạn.",
+          "Kính chào, trân trọng.",
+          "Báo cáo kết thúc.",
+          "Hết thư."
+        ],
+        "answer": "Thân mến gửi bạn, mong sớm nhận được thư của bạn.",
+        "hint": "Kết thư gửi bạn bè nên dùng ngôn ngữ thân mật, ấm áp."
+      },
+      {
+        "id": "tv08e008",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp vào phần kết thư gửi ông bà: \"Cháu kính chúc ông bà ___ khỏe!\"",
+        "answer": "mạnh",
+        "hint": "Khi chúc ông bà sức khỏe, ta nói \"mạnh khỏe\" hoặc \"sức khỏe dồi dào\"."
+      },
+      {
+        "id": "tv08e009",
+        "type": "true_false",
+        "question": "Thư gửi bạn bè cùng tuổi dùng ngôn ngữ thân mật hơn thư gửi người lớn.",
+        "answer": "true",
+        "hint": "Với bạn bè: dùng \"bạn/tớ/cậu\", lời văn vui vẻ. Với người lớn: dùng \"em/con/cháu\", trang trọng hơn."
+      },
+      {
+        "id": "tv08e010",
+        "type": "multiple_choice",
+        "question": "Thứ tự ĐÚNG của các phần trong lá thư là:",
+        "options": [
+          "Đầu thư → Thân thư → Cuối thư",
+          "Thân thư → Đầu thư → Cuối thư",
+          "Cuối thư → Thân thư → Đầu thư",
+          "Thân thư → Cuối thư → Đầu thư"
+        ],
+        "answer": "Đầu thư → Thân thư → Cuối thư",
+        "hint": "Lá thư luôn bắt đầu từ đầu thư (lời chào), đến thân thư (nội dung), kết thúc bằng cuối thư (ký tên)."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv08m001",
+        "type": "multiple_choice",
+        "question": "Chọn lời chào phù hợp khi viết thư cho bà:",
+        "options": [
+          "Bà nội kính yêu của cháu ơi!",
+          "Ê bà, tao viết thư cho mày đây!",
+          "Kính thưa quý vị,",
+          "Gửi toàn thể,"
+        ],
+        "answer": "Bà nội kính yêu của cháu ơi!",
+        "hint": "Viết thư cho bà cần tình cảm và kính trọng — lời chào nên ấm áp và lịch sự."
+      },
+      {
+        "id": "tv08m002",
+        "type": "fill_blank",
+        "question": "Viết thư cho bạn bè, phần đầu thư thường bắt đầu bằng: \"___ bạn Lan thân mến,\"",
+        "answer": "gửi",
+        "hint": "Thư cho bạn bè thường bắt đầu bằng \"Gửi\" (thân mật) thay vì \"Kính gửi\" (trang trọng)."
+      },
+      {
+        "id": "tv08m003",
+        "type": "multiple_choice",
+        "question": "Câu nào KHÔNG phù hợp trong thân thư gửi bạn?",
+        "options": [
+          "Dạo này bạn có khỏe không?",
+          "Tớ nhớ bạn lắm, hè này mình cùng chơi nhé!",
+          "Kính báo: Tôi đặc biệt trân trọng...",
+          "Ở lớp mới của tớ có nhiều bạn tốt lắm!"
+        ],
+        "answer": "Kính báo: Tôi đặc biệt trân trọng...",
+        "hint": "\"Kính báo\", \"trân trọng\" là ngôn ngữ văn phòng/công văn, không phù hợp với thư bạn bè."
+      },
+      {
+        "id": "tv08m004",
+        "type": "true_false",
+        "question": "Khi viết thư cho bố mẹ khi đi xa, con xưng \"con\" và gọi \"bố mẹ\" hoặc \"ba mẹ\".",
+        "answer": "true",
+        "hint": "Trong gia đình, con cái xưng \"con\" và gọi \"bố mẹ/ba mẹ\" — phù hợp với văn hóa Việt Nam."
+      },
+      {
+        "id": "tv08m005",
+        "type": "fill_blank",
+        "question": "Điền từ thích hợp vào kết thư cho bạn: \"Hẹn sớm gặp lại ___, bạn nhé!\"",
+        "answer": "bạn",
+        "hint": "Kết thư bạn bè thường dùng lời chào thân mật và hẹn gặp lại."
+      },
+      {
+        "id": "tv08m006",
+        "type": "multiple_choice",
+        "question": "Sắp xếp đúng thứ tự các phần sau của một lá thư: (1) Ký tên; (2) Ngày tháng; (3) Nội dung thư; (4) Lời chào đầu",
+        "options": ["2 → 4 → 3 → 1", "1 → 2 → 3 → 4", "4 → 3 → 2 → 1", "3 → 4 → 2 → 1"],
+        "answer": "2 → 4 → 3 → 1",
+        "hint": "Thứ tự: ngày tháng → lời chào đầu → nội dung → ký tên."
+      },
+      {
+        "id": "tv08m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các phần sau vào đúng vị trí trong lá thư (từ đầu đến cuối):",
+        "items": ["Ký tên: Minh", "TP. HCM, ngày 20 tháng 4 năm 2026", "Tớ rất nhớ bạn và muốn kể...", "Bạn Lan thân mến,"],
+        "answer": ["TP. HCM, ngày 20 tháng 4 năm 2026", "Bạn Lan thân mến,", "Tớ rất nhớ bạn và muốn kể...", "Ký tên: Minh"],
+        "hint": "Thứ tự thư: địa điểm/ngày → lời chào → nội dung → ký tên."
+      },
+      {
+        "id": "tv08m008",
+        "type": "true_false",
+        "question": "Khi viết thư xin lỗi bạn, ngôn ngữ cần thành thật và thể hiện sự hối lỗi.",
+        "answer": "true",
+        "hint": "Thư xin lỗi cần chân thành, thẳng thắn nhận lỗi và bày tỏ mong muốn làm hòa."
+      },
+      {
+        "id": "tv08m009",
+        "type": "fill_blank",
+        "question": "Điền từ còn thiếu: Phong bì thư cần ghi rõ ___ người nhận và địa chỉ người gửi.",
+        "answer": "tên",
+        "hint": "Phong bì cần ghi: tên và địa chỉ người nhận; tên và địa chỉ người gửi (góc trái phía trên)."
+      },
+      {
+        "id": "tv08m010",
+        "type": "multiple_choice",
+        "question": "Câu nào phù hợp để hỏi thăm trong thư gửi bạn?",
+        "options": [
+          "Dạo này bạn học hành thế nào, có vui không?",
+          "Kính báo: Sức khỏe của đồng chí ra sao?",
+          "Yêu cầu báo cáo tình hình.",
+          "Thông báo: Tình trạng sức khỏe?"
+        ],
+        "answer": "Dạo này bạn học hành thế nào, có vui không?",
+        "hint": "Hỏi thăm trong thư bạn bè cần tự nhiên, thân mật như nói chuyện hàng ngày."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv08h001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn thư sau và nhận xét: \"Kính gửi Bạn Lan, Tôi viết thư này để báo cáo tình hình học tập...\" Đoạn thư này có vấn đề gì?",
+        "options": [
+          "Dùng ngôn ngữ quá trang trọng, không phù hợp khi viết thư cho bạn bè.",
+          "Thiếu ngày tháng.",
+          "Không có chữ ký.",
+          "Quá ngắn."
+        ],
+        "answer": "Dùng ngôn ngữ quá trang trọng, không phù hợp khi viết thư cho bạn bè.",
+        "hint": "\"Kính gửi\", \"báo cáo\" là ngôn ngữ công văn — không phù hợp với thư bạn bè thân mật."
+      },
+      {
+        "id": "tv08h002",
+        "type": "fill_blank",
+        "question": "Sửa lỗi: \"Cháu kính chúc ông mạnh khỏe và sống lâu ___ tuổi.\" Điền từ thích hợp.",
+        "answer": "trăm",
+        "hint": "Câu chúc ông bà sống lâu thường là \"sống lâu trăm tuổi\"."
+      },
+      {
+        "id": "tv08h003",
+        "type": "multiple_choice",
+        "question": "Thư gửi cho ai thì cần dùng ngôn ngữ trang trọng nhất?",
+        "options": [
+          "Thư gửi hiệu trưởng trường để xin phép nghỉ học.",
+          "Thư gửi bạn thân cùng lớp.",
+          "Thư gửi anh trai ở xa.",
+          "Thư gửi em họ."
+        ],
+        "answer": "Thư gửi hiệu trưởng trường để xin phép nghỉ học.",
+        "hint": "Thư gửi người có địa vị cao hơn và mang tính chất công việc cần ngôn ngữ trang trọng nhất."
+      },
+      {
+        "id": "tv08h004",
+        "type": "true_false",
+        "question": "Trong thư kể chuyện, người viết nên sắp xếp các sự việc theo thứ tự thời gian để người đọc dễ theo dõi.",
+        "answer": "true",
+        "hint": "Sắp xếp theo thứ tự thời gian (trước→sau) giúp câu chuyện rõ ràng, dễ hiểu."
+      },
+      {
+        "id": "tv08h005",
+        "type": "multiple_choice",
+        "question": "Câu nào là lời kết thư phù hợp khi viết thư cảm ơn thầy giáo?",
+        "options": [
+          "Em xin kính chúc thầy sức khỏe và luôn vui vẻ. Em học trò: Minh",
+          "Thôi nhé, tạm biệt thầy.",
+          "Xong rồi đó thầy.",
+          "Hẹn gặp thầy sau."
+        ],
+        "answer": "Em xin kính chúc thầy sức khỏe và luôn vui vẻ. Em học trò: Minh",
+        "hint": "Kết thư cảm ơn thầy cần lịch sự, trang trọng, có lời chúc và ký tên đầy đủ."
+      },
+      {
+        "id": "tv08h006",
+        "type": "fill_blank",
+        "question": "Đọc và tìm lỗi: \"Hà Nội, ngày... Gửi bạn Hoa, Tớ viết thư này...\" Phần đầu thư bị thiếu gì?",
+        "answer": "tháng năm",
+        "hint": "Đầu thư cần ghi đầy đủ: \"Hà Nội, ngày... tháng... năm...\" — thiếu tháng và năm."
+      },
+      {
+        "id": "tv08h007",
+        "type": "multiple_choice",
+        "question": "Khi viết thư hỏi thăm ông bà ở quê, điều nào NÊN có trong thân thư?",
+        "options": [
+          "Hỏi thăm sức khỏe ông bà, kể về cuộc sống hiện tại của mình, bày tỏ tình cảm.",
+          "Kể toàn bộ điểm số trong học kỳ một cách khô khan.",
+          "Phàn nàn về cuộc sống.",
+          "Chỉ yêu cầu ông bà gửi quà."
+        ],
+        "answer": "Hỏi thăm sức khỏe ông bà, kể về cuộc sống hiện tại của mình, bày tỏ tình cảm.",
+        "hint": "Thư thăm hỏi cần: hỏi thăm, kể chuyện mình, bày tỏ tình cảm — làm ông bà vui lòng."
+      },
+      {
+        "id": "tv08h008",
+        "type": "drag_drop",
+        "question": "Sắp xếp các câu sau thành một đoạn thân thư hoàn chỉnh và logic:",
+        "items": [
+          "Hè này lớp em tổ chức đi tham quan.",
+          "Em rất vui và muốn kể cho bạn nghe.",
+          "Chúng em đã được thăm bảo tàng lịch sử.",
+          "Em hi vọng bạn cũng có chuyến đi thú vị như vậy."
+        ],
+        "answer": [
+          "Em rất vui và muốn kể cho bạn nghe.",
+          "Hè này lớp em tổ chức đi tham quan.",
+          "Chúng em đã được thăm bảo tàng lịch sử.",
+          "Em hi vọng bạn cũng có chuyến đi thú vị như vậy."
+        ],
+        "hint": "Mở đầu kể lý do viết → nêu sự kiện → chi tiết → kết lại bằng tình cảm/mong muốn."
+      },
+      {
+        "id": "tv08h009",
+        "type": "true_false",
+        "question": "Một lá thư hay không chỉ cần đúng cấu trúc mà còn cần thể hiện tình cảm chân thật của người viết.",
+        "answer": "true",
+        "hint": "Thư đúng cấu trúc là cần thiết, nhưng tình cảm chân thật mới làm thư trở nên có giá trị."
+      },
+      {
+        "id": "tv08h010",
+        "type": "multiple_choice",
+        "question": "Câu nào trong đoạn thư sau KHÔNG phù hợp? \"Bạn Hoa ơi, tớ nhớ bạn lắm. [A] Tớ muốn kể cho bạn nghe về chuyến đi biển hè này. [B] Biển rất đẹp và sóng rất lớn. [C] Kính báo: Thời tiết hôm đó thuận lợi. [D] Tớ ước gì bạn cũng đi được.\"",
+        "options": ["Câu [C]", "Câu [A]", "Câu [B]", "Câu [D]"],
+        "answer": "Câu [C]",
+        "hint": "\"Kính báo\" là ngôn ngữ văn phòng, không phù hợp trong thư bạn bè."
+      }
+    ]
+  }
+}

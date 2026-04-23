@@ -1,0 +1,235 @@
+{
+  "id": "bai05",
+  "title": "Tỉ số và tỉ lệ bản đồ",
+  "icon": "🗺️",
+  "color": "#45B7D1",
+  "bgColor": "#DCEEF5",
+  "levels": {
+    "easy": [
+      {
+        "id": "b05e001",
+        "type": "fill_blank",
+        "question": "Viết tỉ số của 3 và 5: ?",
+        "answer": "3/5",
+        "hint": "Tỉ số của a và b (a:b) viết bằng phân số a/b. Tỉ số của 3 và 5 là 3/5."
+      },
+      {
+        "id": "b05e002",
+        "type": "multiple_choice",
+        "question": "Tỉ số của 4 và 8 bằng bao nhiêu?",
+        "options": ["1/2", "4/8", "2/4", "1/4"],
+        "answer": "1/2",
+        "hint": "4:8 = 4/8 = 1/2 (rút gọn chia cả tử và mẫu cho 4)."
+      },
+      {
+        "id": "b05e003",
+        "type": "true_false",
+        "question": "Tỉ số 6:9 bằng tỉ số 2:3.",
+        "answer": "true",
+        "hint": "Đúng! 6/9 = 2/3 (chia cả tử và mẫu cho 3)."
+      },
+      {
+        "id": "b05e004",
+        "type": "fill_blank",
+        "question": "Trong lớp có 15 bạn nam và 20 bạn nữ. Tỉ số bạn nam và bạn nữ là?",
+        "answer": "3/4",
+        "hint": "Tỉ số nam/nữ = 15/20 = 3/4 (chia cả hai cho 5)."
+      },
+      {
+        "id": "b05e005",
+        "type": "multiple_choice",
+        "question": "Tỉ số 12:16 rút gọn bằng:",
+        "options": ["3/4", "4/5", "6/8", "2/3"],
+        "answer": "3/4",
+        "hint": "12:16 = 12/16 = 3/4 (chia cả hai cho ƯCLN = 4)."
+      },
+      {
+        "id": "b05e006",
+        "type": "true_false",
+        "question": "Tỉ số của 7 và 7 bằng 1.",
+        "answer": "true",
+        "hint": "Đúng! 7:7 = 7/7 = 1. Tỉ số của một số với chính nó bằng 1."
+      },
+      {
+        "id": "b05e007",
+        "type": "fill_blank",
+        "question": "Giỏ có 6 táo đỏ và 4 táo xanh. Tỉ số táo đỏ so với tổng số táo là?",
+        "answer": "3/5",
+        "hint": "Tổng số táo: 6 + 4 = 10. Tỉ số: 6/10 = 3/5."
+      },
+      {
+        "id": "b05e008",
+        "type": "multiple_choice",
+        "question": "Tỉ số 10:15 rút gọn bằng:",
+        "options": ["2/3", "1/2", "5/6", "3/4"],
+        "answer": "2/3",
+        "hint": "10/15 = 2/3 (chia cả hai cho 5)."
+      },
+      {
+        "id": "b05e009",
+        "type": "fill_blank",
+        "question": "Điền số vào chỗ trống: tỉ số của 9 và 12 là ?",
+        "answer": "3/4",
+        "hint": "9:12 = 9/12 = 3/4 (chia cả hai cho 3)."
+      },
+      {
+        "id": "b05e010",
+        "type": "true_false",
+        "question": "Tỉ số 5:10 bằng tỉ số 1:2.",
+        "answer": "true",
+        "hint": "Đúng! 5/10 = 1/2 (chia cả hai cho 5)."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b05m001",
+        "type": "fill_blank",
+        "question": "Bản đồ tỉ lệ 1:1000. Trên bản đồ đo được 5 cm. Ngoài thực tế là bao nhiêu m?",
+        "answer": "50",
+        "hint": "Thực tế = 5 × 1000 = 5000 cm = 50 m."
+      },
+      {
+        "id": "b05m002",
+        "type": "multiple_choice",
+        "question": "Bản đồ tỉ lệ 1:100000. Quãng đường thực tế 3 km ứng với bao nhiêu cm trên bản đồ?",
+        "options": ["3 cm", "0,3 cm", "30 cm", "300 cm"],
+        "answer": "3 cm",
+        "hint": "3 km = 300000 cm. Trên bản đồ: 300000 ÷ 100000 = 3 cm."
+      },
+      {
+        "id": "b05m003",
+        "type": "fill_blank",
+        "question": "Bản đồ tỉ lệ 1:50000. Trên bản đồ đo được 4 cm. Thực tế là bao nhiêu km?",
+        "answer": "2",
+        "hint": "Thực tế = 4 × 50000 = 200000 cm = 2000 m = 2 km."
+      },
+      {
+        "id": "b05m004",
+        "type": "true_false",
+        "question": "Bản đồ tỉ lệ 1:200000. Trên bản đồ 1 cm = 2 km ngoài thực tế.",
+        "answer": "true",
+        "hint": "Đúng! 1 cm × 200000 = 200000 cm = 2000 m = 2 km."
+      },
+      {
+        "id": "b05m005",
+        "type": "multiple_choice",
+        "question": "Bản đồ tỉ lệ 1:1000000. Quãng đường thực 120 km ứng với bao nhiêu cm trên bản đồ?",
+        "options": ["12 cm", "1,2 cm", "120 cm", "0,12 cm"],
+        "answer": "12 cm",
+        "hint": "120 km = 12000000 cm. Trên bản đồ: 12000000 ÷ 1000000 = 12 cm."
+      },
+      {
+        "id": "b05m006",
+        "type": "fill_blank",
+        "question": "Bản đồ tỉ lệ 1:25000. Trên bản đồ đo được 8 cm. Ngoài thực tế là bao nhiêu m?",
+        "answer": "2000",
+        "hint": "Thực tế = 8 × 25000 = 200000 cm = 2000 m."
+      },
+      {
+        "id": "b05m007",
+        "type": "true_false",
+        "question": "Bản đồ tỉ lệ 1:500000. Khoảng cách thực 50 km ứng với 10 cm trên bản đồ.",
+        "answer": "true",
+        "hint": "50 km = 5000000 cm. 5000000 ÷ 500000 = 10 cm. Đúng!"
+      },
+      {
+        "id": "b05m008",
+        "type": "multiple_choice",
+        "question": "Tỉ lệ bản đồ 1:10000. Nếu trên bản đồ vẽ 6 cm thì ngoài thực tế là bao nhiêu m?",
+        "options": ["600 m", "60 m", "6000 m", "0,6 m"],
+        "answer": "600 m",
+        "hint": "6 × 10000 = 60000 cm = 600 m."
+      },
+      {
+        "id": "b05m009",
+        "type": "fill_blank",
+        "question": "Tỉ lệ bản đồ 1:1000. Khoảng cách thực 200 m ứng với bao nhiêu cm trên bản đồ?",
+        "answer": "20",
+        "hint": "200 m = 20000 cm. Trên bản đồ: 20000 ÷ 1000 = 20 cm."
+      },
+      {
+        "id": "b05m010",
+        "type": "multiple_choice",
+        "question": "Bản đồ tỉ lệ 1:5000. Trên bản đồ đo được 12 cm. Khoảng cách thực là bao nhiêu m?",
+        "options": ["600 m", "60 m", "6000 m", "6 m"],
+        "answer": "600 m",
+        "hint": "12 × 5000 = 60000 cm = 600 m."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b05h001",
+        "type": "fill_blank",
+        "question": "Hai học sinh chạy thi: An chạy được 100 m, Bình chạy được 80 m. Tỉ số quãng đường An và Bình là?",
+        "answer": "5/4",
+        "hint": "100:80 = 100/80 = 5/4 (chia cả hai cho 20)."
+      },
+      {
+        "id": "b05h002",
+        "type": "multiple_choice",
+        "question": "Tỉ lệ thuận: Nếu 3 quyển vở giá 18000 đồng thì 7 quyển vở giá bao nhiêu đồng?",
+        "options": ["42000 đồng", "36000 đồng", "63000 đồng", "21000 đồng"],
+        "answer": "42000 đồng",
+        "hint": "1 quyển: 18000 ÷ 3 = 6000 đồng. 7 quyển: 6000 × 7 = 42000 đồng."
+      },
+      {
+        "id": "b05h003",
+        "type": "fill_blank",
+        "question": "Hai thùng đựng dầu theo tỉ lệ 3:5. Tổng cộng có 40 lít. Thùng nhỏ chứa bao nhiêu lít?",
+        "answer": "15",
+        "hint": "Tổng các phần: 3+5=8. Thùng nhỏ: 40 × 3/8 = 15 lít."
+      },
+      {
+        "id": "b05h004",
+        "type": "true_false",
+        "question": "Nếu 5 người làm xong việc trong 6 ngày, thì 10 người làm xong trong 3 ngày (tỉ lệ nghịch).",
+        "answer": "true",
+        "hint": "Đúng! Tỉ lệ nghịch: người tăng gấp đôi thì thời gian giảm một nửa. 5×6=10×3=30."
+      },
+      {
+        "id": "b05h005",
+        "type": "fill_blank",
+        "question": "Hai số theo tỉ lệ 2:3 và có tổng là 50. Số lớn là?",
+        "answer": "30",
+        "hint": "Tổng phần: 2+3=5. Số lớn: 50 × 3/5 = 30."
+      },
+      {
+        "id": "b05h006",
+        "type": "multiple_choice",
+        "question": "Bản đồ tỉ lệ 1:100000. Một con đường trên bản đồ dài 3,5 cm. Thực tế là bao nhiêu km?",
+        "options": ["3,5 km", "35 km", "350 km", "0,35 km"],
+        "answer": "3,5 km",
+        "hint": "3,5 × 100000 = 350000 cm = 3500 m = 3,5 km."
+      },
+      {
+        "id": "b05h007",
+        "type": "fill_blank",
+        "question": "Chia 72 theo tỉ lệ 1:2:3. Phần lớn nhất là?",
+        "answer": "36",
+        "hint": "Tổng phần: 1+2+3=6. Phần lớn nhất: 72 × 3/6 = 36."
+      },
+      {
+        "id": "b05h008",
+        "type": "true_false",
+        "question": "Tỉ số giữa số học sinh nữ (18 em) và tổng số học sinh (30 em) là 3/5.",
+        "answer": "true",
+        "hint": "18:30 = 18/30 = 3/5. Đúng!"
+      },
+      {
+        "id": "b05h009",
+        "type": "multiple_choice",
+        "question": "Nếu 4 công nhân làm trong 15 ngày, thì 6 công nhân làm xong trong bao nhiêu ngày?",
+        "options": ["10 ngày", "12 ngày", "8 ngày", "20 ngày"],
+        "answer": "10 ngày",
+        "hint": "Tổng công: 4×15=60 ngày-công. 6 người: 60÷6=10 ngày."
+      },
+      {
+        "id": "b05h010",
+        "type": "fill_blank",
+        "question": "Hai chiều của hình chữ nhật tỉ lệ 3:4. Chu vi = 56 cm. Chiều dài là bao nhiêu cm?",
+        "answer": "16",
+        "hint": "Chu vi = 2×(dài + rộng) = 56, nên dài + rộng = 28. Tỉ lệ 3:4: Tổng phần = 7. Dài = 28 × 4/7 = 16 cm."
+      }
+    ]
+  }
+}

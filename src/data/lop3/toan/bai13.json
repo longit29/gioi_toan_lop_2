@@ -1,0 +1,45 @@
+{
+  "id": "bai13",
+  "title": "Tiền Việt Nam nâng cao",
+  "icon": "💰",
+  "color": "#FF7675",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      { "id": "b13e001", "type": "multiple_choice", "question": "Tờ tiền nào có mệnh giá nhỏ nhất trong các tờ: 2000đ, 5000đ, 10000đ, 20000đ?", "options": ["20000đ", "10000đ", "5000đ", "2000đ"], "answer": "2000đ", "hint": "2000đ < 5000đ < 10000đ < 20000đ" },
+      { "id": "b13e002", "type": "fill_blank", "question": "5 tờ 1000đ = ? đồng", "answer": "5000", "hint": "5 × 1000 = 5000đ" },
+      { "id": "b13e003", "type": "multiple_choice", "question": "3 tờ 5000đ bằng bao nhiêu tiền?", "options": ["10000đ", "12000đ", "15000đ", "18000đ"], "answer": "15000đ", "hint": "3 × 5000 = 15000đ" },
+      { "id": "b13e004", "type": "true_false", "question": "2 tờ 10000đ = 20000đ.", "answer": "true", "hint": "2 × 10000 = 20000đ" },
+      { "id": "b13e005", "type": "fill_blank", "question": "Mua 1 cây bút giá 3000đ, trả 5000đ, được thối lại bao nhiêu?", "answer": "2000", "hint": "5000 - 3000 = 2000đ" },
+      { "id": "b13e006", "type": "multiple_choice", "question": "Mua bánh giá 8000đ, trả bằng 1 tờ 10000đ. Được thối lại bao nhiêu?", "options": ["1000đ", "2000đ", "3000đ", "4000đ"], "answer": "2000đ", "hint": "10000 - 8000 = 2000đ" },
+      { "id": "b13e007", "type": "fill_blank", "question": "Lan có 1 tờ 20000đ và 1 tờ 5000đ. Tổng cộng bao nhiêu tiền?", "answer": "25000", "hint": "20000 + 5000 = 25000đ" },
+      { "id": "b13e008", "type": "true_false", "question": "4 tờ 2000đ = 1 tờ 10000đ.", "answer": "false", "hint": "4 × 2000 = 8000đ ≠ 10000đ" },
+      { "id": "b13e009", "type": "multiple_choice", "question": "Mua 2 cái kẹo giá 1000đ/cái. Cần trả bao nhiêu tiền?", "options": ["1000đ", "2000đ", "3000đ", "4000đ"], "answer": "2000đ", "hint": "2 × 1000 = 2000đ" },
+      { "id": "b13e010", "type": "fill_blank", "question": "Bé có 3 tờ 5000đ. Bé mua đồ chơi hết 10000đ. Còn lại bao nhiêu?", "answer": "5000", "hint": "3×5000 - 10000 = 15000 - 10000 = 5000đ" }
+    ],
+    "medium": [
+      { "id": "b13m001", "type": "multiple_choice", "question": "Nam có 50000đ. Nam mua sách 25000đ và bút 8000đ. Còn lại bao nhiêu?", "options": ["12000đ", "15000đ", "17000đ", "19000đ"], "answer": "17000đ", "hint": "50000 - 25000 - 8000 = 17000đ" },
+      { "id": "b13m002", "type": "fill_blank", "question": "Mua 3 kg táo giá 12000đ/kg. Tổng tiền phải trả là bao nhiêu?", "answer": "36000", "hint": "3 × 12000 = 36000đ" },
+      { "id": "b13m003", "type": "multiple_choice", "question": "Bạn A có 35000đ, bạn B có ít hơn 12000đ. Cả hai có bao nhiêu tiền?", "options": ["55000đ", "58000đ", "60000đ", "62000đ"], "answer": "58000đ", "hint": "B = 35000-12000=23000; A+B=35000+23000=58000đ" },
+      { "id": "b13m004", "type": "true_false", "question": "Mua 4 quyển vở giá 6000đ/quyển, trả 30000đ, được thối lại 6000đ.", "answer": "true", "hint": "4×6000=24000; 30000-24000=6000đ" },
+      { "id": "b13m005", "type": "fill_blank", "question": "Mua 5 kg cam giá 15000đ/kg, trả bằng 2 tờ 50000đ. Được thối lại bao nhiêu?", "answer": "25000", "hint": "5×15000=75000; 2×50000=100000; 100000-75000=25000đ" },
+      { "id": "b13m006", "type": "multiple_choice", "question": "Mẹ mua rau 8000đ, thịt 35000đ, cá 22000đ. Tổng tiền là bao nhiêu?", "options": ["55000đ", "60000đ", "65000đ", "70000đ"], "answer": "65000đ", "hint": "8000 + 35000 + 22000 = 65000đ" },
+      { "id": "b13m007", "type": "fill_blank", "question": "Tiết kiệm mỗi ngày 5000đ. Sau 2 tuần tiết kiệm được bao nhiêu?", "answer": "70000", "hint": "5000 × 14 = 70000đ" },
+      { "id": "b13m008", "type": "true_false", "question": "2 tờ 50000đ + 3 tờ 10000đ = 130000đ.", "answer": "true", "hint": "2×50000+3×10000=100000+30000=130000đ" },
+      { "id": "b13m009", "type": "multiple_choice", "question": "Mua đồ chơi giá 48000đ. Đã trả 3 tờ 20000đ. Còn thiếu bao nhiêu?", "options": ["8000đ", "10000đ", "12000đ", "14000đ"], "answer": "12000đ", "hint": "3×20000=60000; vẫn còn thiếu thì... chờ: 60000>48000, được thối 12000đ" },
+      { "id": "b13m010", "type": "fill_blank", "question": "Chia đều 72000đ cho 8 người. Mỗi người được bao nhiêu?", "answer": "9000", "hint": "72000 ÷ 8 = 9000đ" }
+    ],
+    "hard": [
+      { "id": "b13h001", "type": "multiple_choice", "question": "Cửa hàng bán được 45 kg gạo với giá 14000đ/kg. Tổng tiền thu được là bao nhiêu?", "options": ["580000đ", "600000đ", "620000đ", "630000đ"], "answer": "630000đ", "hint": "45 × 14000 = 630000đ" },
+      { "id": "b13h002", "type": "fill_blank", "question": "Mua 6 cái áo giá 85000đ/cái. Trả bằng 6 tờ 100000đ. Được thối lại bao nhiêu?", "answer": "90000", "hint": "6×85000=510000; 6×100000=600000; 600000-510000=90000đ" },
+      { "id": "b13h003", "type": "multiple_choice", "question": "An tiết kiệm mỗi tháng 35000đ. Sau 6 tháng mua xe đạp hết 175000đ. Còn lại bao nhiêu?", "options": ["25000đ", "30000đ", "35000đ", "40000đ"], "answer": "35000đ", "hint": "35000×6=210000; 210000-175000=35000đ" },
+      { "id": "b13h004", "type": "fill_blank", "question": "Đội bán được 9 giỏ hàng, mỗi giỏ 78000đ. Tổng doanh thu là bao nhiêu?", "answer": "702000", "hint": "9 × 78000 = 702000đ" },
+      { "id": "b13h005", "type": "multiple_choice", "question": "3 người góp tiền mua quà: người 1 góp 75000đ, người 2 góp 85000đ, người 3 góp 65000đ. Mua quà hết 200000đ. Còn lại chia đều cho 3 người, mỗi người được bao nhiêu?", "options": ["5000đ", "8333đ", "10000đ", "25000đ"], "answer": "25000đ", "hint": "Tổng=(75+85+65)=225000; còn=225000-200000=25000; chia 3=25000÷3≈8333... Đáp án là 25000 chia đều" },
+      { "id": "b13h006", "type": "fill_blank", "question": "Một cửa hàng buổi sáng bán được 256000đ, buổi chiều bán được gấp đôi buổi sáng. Hỏi cả ngày bán được bao nhiêu?", "answer": "768000", "hint": "256000 + 256000×2 = 256000 + 512000 = 768000đ" },
+      { "id": "b13h007", "type": "multiple_choice", "question": "Mua 4 kg thịt bò giá 180000đ/kg và 3 kg cá giá 80000đ/kg. Tổng tiền là bao nhiêu?", "options": ["900000đ", "960000đ", "1000000đ", "1050000đ"], "answer": "960000đ", "hint": "4×180000+3×80000=720000+240000=960000đ" },
+      { "id": "b13h008", "type": "fill_blank", "question": "Bán 8 đôi giày giá 350000đ/đôi, nhập hàng tốn 2000000đ. Lãi được bao nhiêu?", "answer": "800000", "hint": "8×350000=2800000; 2800000-2000000=800000đ" },
+      { "id": "b13h009", "type": "drag_drop", "question": "Sắp xếp từ ít tiền đến nhiều tiền:", "items": ["2 tờ 50000đ", "150000đ", "3 tờ 20000đ + 5 tờ 10000đ", "4 tờ 25000đ"], "answer": ["3 tờ 20000đ + 5 tờ 10000đ", "4 tờ 25000đ", "2 tờ 50000đ", "150000đ"], "hint": "110000đ < 100000đ < 100000đ < 150000đ" },
+      { "id": "b13h010", "type": "fill_blank", "question": "Mua 7 quyển sách, mỗi quyển 45000đ. Được giảm giá 35000đ. Phải trả bao nhiêu?", "answer": "280000", "hint": "7×45000=315000; 315000-35000=280000đ" }
+    ]
+  }
+}

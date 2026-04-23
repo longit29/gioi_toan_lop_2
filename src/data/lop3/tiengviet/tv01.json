@@ -1,0 +1,256 @@
+{
+  "id": "tv01",
+  "title": "Chính tả ch/tr",
+  "icon": "✍️",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "t01e001",
+        "type": "multiple_choice",
+        "question": "Từ nào viết đúng chính tả?",
+        "options": ["trào hỏi", "chào hỏi", "tràu hỏi", "chàu hỏi"],
+        "answer": "chào hỏi",
+        "hint": "ch đứng trước âm 'ao'"
+      },
+      {
+        "id": "t01e002",
+        "type": "multiple_choice",
+        "question": "Chọn từ viết đúng:",
+        "options": ["chường học", "trường học", "tường học", "chướng học"],
+        "answer": "trường học",
+        "hint": "tr đứng trước âm 'ường'"
+      },
+      {
+        "id": "t01e003",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: ...im hót",
+        "answer": "chim hót",
+        "hint": "Con chim bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01e004",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: ...ời xanh",
+        "answer": "trời xanh",
+        "hint": "Bầu trời bắt đầu bằng 'tr'"
+      },
+      {
+        "id": "t01e005",
+        "type": "true_false",
+        "question": "Từ 'chăm chỉ' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "ch đứng trước âm 'ăm' và 'ỉ'"
+      },
+      {
+        "id": "t01e006",
+        "type": "true_false",
+        "question": "Từ 'trào' trong 'trào nước mắt' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "tr đứng trước âm 'ào'"
+      },
+      {
+        "id": "t01e007",
+        "type": "multiple_choice",
+        "question": "Từ nào bắt đầu bằng 'ch'?",
+        "options": ["trăng", "trẻ", "chạy", "trèo"],
+        "answer": "chạy",
+        "hint": "Chạy bộ bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01e008",
+        "type": "word_match",
+        "question": "Nối từ với âm đầu đúng:",
+        "pairs": [["...im", "ch"], ["...ời", "tr"], ["...ăm", "ch"], ["...ăng", "tr"]],
+        "answer": [["...im", "ch"], ["...ời", "tr"], ["...ăm", "ch"], ["...ăng", "tr"]],
+        "hint": "chim, trời, chăm, trăng"
+      },
+      {
+        "id": "t01e009",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: ...ăng sáng",
+        "answer": "trăng sáng",
+        "hint": "Mặt trăng bắt đầu bằng 'tr'"
+      },
+      {
+        "id": "t01e010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["chăm", "học", "Nam", "Bạn", "rất"],
+        "answer": ["Bạn", "Nam", "học", "rất", "chăm"],
+        "hint": "Chủ ngữ đứng đầu câu"
+      }
+    ],
+    "medium": [
+      {
+        "id": "t01m001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng đúng 'ch/tr'?",
+        "options": [
+          "Con chim trắng đang chèo thuyền.",
+          "Con trime trắng đang chèo thuyền.",
+          "Con chim tắng đang trèo thuyền.",
+          "Con trìm trắng đang chèo thuyền."
+        ],
+        "answer": "Con chim trắng đang chèo thuyền.",
+        "hint": "chim (ch), trắng (tr), chèo (ch)"
+      },
+      {
+        "id": "t01m002",
+        "type": "multiple_choice",
+        "question": "Từ nào viết SAI chính tả?",
+        "options": ["chào", "trời", "chạy", "trào mừng"],
+        "answer": "trào mừng",
+        "hint": "Phải viết là 'chào mừng' với ch"
+      },
+      {
+        "id": "t01m003",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: Bạn ấy rất ...ung thực.",
+        "answer": "trung thực",
+        "hint": "Trung thực bắt đầu bằng 'tr'"
+      },
+      {
+        "id": "t01m004",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: Em ...ăm sóc bà.",
+        "answer": "chăm sóc",
+        "hint": "Chăm sóc bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01m005",
+        "type": "true_false",
+        "question": "Câu 'Trẻ em chạy trên sân trường' viết đúng chính tả.",
+        "answer": "true",
+        "hint": "trẻ (tr), chạy (ch), trường (tr)"
+      },
+      {
+        "id": "t01m006",
+        "type": "fill_blank",
+        "question": "Điền vào chỗ trống: Con ...ó sủa vang.",
+        "answer": "chó sủa vang",
+        "hint": "Con chó bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01m007",
+        "type": "multiple_choice",
+        "question": "Chọn từ thích hợp điền vào: 'Buổi ... rất đẹp.'",
+        "options": ["chiều", "triều", "chièu", "trièu"],
+        "answer": "chiều",
+        "hint": "Buổi chiều bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01m008",
+        "type": "word_match",
+        "question": "Nối từ viết đúng với nghĩa:",
+        "pairs": [["chạy", "di chuyển nhanh bằng chân"], ["trèo", "leo lên cao"], ["chơi", "vui đùa"], ["trời", "bầu không khí trên cao"]],
+        "answer": [["chạy", "di chuyển nhanh bằng chân"], ["trèo", "leo lên cao"], ["chơi", "vui đùa"], ["trời", "bầu không khí trên cao"]],
+        "hint": "Chú ý âm đầu ch/tr"
+      },
+      {
+        "id": "t01m009",
+        "type": "true_false",
+        "question": "Từ 'trẻ thơ' và 'chẻ tre' đều viết đúng chính tả.",
+        "answer": "true",
+        "hint": "trẻ thơ (tr), chẻ tre (ch)"
+      },
+      {
+        "id": "t01m010",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["trường", "trẻ", "chạy", "Các", "về", "em"],
+        "answer": ["Các", "em", "trẻ", "chạy", "về", "trường"],
+        "hint": "Chủ ngữ 'Các em trẻ' đứng đầu"
+      }
+    ],
+    "hard": [
+      {
+        "id": "t01h001",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng ĐÚNG tất cả ch/tr?",
+        "options": [
+          "Trẻ em chăm chỉ học bài trên trường.",
+          "Trẻ em trăm trỉ học bài trên trường.",
+          "Chẻ em chăm chỉ học bài trên trường.",
+          "Trẻ em chăm chỉ học bài trên chường."
+        ],
+        "answer": "Trẻ em chăm chỉ học bài trên trường.",
+        "hint": "trẻ (tr), chăm chỉ (ch), trường (tr)"
+      },
+      {
+        "id": "t01h002",
+        "type": "multiple_choice",
+        "question": "Tìm từ viết SAI trong câu: 'Chim trắng bay trên bầu chời xanh.'",
+        "options": ["Chim", "trắng", "chời", "xanh"],
+        "answer": "chời",
+        "hint": "Bầu trời phải viết bằng 'tr'"
+      },
+      {
+        "id": "t01h003",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: Buổi sáng, ...im hót ...ên cành cây.",
+        "answer": "chim hót trên cành cây",
+        "hint": "chim (ch), trên (tr)"
+      },
+      {
+        "id": "t01h004",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: Em ...ăm ...ỉ học ...inh tả.",
+        "answer": "chăm chỉ học chính tả",
+        "hint": "Tất cả đều bắt đầu bằng 'ch'"
+      },
+      {
+        "id": "t01h005",
+        "type": "true_false",
+        "question": "Trong câu 'Chúng em chào thầy trước khi vào trường', tất cả ch/tr đều đúng.",
+        "answer": "true",
+        "hint": "Chúng (ch), chào (ch), trước (tr), trường (tr)"
+      },
+      {
+        "id": "t01h006",
+        "type": "word_match",
+        "question": "Nối từ với loại âm đầu đúng:",
+        "pairs": [["chuyện", "ch"], ["truyện", "tr"], ["chừng", "ch"], ["trừng", "tr"]],
+        "answer": [["chuyện", "ch"], ["truyện", "tr"], ["chừng", "ch"], ["trừng", "tr"]],
+        "hint": "chuyện kể (ch), truyện đọc (tr), chừng mực (ch), trừng phạt (tr)"
+      },
+      {
+        "id": "t01h007",
+        "type": "fill_blank",
+        "question": "Điền ch hoặc tr: Bạn ấy ...ung thành và ...ân thật.",
+        "answer": "trung thành và chân thật",
+        "hint": "trung thành (tr), chân thật (ch)"
+      },
+      {
+        "id": "t01h008",
+        "type": "multiple_choice",
+        "question": "Chọn câu viết ĐÚNG chính tả hoàn toàn:",
+        "options": [
+          "Chúng tôi chơi trò chuyện dưới trăng.",
+          "Trúng tôi chơi trò chuyện dưới chăng.",
+          "Chúng tôi chơi trò chuyện dưới chăng.",
+          "Chúng tôi trơi trò chuyện dưới trăng."
+        ],
+        "answer": "Chúng tôi chơi trò chuyện dưới trăng.",
+        "hint": "Chúng (ch), chơi (ch), trò (tr), chuyện (ch), trăng (tr)"
+      },
+      {
+        "id": "t01h009",
+        "type": "sentence_arrange",
+        "question": "Sắp xếp thành câu đúng:",
+        "words": ["chăm", "trường", "Học", "chỉ", "sinh", "tại"],
+        "answer": ["Học", "sinh", "chăm", "chỉ", "tại", "trường"],
+        "hint": "Chủ ngữ đứng đầu, trạng ngữ 'tại trường' đứng cuối"
+      },
+      {
+        "id": "t01h010",
+        "type": "word_match",
+        "question": "Nối từ dễ nhầm với nghĩa đúng:",
+        "pairs": [["chân", "bộ phận dưới cơ thể"], ["trân", "quý trọng"], ["chở", "vận chuyển"], ["trở", "quay lại"]],
+        "answer": [["chân", "bộ phận dưới cơ thể"], ["trân", "quý trọng"], ["chở", "vận chuyển"], ["trở", "quay lại"]],
+        "hint": "Chú ý phân biệt nghĩa của từng cặp"
+      }
+    ]
+  }
+}

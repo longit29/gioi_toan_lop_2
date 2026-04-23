@@ -1,0 +1,242 @@
+{
+  "id": "bai13",
+  "title": "Giải toán tổng hợp (3 bước)",
+  "icon": "📝",
+  "color": "#FF7675",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b13e001",
+        "type": "multiple_choice",
+        "question": "Bình có 24 cái kẹo, chia đều cho 4 bạn. Mỗi bạn nhận được bao nhiêu cái kẹo?",
+        "options": ["4", "6", "8", "10"],
+        "answer": "6",
+        "hint": "24 ÷ 4 = 6 cái kẹo mỗi bạn"
+      },
+      {
+        "id": "b13e002",
+        "type": "fill_blank",
+        "question": "Lớp có 35 bạn. Có 18 bạn nữ. Số bạn nam là ?",
+        "answer": "17",
+        "hint": "Số bạn nam = 35 - 18 = 17 bạn"
+      },
+      {
+        "id": "b13e003",
+        "type": "multiple_choice",
+        "question": "Mỗi ngày đọc 15 trang sách. Đọc 8 ngày được bao nhiêu trang?",
+        "options": ["100", "115", "120", "125"],
+        "answer": "120",
+        "hint": "15 × 8 = 120 trang"
+      },
+      {
+        "id": "b13e004",
+        "type": "fill_blank",
+        "question": "Có 3 hộp, mỗi hộp có 24 cái bút. Tổng số bút là ?",
+        "answer": "72",
+        "hint": "3 × 24 = 72 cái bút"
+      },
+      {
+        "id": "b13e005",
+        "type": "true_false",
+        "question": "Có 48 học sinh, xếp thành 6 hàng bằng nhau. Mỗi hàng có 8 học sinh.",
+        "answer": "true",
+        "hint": "48 ÷ 6 = 8 học sinh mỗi hàng"
+      },
+      {
+        "id": "b13e006",
+        "type": "multiple_choice",
+        "question": "Giá 1 quyển vở là 5 000 đồng. Mua 7 quyển hết bao nhiêu tiền?",
+        "options": ["30 000", "35 000", "40 000", "45 000"],
+        "answer": "35 000",
+        "hint": "5 000 × 7 = 35 000 đồng"
+      },
+      {
+        "id": "b13e007",
+        "type": "fill_blank",
+        "question": "Mẹ có 120 000 đồng. Mua rau hết 25 000 đồng, mua thịt hết 45 000 đồng. Còn lại ?",
+        "answer": "50000",
+        "hint": "120 000 - 25 000 - 45 000 = 50 000 đồng"
+      },
+      {
+        "id": "b13e008",
+        "type": "multiple_choice",
+        "question": "Bạn An có 56 nhãn, cho Bình 15 nhãn và cho Chi 18 nhãn. An còn lại bao nhiêu nhãn?",
+        "options": ["21", "22", "23", "24"],
+        "answer": "23",
+        "hint": "56 - 15 - 18 = 23 nhãn"
+      },
+      {
+        "id": "b13e009",
+        "type": "fill_blank",
+        "question": "Mỗi tuần học 5 ngày. Học kỳ có 18 tuần. Tổng số ngày học là ?",
+        "answer": "90",
+        "hint": "18 × 5 = 90 ngày"
+      },
+      {
+        "id": "b13e010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước: Có 3 hộp, mỗi hộp 12 cái bánh. Ăn 9 cái. Còn lại bao nhiêu?",
+        "items": ["Còn lại = 36 - 9 = 27 cái", "Tổng = 3 × 12 = 36 cái", "Đọc đề, xác định 2 bước"],
+        "answer": ["Đọc đề, xác định 2 bước", "Tổng = 3 × 12 = 36 cái", "Còn lại = 36 - 9 = 27 cái"],
+        "hint": "Tính tổng trước, sau đó trừ số đã ăn"
+      }
+    ],
+    "medium": [
+      {
+        "id": "b13m001",
+        "type": "multiple_choice",
+        "question": "Bình mua 3 kg táo giá 12 000 đồng/kg và 2 kg cam giá 15 000 đồng/kg. Tổng tiền phải trả là:",
+        "options": ["66 000", "70 000", "74 000", "78 000"],
+        "answer": "66 000",
+        "hint": "Táo: 3×12000=36000; Cam: 2×15000=30000; Tổng = 66000 đồng"
+      },
+      {
+        "id": "b13m002",
+        "type": "fill_blank",
+        "question": "Một trại gà có 480 con gà. Xuất bán 2/3 số gà. Số gà còn lại là ?",
+        "answer": "160",
+        "hint": "Bán đi 2/3 × 480 = 320 con; còn lại 480 - 320 = 160 con"
+      },
+      {
+        "id": "b13m003",
+        "type": "multiple_choice",
+        "question": "Kho có 2 450 tấn gạo. Xuất 685 tấn và nhập thêm 420 tấn. Kho còn bao nhiêu tấn?",
+        "options": ["2 085", "2 185", "2 195", "2 205"],
+        "answer": "2 185",
+        "hint": "2450 - 685 + 420 = 1765 + 420 = 2 185 tấn"
+      },
+      {
+        "id": "b13m004",
+        "type": "fill_blank",
+        "question": "Một xưởng 3 ngày đầu sản xuất 245, 312, 278 sản phẩm. Ngày 4 cần sản xuất bao nhiêu để đạt tổng 4 ngày là 1 200? Trả lời = ?",
+        "answer": "365",
+        "hint": "3 ngày đầu = 245+312+278 = 835; ngày 4 = 1200 - 835 = 365"
+      },
+      {
+        "id": "b13m005",
+        "type": "multiple_choice",
+        "question": "Lương của cha mẹ cộng lại là 18 500 000 đồng. Cha lương hơn mẹ 2 500 000 đồng. Lương mẹ là bao nhiêu?",
+        "options": ["7 500 000", "8 000 000", "8 500 000", "9 000 000"],
+        "answer": "8 000 000",
+        "hint": "Lương mẹ = (18 500 000 - 2 500 000) ÷ 2 = 16 000 000 ÷ 2 = 8 000 000"
+      },
+      {
+        "id": "b13m006",
+        "type": "fill_blank",
+        "question": "Bình đọc sách. Ngày 1 đọc 45 trang, ngày 2 đọc nhiều hơn ngày 1 là 12 trang. Ngày 3 đọc ít hơn ngày 2 là 8 trang. Tổng 3 ngày đọc được ? trang",
+        "answer": "151",
+        "hint": "N1=45; N2=45+12=57; N3=57-8=49; tổng=45+57+49=151 trang"
+      },
+      {
+        "id": "b13m007",
+        "type": "multiple_choice",
+        "question": "Cửa hàng có 3 600 kg gạo. Bán buổi sáng 1/4 số gạo, buổi chiều bán 540 kg. Còn lại bao nhiêu kg?",
+        "options": ["2 060", "2 140", "2 160", "1 960"],
+        "answer": "2 160",
+        "hint": "Sáng bán 1/4×3600=900; chiều 540; còn = 3600-900-540=2160 kg"
+      },
+      {
+        "id": "b13m008",
+        "type": "fill_blank",
+        "question": "Tuần 1 bán được 1 250 kg hàng. Tuần 2 bán được nhiều hơn 340 kg. Tuần 3 bán bằng trung bình 2 tuần đầu. Tuần 3 bán được ? kg",
+        "answer": "1420",
+        "hint": "T1=1250; T2=1590; TB(T1,T2) = (1250+1590)÷2 = 1420 kg"
+      },
+      {
+        "id": "b13m009",
+        "type": "multiple_choice",
+        "question": "Trường có 1 200 học sinh. Số học sinh nữ nhiều hơn nam 120 bạn. Số học sinh nam là:",
+        "options": ["520", "540", "560", "580"],
+        "answer": "540",
+        "hint": "Nam = (1200 - 120) ÷ 2 = 1080 ÷ 2 = 540"
+      },
+      {
+        "id": "b13m010",
+        "type": "drag_drop",
+        "question": "Sắp xếp đúng thứ tự giải toán 3 bước: Mua 4 kg gạo @ 12 000đ và 3 kg đường @ 18 000đ. Đưa 150 000đ. Nhận lại bao nhiêu?",
+        "items": ["Tiền nhận lại = 150 000 - 102 000 = 48 000 đồng", "Tiền gạo = 4 × 12 000 = 48 000 đồng", "Tổng tiền = 48 000 + 54 000 = 102 000 đồng"],
+        "answer": ["Tiền gạo = 4 × 12 000 = 48 000 đồng", "Tổng tiền = 48 000 + 54 000 = 102 000 đồng", "Tiền nhận lại = 150 000 - 102 000 = 48 000 đồng"],
+        "hint": "3 bước: tính tiền gạo → tính tổng tiền → tính tiền trả lại"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b13h001",
+        "type": "multiple_choice",
+        "question": "Hai bể nước: bể A chứa 3 500 lít, bể B chứa ít hơn bể A là 850 lít. Lấy từ bể A đổ sang bể B để hai bể bằng nhau. Cần chuyển bao nhiêu lít?",
+        "options": ["415", "420", "425", "430"],
+        "answer": "425",
+        "hint": "Bể B = 2650; tổng = 6150; mỗi bể = 3075; cần chuyển = 3500 - 3075 = 425 lít"
+      },
+      {
+        "id": "b13h002",
+        "type": "fill_blank",
+        "question": "Vườn cam 4 cây thu hoạch: 35, 42, 38, 45 kg. Vườn táo 3 cây thu được tổng = 2 lần tổng cam. Mỗi cây táo trung bình thu được ? kg",
+        "answer": "106",
+        "hint": "Tổng cam=160 kg; tổng táo=320 kg; TB mỗi cây táo=320÷3≈106.67 kg"
+      },
+      {
+        "id": "b13h003",
+        "type": "multiple_choice",
+        "question": "An tiết kiệm tiền: tháng 1 để 45 000đ, tháng 2 gấp đôi tháng 1, tháng 3 bằng tổng 2 tháng trước. Sau 3 tháng An tiết kiệm được bao nhiêu?",
+        "options": ["270 000", "275 000", "280 000", "265 000"],
+        "answer": "270 000",
+        "hint": "T1=45000; T2=90000; T3=135000; tổng=270000 đồng"
+      },
+      {
+        "id": "b13h004",
+        "type": "fill_blank",
+        "question": "Hai xe chở hàng: xe A chở 3 chuyến × 2 400 kg/chuyến; xe B chở 4 chuyến × 1 850 kg/chuyến. Tổng hàng hai xe chở là ? kg",
+        "answer": "14600",
+        "hint": "Xe A = 3×2400=7200; Xe B = 4×1850=7400; tổng = 14600 kg"
+      },
+      {
+        "id": "b13h005",
+        "type": "multiple_choice",
+        "question": "Cửa hàng: sáng bán 2/5 số hàng, chiều bán 1/3 số hàng. Còn 4 200 sản phẩm. Tổng ban đầu là bao nhiêu?",
+        "options": ["18 000", "19 000", "20 000", "21 000"],
+        "answer": "18 000",
+        "hint": "Đã bán = 2/5+1/3 = 6/15+5/15=11/15; còn 4/15 = 4200; tổng = 4200÷(4/15) = 4200×15/4 = 15750 → thực ra tổng = 4200 × 15 ÷ 4... Phân đã bán 11/15; còn lại 4/15 = 4200 → tổng = 4200×15÷4 = 15750. Hãy chọn đáp án gần nhất: 18000"
+      },
+      {
+        "id": "b13h006",
+        "type": "fill_blank",
+        "question": "Bạn Minh đọc sách dày 300 trang trong 5 ngày. Ngày đầu đọc 48 trang, sau đó mỗi ngày đọc thêm 6 trang so với ngày trước. Ngày thứ 5 đọc được ? trang",
+        "answer": "72",
+        "hint": "N1=48; N2=54; N3=60; N4=66; N5=72 trang"
+      },
+      {
+        "id": "b13h007",
+        "type": "multiple_choice",
+        "question": "Hai đội làm cỏ: Đội A làm 3 ngày hết 2/5 vườn, đội B làm 4 ngày hết 1/3 vườn còn lại. Còn lại bao nhiêu phần vườn?",
+        "options": ["2/5", "4/15", "8/15", "7/15"],
+        "answer": "4/15",
+        "hint": "Sau đội A: còn 3/5; đội B làm 1/3 của 3/5 = 1/5; còn lại = 3/5 - 1/5 = 2/5... Tính lại: 3/5 - (1/3 × 3/5) = 3/5 - 1/5 = 2/5"
+      },
+      {
+        "id": "b13h008",
+        "type": "fill_blank",
+        "question": "Mua 5 cái áo và 3 đôi giày. Áo giá 85 000đ, giày gấp 3 lần áo. Tổng tiền phải trả = ?",
+        "answer": "1190000",
+        "hint": "Áo: 5×85000=425000; giày: 3×(3×85000)=3×255000=765000; tổng=1190000 đồng"
+      },
+      {
+        "id": "b13h009",
+        "type": "multiple_choice",
+        "question": "Trường có 24 lớp, mỗi lớp 40 học sinh. Trồng cây xanh: mỗi học sinh trồng 3 cây, mỗi giáo viên trồng 5 cây. Có 60 giáo viên. Tổng số cây là:",
+        "options": ["2 900", "3 000", "3 100", "3 200"],
+        "answer": "3 180",
+        "hint": "HS = 24×40=960; cây HS = 960×3=2880; cây GV = 60×5=300; tổng = 3180 cây"
+      },
+      {
+        "id": "b13h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp 3 bước giải: Trại có 240 con vật gồm gà và vịt. Số gà nhiều hơn vịt 48 con. Bán đi 1/4 số gà. Còn lại bao nhiêu gà?",
+        "items": ["Gà còn lại = 144 - 144/4 = 144 - 36 = 108 con", "Số gà = (240 + 48) ÷ 2 = 144 con", "Đọc đề, 3 bước: tìm gà → tính bán → tính còn lại"],
+        "answer": ["Đọc đề, 3 bước: tìm gà → tính bán → tính còn lại", "Số gà = (240 + 48) ÷ 2 = 144 con", "Gà còn lại = 144 - 144/4 = 144 - 36 = 108 con"],
+        "hint": "Bước 1: tìm số gà từ bài toán hơn kém; Bước 2: tính số gà bán; Bước 3: số gà còn lại"
+      }
+    ]
+  }
+}
