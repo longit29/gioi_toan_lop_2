@@ -1,0 +1,238 @@
+{
+  "id": "bai01",
+  "title": "Số thập phân",
+  "icon": "🔢",
+  "color": "#FF6B6B",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "b01e001",
+        "type": "multiple_choice",
+        "question": "Số 3,5 đọc là gì?",
+        "options": ["Ba phẩy năm", "Ba mươi lăm", "Ba và năm phần mười", "Ba chấm năm"],
+        "answer": "Ba phẩy năm",
+        "hint": "Số thập phân 3,5 có phần nguyên là 3 và phần thập phân là 5 phần mười, đọc là 'ba phẩy năm'."
+      },
+      {
+        "id": "b01e002",
+        "type": "fill_blank",
+        "question": "Viết số: hai phẩy bảy = ?",
+        "answer": "2.7",
+        "hint": "Phần nguyên là 2, phần thập phân là 7 phần mười. Viết: 2.7"
+      },
+      {
+        "id": "b01e003",
+        "type": "true_false",
+        "question": "Trong số 4,6 thì phần nguyên là 4 và phần thập phân là 6.",
+        "answer": "true",
+        "hint": "Đúng! Số 4,6: phần bên trái dấu phẩy (4) là phần nguyên, bên phải (6) là phần thập phân."
+      },
+      {
+        "id": "b01e004",
+        "type": "multiple_choice",
+        "question": "Số 0,9 có phần nguyên là bao nhiêu?",
+        "options": ["0", "9", "0,9", "90"],
+        "answer": "0",
+        "hint": "Số 0,9: phần nguyên là 0 (bên trái dấu phẩy), phần thập phân là 9 phần mười."
+      },
+      {
+        "id": "b01e005",
+        "type": "fill_blank",
+        "question": "Viết số: không phẩy ba = ?",
+        "answer": "0.3",
+        "hint": "Không phẩy ba: phần nguyên là 0, phần thập phân là 3. Viết: 0.3"
+      },
+      {
+        "id": "b01e006",
+        "type": "true_false",
+        "question": "Số 1,0 bằng số tự nhiên 1.",
+        "answer": "true",
+        "hint": "Đúng! 1,0 = 1 vì phần thập phân bằng 0 không làm thay đổi giá trị."
+      },
+      {
+        "id": "b01e007",
+        "type": "multiple_choice",
+        "question": "Số nào dưới đây là số thập phân?",
+        "options": ["5", "3/4", "2,8", "100"],
+        "answer": "2,8",
+        "hint": "Số thập phân có dấu phẩy phân cách phần nguyên và phần thập phân. Đáp án là 2,8."
+      },
+      {
+        "id": "b01e008",
+        "type": "fill_blank",
+        "question": "Số 7,4 có phần thập phân là chữ số mấy? Viết chữ số đó.",
+        "answer": "4",
+        "hint": "Trong 7,4: phần sau dấu phẩy là 4 (hàng phần mười)."
+      },
+      {
+        "id": "b01e009",
+        "type": "multiple_choice",
+        "question": "Số 5,0 đọc là gì?",
+        "options": ["Năm phẩy không", "Năm", "Năm mươi", "Không phẩy năm"],
+        "answer": "Năm phẩy không",
+        "hint": "Số 5,0 đọc là 'năm phẩy không'. Giá trị bằng 5 nhưng vẫn đọc đủ phần thập phân."
+      },
+      {
+        "id": "b01e010",
+        "type": "true_false",
+        "question": "Số 0,5 nhỏ hơn 1.",
+        "answer": "true",
+        "hint": "Đúng! 0,5 = 5/10 = 1/2, nên 0,5 < 1."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b01m001",
+        "type": "multiple_choice",
+        "question": "Số nào lớn hơn trong hai số: 3,45 và 3,54?",
+        "options": ["3,45", "3,54", "Bằng nhau", "Không so sánh được"],
+        "answer": "3,54",
+        "hint": "So sánh phần nguyên bằng nhau (3=3), so sánh phần mười: 4 < 5, nên 3,54 > 3,45."
+      },
+      {
+        "id": "b01m002",
+        "type": "fill_blank",
+        "question": "Làm tròn 4,76 đến hàng phần mười: ?",
+        "answer": "4.8",
+        "hint": "Nhìn chữ số hàng phần trăm: 6 ≥ 5, nên làm tròn lên. 4,76 ≈ 4,8"
+      },
+      {
+        "id": "b01m003",
+        "type": "true_false",
+        "question": "Số 6,30 bằng số 6,3.",
+        "answer": "true",
+        "hint": "Đúng! Chữ số 0 ở cuối phần thập phân không làm thay đổi giá trị: 6,30 = 6,3."
+      },
+      {
+        "id": "b01m004",
+        "type": "multiple_choice",
+        "question": "Làm tròn 8,24 đến hàng phần mười là bao nhiêu?",
+        "options": ["8,2", "8,3", "8", "8,24"],
+        "answer": "8,2",
+        "hint": "Nhìn chữ số hàng phần trăm: 4 < 5, nên giữ nguyên hàng phần mười. 8,24 ≈ 8,2."
+      },
+      {
+        "id": "b01m005",
+        "type": "fill_blank",
+        "question": "Làm tròn 2,95 đến hàng phần mười: ?",
+        "answer": "3.0",
+        "hint": "Hàng phần trăm là 5 ≥ 5, nên làm tròn lên: 2,9 + 0,1 = 3,0."
+      },
+      {
+        "id": "b01m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các số sau theo thứ tự từ bé đến lớn: 5,3 ; 5,03 ; 5,33",
+        "items": ["5,3", "5,03", "5,33"],
+        "answer": ["5,03", "5,3", "5,33"],
+        "hint": "So sánh phần mười trước: 0 < 3 = 3. Với 5,3 và 5,33: 5,30 < 5,33. Thứ tự: 5,03 < 5,3 < 5,33."
+      },
+      {
+        "id": "b01m007",
+        "type": "multiple_choice",
+        "question": "Số nào nhỏ nhất trong: 0,9 ; 0,09 ; 0,99?",
+        "options": ["0,9", "0,09", "0,99", "Bằng nhau"],
+        "answer": "0,09",
+        "hint": "So sánh hàng phần mười: 0,09 có phần mười = 0, còn 0,9 và 0,99 có phần mười = 9. Nên 0,09 nhỏ nhất."
+      },
+      {
+        "id": "b01m008",
+        "type": "fill_blank",
+        "question": "Làm tròn 7,15 đến hàng đơn vị: ?",
+        "answer": "7",
+        "hint": "Nhìn hàng phần mười: 1 < 5, nên làm tròn xuống. 7,15 ≈ 7."
+      },
+      {
+        "id": "b01m009",
+        "type": "true_false",
+        "question": "Số 12,5 lớn hơn số 12,45.",
+        "answer": "true",
+        "hint": "So sánh: 12,50 và 12,45. Phần mười: 5 > 4, nên 12,5 > 12,45."
+      },
+      {
+        "id": "b01m010",
+        "type": "multiple_choice",
+        "question": "Điền vào chỗ trống: 3,__ 7 < 3,77. Chữ số nào có thể điền?",
+        "options": ["7", "8", "6", "9"],
+        "answer": "6",
+        "hint": "Để 3,_7 < 3,77, hàng phần mười phải nhỏ hơn 7. Chỉ có 6 < 7."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b01h001",
+        "type": "fill_blank",
+        "question": "Chuyển phân số 3/4 thành số thập phân: ?",
+        "answer": "0.75",
+        "hint": "3 ÷ 4 = 0,75. Hoặc: 3/4 = 75/100 = 0,75."
+      },
+      {
+        "id": "b01h002",
+        "type": "fill_blank",
+        "question": "Chuyển số thập phân 0,6 thành phân số tối giản: ?",
+        "answer": "3/5",
+        "hint": "0,6 = 6/10 = 3/5 (chia cả tử và mẫu cho 2)."
+      },
+      {
+        "id": "b01h003",
+        "type": "multiple_choice",
+        "question": "Phân số nào bằng số thập phân 0,25?",
+        "options": ["1/4", "1/2", "2/5", "1/5"],
+        "answer": "1/4",
+        "hint": "0,25 = 25/100 = 1/4 (chia cả tử và mẫu cho 25)."
+      },
+      {
+        "id": "b01h004",
+        "type": "drag_drop",
+        "question": "Sắp xếp từ bé đến lớn: 0,8 ; 3/4 ; 0,07 ; 4/5",
+        "items": ["0,8", "3/4", "0,07", "4/5"],
+        "answer": ["0,07", "3/4", "0,8", "4/5"],
+        "hint": "Đổi ra số thập phân: 3/4=0,75; 4/5=0,8. So sánh: 0,07 < 0,75 < 0,8 = 0,8. 4/5=0,80 bằng 0,8, nhưng 4/5 > 0,8? Không, bằng nhau. Thứ tự: 0,07 < 3/4 < 0,8 = 4/5."
+      },
+      {
+        "id": "b01h005",
+        "type": "fill_blank",
+        "question": "Chuyển phân số 7/8 thành số thập phân: ?",
+        "answer": "0.875",
+        "hint": "7 ÷ 8 = 0,875. Kiểm tra: 8 × 0,875 = 7."
+      },
+      {
+        "id": "b01h006",
+        "type": "true_false",
+        "question": "Số thập phân 0,125 bằng phân số 1/8.",
+        "answer": "true",
+        "hint": "1/8 = 0,125 vì 1 ÷ 8 = 0,125. Hoặc: 1/8 = 125/1000 = 0,125."
+      },
+      {
+        "id": "b01h007",
+        "type": "multiple_choice",
+        "question": "Số thập phân nào bằng 2/5?",
+        "options": ["0,2", "0,4", "0,5", "0,25"],
+        "answer": "0,4",
+        "hint": "2/5 = 4/10 = 0,4. Hoặc: 2 ÷ 5 = 0,4."
+      },
+      {
+        "id": "b01h008",
+        "type": "fill_blank",
+        "question": "Sắp xếp theo thứ tự tăng dần, số thứ hai trong dãy: 1,09 ; 1,9 ; 1,099 ; 1,90 là?",
+        "answer": "1.09",
+        "hint": "Đổi về cùng số chữ số: 1,090 < 1,099 < 1,900 = 1,900. Thứ tự: 1,09 < 1,099 < 1,9 = 1,90. Số thứ hai là 1,099 → thực ra 1,09 là thứ nhất."
+      },
+      {
+        "id": "b01h009",
+        "type": "multiple_choice",
+        "question": "Chuyển hỗn số 2 3/4 thành số thập phân:",
+        "options": ["2,34", "2,75", "2,3", "2,43"],
+        "answer": "2,75",
+        "hint": "2 3/4 = 2 + 3/4 = 2 + 0,75 = 2,75."
+      },
+      {
+        "id": "b01h010",
+        "type": "fill_blank",
+        "question": "Chuyển 1,5 thành phân số tối giản: ?",
+        "answer": "3/2",
+        "hint": "1,5 = 15/10 = 3/2 (chia cả tử và mẫu cho 5). Hoặc viết là 1 1/2."
+      }
+    ]
+  }
+}

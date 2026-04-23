@@ -1,0 +1,312 @@
+{
+  "id": "tv07",
+  "title": "Liên kết câu và đoạn văn",
+  "icon": "📜",
+  "color": "#74B9FF",
+  "bgColor": "#E0EEFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv07e001",
+        "type": "multiple_choice",
+        "question": "Phép lặp từ là gì?",
+        "options": [
+          "Dùng lại từ ngữ đã có ở câu trước để liên kết câu",
+          "Thay một từ bằng đại từ",
+          "Dùng từ nối như \"nhưng\", \"và\"",
+          "Đặt câu hỏi ở đầu đoạn"
+        ],
+        "answer": "Dùng lại từ ngữ đã có ở câu trước để liên kết câu",
+        "hint": "Phép lặp = nhắc lại từ/cụm từ quan trọng để tạo sự liên kết, nhấn mạnh chủ đề."
+      },
+      {
+        "id": "tv07e002",
+        "type": "true_false",
+        "question": "Trong đoạn \"Hoa hồng rất đẹp. Hoa hồng thơm ngát.\" — từ \"Hoa hồng\" ở câu 2 là phép lặp từ.",
+        "answer": "true",
+        "hint": "Lặp lại \"Hoa hồng\" ở câu 2 để tạo liên kết với câu 1 — đây là phép lặp từ vựng đơn giản."
+      },
+      {
+        "id": "tv07e003",
+        "type": "multiple_choice",
+        "question": "Trong đoạn \"Nam học rất giỏi. Cậu bé ấy luôn đứng đầu lớp.\" — từ \"Cậu bé ấy\" thay thế cho từ nào?",
+        "options": ["Nam", "giỏi", "đầu lớp", "học"],
+        "answer": "Nam",
+        "hint": "\"Cậu bé ấy\" là đại từ/cụm từ thay thế cho \"Nam\" — đây là phép thế."
+      },
+      {
+        "id": "tv07e004",
+        "type": "fill_blank",
+        "question": "Điền đại từ vào chỗ trống: \"Cô giáo đang giảng bài. ___ giảng rất hay.\" Đại từ thay cho \"cô giáo\".",
+        "answer": "Cô",
+        "hint": "\"Cô\" là đại từ thay thế cho \"cô giáo\" — phép thế đại từ."
+      },
+      {
+        "id": "tv07e005",
+        "type": "multiple_choice",
+        "question": "Từ nối nào dưới đây dùng để thêm ý (phép nối bổ sung)?",
+        "options": ["Nhưng", "Tuy nhiên", "Ngoài ra", "Vì vậy"],
+        "answer": "Ngoài ra",
+        "hint": "\"Ngoài ra\" = thêm nữa, bổ sung thêm thông tin — phép nối bổ sung."
+      },
+      {
+        "id": "tv07e006",
+        "type": "true_false",
+        "question": "Từ \"tuy nhiên\" dùng để nối hai ý có quan hệ tương phản.",
+        "answer": "true",
+        "hint": "\"Tuy nhiên\" = nhưng, song; dùng để nối ý tương phản, mâu thuẫn với ý trước."
+      },
+      {
+        "id": "tv07e007",
+        "type": "multiple_choice",
+        "question": "Phép thế là gì?",
+        "options": [
+          "Thay thế từ ngữ bằng đại từ hoặc từ tương đương để tránh lặp",
+          "Lặp lại từ ngữ để nhấn mạnh",
+          "Dùng từ nối để liên kết",
+          "Thay đổi cấu trúc câu"
+        ],
+        "answer": "Thay thế từ ngữ bằng đại từ hoặc từ tương đương để tránh lặp",
+        "hint": "Phép thế = dùng đại từ (nó, họ, đó...) hoặc từ đồng nghĩa thay cho từ đã dùng để tránh lặp."
+      },
+      {
+        "id": "tv07e008",
+        "type": "fill_blank",
+        "question": "\"Con chó của em rất khôn. ___ biết vẫy đuôi chào khách.\" Điền đại từ thay cho \"con chó\".",
+        "answer": "Nó",
+        "hint": "\"Nó\" thay cho \"con chó\" — đại từ ngôi thứ ba số ít, dùng cho vật."
+      },
+      {
+        "id": "tv07e009",
+        "type": "multiple_choice",
+        "question": "Từ nào dưới đây là từ nối chỉ KẾT LUẬN?",
+        "options": ["Ngoài ra", "Tóm lại", "Tuy nhiên", "Bởi vì"],
+        "answer": "Tóm lại",
+        "hint": "\"Tóm lại\", \"kết luận là\", \"vì vậy\" dùng để tổng kết, rút ra kết luận từ những ý đã trình bày."
+      },
+      {
+        "id": "tv07e010",
+        "type": "true_false",
+        "question": "Một đoạn văn liên kết tốt là đoạn mà các câu có sự mạch lạc, ý tứ được nối tiếp hợp lý.",
+        "answer": "true",
+        "hint": "Liên kết = các câu trong đoạn gắn kết với nhau về nội dung và hình thức, giúp đoạn văn mạch lạc."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv07m001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn: \"Mùa thu đến. Lá cây bắt đầu vàng. Những chiếc lá khẽ rơi theo gió.\" Phép liên kết nào được dùng?",
+        "options": [
+          "Phép lặp (lá) và phép thế (những chiếc lá thay cho lá)",
+          "Chỉ phép nối",
+          "Chỉ phép lặp",
+          "Không có phép liên kết nào"
+        ],
+        "answer": "Phép lặp (lá) và phép thế (những chiếc lá thay cho lá)",
+        "hint": "\"Lá cây\" → \"Những chiếc lá\" = phép thế (dùng cụm từ tương đương thay thế). \"Lá\" lặp = phép lặp."
+      },
+      {
+        "id": "tv07m002",
+        "type": "fill_blank",
+        "question": "Điền từ nối phù hợp: \"Em học rất chăm. ___, kết quả của em rất tốt.\" (quan hệ nhân quả)",
+        "answer": "Vì vậy",
+        "hint": "\"Vì vậy\"/\"Do đó\"/\"Vì thế\" = từ nối chỉ kết quả từ nguyên nhân ở câu trước."
+      },
+      {
+        "id": "tv07m003",
+        "type": "multiple_choice",
+        "question": "Đoạn văn: \"Bạn Lan hát hay. Bạn ấy còn múa đẹp. Ngoài ra, Lan cũng vẽ rất giỏi.\" Có mấy phép liên kết?",
+        "options": [
+          "2 phép: thế (bạn ấy) và nối (ngoài ra)",
+          "1 phép: chỉ phép lặp",
+          "3 phép: lặp, thế và nối",
+          "Không có phép liên kết"
+        ],
+        "answer": "2 phép: thế (bạn ấy) và nối (ngoài ra)",
+        "hint": "\"Bạn ấy\" thay \"Bạn Lan\" = phép thế; \"Ngoài ra\" = phép nối bổ sung. Đây là hai phép liên kết rõ ràng nhất."
+      },
+      {
+        "id": "tv07m004",
+        "type": "true_false",
+        "question": "Từ \"mặt khác\" dùng để nối ý bổ sung hoặc ý đối lập nhẹ.",
+        "answer": "true",
+        "hint": "\"Mặt khác\" = xét từ góc độ khác, thường bổ sung một khía cạnh mới hoặc hơi đối lập với ý trước."
+      },
+      {
+        "id": "tv07m005",
+        "type": "multiple_choice",
+        "question": "Điền từ nối thích hợp: \"Học giỏi là quan trọng. ___, cần có đạo đức tốt.\"",
+        "options": ["Nhưng", "Mặt khác", "Bởi vì", "Tóm lại"],
+        "answer": "Mặt khác",
+        "hint": "\"Mặt khác\" thêm khía cạnh khác cần xét; \"Nhưng\" phù hợp nhưng \"Mặt khác\" phong phú hơn trong văn viết."
+      },
+      {
+        "id": "tv07m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp đúng thứ tự các câu để tạo đoạn văn mạch lạc về chủ đề mùa xuân",
+        "items": [
+          "Mùa xuân là mùa đẹp nhất trong năm.",
+          "Hoa đào, hoa mai nở rực rỡ khắp nơi.",
+          "Ngoài ra, tiết trời ấm áp khiến lòng người phấn khởi.",
+          "Vì vậy, mọi người đều yêu thích mùa xuân."
+        ],
+        "answer": [
+          "Mùa xuân là mùa đẹp nhất trong năm.",
+          "Hoa đào, hoa mai nở rực rỡ khắp nơi.",
+          "Ngoài ra, tiết trời ấm áp khiến lòng người phấn khởi.",
+          "Vì vậy, mọi người đều yêu thích mùa xuân."
+        ],
+        "hint": "Cấu trúc đoạn: Câu chủ đề → Chi tiết 1 → Chi tiết bổ sung → Kết luận."
+      },
+      {
+        "id": "tv07m007",
+        "type": "fill_blank",
+        "question": "\"Bạn Minh rất thông minh. ___ còn rất khiêm tốn.\" Điền đại từ thay cho \"Bạn Minh\".",
+        "answer": "Bạn ấy",
+        "hint": "\"Bạn ấy\" thay cho \"Bạn Minh\" — phép thế dùng đại từ để tránh lặp."
+      },
+      {
+        "id": "tv07m008",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào dưới đây sử dụng phép liên kết tốt nhất?",
+        "options": [
+          "Em thích đọc sách. Sách mang lại nhiều kiến thức. Kiến thức giúp em học tốt hơn.",
+          "Em thích đọc sách. Em cũng thích xem phim. Em cũng thích chơi game.",
+          "Hôm nay trời đẹp. Em ăn cơm. Con mèo ngủ.",
+          "Bông hoa đỏ. Cái ghế xanh. Trời xanh."
+        ],
+        "answer": "Em thích đọc sách. Sách mang lại nhiều kiến thức. Kiến thức giúp em học tốt hơn.",
+        "hint": "Phép lặp từ (sách → sách, kiến thức → kiến thức) tạo mạch liên kết chặt chẽ giữa các câu."
+      },
+      {
+        "id": "tv07m009",
+        "type": "true_false",
+        "question": "\"Trái lại\" và \"ngược lại\" đều là từ nối chỉ quan hệ tương phản.",
+        "answer": "true",
+        "hint": "Cả hai đều dùng để nêu điều ngược với điều vừa nói; đồng nghĩa trong chức năng liên kết."
+      },
+      {
+        "id": "tv07m010",
+        "type": "multiple_choice",
+        "question": "Từ nối nào phù hợp nhất trong câu: \"Chúng ta cần bảo vệ môi trường. ___, mỗi người phải có ý thức giữ gìn vệ sinh.\"",
+        "options": ["Tuy nhiên", "Muốn vậy", "Ngoài ra", "Trái lại"],
+        "answer": "Muốn vậy",
+        "hint": "\"Muốn vậy\" = để đạt được điều đó; nối ý hành động cần làm để đạt mục tiêu đã nêu."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv07h001",
+        "type": "multiple_choice",
+        "question": "Phân tích đoạn văn: \"Rừng là lá phổi của trái đất. Tuy nhiên, con người đang tàn phá rừng ngày càng nhiều. Hậu quả là khí hậu biến đổi nghiêm trọng.\" Các phép liên kết được dùng là?",
+        "options": [
+          "Phép nối (tuy nhiên, hậu quả là) + phép lặp (rừng)",
+          "Chỉ phép lặp",
+          "Chỉ phép nối",
+          "Phép thế và phép lặp"
+        ],
+        "answer": "Phép nối (tuy nhiên, hậu quả là) + phép lặp (rừng)",
+        "hint": "\"Tuy nhiên\" + \"Hậu quả là\" = phép nối; \"rừng\" lặp lại = phép lặp. Hai phép kết hợp."
+      },
+      {
+        "id": "tv07h002",
+        "type": "fill_blank",
+        "question": "Điền từ nối phù hợp: \"Học sinh cần chăm chỉ học tập. ___, tham gia các hoạt động thể dục cũng rất quan trọng.\" (bổ sung ý ngang bằng)",
+        "answer": "Bên cạnh đó",
+        "hint": "\"Bên cạnh đó\"/\"Đồng thời\"/\"Ngoài ra\" = phép nối bổ sung ý ngang bằng hoặc bổ trợ."
+      },
+      {
+        "id": "tv07h003",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nghị luận nào dưới đây liên kết tốt nhất?",
+        "options": [
+          "Môi trường đang ô nhiễm nghiêm trọng. Nguyên nhân chủ yếu là ý thức con người. Vì vậy, mỗi người cần hành động ngay.",
+          "Môi trường ô nhiễm. Ô nhiễm xấu. Xấu là không tốt.",
+          "Em thích cây xanh. Cây xanh đẹp. Đẹp là tốt.",
+          "Hôm nay trời đẹp. Ngày mai học. Ngày kia thi."
+        ],
+        "answer": "Môi trường đang ô nhiễm nghiêm trọng. Nguyên nhân chủ yếu là ý thức con người. Vì vậy, mỗi người cần hành động ngay.",
+        "hint": "Câu 1 (vấn đề) → Câu 2 (nguyên nhân, có \"nguyên nhân\" lặp ý với câu 1) → Câu 3 (giải pháp, nối bằng \"vì vậy\")."
+      },
+      {
+        "id": "tv07h004",
+        "type": "true_false",
+        "question": "Phép thế quá nhiều trong một đoạn văn có thể làm người đọc bị nhầm lẫn không biết đại từ thay thế cho ai/cái gì.",
+        "answer": "true",
+        "hint": "Lạm dụng đại từ (nó, họ, đó) có thể gây mơ hồ; cần cân bằng giữa phép thế và phép lặp."
+      },
+      {
+        "id": "tv07h005",
+        "type": "multiple_choice",
+        "question": "Trong đoạn văn có 4 câu: Câu 1 nêu chủ đề, câu 2 giải thích, câu 3 dẫn chứng, câu 4 kết luận — cấu trúc này thuộc loại đoạn văn nào?",
+        "options": [
+          "Đoạn văn diễn dịch",
+          "Đoạn văn quy nạp",
+          "Đoạn văn song hành",
+          "Đoạn văn móc xích"
+        ],
+        "answer": "Đoạn văn diễn dịch",
+        "hint": "Diễn dịch: câu chủ đề đứng đầu, các câu sau triển khai, giải thích và dẫn chứng cho câu chủ đề."
+      },
+      {
+        "id": "tv07h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo đoạn văn mạch lạc về ý nghĩa của việc đọc sách",
+        "items": [
+          "Đọc sách là thói quen tốt cần xây dựng từ nhỏ.",
+          "Sách cung cấp kiến thức phong phú từ nhiều lĩnh vực.",
+          "Ngoài ra, đọc sách còn giúp phát triển trí tưởng tượng và ngôn ngữ.",
+          "Tóm lại, hãy yêu sách và đọc sách mỗi ngày."
+        ],
+        "answer": [
+          "Đọc sách là thói quen tốt cần xây dựng từ nhỏ.",
+          "Sách cung cấp kiến thức phong phú từ nhiều lĩnh vực.",
+          "Ngoài ra, đọc sách còn giúp phát triển trí tưởng tượng và ngôn ngữ.",
+          "Tóm lại, hãy yêu sách và đọc sách mỗi ngày."
+        ],
+        "hint": "Câu chủ đề → Lợi ích 1 → Lợi ích 2 (ngoài ra) → Kết luận (tóm lại)."
+      },
+      {
+        "id": "tv07h007",
+        "type": "fill_blank",
+        "question": "Phép liên kết dùng từ đồng nghĩa thay thế gọi là phép ___.",
+        "answer": "thế",
+        "hint": "Phép thế = thay thế từ/cụm từ bằng từ đồng nghĩa, đại từ hoặc cụm từ tương đương."
+      },
+      {
+        "id": "tv07h008",
+        "type": "multiple_choice",
+        "question": "Đoạn văn \"Hôm nay trời đẹp. Bởi vì mây đã tan. Vì vậy nắng vàng rực rỡ.\" Phân tích phép liên kết đúng là?",
+        "options": [
+          "Phép nối (bởi vì, vì vậy) tạo chuỗi nhân quả liên tục",
+          "Phép lặp (trời, nắng)",
+          "Phép thế (nắng thay cho trời)",
+          "Không có phép liên kết"
+        ],
+        "answer": "Phép nối (bởi vì, vì vậy) tạo chuỗi nhân quả liên tục",
+        "hint": "\"Bởi vì\" nối câu 2 giải thích nguyên nhân; \"vì vậy\" nối câu 3 nêu kết quả — chuỗi nhân quả."
+      },
+      {
+        "id": "tv07h009",
+        "type": "true_false",
+        "question": "Đoạn văn quy nạp đặt câu chủ đề ở cuối đoạn, sau khi đã trình bày các dẫn chứng.",
+        "answer": "true",
+        "hint": "Quy nạp: từ cụ thể (dẫn chứng) → tổng quát (câu chủ đề/kết luận đặt ở cuối). Ngược với diễn dịch."
+      },
+      {
+        "id": "tv07h010",
+        "type": "multiple_choice",
+        "question": "Đoạn văn móc xích có đặc điểm gì?",
+        "options": [
+          "Từ/ý cuối câu trước được lặp lại hoặc tiếp nối ở đầu câu sau",
+          "Tất cả các câu có cấu trúc giống nhau",
+          "Câu chủ đề đứng ở giữa đoạn",
+          "Các câu hoàn toàn độc lập nhau"
+        ],
+        "answer": "Từ/ý cuối câu trước được lặp lại hoặc tiếp nối ở đầu câu sau",
+        "hint": "Móc xích: Câu 1 kết = Câu 2 mở → Câu 2 kết = Câu 3 mở — như các mắt xích nối nhau."
+      }
+    ]
+  }
+}

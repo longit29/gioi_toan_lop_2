@@ -1,0 +1,317 @@
+{
+  "id": "tv08",
+  "title": "Viết đoạn văn tả cảnh",
+  "icon": "🌅",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv08e001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn tả cảnh thường có cấu trúc gồm mấy phần?",
+        "options": ["2 phần", "3 phần", "4 phần", "5 phần"],
+        "answer": "3 phần",
+        "hint": "Đoạn văn tả cảnh: Mở đầu (giới thiệu cảnh) → Phát triển (miêu tả chi tiết) → Kết (cảm nhận/nhận xét)."
+      },
+      {
+        "id": "tv08e002",
+        "type": "true_false",
+        "question": "Câu mở đầu đoạn văn tả cảnh thường giới thiệu tổng quát về cảnh định tả.",
+        "answer": "true",
+        "hint": "Câu chủ đề đầu đoạn giới thiệu: cảnh gì, ở đâu, vào lúc nào — định hướng cho toàn đoạn."
+      },
+      {
+        "id": "tv08e003",
+        "type": "multiple_choice",
+        "question": "Khi tả cảnh buổi sáng, chi tiết nào KHÔNG phù hợp?",
+        "options": [
+          "Ánh mặt trời mới mọc chiếu vàng rực",
+          "Tiếng chim hót ríu rít",
+          "Sương sớm còn đọng trên lá",
+          "Ánh trăng bạc phủ khắp vườn"
+        ],
+        "answer": "Ánh trăng bạc phủ khắp vườn",
+        "hint": "Ánh trăng là chi tiết của ban đêm, không phù hợp khi tả cảnh buổi sáng."
+      },
+      {
+        "id": "tv08e004",
+        "type": "fill_blank",
+        "question": "Từ nào dưới đây là từ gợi tả màu sắc đẹp của bầu trời lúc hoàng hôn: \"bầu trời ___ ửng hồng\"?",
+        "answer": "đỏ",
+        "hint": "Bầu trời đỏ ửng/ửng hồng/rực đỏ là những cụm từ gợi tả cảnh hoàng hôn."
+      },
+      {
+        "id": "tv08e005",
+        "type": "multiple_choice",
+        "question": "Chi tiết nào hay nhất để mở đầu đoạn văn tả cảnh biển vào buổi sáng?",
+        "options": [
+          "Bình minh trên biển thật kỳ diệu khi mặt trời từ từ nhô lên khỏi mặt nước.",
+          "Hôm qua em đi biển.",
+          "Biển có nhiều cá.",
+          "Em thích biển lắm."
+        ],
+        "answer": "Bình minh trên biển thật kỳ diệu khi mặt trời từ từ nhô lên khỏi mặt nước.",
+        "hint": "Câu mở đầu hay: nêu đặc điểm nổi bật nhất, dùng từ gợi tả và tạo cảm xúc cho người đọc."
+      },
+      {
+        "id": "tv08e006",
+        "type": "true_false",
+        "question": "Trong văn tả cảnh, nên tả từ bao quát (nhìn tổng thể) rồi mới tả chi tiết (các phần cụ thể).",
+        "answer": "true",
+        "hint": "Trình tự tả: từ xa đến gần, từ tổng thể đến chi tiết — giúp người đọc hình dung rõ ràng."
+      },
+      {
+        "id": "tv08e007",
+        "type": "multiple_choice",
+        "question": "Từ gợi tả nào phù hợp nhất cho câu: \"Những đám mây ___ trôi nhẹ trên bầu trời xanh biếc.\"",
+        "options": ["Nặng nề", "Trắng bông", "Đen kịt", "Ầm ầm"],
+        "answer": "Trắng bông",
+        "hint": "Trắng bông gợi hình ảnh đám mây nhẹ, trắng, mềm mại — phù hợp với bầu trời xanh biếc và \"trôi nhẹ\"."
+      },
+      {
+        "id": "tv08e008",
+        "type": "fill_blank",
+        "question": "\"Gió thổi ___ ___ qua kẽ lá\" — điền từ láy gợi tả âm thanh của gió nhẹ.",
+        "answer": "vi vu",
+        "hint": "Vi vu, xào xạc, rì rào là các từ láy gợi tả âm thanh gió nhẹ thổi qua lá cây."
+      },
+      {
+        "id": "tv08e009",
+        "type": "multiple_choice",
+        "question": "Câu kết đoạn văn tả cảnh thường nêu điều gì?",
+        "options": [
+          "Cảm nhận, cảm xúc của người tả về cảnh đó",
+          "Một câu hỏi về cảnh",
+          "Số liệu thống kê về cảnh",
+          "Tên người đã chụp ảnh cảnh đó"
+        ],
+        "answer": "Cảm nhận, cảm xúc của người tả về cảnh đó",
+        "hint": "Câu kết thường bày tỏ cảm xúc, tình cảm của người viết: yêu thích, tự hào, bâng khuâng..."
+      },
+      {
+        "id": "tv08e010",
+        "type": "true_false",
+        "question": "Trong tả cảnh, có thể kết hợp miêu tả cả âm thanh, màu sắc, hình dáng và mùi hương.",
+        "answer": "true",
+        "hint": "Tả cảnh hay dùng nhiều giác quan: thị giác (màu sắc, hình dáng), thính giác (âm thanh), khứu giác (mùi hương)."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv08m001",
+        "type": "multiple_choice",
+        "question": "Câu văn nào tả cảnh HAY hơn?",
+        "options": [
+          "Buổi sáng, ánh nắng vàng ươm rải nhẹ trên những tán lá xanh mướt, điểm xuyết những giọt sương long lanh như hạt ngọc.",
+          "Buổi sáng trời có nắng, có lá cây và có sương.",
+          "Buổi sáng đẹp lắm, em thích buổi sáng.",
+          "Buổi sáng: nắng, lá, sương."
+        ],
+        "answer": "Buổi sáng, ánh nắng vàng ươm rải nhẹ trên những tán lá xanh mướt, điểm xuyết những giọt sương long lanh như hạt ngọc.",
+        "hint": "Câu hay: dùng nhiều từ gợi tả (vàng ươm, xanh mướt, long lanh), hình ảnh so sánh (như hạt ngọc) và động từ gợi hình (rải nhẹ, điểm xuyết)."
+      },
+      {
+        "id": "tv08m002",
+        "type": "fill_blank",
+        "question": "Điền từ gợi tả phù hợp: \"Dòng sông ___ chảy êm đềm giữa hai bờ cây xanh mướt.\" Từ gợi màu của nước sông.",
+        "answer": "xanh biếc",
+        "hint": "Xanh biếc/trong vắt/lấp lánh là các cụm từ hay để tả màu nước sông đẹp."
+      },
+      {
+        "id": "tv08m003",
+        "type": "multiple_choice",
+        "question": "Sắp xếp đúng trình tự tả cảnh sân trường giờ ra chơi: A-Tiếng cười đùa vang khắp nơi. B-Cảnh sân trường giờ ra chơi thật nhộn nhịp. C-Nhìn cảnh ấy, lòng em thấy vui và yêu trường thêm. D-Các bạn chơi đủ trò: kéo co, nhảy dây, đuổi bắt.",
+        "options": ["B-A-D-C", "A-B-D-C", "B-D-A-C", "D-B-A-C"],
+        "answer": "B-A-D-C",
+        "hint": "B (giới thiệu tổng quát) → A (chi tiết âm thanh) → D (chi tiết hoạt động) → C (cảm nhận)."
+      },
+      {
+        "id": "tv08m004",
+        "type": "true_false",
+        "question": "Trong tả cảnh, phép so sánh giúp người đọc hình dung cảnh vật rõ hơn.",
+        "answer": "true",
+        "hint": "So sánh (A như B) giúp liên tưởng cảnh vật với vật quen thuộc, dễ hình dung hơn là chỉ dùng tính từ."
+      },
+      {
+        "id": "tv08m005",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng phép nhân hóa hay nhất khi tả cảnh?",
+        "options": [
+          "Những chiếc lá khẽ rì rầm trò chuyện khi gió thổi qua.",
+          "Những chiếc lá bị gió thổi.",
+          "Lá cây màu xanh.",
+          "Có nhiều lá cây."
+        ],
+        "answer": "Những chiếc lá khẽ rì rầm trò chuyện khi gió thổi qua.",
+        "hint": "\"Rì rầm trò chuyện\" nhân hóa lá cây, tạo hình ảnh sinh động, có hồn — câu văn hay hơn tả thông thường."
+      },
+      {
+        "id": "tv08m006",
+        "type": "drag_drop",
+        "question": "Sắp xếp các câu tả cảnh vườn hoa buổi sáng theo trình tự hợp lý",
+        "items": [
+          "Vườn hoa buổi sáng hiện ra như một bức tranh đầy màu sắc.",
+          "Hoa hồng đỏ thắm, hoa cúc vàng rực, hoa lan trắng muốt đua nhau khoe sắc.",
+          "Tiếng ong bay vo ve, tiếng chim hót líu lo làm vườn hoa thêm rộn rã.",
+          "Em yêu vườn hoa nhà mình, nơi mỗi sáng em ra ngắm và cảm thấy bình yên."
+        ],
+        "answer": [
+          "Vườn hoa buổi sáng hiện ra như một bức tranh đầy màu sắc.",
+          "Hoa hồng đỏ thắm, hoa cúc vàng rực, hoa lan trắng muốt đua nhau khoe sắc.",
+          "Tiếng ong bay vo ve, tiếng chim hót líu lo làm vườn hoa thêm rộn rã.",
+          "Em yêu vườn hoa nhà mình, nơi mỗi sáng em ra ngắm và cảm thấy bình yên."
+        ],
+        "hint": "Câu 1: mở đầu tổng quát → Câu 2: chi tiết màu sắc → Câu 3: chi tiết âm thanh → Câu 4: cảm nhận."
+      },
+      {
+        "id": "tv08m007",
+        "type": "fill_blank",
+        "question": "\"Mặt hồ phẳng ___ như một tấm gương khổng lồ.\" Điền từ gợi tả sự phẳng lặng.",
+        "answer": "lặng",
+        "hint": "Phẳng lặng/phẳng như gương/lặng như tờ — các cụm từ gợi tả mặt hồ yên tĩnh, không gợn sóng."
+      },
+      {
+        "id": "tv08m008",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng từ gợi tả âm thanh (từ tượng thanh) hay nhất?",
+        "options": [
+          "Tiếng suối chảy róc rách, tiếng lá xào xạc và tiếng chim ríu rít tạo thành bản nhạc thiên nhiên.",
+          "Suối có tiếng. Lá có tiếng. Chim có tiếng.",
+          "Nghe có nhiều tiếng lắm.",
+          "Tiếng thiên nhiên rất to."
+        ],
+        "answer": "Tiếng suối chảy róc rách, tiếng lá xào xạc và tiếng chim ríu rít tạo thành bản nhạc thiên nhiên.",
+        "hint": "Róc rách, xào xạc, ríu rít là từ tượng thanh gợi hình ảnh sống động, kết hợp ẩn dụ \"bản nhạc thiên nhiên\"."
+      },
+      {
+        "id": "tv08m009",
+        "type": "true_false",
+        "question": "Khi tả cảnh thiên nhiên, không nên thêm cảm xúc của người tả vì sẽ làm đoạn văn kém khách quan.",
+        "answer": "false",
+        "hint": "Ngược lại, cảm xúc của người tả làm đoạn văn sâu sắc, có hồn hơn — đặc biệt quan trọng ở câu kết đoạn."
+      },
+      {
+        "id": "tv08m010",
+        "type": "multiple_choice",
+        "question": "Từ \"lung linh\" trong câu \"Ánh đèn đường lung linh phản chiếu trên mặt hồ\" gợi tả điều gì?",
+        "options": [
+          "Ánh sáng đẹp, lấp lánh, rung rinh",
+          "Ánh sáng mờ, yếu",
+          "Bóng tối sâu thẳm",
+          "Mặt hồ đang gợn sóng mạnh"
+        ],
+        "answer": "Ánh sáng đẹp, lấp lánh, rung rinh",
+        "hint": "Lung linh = lấp lánh, phản chiếu ánh sáng theo nhiều chiều, tạo hiệu ứng đẹp, huyền ảo."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv08h001",
+        "type": "multiple_choice",
+        "question": "Đoạn văn tả cảnh nào dưới đây hay nhất về mặt dùng từ và hình ảnh?",
+        "options": [
+          "Hoàng hôn chậm rãi buông xuống, nhuộm đỏ cả bầu trời. Những đám mây trắng bỗng chuyển sang màu hồng cam rực rỡ như được ai đó vẽ bằng cọ vàng khổng lồ.",
+          "Buổi chiều trời đỏ. Mây cũng đỏ. Đẹp lắm.",
+          "Hoàng hôn đến. Trời tối dần. Mây có nhiều màu.",
+          "Chiều hôm đó em thấy trời đẹp, có mây và có nắng."
+        ],
+        "answer": "Hoàng hôn chậm rãi buông xuống, nhuộm đỏ cả bầu trời. Những đám mây trắng bỗng chuyển sang màu hồng cam rực rỡ như được ai đó vẽ bằng cọ vàng khổng lồ.",
+        "hint": "Hay vì: dùng từ gợi tả (buông xuống, nhuộm đỏ), động từ mạnh, hình ảnh so sánh sáng tạo (cọ vàng khổng lồ)."
+      },
+      {
+        "id": "tv08h002",
+        "type": "fill_blank",
+        "question": "Viết tiếp câu tả cảnh: \"Bầu trời đêm đầy sao như...\" — điền hình ảnh so sánh đẹp.",
+        "answer": "tấm thảm nhung đen điểm ngàn hạt bạc",
+        "hint": "Ví dụ hay: \"như tấm thảm nhung đen điểm ngàn hạt bạc\" hoặc \"như ai rắc muôn ngàn viên kim cương\"."
+      },
+      {
+        "id": "tv08h003",
+        "type": "multiple_choice",
+        "question": "Đoạn văn tả cảnh nào mắc lỗi về trình tự miêu tả?",
+        "options": [
+          "Bình minh ló dạng. Cánh đồng còn chìm trong màn sương mờ ảo. Rồi từ từ, tia nắng đầu tiên chiếu xuyên qua, khiến những giọt sương trên lúa long lanh như ngọc.",
+          "Nắng chiều phai dần. Bóng tối dần bao phủ. Sao bắt đầu xuất hiện.",
+          "Mặt trời đã lặn. Trời tối om. Bỗng mặt trời mọc lại. Trời sáng bừng.",
+          "Biển buổi sáng xanh trong. Sóng vỗ nhẹ. Xa xa thuyền chài lướt sóng."
+        ],
+        "answer": "Mặt trời đã lặn. Trời tối om. Bỗng mặt trời mọc lại. Trời sáng bừng.",
+        "hint": "Lỗi trình tự: mặt trời lặn → tối → mặt trời mọc lại trong cùng đoạn là mâu thuẫn, không hợp lý về thời gian."
+      },
+      {
+        "id": "tv08h004",
+        "type": "true_false",
+        "question": "\"Cơn mưa hung hăng xối xả\" là câu dùng phép nhân hóa (hung hăng) kết hợp từ gợi tả (xối xả).",
+        "answer": "true",
+        "hint": "\"Hung hăng\" nhân hóa cơn mưa (gán tính cách người cho cơn mưa); \"xối xả\" là từ gợi tả mức độ mạnh của mưa."
+      },
+      {
+        "id": "tv08h005",
+        "type": "multiple_choice",
+        "question": "Biện pháp tu từ nào được dùng trong câu \"Con sông như dải lụa mềm uốn quanh xóm làng\"?",
+        "options": ["So sánh", "Nhân hóa", "Điệp ngữ", "Ẩn dụ"],
+        "answer": "So sánh",
+        "hint": "\"Con sông như dải lụa mềm\" — dùng \"như\" so sánh sông với dải lụa, gợi hình ảnh mềm mại, uốn lượn."
+      },
+      {
+        "id": "tv08h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp đoạn văn tả cảnh mưa theo trình tự hợp lý",
+        "items": [
+          "Bầu trời bỗng xám xịt, những đám mây đen kéo đến che khuất mặt trời.",
+          "Tiếng sấm ầm ầm vang xa, chớp giật lóe sáng khắp trời.",
+          "Cơn mưa ào ạt đổ xuống, gõ lên mái tôn rào rào như tiếng trống.",
+          "Sau cơn mưa, bầu trời quang đãng, cây cối xanh tươi như vừa được tắm gội sạch sẽ."
+        ],
+        "answer": [
+          "Bầu trời bỗng xám xịt, những đám mây đen kéo đến che khuất mặt trời.",
+          "Tiếng sấm ầm ầm vang xa, chớp giật lóe sáng khắp trời.",
+          "Cơn mưa ào ạt đổ xuống, gõ lên mái tôn rào rào như tiếng trống.",
+          "Sau cơn mưa, bầu trời quang đãng, cây cối xanh tươi như vừa được tắm gội sạch sẽ."
+        ],
+        "hint": "Trước mưa (mây đen) → Sắp mưa (sấm chớp) → Đang mưa (mưa ào ạt) → Sau mưa (quang đãng)."
+      },
+      {
+        "id": "tv08h007",
+        "type": "fill_blank",
+        "question": "Đoạn văn \"Buổi chiều tà, ánh nắng ___ dần. Bóng cây dài ra và đổ nghiêng trên mặt đường.\" Điền từ gợi tả ánh nắng suy yếu.",
+        "answer": "tắt",
+        "hint": "Tắt dần/nhạt dần/phai dần đều phù hợp để gợi tả ánh nắng yếu đi vào buổi chiều tà."
+      },
+      {
+        "id": "tv08h008",
+        "type": "multiple_choice",
+        "question": "Câu văn nào tả cảnh có lỗi về từ dùng sai ngữ cảnh?",
+        "options": [
+          "Mặt trời mọc trên đỉnh núi, chiếu ánh sáng vàng ươm xuống thung lũng.",
+          "Cánh đồng lúa chín vàng ươm trải dài tít tắp như một tấm thảm nhung.",
+          "Con sông im lặng chảy qua làng với tiếng ầm ầm vui vẻ.",
+          "Những chú bướm dập dờn giữa vườn hoa sặc sỡ."
+        ],
+        "answer": "Con sông im lặng chảy qua làng với tiếng ầm ầm vui vẻ.",
+        "hint": "Mâu thuẫn: \"im lặng\" nhưng lại có \"tiếng ầm ầm\" — hai từ gợi tả mâu thuẫn nhau về âm thanh."
+      },
+      {
+        "id": "tv08h009",
+        "type": "true_false",
+        "question": "Trong văn tả cảnh, từ láy thường hiệu quả hơn từ đơn vì tạo âm thanh gợi cảm và hình ảnh rõ nét hơn.",
+        "answer": "true",
+        "hint": "Từ láy (xào xạc, lấp lánh, ầm ầm, vi vu...) vừa gợi hình vừa gợi âm, tạo hiệu ứng cảm xúc mạnh hơn từ đơn."
+      },
+      {
+        "id": "tv08h010",
+        "type": "multiple_choice",
+        "question": "Đoạn văn tả cảnh đêm trăng dưới đây thiếu yếu tố gì để hoàn chỉnh? \"Đêm rằm, trăng tròn vành vạnh treo lơ lửng giữa trời. Ánh trăng bạc tràn ngập khắp nơi.\"",
+        "options": [
+          "Thiếu chi tiết âm thanh và cảm nhận của người tả",
+          "Thiếu màu sắc",
+          "Thiếu tên địa điểm cụ thể",
+          "Đoạn đã hoàn chỉnh, không thiếu gì"
+        ],
+        "answer": "Thiếu chi tiết âm thanh và cảm nhận của người tả",
+        "hint": "Tả cảnh đêm trăng hay cần thêm: tiếng côn trùng, tiếng gió; và cảm xúc (bâng khuâng, yên bình...) để đoạn đầy đủ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "id": "bai03",
+  "title": "Nhân và chia số thập phân",
+  "icon": "✖️",
+  "color": "#6BCB77",
+  "bgColor": "#E0F7E3",
+  "levels": {
+    "easy": [
+      {
+        "id": "b03e001",
+        "type": "fill_blank",
+        "question": "1,5 × 3 = ?",
+        "answer": "4.5",
+        "hint": "1,5 × 3 = (1 × 3) + (0,5 × 3) = 3 + 1,5 = 4,5."
+      },
+      {
+        "id": "b03e002",
+        "type": "fill_blank",
+        "question": "2,4 × 2 = ?",
+        "answer": "4.8",
+        "hint": "2,4 × 2 = 4,8. Nhân như số tự nhiên: 24 × 2 = 48, rồi đặt dấu phẩy: 4,8."
+      },
+      {
+        "id": "b03e003",
+        "type": "multiple_choice",
+        "question": "0,5 × 6 = ?",
+        "options": ["3,0", "3,5", "0,30", "5,6"],
+        "answer": "3,0",
+        "hint": "0,5 × 6 = 3,0. Vì 0,5 = 1/2, nên 0,5 × 6 = 6/2 = 3."
+      },
+      {
+        "id": "b03e004",
+        "type": "fill_blank",
+        "question": "3,6 ÷ 3 = ?",
+        "answer": "1.2",
+        "hint": "3,6 ÷ 3 = 1,2. Chia như số tự nhiên: 36 ÷ 3 = 12, đặt dấu phẩy: 1,2."
+      },
+      {
+        "id": "b03e005",
+        "type": "true_false",
+        "question": "4,2 × 10 = 42",
+        "answer": "true",
+        "hint": "Đúng! Nhân với 10: dịch chuyển dấu phẩy sang phải 1 chữ số. 4,2 × 10 = 42."
+      },
+      {
+        "id": "b03e006",
+        "type": "multiple_choice",
+        "question": "8,4 ÷ 4 = ?",
+        "options": ["2,1", "2,4", "3,1", "2,0"],
+        "answer": "2,1",
+        "hint": "84 ÷ 4 = 21, đặt dấu phẩy: 2,1."
+      },
+      {
+        "id": "b03e007",
+        "type": "fill_blank",
+        "question": "0,7 × 5 = ?",
+        "answer": "3.5",
+        "hint": "0,7 × 5 = 3,5. Hoặc: 7 × 5 = 35, đặt phẩy: 3,5."
+      },
+      {
+        "id": "b03e008",
+        "type": "true_false",
+        "question": "6,3 ÷ 10 = 0,63",
+        "answer": "true",
+        "hint": "Đúng! Chia cho 10: dịch chuyển dấu phẩy sang trái 1 chữ số. 6,3 ÷ 10 = 0,63."
+      },
+      {
+        "id": "b03e009",
+        "type": "multiple_choice",
+        "question": "1,2 × 4 = ?",
+        "options": ["4,8", "5,2", "4,2", "5,8"],
+        "answer": "4,8",
+        "hint": "12 × 4 = 48, đặt dấu phẩy: 4,8."
+      },
+      {
+        "id": "b03e010",
+        "type": "fill_blank",
+        "question": "9,0 ÷ 5 = ?",
+        "answer": "1.8",
+        "hint": "90 ÷ 5 = 18, đặt dấu phẩy: 1,8."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b03m001",
+        "type": "fill_blank",
+        "question": "4,5 ÷ 0,5 = ?",
+        "answer": "9",
+        "hint": "4,5 ÷ 0,5 = 45 ÷ 5 = 9. Nhân cả hai số với 10 để đưa về chia số tự nhiên."
+      },
+      {
+        "id": "b03m002",
+        "type": "fill_blank",
+        "question": "2,3 × 1,4 = ?",
+        "answer": "3.22",
+        "hint": "23 × 14 = 322. Hai thừa số có 1+1=2 chữ số thập phân, nên kết quả: 3,22."
+      },
+      {
+        "id": "b03m003",
+        "type": "multiple_choice",
+        "question": "7,2 ÷ 1,2 = ?",
+        "options": ["6", "0,6", "60", "7"],
+        "answer": "6",
+        "hint": "7,2 ÷ 1,2 = 72 ÷ 12 = 6."
+      },
+      {
+        "id": "b03m004",
+        "type": "fill_blank",
+        "question": "3,6 × 2,5 = ?",
+        "answer": "9.0",
+        "hint": "36 × 25 = 900. Tổng số chữ số thập phân: 1+1=2, nên kết quả: 9,00 = 9,0."
+      },
+      {
+        "id": "b03m005",
+        "type": "true_false",
+        "question": "8,4 ÷ 0,4 = 21",
+        "answer": "true",
+        "hint": "Đúng! 8,4 ÷ 0,4 = 84 ÷ 4 = 21."
+      },
+      {
+        "id": "b03m006",
+        "type": "multiple_choice",
+        "question": "5,6 × 1,5 = ?",
+        "options": ["8,4", "7,4", "8,0", "8,6"],
+        "answer": "8,4",
+        "hint": "56 × 15 = 840. Tổng 2 chữ số thập phân, nên: 8,40 = 8,4."
+      },
+      {
+        "id": "b03m007",
+        "type": "fill_blank",
+        "question": "12,6 ÷ 0,3 = ?",
+        "answer": "42",
+        "hint": "12,6 ÷ 0,3 = 126 ÷ 3 = 42."
+      },
+      {
+        "id": "b03m008",
+        "type": "true_false",
+        "question": "0,25 × 4 = 1,0",
+        "answer": "true",
+        "hint": "Đúng! 0,25 × 4 = 1,00 = 1,0. Vì 0,25 = 1/4, nên 1/4 × 4 = 1."
+      },
+      {
+        "id": "b03m009",
+        "type": "fill_blank",
+        "question": "6,4 ÷ 1,6 = ?",
+        "answer": "4",
+        "hint": "6,4 ÷ 1,6 = 64 ÷ 16 = 4."
+      },
+      {
+        "id": "b03m010",
+        "type": "multiple_choice",
+        "question": "1,5 × 2,4 = ?",
+        "options": ["3,6", "3,4", "4,6", "3,9"],
+        "answer": "3,6",
+        "hint": "15 × 24 = 360. Tổng 2 chữ số thập phân, kết quả: 3,60 = 3,6."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b03h001",
+        "type": "fill_blank",
+        "question": "Một bao gạo nặng 12,5 kg. Hỏi 6 bao gạo nặng bao nhiêu kg?",
+        "answer": "75",
+        "hint": "12,5 × 6 = 75 kg."
+      },
+      {
+        "id": "b03h002",
+        "type": "fill_blank",
+        "question": "Chia đều 14,4 lít nước vào 6 bình. Mỗi bình có bao nhiêu lít?",
+        "answer": "2.4",
+        "hint": "14,4 ÷ 6 = 2,4 lít."
+      },
+      {
+        "id": "b03h003",
+        "type": "multiple_choice",
+        "question": "Một cửa hàng bán 2,5 kg vải mỗi ngày. Hỏi 8 ngày bán được bao nhiêu kg?",
+        "options": ["20 kg", "20,0 kg", "18 kg", "22 kg"],
+        "answer": "20,0 kg",
+        "hint": "2,5 × 8 = 20,0 kg."
+      },
+      {
+        "id": "b03h004",
+        "type": "fill_blank",
+        "question": "Tính: 3,6 × 2,5 ÷ 1,5 = ?",
+        "answer": "6",
+        "hint": "3,6 × 2,5 = 9,0. Rồi 9,0 ÷ 1,5 = 90 ÷ 15 = 6."
+      },
+      {
+        "id": "b03h005",
+        "type": "true_false",
+        "question": "0,8 × 0,8 = 0,64",
+        "answer": "true",
+        "hint": "Đúng! 8 × 8 = 64. Tổng 2 chữ số thập phân, nên: 0,64."
+      },
+      {
+        "id": "b03h006",
+        "type": "fill_blank",
+        "question": "Vải dài 18,9 m được cắt thành các đoạn mỗi đoạn 2,7 m. Cắt được bao nhiêu đoạn?",
+        "answer": "7",
+        "hint": "18,9 ÷ 2,7 = 189 ÷ 27 = 7 đoạn."
+      },
+      {
+        "id": "b03h007",
+        "type": "multiple_choice",
+        "question": "Tìm x: x × 1,5 = 6,0. Vậy x = ?",
+        "options": ["4", "3", "4,5", "9"],
+        "answer": "4",
+        "hint": "x = 6,0 ÷ 1,5 = 60 ÷ 15 = 4."
+      },
+      {
+        "id": "b03h008",
+        "type": "fill_blank",
+        "question": "Một xe ô tô đi được 1,2 km trong 1 phút. Hỏi 45 phút đi được bao nhiêu km?",
+        "answer": "54",
+        "hint": "1,2 × 45 = 54 km."
+      },
+      {
+        "id": "b03h009",
+        "type": "true_false",
+        "question": "Nếu a × 0,1 = 3,5 thì a = 35.",
+        "answer": "true",
+        "hint": "Đúng! a = 3,5 ÷ 0,1 = 35. Chia cho 0,1 = nhân với 10."
+      },
+      {
+        "id": "b03h010",
+        "type": "fill_blank",
+        "question": "Giá một hộp bút là 12,5 nghìn đồng. Mua 4 hộp hết bao nhiêu nghìn đồng?",
+        "answer": "50",
+        "hint": "12,5 × 4 = 50 nghìn đồng."
+      }
+    ]
+  }
+}

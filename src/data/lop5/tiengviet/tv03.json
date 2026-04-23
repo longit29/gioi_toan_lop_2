@@ -1,0 +1,268 @@
+{
+  "id": "tv03",
+  "title": "Từ đồng nghĩa nâng cao",
+  "icon": "🔄",
+  "color": "#00B894",
+  "bgColor": "#D8F5EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv03e001",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với \"xinh đẹp\"?",
+        "options": ["Xấu xí", "Duyên dáng", "Cộc cằn", "Buồn bã"],
+        "answer": "Duyên dáng",
+        "hint": "Duyên dáng = có vẻ đẹp nhẹ nhàng, dịu dàng — đồng nghĩa với xinh đẹp, xinh xắn."
+      },
+      {
+        "id": "tv03e002",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với \"chạy\"?",
+        "options": ["Bước", "Phi", "Ngồi", "Đứng"],
+        "answer": "Phi",
+        "hint": "Phi = chạy nhanh, đặc biệt dùng cho ngựa; cũng có nghĩa là di chuyển rất nhanh."
+      },
+      {
+        "id": "tv03e003",
+        "type": "true_false",
+        "question": "\"Vui\" và \"mừng\" là hai từ đồng nghĩa vì cả hai đều chỉ cảm xúc tích cực.",
+        "answer": "true",
+        "hint": "Vui và mừng đều chỉ cảm xúc tốt, hài lòng, dễ chịu. Tuy nhiên mừng thường gắn với sự kiện cụ thể hơn."
+      },
+      {
+        "id": "tv03e004",
+        "type": "fill_blank",
+        "question": "\"To lớn\" và \"___ đồ\" là hai từ đồng nghĩa chỉ kích thước lớn.",
+        "answer": "khổng",
+        "hint": "Khổng đồ = to lớn, đồ sộ. Đây là từ Hán Việt đồng nghĩa với \"to lớn\"."
+      },
+      {
+        "id": "tv03e005",
+        "type": "multiple_choice",
+        "question": "Từ nào trong nhóm sau KHÔNG đồng nghĩa với \"xem\"?",
+        "options": ["Ngắm", "Nhìn", "Nghe", "Quan sát"],
+        "answer": "Nghe",
+        "hint": "Nghe liên quan đến tai (thính giác), còn xem/ngắm/nhìn/quan sát đều liên quan đến mắt (thị giác)."
+      },
+      {
+        "id": "tv03e006",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với \"buồn\"?",
+        "options": ["Vui vẻ", "Sầu muộn", "Hạnh phúc", "Phấn khởi"],
+        "answer": "Sầu muộn",
+        "hint": "Sầu muộn = buồn, đau lòng, tâm trạng không vui — đồng nghĩa với buồn."
+      },
+      {
+        "id": "tv03e007",
+        "type": "true_false",
+        "question": "\"Nhanh\" và \"chậm\" là hai từ đồng nghĩa.",
+        "answer": "false",
+        "hint": "Nhanh và chậm là hai từ TRÁI nghĩa, không phải đồng nghĩa."
+      },
+      {
+        "id": "tv03e008",
+        "type": "fill_blank",
+        "question": "\"Nhà\" và \"___ cư\" là hai từ đồng nghĩa chỉ nơi ở.",
+        "answer": "nhà",
+        "hint": "Nhà cư = nơi ở, nhà ở. Cả hai đều chỉ nơi con người sinh sống."
+      },
+      {
+        "id": "tv03e009",
+        "type": "multiple_choice",
+        "question": "Từ nào đồng nghĩa với \"thông minh\"?",
+        "options": ["Ngốc nghếch", "Sáng dạ", "Chậm chạp", "Lười biếng"],
+        "answer": "Sáng dạ",
+        "hint": "Sáng dạ = tiếp thu nhanh, thông minh — đây là từ thuần Việt đồng nghĩa với \"thông minh\"."
+      },
+      {
+        "id": "tv03e010",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Con mèo rình con chuột\", từ \"rình\" đồng nghĩa với từ nào?",
+        "options": ["Chạy đến", "Nhảy vào", "Theo dõi bí mật", "Bỏ qua"],
+        "answer": "Theo dõi bí mật",
+        "hint": "Rình = theo dõi bí mật, chú ý chờ đợi để hành động — đồng nghĩa với \"rình rập\", \"theo dõi lén\"."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv03m001",
+        "type": "multiple_choice",
+        "question": "\"Chết\", \"mất\", \"qua đời\" là ba từ đồng nghĩa. Từ nào trang trọng, lịch sự nhất khi nói về người thân?",
+        "options": ["Chết", "Mất", "Qua đời", "Tắt thở"],
+        "answer": "Qua đời",
+        "hint": "Qua đời/từ trần/ra đi mang sắc thái trang trọng, nhẹ nhàng hơn; dùng khi nói về người đáng kính."
+      },
+      {
+        "id": "tv03m002",
+        "type": "multiple_choice",
+        "question": "\"Nhìn\", \"ngắm\", \"nhìn chằm chằm\" — từ nào thể hiện hành động nhìn lâu, tập trung một điểm?",
+        "options": ["Nhìn", "Ngắm", "Nhìn chằm chằm", "Liếc"],
+        "answer": "Nhìn chằm chằm",
+        "hint": "Nhìn chằm chằm = nhìn không rời mắt, tập trung vào một điểm trong thời gian dài."
+      },
+      {
+        "id": "tv03m003",
+        "type": "true_false",
+        "question": "\"Ngắm\" có sắc thái thẫm mỹ hơn \"nhìn\" vì ngắm thường gắn với sự thưởng thức cái đẹp.",
+        "answer": "true",
+        "hint": "Ngắm = nhìn một cách thưởng thức, chú ý đến vẻ đẹp; nhìn chỉ đơn thuần là hành động thị giác."
+      },
+      {
+        "id": "tv03m004",
+        "type": "multiple_choice",
+        "question": "Chọn từ phù hợp nhất: \"Cô giáo ___ bức tranh học sinh vẽ với ánh mắt hài lòng.\" (nhìn / ngắm / nhòm / liếc)",
+        "options": ["Nhìn", "Ngắm", "Nhòm", "Liếc"],
+        "answer": "Ngắm",
+        "hint": "Ngắm phù hợp vì thể hiện sự thưởng thức, đánh giá cái đẹp; nhìn chung chung hơn."
+      },
+      {
+        "id": "tv03m005",
+        "type": "fill_blank",
+        "question": "Điền từ đồng nghĩa phù hợp: \"Ông nội tôi đã ___ năm ngoái.\" — Dùng từ trang trọng hơn \"chết\".",
+        "answer": "mất",
+        "hint": "Mất/qua đời/từ trần đều trang trọng hơn \"chết\". \"Mất\" là từ phổ biến nhất trong văn viết."
+      },
+      {
+        "id": "tv03m006",
+        "type": "multiple_choice",
+        "question": "\"Ăn\", \"xơi\", \"nhồi\" — sắc thái nghĩa của từng từ là?",
+        "options": [
+          "Ăn trung tính; xơi lịch sự/nhẹ nhàng; nhồi mang nghĩa xấu, ăn tham",
+          "Ba từ hoàn toàn giống nhau",
+          "Ăn trang trọng nhất, nhồi thông thường nhất",
+          "Xơi dùng cho người lớn, ăn dùng cho trẻ em"
+        ],
+        "answer": "Ăn trung tính; xơi lịch sự/nhẹ nhàng; nhồi mang nghĩa xấu, ăn tham",
+        "hint": "Xơi mang tính lịch sự, trân trọng; nhồi/ngốn/tọng mang nghĩa tiêu cực, ăn thô tục hoặc tham ăn."
+      },
+      {
+        "id": "tv03m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp các từ đồng nghĩa với \"nhìn\" theo mức độ chú ý tăng dần: nhòm, nhìn, quan sát, ngắm",
+        "items": ["nhòm", "nhìn", "quan sát", "ngắm"],
+        "answer": ["nhòm", "nhìn", "ngắm", "quan sát"],
+        "hint": "Nhòm (lén lút) < nhìn (thông thường) < ngắm (chú ý thưởng thức) < quan sát (chú ý kỹ lưỡng)."
+      },
+      {
+        "id": "tv03m008",
+        "type": "true_false",
+        "question": "\"Tặng\" và \"biếu\" đều có nghĩa là cho, nhưng \"biếu\" thường dùng khi tặng cho người bề trên hoặc đáng kính.",
+        "answer": "true",
+        "hint": "Biếu = tặng cho người trên (cha mẹ, thầy cô, cấp trên); tặng dùng cho bạn bè, người ngang bằng; cho dùng cho người nhỏ hơn."
+      },
+      {
+        "id": "tv03m009",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng từ đồng nghĩa ĐÚNG ngữ cảnh?",
+        "options": [
+          "Em biếu thầy giáo chùm hoa đầu mùa.",
+          "Em biếu bạn thân quyển sách sinh nhật.",
+          "Con biếu em gái tờ giấy.",
+          "Mình biếu cậu cái kẹo này."
+        ],
+        "answer": "Em biếu thầy giáo chùm hoa đầu mùa.",
+        "hint": "Biếu dùng khi tặng người trên/đáng kính (thầy giáo). Tặng bạn bè dùng \"tặng\", cho em nhỏ dùng \"cho\"."
+      },
+      {
+        "id": "tv03m010",
+        "type": "fill_blank",
+        "question": "\"Cha tôi đã ___ bức thư cho tôi trước khi lên đường.\" Điền từ đồng nghĩa với \"để lại\" mang sắc thái tình cảm.",
+        "answer": "để lại",
+        "hint": "\"Để lại\" hoặc \"trao\" đều phù hợp. Trao mang sắc thái tình cảm, trang trọng hơn \"để lại\"."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv03h001",
+        "type": "multiple_choice",
+        "question": "Trong văn bản hành chính, từ nào phù hợp hơn để thay cho \"chết\" trong câu \"Bệnh nhân ___ vào lúc 3 giờ sáng\"?",
+        "options": ["Tắt thở", "Từ trần", "Tiêu vong", "Ra đi mãi mãi"],
+        "answer": "Từ trần",
+        "hint": "Văn bản hành chính, y tế dùng: từ trần/qua đời. Tắt thở dùng trong văn miêu tả; ra đi mãi mãi dùng trong văn cảm xúc."
+      },
+      {
+        "id": "tv03h002",
+        "type": "true_false",
+        "question": "Trong câu thơ \"Mẹ già như chuối ba hương\", từ \"già\" có thể thay bằng \"lão\" mà không mất đi chất thơ.",
+        "answer": "false",
+        "hint": "Lão (Hán Việt) nghe cứng hơn, ít cảm xúc hơn \"già\" (thuần Việt) trong thơ dân gian. Sắc thái văn phong thay đổi rõ."
+      },
+      {
+        "id": "tv03h003",
+        "type": "multiple_choice",
+        "question": "Đoạn văn nào dùng từ đồng nghĩa KHÔNG phù hợp phong cách?",
+        "options": [
+          "Trong buổi lễ truy điệu, mọi người nghiêng mình trước di ảnh người đã từ trần.",
+          "Hôm nay ông ngoại chết rồi, cả nhà buồn lắm.",
+          "Bà cụ đã qua đời trong bình yên, trên tay con cháu.",
+          "Vị anh hùng hi sinh cho Tổ quốc được nhân dân mãi ghi nhớ."
+        ],
+        "answer": "Hôm nay ông ngoại chết rồi, cả nhà buồn lắm.",
+        "hint": "\"Chết rồi\" trong bối cảnh nói về ông ngoại người thân nghe thô, không trang trọng; nên dùng \"mất\" hoặc \"qua đời\"."
+      },
+      {
+        "id": "tv03h004",
+        "type": "fill_blank",
+        "question": "Điền từ có sắc thái trang trọng hơn \"tặng\" trong câu: \"Nhà nước ___ Huân chương Lao động cho các chiến sĩ có thành tích xuất sắc.\"",
+        "answer": "trao",
+        "hint": "Trao/trao tặng/phong tặng dùng trong ngữ cảnh chính thức, nhà nước; trang trọng hơn \"tặng\" thông thường."
+      },
+      {
+        "id": "tv03h005",
+        "type": "multiple_choice",
+        "question": "Nhóm từ nào dưới đây là từ đồng nghĩa của \"nói\" được sắp xếp đúng theo mức độ từ nhẹ nhàng đến mạnh?",
+        "options": [
+          "Thì thầm → nói → hét",
+          "Hét → nói → thì thầm",
+          "Nói → hét → thì thầm",
+          "Thì thầm → hét → nói"
+        ],
+        "answer": "Thì thầm → nói → hét",
+        "hint": "Thì thầm (rất nhỏ) → nói (bình thường) → hét (to, mạnh) — tăng dần về âm lượng và cường độ."
+      },
+      {
+        "id": "tv03h006",
+        "type": "drag_drop",
+        "question": "Ghép mỗi từ với ngữ cảnh phù hợp: từ đồng nghĩa với \"cho\"",
+        "items": ["biếu (bề trên)", "tặng (ngang bằng)", "cho (bề dưới)", "cúng (thần linh)"],
+        "answer": ["biếu (bề trên)", "tặng (ngang bằng)", "cho (bề dưới)", "cúng (thần linh)"],
+        "hint": "Biếu→người trên; tặng→bạn bè/ngang bằng; cho→người dưới/trẻ em; cúng→thần linh, tổ tiên."
+      },
+      {
+        "id": "tv03h007",
+        "type": "multiple_choice",
+        "question": "Chọn từ phù hợp nhất cho câu: \"Nhà thơ ___ tác phẩm của mình để lại cho đời sau.\" (để/trao/hiến/cúng)",
+        "options": ["Để", "Trao", "Hiến", "Cúng"],
+        "answer": "Hiến",
+        "hint": "Hiến = dâng hiến, cho với tất cả tấm lòng, hi sinh hoàn toàn — phù hợp khi nói về cống hiến nghệ thuật."
+      },
+      {
+        "id": "tv03h008",
+        "type": "true_false",
+        "question": "\"Nói\" và \"phán\" đều có nghĩa là phát ra lời nói, nhưng \"phán\" mang sắc thái quyền uy, thường dùng cho người có địa vị cao.",
+        "answer": "true",
+        "hint": "Phán = nói với thái độ phán xét, quyền uy (vua phán, tòa phán); dùng cho người cấp trên hoặc để châm biếm."
+      },
+      {
+        "id": "tv03h009",
+        "type": "fill_blank",
+        "question": "Điền từ đồng nghĩa phù hợp: \"Tiếng chim ___ ríu rít trên cành\" — từ cần điền đồng nghĩa với \"hót\" nhưng nhấn mạnh âm thanh liên tục, vui vẻ.",
+        "answer": "ca",
+        "hint": "Ca/hót/líu lo đều chỉ tiếng chim; \"ca\" nhấn mạnh giai điệu, \"líu lo\" nhấn mạnh âm thanh vui liên tục."
+      },
+      {
+        "id": "tv03h010",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây thay từ đồng nghĩa ĐÚNG phong cách nhất?",
+        "options": [
+          "Bản tường trình ghi: \"Nạn nhân đã từ trần lúc 22 giờ ngày 5 tháng 3.\"",
+          "Bạn Nam nói với mình: \"Ông nội tao đã từ trần hôm qua.\"",
+          "Mẹ kể: \"Cụ kị nhà ta từ trần từ hồi tao còn nhỏ.\"",
+          "Tin nhắn: \"Ông ơi, ông có từ trần không?\""
+        ],
+        "answer": "Bản tường trình ghi: \"Nạn nhân đã từ trần lúc 22 giờ ngày 5 tháng 3.\"",
+        "hint": "Văn bản chính thức (tường trình, báo cáo) dùng \"từ trần\" là phù hợp nhất. Văn nói thân mật dùng \"mất\"."
+      }
+    ]
+  }
+}

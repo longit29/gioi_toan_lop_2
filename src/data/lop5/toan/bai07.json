@@ -1,0 +1,234 @@
+{
+  "id": "bai07",
+  "title": "Hình thang: diện tích",
+  "icon": "🔷",
+  "color": "#A29BFE",
+  "bgColor": "#ECEAFF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b07e001",
+        "type": "multiple_choice",
+        "question": "Hình thang là hình tứ giác có:",
+        "options": ["Đúng một cặp cạnh song song", "Hai cặp cạnh song song", "Bốn cạnh bằng nhau", "Bốn góc vuông"],
+        "answer": "Đúng một cặp cạnh song song",
+        "hint": "Hình thang có đúng một cặp cạnh song song (gọi là hai đáy). Nếu hai cặp song song thì là hình bình hành."
+      },
+      {
+        "id": "b07e002",
+        "type": "true_false",
+        "question": "Hình thang có hai đáy: đáy lớn và đáy nhỏ.",
+        "answer": "true",
+        "hint": "Đúng! Hai cạnh song song của hình thang gọi là đáy: cạnh dài hơn là đáy lớn, cạnh ngắn hơn là đáy nhỏ."
+      },
+      {
+        "id": "b07e003",
+        "type": "multiple_choice",
+        "question": "Công thức tính diện tích hình thang là:",
+        "options": ["S = (a + b) × h ÷ 2", "S = a × b × h", "S = a × h ÷ 2", "S = (a + b + h) ÷ 2"],
+        "answer": "S = (a + b) × h ÷ 2",
+        "hint": "S = (đáy lớn + đáy nhỏ) × chiều cao ÷ 2."
+      },
+      {
+        "id": "b07e004",
+        "type": "fill_blank",
+        "question": "Hình thang đáy lớn 8 cm, đáy nhỏ 4 cm, chiều cao 5 cm. Diện tích là? (cm²)",
+        "answer": "30",
+        "hint": "S = (8 + 4) × 5 ÷ 2 = 12 × 5 ÷ 2 = 60 ÷ 2 = 30 cm²."
+      },
+      {
+        "id": "b07e005",
+        "type": "fill_blank",
+        "question": "Hình thang đáy lớn 10 cm, đáy nhỏ 6 cm, chiều cao 4 cm. Diện tích là? (cm²)",
+        "answer": "32",
+        "hint": "S = (10 + 6) × 4 ÷ 2 = 16 × 4 ÷ 2 = 64 ÷ 2 = 32 cm²."
+      },
+      {
+        "id": "b07e006",
+        "type": "true_false",
+        "question": "Chiều cao của hình thang là đoạn thẳng vuông góc giữa hai đáy.",
+        "answer": "true",
+        "hint": "Đúng! Chiều cao là khoảng cách vuông góc giữa hai đáy song song."
+      },
+      {
+        "id": "b07e007",
+        "type": "multiple_choice",
+        "question": "Hình thang đáy lớn 12, đáy nhỏ 8, chiều cao 6. Diện tích là:",
+        "options": ["60", "120", "96", "30"],
+        "answer": "60",
+        "hint": "S = (12 + 8) × 6 ÷ 2 = 20 × 6 ÷ 2 = 120 ÷ 2 = 60."
+      },
+      {
+        "id": "b07e008",
+        "type": "fill_blank",
+        "question": "Hình thang đáy lớn 6 m, đáy nhỏ 2 m, chiều cao 3 m. Diện tích là? (m²)",
+        "answer": "12",
+        "hint": "S = (6 + 2) × 3 ÷ 2 = 8 × 3 ÷ 2 = 24 ÷ 2 = 12 m²."
+      },
+      {
+        "id": "b07e009",
+        "type": "true_false",
+        "question": "Hình chữ nhật cũng là hình thang đặc biệt.",
+        "answer": "false",
+        "hint": "Sai! Hình chữ nhật có hai cặp cạnh song song, nên là hình bình hành, không phải hình thang (chỉ có một cặp song song)."
+      },
+      {
+        "id": "b07e010",
+        "type": "multiple_choice",
+        "question": "Tính diện tích hình thang có hai đáy 5 dm và 7 dm, chiều cao 4 dm:",
+        "options": ["24 dm²", "12 dm²", "48 dm²", "16 dm²"],
+        "answer": "24 dm²",
+        "hint": "S = (5 + 7) × 4 ÷ 2 = 12 × 4 ÷ 2 = 48 ÷ 2 = 24 dm²."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b07m001",
+        "type": "fill_blank",
+        "question": "Hình thang có diện tích 60 cm², hai đáy 8 cm và 12 cm. Chiều cao là? (cm)",
+        "answer": "6",
+        "hint": "h = 2 × S ÷ (a + b) = 2 × 60 ÷ (8 + 12) = 120 ÷ 20 = 6 cm."
+      },
+      {
+        "id": "b07m002",
+        "type": "fill_blank",
+        "question": "Hình thang đáy lớn 15 m, chiều cao 8 m, diện tích 88 m². Đáy nhỏ là? (m)",
+        "answer": "7",
+        "hint": "a + b = 2×S÷h = 2×88÷8 = 22. b = 22 - 15 = 7 m."
+      },
+      {
+        "id": "b07m003",
+        "type": "multiple_choice",
+        "question": "Hình thang hai đáy 4,5 cm và 5,5 cm, chiều cao 4 cm. Diện tích là:",
+        "options": ["20 cm²", "40 cm²", "10 cm²", "22 cm²"],
+        "answer": "20 cm²",
+        "hint": "S = (4,5 + 5,5) × 4 ÷ 2 = 10 × 4 ÷ 2 = 40 ÷ 2 = 20 cm²."
+      },
+      {
+        "id": "b07m004",
+        "type": "fill_blank",
+        "question": "Hình thang hai đáy 6,4 dm và 3,6 dm, chiều cao 5 dm. Diện tích là? (dm²)",
+        "answer": "25",
+        "hint": "S = (6,4 + 3,6) × 5 ÷ 2 = 10 × 5 ÷ 2 = 50 ÷ 2 = 25 dm²."
+      },
+      {
+        "id": "b07m005",
+        "type": "true_false",
+        "question": "Hình thang đáy lớn 20 m, đáy nhỏ 10 m, chiều cao 8 m có diện tích 120 m².",
+        "answer": "true",
+        "hint": "S = (20 + 10) × 8 ÷ 2 = 30 × 8 ÷ 2 = 240 ÷ 2 = 120 m². Đúng!"
+      },
+      {
+        "id": "b07m006",
+        "type": "fill_blank",
+        "question": "Hình thang vuông đáy lớn 9 cm, đáy nhỏ 5 cm, cạnh vuông góc (chiều cao) 6 cm. Diện tích là? (cm²)",
+        "answer": "42",
+        "hint": "S = (9 + 5) × 6 ÷ 2 = 14 × 6 ÷ 2 = 84 ÷ 2 = 42 cm²."
+      },
+      {
+        "id": "b07m007",
+        "type": "multiple_choice",
+        "question": "Tìm đáy lớn của hình thang có S = 54 m², đáy nhỏ = 6 m, chiều cao = 6 m:",
+        "options": ["12 m", "9 m", "15 m", "18 m"],
+        "answer": "12 m",
+        "hint": "a + b = 2×54÷6 = 18. a = 18 - 6 = 12 m."
+      },
+      {
+        "id": "b07m008",
+        "type": "fill_blank",
+        "question": "Hình thang có đáy lớn gấp 3 lần đáy nhỏ, chiều cao 5 cm, diện tích 40 cm². Đáy nhỏ là? (cm)",
+        "answer": "4",
+        "hint": "Đặt đáy nhỏ = x, đáy lớn = 3x. S = (x+3x)×5÷2=10x=40. x=4 cm."
+      },
+      {
+        "id": "b07m009",
+        "type": "true_false",
+        "question": "Hai hình thang cùng đáy lớn, đáy nhỏ nhưng chiều cao khác nhau thì diện tích khác nhau.",
+        "answer": "true",
+        "hint": "Đúng! Diện tích phụ thuộc chiều cao: S = (a+b)×h÷2. Chiều cao khác nhau thì diện tích khác nhau."
+      },
+      {
+        "id": "b07m010",
+        "type": "multiple_choice",
+        "question": "Hình thang hai đáy 8 m và 12 m, chiều cao 7 m. Diện tích là:",
+        "options": ["70 m²", "140 m²", "56 m²", "84 m²"],
+        "answer": "70 m²",
+        "hint": "S = (8 + 12) × 7 ÷ 2 = 20 × 7 ÷ 2 = 140 ÷ 2 = 70 m²."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b07h001",
+        "type": "fill_blank",
+        "question": "Mảnh đất hình thang đáy lớn 40 m, đáy nhỏ 25 m, chiều cao 18 m. Diện tích là? (m²)",
+        "answer": "585",
+        "hint": "S = (40 + 25) × 18 ÷ 2 = 65 × 18 ÷ 2 = 1170 ÷ 2 = 585 m²."
+      },
+      {
+        "id": "b07h002",
+        "type": "fill_blank",
+        "question": "Hình thang ABCD có đáy AB = 16 cm, CD = 8 cm. Chiều cao gấp đôi đáy nhỏ. Diện tích là? (cm²)",
+        "answer": "192",
+        "hint": "Chiều cao h = 2 × 8 = 16 cm. S = (16 + 8) × 16 ÷ 2 = 24 × 16 ÷ 2 = 384 ÷ 2 = 192 cm²."
+      },
+      {
+        "id": "b07h003",
+        "type": "multiple_choice",
+        "question": "Hình thang và tam giác cùng đáy 10 m và chiều cao 6 m. Đáy nhỏ hình thang = 6 m. Hiệu diện tích là:",
+        "options": ["18 m²", "15 m²", "48 m²", "30 m²"],
+        "answer": "18 m²",
+        "hint": "S thang = (10+6)×6÷2 = 48 m². S tam giác = 10×6÷2 = 30 m². Hiệu = 48-30 = 18 m²."
+      },
+      {
+        "id": "b07h004",
+        "type": "fill_blank",
+        "question": "Hai hình thang ghép thành hình bình hành đáy 14 cm, chiều cao 5 cm. Mỗi hình thang có đáy nhỏ 6 cm. Diện tích mỗi hình thang là? (cm²)",
+        "answer": "50",
+        "hint": "Đáy lớn = 14, đáy nhỏ = 6. S = (14+6)×5÷2 = 20×5÷2 = 50 cm²."
+      },
+      {
+        "id": "b07h005",
+        "type": "true_false",
+        "question": "Hình thang đáy lớn 24 cm, đáy nhỏ 12 cm, chiều cao 10 cm có diện tích 180 cm².",
+        "answer": "true",
+        "hint": "S = (24+12)×10÷2 = 36×10÷2 = 360÷2 = 180 cm². Đúng!"
+      },
+      {
+        "id": "b07h006",
+        "type": "fill_blank",
+        "question": "Bể chứa nước mặt cắt hình thang: đáy lớn 3 m, đáy nhỏ 2 m, chiều cao 1,5 m. Diện tích mặt cắt là? (m²)",
+        "answer": "3.75",
+        "hint": "S = (3 + 2) × 1,5 ÷ 2 = 5 × 1,5 ÷ 2 = 7,5 ÷ 2 = 3,75 m²."
+      },
+      {
+        "id": "b07h007",
+        "type": "multiple_choice",
+        "question": "Hình thang có đáy nhỏ = 1/2 đáy lớn, chiều cao = đáy nhỏ = 8 cm. Diện tích là:",
+        "options": ["96 cm²", "48 cm²", "192 cm²", "64 cm²"],
+        "answer": "96 cm²",
+        "hint": "Đáy nhỏ = 8 cm, đáy lớn = 16 cm, chiều cao = 8 cm. S = (16+8)×8÷2 = 24×8÷2 = 96 cm²."
+      },
+      {
+        "id": "b07h008",
+        "type": "fill_blank",
+        "question": "Diện tích hình thang bằng diện tích hình vuông cạnh 9 cm. Hai đáy là 12 cm và 6 cm. Chiều cao là? (cm)",
+        "answer": "9",
+        "hint": "S vuông = 81 cm². Từ hình thang: h = 2×81÷(12+6) = 162÷18 = 9 cm."
+      },
+      {
+        "id": "b07h009",
+        "type": "true_false",
+        "question": "Hình thang cân là hình thang có hai cạnh bên bằng nhau.",
+        "answer": "true",
+        "hint": "Đúng! Hình thang cân có hai cạnh bên bằng nhau (không song song với nhau)."
+      },
+      {
+        "id": "b07h010",
+        "type": "fill_blank",
+        "question": "Cánh đồng hình thang: đáy lớn 120 m, đáy nhỏ 80 m, chiều cao 60 m. Diện tích là? (m²)",
+        "answer": "6000",
+        "hint": "S = (120 + 80) × 60 ÷ 2 = 200 × 60 ÷ 2 = 12000 ÷ 2 = 6000 m²."
+      }
+    ]
+  }
+}

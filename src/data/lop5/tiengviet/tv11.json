@@ -1,0 +1,310 @@
+{
+  "id": "tv11",
+  "title": "Văn bản thông tin nâng cao",
+  "icon": "📰",
+  "color": "#FF7675",
+  "bgColor": "#FFE8E8",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv11e001",
+        "type": "multiple_choice",
+        "question": "Văn bản thông tin có mục đích chính là:",
+        "options": ["Kể chuyện hấp dẫn", "Miêu tả cảnh đẹp", "Cung cấp thông tin, kiến thức về sự vật, hiện tượng", "Bày tỏ cảm xúc"],
+        "answer": "Cung cấp thông tin, kiến thức về sự vật, hiện tượng",
+        "hint": "Văn bản thông tin: báo cáo, bài khoa học, thông báo... nhằm truyền đạt kiến thức"
+      },
+      {
+        "id": "tv11e002",
+        "type": "true_false",
+        "question": "Văn bản thông tin thường dùng ngôn ngữ chính xác, rõ ràng, ít dùng ngôn ngữ hình ảnh.",
+        "answer": "true",
+        "hint": "Khác với văn học nghệ thuật, văn bản thông tin ưu tiên sự chính xác, dễ hiểu"
+      },
+      {
+        "id": "tv11e003",
+        "type": "multiple_choice",
+        "question": "Loại văn bản nào là văn bản thông tin?",
+        "options": ["Truyện cổ tích", "Bài thơ về mùa xuân", "Bài báo khoa học về hệ mặt trời", "Đoạn văn miêu tả bà nội"],
+        "answer": "Bài báo khoa học về hệ mặt trời",
+        "hint": "Bài báo khoa học cung cấp kiến thức, thông tin thực tế"
+      },
+      {
+        "id": "tv11e004",
+        "type": "fill_blank",
+        "question": "Đọc văn bản thông tin, cần tìm ý _____ trong mỗi đoạn.",
+        "answer": "chính",
+        "hint": "Mỗi đoạn có một ý chính (main idea) — các câu còn lại bổ sung cho ý chính"
+      },
+      {
+        "id": "tv11e005",
+        "type": "true_false",
+        "question": "Tiêu đề của văn bản thông tin thường cho biết nội dung chính.",
+        "answer": "true",
+        "hint": "Tiêu đề = tên bài — thường tóm tắt chủ đề hoặc ý chính"
+      },
+      {
+        "id": "tv11e006",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Nước chiếm 71% bề mặt Trái Đất. Trong đó, 97% là nước mặn trong các đại dương, chỉ 3% là nước ngọt.' Thông tin quan trọng nhất là:",
+        "options": [
+          "Nước chiếm 71% bề mặt Trái Đất",
+          "97% là nước mặn",
+          "Nước ngọt rất ít, chỉ chiếm 3% trong khi nước mặn chiếm 97%",
+          "Đại dương có nhiều nước"
+        ],
+        "answer": "Nước ngọt rất ít, chỉ chiếm 3% trong khi nước mặn chiếm 97%",
+        "hint": "Thông tin quan trọng nhất: sự hiếm hoi của nước ngọt — đây là điều cần lưu ý nhất"
+      },
+      {
+        "id": "tv11e007",
+        "type": "multiple_choice",
+        "question": "Trong văn bản thông tin, số liệu và con số dùng để:",
+        "options": ["Làm câu văn dài hơn", "Tăng tính chính xác và thuyết phục", "Trang trí văn bản", "Thể hiện cảm xúc"],
+        "answer": "Tăng tính chính xác và thuyết phục",
+        "hint": "Số liệu cụ thể giúp người đọc tin tưởng vào thông tin hơn"
+      },
+      {
+        "id": "tv11e008",
+        "type": "true_false",
+        "question": "Văn bản thông tin thường có phần 'tóm tắt' hoặc 'kết luận' ở cuối.",
+        "answer": "true",
+        "hint": "Phần kết tóm lại ý chính, giúp người đọc nhớ thông tin quan trọng"
+      },
+      {
+        "id": "tv11e009",
+        "type": "fill_blank",
+        "question": "Từ ngữ chuyên ngành trong văn bản khoa học thường được _____ ngay sau đó.",
+        "answer": "giải thích",
+        "hint": "Ví dụ: 'Quang hợp (quá trình cây tạo ra thức ăn từ ánh sáng và CO₂) rất quan trọng'"
+      },
+      {
+        "id": "tv11e010",
+        "type": "multiple_choice",
+        "question": "Khi đọc một bài báo thông tin, nên đọc theo thứ tự nào để hiểu nhanh nhất?",
+        "options": [
+          "Đọc từ dưới lên",
+          "Đọc ngẫu nhiên",
+          "Đọc tiêu đề → đề mục → đoạn đầu mỗi phần → chi tiết cần thiết",
+          "Chỉ đọc phần cuối"
+        ],
+        "answer": "Đọc tiêu đề → đề mục → đoạn đầu mỗi phần → chi tiết cần thiết",
+        "hint": "Đọc từ tổng quát (tiêu đề) đến chi tiết — giúp nắm cấu trúc trước khi đọc sâu"
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv11m001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Ong mật sống thành đàn, mỗi đàn có một ong chúa, hàng nghìn ong thợ và vài trăm ong đực. Ong thợ làm mọi việc: xây tổ, kiếm mật, chăm sóc ấu trùng.' Ý chính của đoạn là:",
+        "options": [
+          "Ong chúa là con ong quan trọng nhất",
+          "Ong mật sống thành đàn có tổ chức",
+          "Ong thợ rất chăm chỉ",
+          "Đàn ong có nhiều loại ong"
+        ],
+        "answer": "Ong mật sống thành đàn có tổ chức",
+        "hint": "Ý chính = khái quát toàn đoạn: cách ong sống (thành đàn, có tổ chức)"
+      },
+      {
+        "id": "tv11m002",
+        "type": "true_false",
+        "question": "Trong văn bản thông tin, từ 'tuy nhiên', 'nhưng' thường báo hiệu thông tin bổ sung hoặc đối lập.",
+        "answer": "true",
+        "hint": "Từ nối chỉ tương phản giúp nhận ra cấu trúc của thông tin"
+      },
+      {
+        "id": "tv11m003",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Mặt Trăng không tự phát sáng. Ánh sáng của Mặt Trăng thực chất là ánh sáng Mặt Trời phản chiếu lại.' Thông tin NÀO phủ nhận quan niệm sai lầm phổ biến?",
+        "options": [
+          "Mặt Trăng không tự phát sáng",
+          "Ánh sáng Mặt Trời phản chiếu",
+          "Cả hai thông tin đều mới",
+          "Không có thông tin nào phủ nhận quan niệm sai"
+        ],
+        "answer": "Mặt Trăng không tự phát sáng",
+        "hint": "Nhiều người nghĩ Mặt Trăng tự phát sáng — câu đầu phủ nhận quan niệm sai đó"
+      },
+      {
+        "id": "tv11m004",
+        "type": "fill_blank",
+        "question": "Trong văn bản thông tin, đề mục (heading) giúp người đọc biết _____ của từng phần.",
+        "answer": "nội dung",
+        "hint": "Đề mục = tên mục — tóm tắt nội dung phần đó"
+      },
+      {
+        "id": "tv11m005",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Rừng cung cấp oxy, điều hòa khí hậu, ngăn lũ lụt và là nhà của hàng triệu loài động vật. Tuy nhiên, mỗi năm hàng triệu ha rừng bị chặt phá.' Từ 'Tuy nhiên' dùng để:",
+        "options": [
+          "Thêm thông tin tương tự",
+          "Giải thích nguyên nhân",
+          "Đưa ra thông tin đối lập, tương phản",
+          "Tóm tắt ý chính"
+        ],
+        "answer": "Đưa ra thông tin đối lập, tương phản",
+        "hint": "'Tuy nhiên' = đối lập: rừng quan trọng → nhưng đang bị phá"
+      },
+      {
+        "id": "tv11m006",
+        "type": "true_false",
+        "question": "Văn bản thông tin không cần có kết luận vì chỉ cần cung cấp thông tin là đủ.",
+        "answer": "false",
+        "hint": "Kết luận tóm tắt ý chính, giúp người đọc nhớ và hiểu ý nghĩa của thông tin"
+      },
+      {
+        "id": "tv11m007",
+        "type": "drag_drop",
+        "question": "Sắp xếp cấu trúc bài báo thông tin theo thứ tự đúng:",
+        "items": ["Phần thân: chi tiết, số liệu, dẫn chứng", "Tiêu đề: tóm tắt chủ đề", "Phần kết: tóm tắt và ý nghĩa"],
+        "answer": ["Tiêu đề: tóm tắt chủ đề", "Phần thân: chi tiết, số liệu, dẫn chứng", "Phần kết: tóm tắt và ý nghĩa"],
+        "hint": "Tiêu đề → Thân bài (chi tiết) → Kết (tóm tắt)"
+      },
+      {
+        "id": "tv11m008",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Trẻ em Việt Nam dành trung bình 4 giờ/ngày xem màn hình (điện thoại, TV, máy tính). Chuyên gia khuyến nghị không quá 2 giờ/ngày.' Thông tin quan trọng nhất rút ra là:",
+        "options": [
+          "Trẻ em xem 4 giờ mỗi ngày",
+          "Chuyên gia đưa ra khuyến nghị",
+          "Thực tế vượt gấp đôi so với khuyến nghị của chuyên gia",
+          "Màn hình gồm điện thoại, TV, máy tính"
+        ],
+        "answer": "Thực tế vượt gấp đôi so với khuyến nghị của chuyên gia",
+        "hint": "So sánh 4 giờ (thực tế) và 2 giờ (khuyến nghị) → vượt gấp đôi — đây là điều đáng lo ngại"
+      },
+      {
+        "id": "tv11m009",
+        "type": "fill_blank",
+        "question": "Từ 'Do đó' trong văn bản thông tin thường báo hiệu phần _____ hoặc kết luận.",
+        "answer": "hệ quả",
+        "hint": "'Do đó' = vì vậy — báo hiệu kết quả, hệ quả của thông tin trước đó"
+      },
+      {
+        "id": "tv11m010",
+        "type": "multiple_choice",
+        "question": "Bảng biểu trong văn bản thông tin có tác dụng:",
+        "options": [
+          "Trang trí bài viết",
+          "Trình bày thông tin so sánh một cách rõ ràng, dễ nhìn",
+          "Làm bài dài hơn",
+          "Thể hiện cảm xúc của tác giả"
+        ],
+        "answer": "Trình bày thông tin so sánh một cách rõ ràng, dễ nhìn",
+        "hint": "Bảng biểu, sơ đồ giúp so sánh nhiều đối tượng cùng lúc, dễ hiểu hơn văn xuôi"
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv11h001",
+        "type": "multiple_choice",
+        "question": "Đọc đoạn: 'Năm 2023, Việt Nam có 77,93 triệu người dùng internet, chiếm 79% dân số. Tuy nhiên, tốc độ đường truyền trung bình chỉ đạt 84.7 Mbps, thấp hơn mức trung bình thế giới 113 Mbps.' Kết luận phù hợp nhất là:",
+        "options": [
+          "Việt Nam có nhiều người dùng internet",
+          "Tốc độ internet Việt Nam rất chậm",
+          "Việt Nam có tỷ lệ dùng internet cao nhưng tốc độ còn hạn chế so với thế giới",
+          "Mức trung bình thế giới là 113 Mbps"
+        ],
+        "answer": "Việt Nam có tỷ lệ dùng internet cao nhưng tốc độ còn hạn chế so với thế giới",
+        "hint": "Kết luận tốt tổng hợp CẢ HAI thông tin (tỷ lệ cao + tốc độ thấp)"
+      },
+      {
+        "id": "tv11h002",
+        "type": "true_false",
+        "question": "Trong văn bản thông tin, tác giả có thể bày tỏ quan điểm cá nhân.",
+        "answer": "true",
+        "hint": "Văn bản thông tin khách quan nhưng vẫn có thể có nhận định của tác giả ở phần kết"
+      },
+      {
+        "id": "tv11h003",
+        "type": "fill_blank",
+        "question": "Kỹ năng đọc hiểu văn bản thông tin quan trọng nhất là phân biệt thông tin _____ và thông tin chi tiết.",
+        "answer": "chính",
+        "hint": "Thông tin chính (main idea) vs thông tin phụ (details) — cần xác định được điều gì quan trọng nhất"
+      },
+      {
+        "id": "tv11h004",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Mỗi năm, đại dương hấp thụ khoảng 30% lượng CO₂ con người thải ra. Điều này làm nước biển ngày càng axit hóa, ảnh hưởng đến san hô và sinh vật biển.' Thông tin ngầm ý là:",
+        "options": [
+          "Đại dương rất quan trọng",
+          "CO₂ làm ô nhiễm đại dương",
+          "Hoạt động con người gián tiếp gây hại cho sinh vật biển qua chuỗi CO₂ → axit hóa",
+          "San hô đang bị chết"
+        ],
+        "answer": "Hoạt động con người gián tiếp gây hại cho sinh vật biển qua chuỗi CO₂ → axit hóa",
+        "hint": "Chuỗi nguyên nhân-hệ quả: con người thải CO₂ → đại dương hấp thụ → axit hóa → hại sinh vật"
+      },
+      {
+        "id": "tv11h005",
+        "type": "multiple_choice",
+        "question": "Văn bản thông tin có độ tin cậy cao hơn khi:",
+        "options": [
+          "Được viết bằng ngôn ngữ khó hiểu",
+          "Có nhiều hình ảnh đẹp",
+          "Trích dẫn nguồn uy tín, có số liệu cụ thể và ngày cập nhật",
+          "Văn bản rất dài"
+        ],
+        "answer": "Trích dẫn nguồn uy tín, có số liệu cụ thể và ngày cập nhật",
+        "hint": "Nguồn uy tín + số liệu + thời gian cập nhật = các dấu hiệu thông tin đáng tin"
+      },
+      {
+        "id": "tv11h006",
+        "type": "true_false",
+        "question": "Khi đọc văn bản thông tin, nên đặt câu hỏi 'Điều này có nghĩa gì với mình?' để đọc hiểu sâu hơn.",
+        "answer": "true",
+        "hint": "Đọc tích cực = liên hệ thông tin với kiến thức, kinh nghiệm của bản thân"
+      },
+      {
+        "id": "tv11h007",
+        "type": "fill_blank",
+        "question": "Khi văn bản trình bày 'nguyên nhân → kết quả', từ nối thường dùng là 'vì vậy', '_____', 'do đó'.",
+        "answer": "vì thế",
+        "hint": "'Vì vậy', 'vì thế', 'do đó' đều chỉ quan hệ nguyên nhân-kết quả"
+      },
+      {
+        "id": "tv11h008",
+        "type": "multiple_choice",
+        "question": "Đọc: 'Năm 1969, con người lần đầu đặt chân lên Mặt Trăng. Sứ mệnh Apollo 11 đã mang về 382kg đất đá từ Mặt Trăng để nghiên cứu.' Câu hỏi nào KHÔNG thể trả lời từ đoạn này?",
+        "options": [
+          "Khi nào con người đầu tiên lên Mặt Trăng?",
+          "Tên sứ mệnh là gì?",
+          "Bao nhiêu kg đất đá được mang về?",
+          "Mặt Trăng cách Trái Đất bao xa?"
+        ],
+        "answer": "Mặt Trăng cách Trái Đất bao xa?",
+        "hint": "Đoạn văn không đề cập đến khoảng cách Mặt Trăng - Trái Đất"
+      },
+      {
+        "id": "tv11h009",
+        "type": "multiple_choice",
+        "question": "Kỹ năng quan trọng khi đọc nhiều văn bản về cùng một chủ đề là:",
+        "options": [
+          "Chỉ đọc một văn bản đủ rồi",
+          "So sánh và đối chiếu thông tin từ các nguồn khác nhau",
+          "Tin vào văn bản nào viết đầu tiên",
+          "Chọn văn bản có nhiều hình ảnh nhất"
+        ],
+        "answer": "So sánh và đối chiếu thông tin từ các nguồn khác nhau",
+        "hint": "Đọc nhiều nguồn giúp kiểm chứng thông tin, tránh tin vào thông tin sai"
+      },
+      {
+        "id": "tv11h010",
+        "type": "drag_drop",
+        "question": "Sắp xếp các bước đọc hiểu văn bản thông tin theo thứ tự hiệu quả:",
+        "items": [
+          "Đọc kỹ, tìm ý chính và chi tiết hỗ trợ",
+          "Đọc tiêu đề và xem lướt cấu trúc",
+          "Đặt câu hỏi: văn bản này nói về điều gì?"
+        ],
+        "answer": [
+          "Đặt câu hỏi: văn bản này nói về điều gì?",
+          "Đọc tiêu đề và xem lướt cấu trúc",
+          "Đọc kỹ, tìm ý chính và chi tiết hỗ trợ"
+        ],
+        "hint": "Đặt câu hỏi trước → Xem lướt tổng quan → Đọc kỹ chi tiết"
+      }
+    ]
+  }
+}

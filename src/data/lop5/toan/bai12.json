@@ -1,0 +1,237 @@
+{
+  "id": "bai12",
+  "title": "Xác suất đơn giản",
+  "icon": "🎰",
+  "color": "#6C5CE7",
+  "bgColor": "#EDE9FF",
+  "levels": {
+    "easy": [
+      {
+        "id": "b12e001",
+        "type": "multiple_choice",
+        "question": "Sự kiện nào chắc chắn xảy ra?",
+        "options": ["Mặt trời mọc ở hướng Đông", "Ngày mai trời mưa", "Tung đồng xu được mặt sấp", "Học sinh đạt 10 điểm"],
+        "answer": "Mặt trời mọc ở hướng Đông",
+        "hint": "Sự kiện chắc chắn là sự kiện LUÔN xảy ra. Mặt trời luôn mọc ở hướng Đông."
+      },
+      {
+        "id": "b12e002",
+        "type": "multiple_choice",
+        "question": "Sự kiện nào không thể xảy ra?",
+        "options": ["Con người sống mãi không chết", "Tung xúc xắc được số 6", "Trời mưa vào mùa hè", "Lớp có học sinh giỏi"],
+        "answer": "Con người sống mãi không chết",
+        "hint": "Sự kiện không thể xảy ra là điều KHÔNG BAO GIỜ xảy ra. Con người không thể sống mãi."
+      },
+      {
+        "id": "b12e003",
+        "type": "true_false",
+        "question": "Sự kiện 'tung đồng xu được mặt ngửa' là sự kiện có thể xảy ra.",
+        "answer": "true",
+        "hint": "Đúng! Tung đồng xu có thể ra mặt ngửa hoặc mặt sấp, nên đây là sự kiện có thể xảy ra."
+      },
+      {
+        "id": "b12e004",
+        "type": "fill_blank",
+        "question": "Ba loại sự kiện trong xác suất là: chắc chắn, không thể xảy ra và ___.",
+        "answer": "có thể xảy ra",
+        "hint": "Ba loại: (1) Chắc chắn xảy ra, (2) Không thể xảy ra, (3) Có thể xảy ra."
+      },
+      {
+        "id": "b12e005",
+        "type": "multiple_choice",
+        "question": "Trong túi có 5 quả bóng đỏ. Rút ngẫu nhiên 1 quả. Sự kiện 'rút được bóng đỏ' là:",
+        "options": ["Chắc chắn xảy ra", "Không thể xảy ra", "Có thể xảy ra", "Không xác định"],
+        "answer": "Chắc chắn xảy ra",
+        "hint": "Túi chỉ có bóng đỏ, nên chắc chắn rút được bóng đỏ."
+      },
+      {
+        "id": "b12e006",
+        "type": "true_false",
+        "question": "Sự kiện 'tháng 2 có 30 ngày' là sự kiện không thể xảy ra.",
+        "answer": "true",
+        "hint": "Đúng! Tháng 2 chỉ có 28 hoặc 29 ngày (năm nhuận), không bao giờ có 30 ngày."
+      },
+      {
+        "id": "b12e007",
+        "type": "multiple_choice",
+        "question": "Sự kiện 'ngày mai trời mưa' thuộc loại nào?",
+        "options": ["Có thể xảy ra", "Chắc chắn xảy ra", "Không thể xảy ra", "Luôn xảy ra"],
+        "answer": "Có thể xảy ra",
+        "hint": "Ngày mai có thể mưa hoặc không mưa - đây là sự kiện có thể xảy ra."
+      },
+      {
+        "id": "b12e008",
+        "type": "fill_blank",
+        "question": "Trong túi chỉ có bi xanh. Rút ra 1 viên bi. Sự kiện 'rút được bi đỏ' là loại sự kiện gì?",
+        "answer": "không thể xảy ra",
+        "hint": "Túi chỉ có bi xanh, không có bi đỏ, nên việc rút được bi đỏ là sự kiện không thể xảy ra."
+      },
+      {
+        "id": "b12e009",
+        "type": "true_false",
+        "question": "Tung xúc xắc (6 mặt từ 1-6), sự kiện 'ra số nhỏ hơn 7' là sự kiện chắc chắn.",
+        "answer": "true",
+        "hint": "Đúng! Xúc xắc chỉ có các mặt 1, 2, 3, 4, 5, 6 - tất cả đều nhỏ hơn 7."
+      },
+      {
+        "id": "b12e010",
+        "type": "multiple_choice",
+        "question": "Sự kiện 'tung xúc xắc ra số 7' là:",
+        "options": ["Không thể xảy ra", "Chắc chắn xảy ra", "Có thể xảy ra", "Có xác suất 1/7"],
+        "answer": "Không thể xảy ra",
+        "hint": "Xúc xắc chỉ có 6 mặt (1-6), không có mặt số 7, nên không thể ra số 7."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b12m001",
+        "type": "multiple_choice",
+        "question": "Túi có 3 bi đỏ và 3 bi xanh. Khả năng rút được bi đỏ so với bi xanh:",
+        "options": ["Bằng nhau", "Đỏ nhiều hơn", "Xanh nhiều hơn", "Không so sánh được"],
+        "answer": "Bằng nhau",
+        "hint": "3 bi đỏ và 3 bi xanh, số lượng bằng nhau nên khả năng bằng nhau."
+      },
+      {
+        "id": "b12m002",
+        "type": "multiple_choice",
+        "question": "Hộp có 2 bi đỏ, 5 bi xanh, 3 bi vàng. Màu nào có khả năng rút được cao nhất?",
+        "options": ["Xanh", "Đỏ", "Vàng", "Bằng nhau"],
+        "answer": "Xanh",
+        "hint": "Xanh có 5 viên (nhiều nhất trong 10), nên khả năng rút được xanh cao nhất."
+      },
+      {
+        "id": "b12m003",
+        "type": "true_false",
+        "question": "Khi tung đồng xu cân đối, mặt ngửa và mặt sấp có khả năng xuất hiện bằng nhau.",
+        "answer": "true",
+        "hint": "Đúng! Đồng xu cân đối có 2 mặt nên mỗi mặt có 1/2 cơ hội xuất hiện."
+      },
+      {
+        "id": "b12m004",
+        "type": "fill_blank",
+        "question": "Tung xúc xắc 1 lần. Có mấy kết quả có thể xảy ra?",
+        "answer": "6",
+        "hint": "Xúc xắc có 6 mặt: 1, 2, 3, 4, 5, 6. Có 6 kết quả có thể."
+      },
+      {
+        "id": "b12m005",
+        "type": "multiple_choice",
+        "question": "Tung xúc xắc. Sự kiện 'ra số chẵn' có bao nhiêu kết quả thuận lợi?",
+        "options": ["3", "2", "4", "1"],
+        "answer": "3",
+        "hint": "Số chẵn trên xúc xắc: 2, 4, 6 - có 3 kết quả thuận lợi."
+      },
+      {
+        "id": "b12m006",
+        "type": "fill_blank",
+        "question": "Hộp có 1 thẻ ghi số 1, 1 thẻ số 2, 1 thẻ số 3. Xác suất rút được thẻ số 2 là (viết dạng phân số)?",
+        "answer": "1/3",
+        "hint": "Có 3 thẻ, 1 thẻ ghi số 2. Xác suất = 1/3."
+      },
+      {
+        "id": "b12m007",
+        "type": "true_false",
+        "question": "Trong túi có 4 bi đỏ và 2 bi xanh. Rút ngẫu nhiên 1 bi, khả năng rút được đỏ cao hơn xanh.",
+        "answer": "true",
+        "hint": "Đúng! 4 bi đỏ > 2 bi xanh, nên khả năng rút đỏ cao hơn."
+      },
+      {
+        "id": "b12m008",
+        "type": "multiple_choice",
+        "question": "Tung đồng xu 2 lần. Sự kiện 'cả 2 lần đều ngửa' là:",
+        "options": ["Có thể xảy ra", "Không thể xảy ra", "Chắc chắn xảy ra", "Không xác định"],
+        "answer": "Có thể xảy ra",
+        "hint": "Mỗi lần tung có thể ngửa, nên 2 lần đều ngửa là có thể xảy ra."
+      },
+      {
+        "id": "b12m009",
+        "type": "fill_blank",
+        "question": "Thẻ số từ 1 đến 10. Rút ngẫu nhiên 1 thẻ. Xác suất rút được số chia hết cho 5 là (phân số)?",
+        "answer": "1/5",
+        "hint": "Số chia hết cho 5 trong 1-10: 5 và 10, có 2 thẻ. Xác suất = 2/10 = 1/5."
+      },
+      {
+        "id": "b12m010",
+        "type": "true_false",
+        "question": "Xác suất của sự kiện chắc chắn bằng 1.",
+        "answer": "true",
+        "hint": "Đúng! Sự kiện chắc chắn luôn xảy ra, xác suất = 1. Sự kiện không thể xảy ra có xác suất = 0."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b12h001",
+        "type": "fill_blank",
+        "question": "Hộp có 4 bi đỏ, 3 bi xanh, 3 bi vàng. Xác suất rút được bi đỏ là (phân số tối giản)?",
+        "answer": "2/5",
+        "hint": "Tổng 10 bi. 4 đỏ. P = 4/10 = 2/5."
+      },
+      {
+        "id": "b12h002",
+        "type": "multiple_choice",
+        "question": "Tung xúc xắc. Xác suất ra số lẻ là:",
+        "options": ["1/2", "1/3", "2/3", "1/6"],
+        "answer": "1/2",
+        "hint": "Số lẻ: 1, 3, 5 - có 3 kết quả. Tổng 6 kết quả. P = 3/6 = 1/2."
+      },
+      {
+        "id": "b12h003",
+        "type": "fill_blank",
+        "question": "Tung 1 xúc xắc. Xác suất ra số lớn hơn 4 là (phân số tối giản)?",
+        "answer": "1/3",
+        "hint": "Số lớn hơn 4: 5 và 6 - có 2 kết quả. P = 2/6 = 1/3."
+      },
+      {
+        "id": "b12h004",
+        "type": "true_false",
+        "question": "Khi rút ngẫu nhiên 1 thẻ từ tập 1-20, xác suất rút được số chẵn là 1/2.",
+        "answer": "true",
+        "hint": "Số chẵn từ 1-20: 2,4,6,8,10,12,14,16,18,20 - có 10 số. P = 10/20 = 1/2. Đúng!"
+      },
+      {
+        "id": "b12h005",
+        "type": "fill_blank",
+        "question": "Hộp có 6 bi trắng và 4 bi đen. Muốn xác suất rút được trắng là 3/5 thì số bi trắng là bao nhiêu? (kiểm tra: 6/(6+4) = ?)",
+        "answer": "3/5",
+        "hint": "6/(6+4) = 6/10 = 3/5. Vậy xác suất đúng là 3/5."
+      },
+      {
+        "id": "b12h006",
+        "type": "multiple_choice",
+        "question": "Tung 2 đồng xu. Có bao nhiêu kết quả có thể?",
+        "options": ["4", "2", "3", "6"],
+        "answer": "4",
+        "hint": "Các kết quả: (Ngửa-Ngửa), (Ngửa-Sấp), (Sấp-Ngửa), (Sấp-Sấp) = 4 kết quả."
+      },
+      {
+        "id": "b12h007",
+        "type": "fill_blank",
+        "question": "Khi tung 2 đồng xu, xác suất ra 1 ngửa 1 sấp là (phân số)?",
+        "answer": "1/2",
+        "hint": "4 kết quả: NN, NS, SN, SS. Kết quả 1 ngửa 1 sấp: NS và SN = 2 kết quả. P = 2/4 = 1/2."
+      },
+      {
+        "id": "b12h008",
+        "type": "true_false",
+        "question": "Tung xúc xắc 6 lần, chắc chắn ra đủ các mặt 1, 2, 3, 4, 5, 6.",
+        "answer": "false",
+        "hint": "Sai! Tung 6 lần không đảm bảo ra đủ 6 mặt. Có thể mặt nào đó ra nhiều lần, mặt khác không xuất hiện."
+      },
+      {
+        "id": "b12h009",
+        "type": "fill_blank",
+        "question": "Thẻ số 1-12. Xác suất rút được số chia hết cho 3 là (phân số tối giản)?",
+        "answer": "1/3",
+        "hint": "Số chia hết cho 3 trong 1-12: 3,6,9,12 - có 4 số. P = 4/12 = 1/3."
+      },
+      {
+        "id": "b12h010",
+        "type": "multiple_choice",
+        "question": "Trong hộp có 5 bi đỏ và 5 bi xanh. Rút 1 bi được xanh, để lại. Lần sau rút, xác suất được đỏ là:",
+        "options": ["1/2", "5/9", "1/9", "5/10"],
+        "answer": "5/9",
+        "hint": "Sau khi rút 1 bi xanh: còn 9 bi (5 đỏ + 4 xanh). P(đỏ) = 5/9."
+      }
+    ]
+  }
+}

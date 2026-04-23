@@ -1,0 +1,233 @@
+{
+  "id": "bai11",
+  "title": "Thống kê: số trung bình, biểu đồ",
+  "icon": "📊",
+  "color": "#00B894",
+  "bgColor": "#D8F5EE",
+  "levels": {
+    "easy": [
+      {
+        "id": "b11e001",
+        "type": "fill_blank",
+        "question": "Tính trung bình cộng của 3 số: 4, 6, 8.",
+        "answer": "6",
+        "hint": "Trung bình = (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6."
+      },
+      {
+        "id": "b11e002",
+        "type": "fill_blank",
+        "question": "Tính trung bình cộng của 4 số: 10, 12, 14, 16.",
+        "answer": "13",
+        "hint": "(10+12+14+16) ÷ 4 = 52 ÷ 4 = 13."
+      },
+      {
+        "id": "b11e003",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 5, 7, 9 là:",
+        "options": ["7", "6", "8", "21"],
+        "answer": "7",
+        "hint": "(5+7+9) ÷ 3 = 21 ÷ 3 = 7."
+      },
+      {
+        "id": "b11e004",
+        "type": "true_false",
+        "question": "Trung bình cộng của 2 số 8 và 12 là 10.",
+        "answer": "true",
+        "hint": "(8+12) ÷ 2 = 20 ÷ 2 = 10. Đúng!"
+      },
+      {
+        "id": "b11e005",
+        "type": "fill_blank",
+        "question": "Tính trung bình cộng: 20, 30, 40, 50.",
+        "answer": "35",
+        "hint": "(20+30+40+50) ÷ 4 = 140 ÷ 4 = 35."
+      },
+      {
+        "id": "b11e006",
+        "type": "multiple_choice",
+        "question": "Lớp học có 5 bạn cao: 120 cm, 125 cm, 130 cm, 125 cm, 120 cm. Chiều cao trung bình là:",
+        "options": ["124 cm", "120 cm", "125 cm", "130 cm"],
+        "answer": "124 cm",
+        "hint": "(120+125+130+125+120) ÷ 5 = 620 ÷ 5 = 124 cm."
+      },
+      {
+        "id": "b11e007",
+        "type": "fill_blank",
+        "question": "Tính trung bình cộng: 15, 25.",
+        "answer": "20",
+        "hint": "(15+25) ÷ 2 = 40 ÷ 2 = 20."
+      },
+      {
+        "id": "b11e008",
+        "type": "true_false",
+        "question": "Trung bình cộng của 3 số bằng nhau là chính số đó.",
+        "answer": "true",
+        "hint": "Đúng! Ví dụ: trung bình cộng của 5, 5, 5 = (5+5+5)÷3 = 15÷3 = 5."
+      },
+      {
+        "id": "b11e009",
+        "type": "fill_blank",
+        "question": "Một học sinh đạt điểm 4 môn học: 7, 8, 9, 8. Điểm trung bình là?",
+        "answer": "8",
+        "hint": "(7+8+9+8) ÷ 4 = 32 ÷ 4 = 8."
+      },
+      {
+        "id": "b11e010",
+        "type": "multiple_choice",
+        "question": "Trung bình cộng của 1, 2, 3, 4, 5 là:",
+        "options": ["3", "2", "4", "2,5"],
+        "answer": "3",
+        "hint": "(1+2+3+4+5) ÷ 5 = 15 ÷ 5 = 3."
+      }
+    ],
+    "medium": [
+      {
+        "id": "b11m001",
+        "type": "fill_blank",
+        "question": "Biểu đồ đường ghi nhiệt độ: T2=28°C, T3=30°C, T4=27°C, T5=31°C, T6=29°C. Nhiệt độ trung bình là? (°C)",
+        "answer": "29",
+        "hint": "(28+30+27+31+29) ÷ 5 = 145 ÷ 5 = 29°C."
+      },
+      {
+        "id": "b11m002",
+        "type": "multiple_choice",
+        "question": "Biểu đồ đường ghi lượng mưa (mm): tháng 1=40, tháng 2=50, tháng 3=30. Giá trị lớn nhất là:",
+        "options": ["50 mm", "40 mm", "30 mm", "120 mm"],
+        "answer": "50 mm",
+        "hint": "Nhìn vào biểu đồ: giá trị cao nhất là 50 mm (tháng 2)."
+      },
+      {
+        "id": "b11m003",
+        "type": "true_false",
+        "question": "Nếu biểu đồ đường đi lên từ trái sang phải thì dữ liệu đang tăng theo thời gian.",
+        "answer": "true",
+        "hint": "Đúng! Đường đi lên = giá trị tăng. Đường đi xuống = giá trị giảm."
+      },
+      {
+        "id": "b11m004",
+        "type": "fill_blank",
+        "question": "Điểm thi của An 5 môn: 7, 8, 6, 9, 10. Điểm trung bình là?",
+        "answer": "8",
+        "hint": "(7+8+6+9+10) ÷ 5 = 40 ÷ 5 = 8."
+      },
+      {
+        "id": "b11m005",
+        "type": "multiple_choice",
+        "question": "Biểu đồ ghi số sách đọc mỗi tháng: T1=5, T2=3, T3=7, T4=5, T5=5. Tháng nào đọc ít nhất?",
+        "options": ["Tháng 2", "Tháng 1", "Tháng 3", "Tháng 4"],
+        "answer": "Tháng 2",
+        "hint": "So sánh: 5, 3, 7, 5, 5. Giá trị nhỏ nhất là 3 (tháng 2)."
+      },
+      {
+        "id": "b11m006",
+        "type": "fill_blank",
+        "question": "5 bạn đo cân nặng (kg): 32, 35, 28, 36, 34. Cân nặng trung bình là? (kg)",
+        "answer": "33",
+        "hint": "(32+35+28+36+34) ÷ 5 = 165 ÷ 5 = 33 kg."
+      },
+      {
+        "id": "b11m007",
+        "type": "true_false",
+        "question": "Trung bình cộng của 4 số là 10. Nếu tổng ba số đầu là 25 thì số thứ tư là 15.",
+        "answer": "true",
+        "hint": "Tổng 4 số = 10×4 = 40. Số thứ tư = 40 - 25 = 15. Đúng!"
+      },
+      {
+        "id": "b11m008",
+        "type": "fill_blank",
+        "question": "Tốc độ gió (km/h) 5 ngày: 20, 25, 15, 30, 10. Tốc độ gió trung bình là? (km/h)",
+        "answer": "20",
+        "hint": "(20+25+15+30+10) ÷ 5 = 100 ÷ 5 = 20 km/h."
+      },
+      {
+        "id": "b11m009",
+        "type": "multiple_choice",
+        "question": "Lớp có 4 tổ, số học sinh mỗi tổ: 9, 8, 10, 9. Số học sinh trung bình mỗi tổ là:",
+        "options": ["9", "8", "10", "36"],
+        "answer": "9",
+        "hint": "(9+8+10+9) ÷ 4 = 36 ÷ 4 = 9."
+      },
+      {
+        "id": "b11m010",
+        "type": "fill_blank",
+        "question": "Trung bình cộng của 3 số là 12. Hai số đầu là 10 và 14. Số thứ ba là?",
+        "answer": "12",
+        "hint": "Tổng 3 số = 12×3 = 36. Số thứ 3 = 36 - 10 - 14 = 12."
+      }
+    ],
+    "hard": [
+      {
+        "id": "b11h001",
+        "type": "fill_blank",
+        "question": "Doanh thu (triệu đồng) 6 tháng: 15, 18, 12, 20, 16, 19. Doanh thu trung bình là? (triệu đồng)",
+        "answer": "16.67",
+        "hint": "(15+18+12+20+16+19) ÷ 6 = 100 ÷ 6 ≈ 16,67 triệu đồng."
+      },
+      {
+        "id": "b11h002",
+        "type": "fill_blank",
+        "question": "Biểu đồ đường tháng 1-4 (điện tiêu thụ kWh): 120, 140, 100, 160. Tháng 5 cần tiêu thụ bao nhiêu để trung bình 5 tháng là 130 kWh?",
+        "answer": "130",
+        "hint": "Tổng 5 tháng = 130×5 = 650. Tháng 5 = 650 - (120+140+100+160) = 650-520 = 130 kWh."
+      },
+      {
+        "id": "b11h003",
+        "type": "multiple_choice",
+        "question": "Biểu đồ đường thể hiện nhiệt độ tuần: T2=25, T3=28, T4=26, T5=30, T6=27, T7=29, CN=24. Xu hướng nhiệt độ cuối tuần (T7 đến CN) là:",
+        "options": ["Giảm", "Tăng", "Không đổi", "Không xác định"],
+        "answer": "Giảm",
+        "hint": "T7=29°C → CN=24°C: nhiệt độ giảm."
+      },
+      {
+        "id": "b11h004",
+        "type": "fill_blank",
+        "question": "Điểm kiểm tra 5 bài của An: 6, 7, 8, 7, x. Trung bình = 7,4. Tìm x.",
+        "answer": "9",
+        "hint": "Tổng = 7,4×5 = 37. x = 37 - (6+7+8+7) = 37-28 = 9."
+      },
+      {
+        "id": "b11h005",
+        "type": "true_false",
+        "question": "Nếu trung bình cộng của 5 số là 8 và ta thêm số 8 vào thì trung bình cộng của 6 số vẫn là 8.",
+        "answer": "true",
+        "hint": "Đúng! Tổng 5 số = 40. Thêm 8: tổng = 48. TB = 48÷6 = 8. Không thay đổi."
+      },
+      {
+        "id": "b11h006",
+        "type": "fill_blank",
+        "question": "Lớp 5A có 30 học sinh thi Toán. Trung bình cộng điểm toàn lớp = 7,5. Biết 10 bạn đạt trung bình 9 điểm. Trung bình 20 bạn còn lại là? (điểm)",
+        "answer": "6.75",
+        "hint": "Tổng cả lớp = 30×7,5 = 225. Tổng 10 bạn = 10×9 = 90. Tổng 20 bạn = 225-90 = 135. TB = 135÷20 = 6,75."
+      },
+      {
+        "id": "b11h007",
+        "type": "multiple_choice",
+        "question": "Biểu đồ đường ghi lượng mưa (mm): T1=80, T2=60, T3=40, T4=20, T5=40, T6=60. Nhận xét:",
+        "options": ["Giảm rồi tăng", "Tăng đều", "Giảm đều", "Không đổi"],
+        "answer": "Giảm rồi tăng",
+        "hint": "T1→T4 giảm từ 80 xuống 20, rồi T4→T6 tăng từ 20 lên 60."
+      },
+      {
+        "id": "b11h008",
+        "type": "fill_blank",
+        "question": "Số liệu: 3, 5, 7, 9, 11. Trung bình cộng là? Có nhận xét gì?",
+        "answer": "7",
+        "hint": "(3+5+7+9+11) ÷ 5 = 35 ÷ 5 = 7. Nhận xét: trung bình bằng số ở giữa dãy cấp số cộng."
+      },
+      {
+        "id": "b11h009",
+        "type": "true_false",
+        "question": "Trung bình cộng của 4 số là 15. Nếu mỗi số tăng thêm 3 thì trung bình cộng mới là 18.",
+        "answer": "true",
+        "hint": "Đúng! Khi mỗi số tăng thêm 3, trung bình cộng cũng tăng thêm 3: 15+3=18."
+      },
+      {
+        "id": "b11h010",
+        "type": "fill_blank",
+        "question": "Cửa hàng bán xăng 7 ngày: 400, 350, 420, 380, 360, 390, 350 lít. Trung bình mỗi ngày bán được bao nhiêu lít?",
+        "answer": "378.57",
+        "hint": "(400+350+420+380+360+390+350) ÷ 7 = 2650 ÷ 7 ≈ 378,57 lít."
+      }
+    ]
+  }
+}

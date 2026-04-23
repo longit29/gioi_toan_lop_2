@@ -1,0 +1,273 @@
+{
+  "id": "tv04",
+  "title": "Từ trái nghĩa nâng cao",
+  "icon": "↔️",
+  "color": "#E17055",
+  "bgColor": "#FFE8E0",
+  "levels": {
+    "easy": [
+      {
+        "id": "tv04e001",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa của \"cao\" là?",
+        "options": ["Thấp", "Rộng", "Dài", "Nặng"],
+        "answer": "Thấp",
+        "hint": "Cao - thấp là cặp trái nghĩa chỉ chiều cao, kích thước theo chiều đứng."
+      },
+      {
+        "id": "tv04e002",
+        "type": "fill_blank",
+        "question": "Từ trái nghĩa của \"siêng năng\" là \"___\".",
+        "answer": "lười biếng",
+        "hint": "Siêng năng (chăm chỉ) ↔ lười biếng (không chịu làm việc)."
+      },
+      {
+        "id": "tv04e003",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa của \"thật thà\" là?",
+        "options": ["Dũng cảm", "Gian dối", "Tử tế", "Hiền lành"],
+        "answer": "Gian dối",
+        "hint": "Thật thà (trung thực) ↔ gian dối (không trung thực, hay nói dối)."
+      },
+      {
+        "id": "tv04e004",
+        "type": "true_false",
+        "question": "\"Bắt đầu\" và \"kết thúc\" là cặp từ trái nghĩa.",
+        "answer": "true",
+        "hint": "Bắt đầu (mở đầu) ↔ kết thúc (chấm dứt) — đây là cặp trái nghĩa chỉ trạng thái mở/đóng của quá trình."
+      },
+      {
+        "id": "tv04e005",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa của \"mạnh\" trong câu \"Sức mạnh của đội bóng\" là?",
+        "options": ["To", "Yếu", "Nhanh", "Lớn"],
+        "answer": "Yếu",
+        "hint": "Mạnh (sức lực) ↔ yếu (không có sức lực); đây là cặp trái nghĩa về sức mạnh, thể lực."
+      },
+      {
+        "id": "tv04e006",
+        "type": "multiple_choice",
+        "question": "Từ nào trái nghĩa với \"cũ\"?",
+        "options": ["Lâu", "Mới", "Nhỏ", "Cũ kỹ"],
+        "answer": "Mới",
+        "hint": "Cũ (đã dùng lâu, không còn mới) ↔ mới (vừa có, chưa dùng qua)."
+      },
+      {
+        "id": "tv04e007",
+        "type": "fill_blank",
+        "question": "\"Đêm\" và \"___\" là cặp từ trái nghĩa chỉ thời điểm trong ngày.",
+        "answer": "ngày",
+        "hint": "Đêm (tối, không có mặt trời) ↔ ngày (sáng, có mặt trời)."
+      },
+      {
+        "id": "tv04e008",
+        "type": "true_false",
+        "question": "\"Hạnh phúc\" và \"đau khổ\" là cặp từ trái nghĩa về trạng thái cảm xúc.",
+        "answer": "true",
+        "hint": "Hạnh phúc (vui vẻ, mãn nguyện) ↔ đau khổ (buồn bã, đau đớn trong lòng)."
+      },
+      {
+        "id": "tv04e009",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa của \"nặng\" trong câu \"Chiếc túi nặng quá\" là?",
+        "options": ["To", "Cứng", "Nhẹ", "Dày"],
+        "answer": "Nhẹ",
+        "hint": "Nặng (trọng lượng lớn) ↔ nhẹ (trọng lượng nhỏ)."
+      },
+      {
+        "id": "tv04e010",
+        "type": "multiple_choice",
+        "question": "Từ trái nghĩa của \"tiết kiệm\" là?",
+        "options": ["Chăm chỉ", "Hoang phí", "Trung thực", "Khiêm tốn"],
+        "answer": "Hoang phí",
+        "hint": "Tiết kiệm (dùng vừa đủ, không lãng phí) ↔ hoang phí (dùng quá mức, lãng phí)."
+      }
+    ],
+    "medium": [
+      {
+        "id": "tv04m001",
+        "type": "multiple_choice",
+        "question": "Từ \"mạnh\" có thể có nhiều từ trái nghĩa tùy ngữ cảnh. Trong câu \"Gió mạnh thổi\", từ trái nghĩa là?",
+        "options": ["Yếu", "Nhỏ", "Thấp", "Chậm"],
+        "answer": "Yếu",
+        "hint": "Gió mạnh ↔ gió yếu (về sức mạnh luồng gió). Không dùng \"nhỏ\" hay \"thấp\" cho gió."
+      },
+      {
+        "id": "tv04m002",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Giọng nói mạnh mẽ\", từ trái nghĩa của \"mạnh\" là?",
+        "options": ["Yếu", "Nhỏ nhẹ", "Chậm", "Thấp"],
+        "answer": "Nhỏ nhẹ",
+        "hint": "Giọng mạnh mẽ ↔ giọng nhỏ nhẹ/yếu ớt. Trong ngữ cảnh giọng nói, trái nghĩa là \"nhỏ nhẹ\"."
+      },
+      {
+        "id": "tv04m003",
+        "type": "true_false",
+        "question": "Từ \"trắng\" chỉ có một từ trái nghĩa duy nhất là \"đen\".",
+        "answer": "false",
+        "hint": "Trắng có thể trái nghĩa với đen (màu sắc), nhưng cũng có thể trái nghĩa với bẩn (trắng sạch ↔ dơ bẩn) tùy ngữ cảnh."
+      },
+      {
+        "id": "tv04m004",
+        "type": "fill_blank",
+        "question": "Trong câu \"Da trắng\", từ trái nghĩa của \"trắng\" là \"___\".",
+        "answer": "đen",
+        "hint": "Da trắng ↔ da đen — đây là cặp trái nghĩa về màu sắc của da."
+      },
+      {
+        "id": "tv04m005",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Bàn tay trắng\" (ý nghĩa: không có gì, nghèo), từ trái nghĩa của \"trắng\" là?",
+        "options": ["Đen", "Đỏ", "Đầy", "Sạch"],
+        "answer": "Đầy",
+        "hint": "Bàn tay trắng (không có gì) ↔ bàn tay đầy (có nhiều, giàu có). Đây là nghĩa bóng."
+      },
+      {
+        "id": "tv04m006",
+        "type": "multiple_choice",
+        "question": "Câu nào sử dụng cặp trái nghĩa đúng ngữ cảnh?",
+        "options": [
+          "Mùa hè nóng bức, mùa đông lạnh giá.",
+          "Mùa hè nóng bức, mùa đông buồn bã.",
+          "Trời nóng nực, em ngủ chậm.",
+          "Cậu bé cao to, cô bé nói nhiều."
+        ],
+        "answer": "Mùa hè nóng bức, mùa đông lạnh giá.",
+        "hint": "Nóng bức ↔ lạnh giá là cặp trái nghĩa về nhiệt độ, phù hợp với ngữ cảnh thời tiết mùa."
+      },
+      {
+        "id": "tv04m007",
+        "type": "drag_drop",
+        "question": "Ghép các cặp từ trái nghĩa: yêu / cứng / mềm / ghét",
+        "items": ["yêu", "ghét", "cứng", "mềm"],
+        "answer": ["yêu", "ghét", "cứng", "mềm"],
+        "hint": "Yêu ↔ ghét (cảm xúc); cứng ↔ mềm (chất liệu/tính chất vật lý)."
+      },
+      {
+        "id": "tv04m008",
+        "type": "true_false",
+        "question": "\"Nhanh\" có thể trái nghĩa với cả \"chậm\" và \"lười\" tùy theo ngữ cảnh.",
+        "answer": "false",
+        "hint": "Nhanh chỉ trái nghĩa với chậm (về tốc độ). Lười là trái nghĩa của siêng/chăm, không phải của nhanh."
+      },
+      {
+        "id": "tv04m009",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa: \"Người giàu và người ___ đều có quyền bình đẳng.\"",
+        "answer": "nghèo",
+        "hint": "Giàu (có nhiều tài sản) ↔ nghèo (thiếu thốn về vật chất)."
+      },
+      {
+        "id": "tv04m010",
+        "type": "multiple_choice",
+        "question": "Từ \"nặng\" trong câu \"Lời nói nặng\" (nói nặng lời) trái nghĩa với từ nào?",
+        "options": ["Nhẹ", "Nhẹ nhàng", "Yếu", "Thấp"],
+        "answer": "Nhẹ nhàng",
+        "hint": "Lời nói nặng (gay gắt, khó nghe) ↔ lời nói nhẹ nhàng (dịu dàng, dễ nghe)."
+      }
+    ],
+    "hard": [
+      {
+        "id": "tv04h001",
+        "type": "multiple_choice",
+        "question": "Câu nào dưới đây sử dụng cặp từ trái nghĩa để tạo hiệu quả diễn đạt tốt nhất?",
+        "options": [
+          "Trong cái khó ló cái khôn.",
+          "Con chó sủa mãi không thôi.",
+          "Trời hôm nay rất đẹp.",
+          "Bạn Nam học giỏi toán."
+        ],
+        "answer": "Trong cái khó ló cái khôn.",
+        "hint": "Khó ↔ khôn — tục ngữ dùng cặp trái nghĩa để nhấn mạnh: từ khó khăn sẽ nảy sinh trí tuệ."
+      },
+      {
+        "id": "tv04h002",
+        "type": "fill_blank",
+        "question": "Câu tục ngữ \"___ vào dễ, khó bề ra\" có từ trái nghĩa nào với \"khó\"?",
+        "answer": "dễ",
+        "hint": "Dễ ↔ khó — tục ngữ dùng cặp trái nghĩa để cảnh báo: vào dễ nhưng thoát ra khó."
+      },
+      {
+        "id": "tv04h003",
+        "type": "multiple_choice",
+        "question": "Câu \"Bề ngoài thơn thớt nói cười / Mà trong nham hiểm giết người không dao\" sử dụng cặp trái nghĩa nào?",
+        "options": [
+          "Bề ngoài ↔ bên trong (thơn thớt ↔ nham hiểm)",
+          "Nói ↔ cười",
+          "Giết ↔ sống",
+          "Người ↔ dao"
+        ],
+        "answer": "Bề ngoài ↔ bên trong (thơn thớt ↔ nham hiểm)",
+        "hint": "Câu thơ tương phản: bề ngoài giả tạo (thơn thớt) ↔ bên trong độc ác (nham hiểm)."
+      },
+      {
+        "id": "tv04h004",
+        "type": "true_false",
+        "question": "Trong tục ngữ \"Uống nước nhớ nguồn\", \"uống\" và \"nhớ\" không phải là cặp từ trái nghĩa mà là hai hành động bổ sung cho nhau.",
+        "answer": "true",
+        "hint": "Tục ngữ này không dùng trái nghĩa mà dùng ẩn dụ: uống nước (nhận ơn) → nhớ nguồn (biết ơn người tạo ra)."
+      },
+      {
+        "id": "tv04h005",
+        "type": "multiple_choice",
+        "question": "Trong câu \"Con người ta giống như cây: có lúc mọc cao vút, có lúc ngã xuống đất\", cặp trái nghĩa nào thể hiện ý tương phản?",
+        "options": [
+          "Mọc cao ↔ ngã xuống",
+          "Con người ↔ cây",
+          "Vút ↔ đất",
+          "Lúc ↔ lúc"
+        ],
+        "answer": "Mọc cao ↔ ngã xuống",
+        "hint": "Mọc cao (thành công, phát triển) ↔ ngã xuống (thất bại, vấp ngã) — cặp trái nghĩa về sự thăng trầm."
+      },
+      {
+        "id": "tv04h006",
+        "type": "drag_drop",
+        "question": "Sắp xếp để tạo câu có cặp từ trái nghĩa: \"lửa / nước / dập / thắp / không / được\"",
+        "items": ["Nước", "dập", "được", "lửa", "không", "thắp"],
+        "answer": ["Nước", "dập", "được", "lửa", "không", "thắp"],
+        "hint": "Câu tham khảo: \"Nước dập được lửa, không thắp được lửa.\" Lửa ↔ nước là cặp tương phản."
+      },
+      {
+        "id": "tv04h007",
+        "type": "fill_blank",
+        "question": "Điền từ trái nghĩa phù hợp: \"Người anh hùng không sợ ___, chỉ sợ làm điều bất nghĩa.\" (Trái nghĩa của \"sống\")",
+        "answer": "chết",
+        "hint": "Không sợ chết (trái nghĩa với sống) nhưng sợ làm điều xấu — câu nhấn mạnh phẩm giá anh hùng."
+      },
+      {
+        "id": "tv04h008",
+        "type": "multiple_choice",
+        "question": "Câu nào dùng cặp từ trái nghĩa để tạo hiệu quả tu từ (nhấn mạnh sự tương phản)?",
+        "options": [
+          "Miếng trầu là đầu câu chuyện.",
+          "Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+          "Khôn ngoan đối đáp người ngoài / Gà cùng một mẹ chớ hoài đá nhau.",
+          "Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn."
+        ],
+        "answer": "Khôn ngoan đối đáp người ngoài / Gà cùng một mẹ chớ hoài đá nhau.",
+        "hint": "Người ngoài ↔ gà cùng mẹ; đối đáp (đấu tranh bên ngoài) ↔ đá nhau (tự hại nhau bên trong) — tương phản rõ rệt."
+      },
+      {
+        "id": "tv04h009",
+        "type": "true_false",
+        "question": "Cặp trái nghĩa \"sáng tạo\" và \"rập khuôn\" có thể dùng trong một câu tương phản: \"Học sinh cần sáng tạo chứ không nên rập khuôn.\"",
+        "answer": "true",
+        "hint": "Sáng tạo (tự nghĩ ra điều mới) ↔ rập khuôn (làm theo khuôn mẫu cứng nhắc) — cặp trái nghĩa hợp lệ."
+      },
+      {
+        "id": "tv04h010",
+        "type": "multiple_choice",
+        "question": "Trong tác phẩm văn học, dùng cặp từ trái nghĩa có tác dụng gì?",
+        "options": [
+          "Nhấn mạnh sự tương phản, làm nổi bật đặc điểm của sự vật",
+          "Làm câu văn dài hơn",
+          "Giúp người đọc thuộc bài nhanh hơn",
+          "Chỉ dùng trong thơ, không dùng trong văn xuôi"
+        ],
+        "answer": "Nhấn mạnh sự tương phản, làm nổi bật đặc điểm của sự vật",
+        "hint": "Cặp trái nghĩa tạo phép tương phản (antithesis) — làm nổi bật sự đối lập, tăng sức mạnh biểu đạt."
+      }
+    ]
+  }
+}

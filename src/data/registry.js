@@ -1,11 +1,12 @@
 // Central registry: grade + subject → { meta, loadLesson }
-// Add new grades here as they become available (Slices 18–19)
 import { LESSONS_META as TOAN_LOP2_META, loadLesson as loadToanLop2 } from './lop2/toan/index'
 import { LESSONS_META as TV_LOP2_META, loadLesson as loadTVLop2 } from './lop2/tiengviet/index'
 import { LESSONS_META as TOAN_LOP3_META, loadLesson as loadToanLop3 } from './lop3/toan/index'
 import { LESSONS_META as TV_LOP3_META, loadLesson as loadTVLop3 } from './lop3/tiengviet/index'
 import { LESSONS_META as TOAN_LOP4_META, loadLesson as loadToanLop4 } from './lop4/toan/index'
 import { LESSONS_META as TV_LOP4_META, loadLesson as loadTVLop4 } from './lop4/tiengviet/index'
+import { LESSONS_META as TOAN_LOP5_META, loadLesson as loadToanLop5 } from './lop5/toan/index'
+import { LESSONS_META as TV_LOP5_META, loadLesson as loadTVLop5 } from './lop5/tiengviet/index'
 
 export const REGISTRY = {
   lop2: {
@@ -20,7 +21,10 @@ export const REGISTRY = {
     toan: { meta: TOAN_LOP4_META, loadLesson: loadToanLop4 },
     tiengviet: { meta: TV_LOP4_META, loadLesson: loadTVLop4 },
   },
-  // lop5 added in Slice 18–19
+  lop5: {
+    toan: { meta: TOAN_LOP5_META, loadLesson: loadToanLop5 },
+    tiengviet: { meta: TV_LOP5_META, loadLesson: loadTVLop5 },
+  },
 }
 
 export const GRADES = [
@@ -54,7 +58,7 @@ export const GRADES = [
     emoji: '🦁',
     desc: 'Toán & Tiếng Việt lớp 5',
     gradient: 'from-red-400 to-rose-500',
-    available: false,
+    available: true,
   },
 ]
 
