@@ -4,8 +4,8 @@ Website học **Toán và Tiếng Việt lớp 2–5** dạng game — theo chư
 
 ## Tính năng
 
-- **4 lớp học**: Lớp 2 ✅ · Lớp 3 ✅ · Lớp 4 🔜 · Lớp 5 🔜
-- **56 bài học** (28 bài/lớp × 2 lớp đã có), 1680 câu hỏi
+- **4 lớp học**: Lớp 2 ✅ · Lớp 3 ✅ · Lớp 4 ✅ · Lớp 5 ✅
+- **112 bài học** (28 bài/lớp × 4 lớp), 3.360 câu hỏi
 - **3 mức độ**: Dễ / Trung bình / Khó (10 câu/mức)
 - **6 dạng câu hỏi**: Trắc nghiệm, Điền chỗ trống, Đúng/Sai, Kéo thả, Nối từ, Sắp xếp câu
 - **Hệ thống game**: Sao vàng, Xu, Combo, Huy hiệu, Mascot thỏ
@@ -55,6 +55,10 @@ src/
 │   ├── lop2/tiengviet/      # 14 JSON + index.js
 │   ├── lop3/toan/           # 14 JSON + index.js
 │   ├── lop3/tiengviet/      # 14 JSON + index.js
+│   ├── lop4/toan/           # 14 JSON + index.js
+│   ├── lop4/tiengviet/      # 14 JSON + index.js
+│   ├── lop5/toan/           # 14 JSON + index.js
+│   ├── lop5/tiengviet/      # 14 JSON + index.js
 │   └── badges.json
 ├── hooks/         # useGame, useSound, useProgress
 ├── pages/         # GradeSelect, SubjectSelect, Home, LevelSelect, Game, Result

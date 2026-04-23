@@ -27,10 +27,11 @@ Trải nghiệm phải **giống chơi game hơn là học** — bé tự nguy�
 
 - ✅ **Lớp 2**: 2 môn, 28 bài, 840 câu hỏi — shipped v1.0
 - ✅ **Lớp 3**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.0
-- ⏳ **Lớp 4**: Chờ content (Slice 16–17), hiển thị "Sắp ra mắt"
-- ⏳ **Lớp 5**: Chờ content (Slice 18–19), hiển thị "Sắp ra mắt"
+- ✅ **Lớp 4**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.1
+- ✅ **Lớp 5**: 2 môn, 28 bài, 840 câu hỏi — shipped v2.1
+- **Tổng: 112 bài, 3.360 câu hỏi**
 - ✅ 108 unit tests pass
-- ✅ Build sạch (500 KB JS, 156 KB gzip)
+- ✅ Build sạch (Vite, lazy-loaded per lesson)
 - ✅ GradeSelect → SubjectSelect → Home → Level → Game → Result
 - ⚠️ Sound files là placeholder — cần thay bằng file MP3 thực
 
@@ -52,7 +53,7 @@ Result (/:grade/result/:id/:level) ← save Dexie, check badges
 
 ## Nếu mở rộng
 
-- **Thêm lớp 4/5**: Tạo JSON + index.js → import vào registry.js → `available: true`
+- **Thêm lớp 6+**: Tạo JSON + index.js → import vào registry.js → `available: true`
 - **Thêm môn mới**: Thêm subject vào REGISTRY + route mới trong App.jsx
 - **Thêm dạng câu hỏi**: Component trong `src/components/game/`, cập nhật switch trong `Game.jsx`
 - **Backend/auth**: Cần khi nhiều trẻ dùng chung thiết bị — hiện chưa cần

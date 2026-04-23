@@ -1,5 +1,32 @@
 # Changelog
 
+## [2.1.0] — 2026-04-23 🎓 Full 4-Grade Release
+
+### Tổng quan
+Hoàn thiện toàn bộ nội dung — tất cả **4 lớp (2–5)** đều `available: true`.
+
+### Tính năng mới
+- **Lớp 4 Toán:** 14 bài × 30 câu = 420 câu (Slices 16)
+- **Lớp 4 Tiếng Việt:** 14 bài × 30 câu = 420 câu (Slice 17)
+- **Lớp 5 Toán:** 14 bài × 30 câu = 420 câu (Slice 18)
+- **Lớp 5 Tiếng Việt:** 14 bài × 30 câu = 420 câu (Slice 19)
+- Tổng: **112 bài, 3.360 câu hỏi** (4 lớp × 2 môn × 14 bài × 30 câu)
+
+### Nội dung lớp 4
+- Toán: Số đến lớp triệu, cộng trừ nhiều chữ số, nhân chia nâng cao, phân số cơ bản, hình bình hành, hình thoi, biểu đồ cột
+- Tiếng Việt: Vốn từ thiên nhiên/cộng đồng, thành ngữ/tục ngữ, câu ghép, tính từ/phó từ, đại từ, viết thư, biên bản
+
+### Nội dung lớp 5
+- Toán: Số thập phân, phân số nâng cao, tỉ lệ bản đồ, hình tam giác/thang/hộp/lập phương, vận tốc-quãng đường-thời gian, xác suất
+- Tiếng Việt: Vốn từ tổ quốc/nhân dân, đồng nghĩa/trái nghĩa nâng cao, thành phần câu, câu ghép nâng cao, liên kết câu, tả cảnh/tả người, nghị luận, văn bản thông tin
+
+### Hạ tầng
+- 108/108 unit tests pass (không thay đổi)
+- Build clean (Vite, lazy-loaded JSON per lesson)
+- registry.js: lop4 + lop5 imported và `available: true`
+
+---
+
 ## [2.0.0] — 2026-04-22 🎓 Multi-Grade Release
 
 ### Tổng quan
