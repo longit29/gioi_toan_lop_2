@@ -1,4 +1,5 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useCallback } from 'react'
+import useTouchDrag from '../../hooks/useTouchDrag'
 
 /**
  * SentenceArrange — kéo thả các từ (chips) để sắp xếp thành câu đúng.
@@ -22,15 +23,18 @@ export default function SentenceArrange({ question, onAnswer, showFeedback, sele
     dragFrom.current = from
   }
 
-  function dropOnArranged() {
-    const word = dragItem.current
-    const from = dragFrom.current
-    if (!word) return
-
+  function dropOnArranged(word, from) {
     if (from === 'pool') {
       setPool(prev => prev.filter(w => w !== word))
       setArranged(prev => [...prev, word])
     }
+  }
+
+  function dropOnArrangedHandler() {
+    const word = dragItem.current
+    const from = dragFrom.current
+    if (!word) return
+    dropOnArranged(word, from)
     dragItem.current = null
     dragFrom.current = null
   }
@@ -40,6 +44,20 @@ export default function SentenceArrange({ question, onAnswer, showFeedback, sele
     setArranged(prev => prev.filter((_, i) => i !== index))
     setPool(prev => [...prev, word])
   }
+
+  // Touch drag handler
+  const handleTouchDrop = useCallback((item, from, zoneId) => {
+    if (zoneId === 'arranged') {
+      dropOnArranged(item, from)
+    } else if (zoneId === 'pool') {
+      if (typeof from === 'string' && from.startsWith('arranged-')) {
+        const index = parseInt(from.split('-')[1], 10)
+        removeFromArranged(index)
+      }
+    }
+  }, [arranged, pool])
+
+  const { touchStart } = useTouchDrag({ onDrop: handleTouchDrop, disabled: showFeedback })
 
   function handleSubmit() {
     if (arranged.length === 0) return
@@ -54,8 +72,9 @@ export default function SentenceArrange({ question, onAnswer, showFeedback, sele
       <div
         className="min-h-[60px] border-2 border-dashed border-purple-300 rounded-2xl p-3
           flex flex-wrap gap-2 items-center justify-center bg-purple-50"
+        data-drop-zone="arranged"
         onDragOver={e => e.preventDefault()}
-        onDrop={dropOnArranged}
+        onDrop={dropOnArrangedHandler}
       >
         {arranged.length === 0 ? (
           <span className="text-purple-300 text-sm">Kéo từ vào đây để tạo câu ☝️</span>
@@ -73,6 +92,7 @@ export default function SentenceArrange({ question, onAnswer, showFeedback, sele
               onClick={!showFeedback ? () => removeFromArranged(i) : undefined}
               draggable={!showFeedback}
               onDragStart={() => startDrag(word, `arranged-${i}`)}
+              onTouchStart={!showFeedback ? e => touchStart(e, word, `arranged-${i}`) : undefined}
               title={showFeedback ? undefined : 'Nhấn để trả về'}
             >
               {word}
@@ -83,12 +103,16 @@ export default function SentenceArrange({ question, onAnswer, showFeedback, sele
 
       {/* Word pool */}
       {!showFeedback && (
-        <div className="flex flex-wrap gap-2 justify-center p-3 bg-gray-100 rounded-2xl min-h-[52px]">
+        <div
+          className="flex flex-wrap gap-2 justify-center p-3 bg-gray-100 rounded-2xl min-h-[52px]"
+          data-drop-zone="pool"
+        >
           {pool.map((word, i) => (
             <span
               key={`pool-${word}-${i}`}
               draggable
               onDragStart={() => startDrag(word, 'pool')}
+              onTouchStart={e => touchStart(e, word, 'pool')}
               onClick={() => {
                 setPool(prev => prev.filter((_, idx) => idx !== i))
                 setArranged(prev => [...prev, word])
