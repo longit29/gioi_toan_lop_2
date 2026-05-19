@@ -1,4 +1,5 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useCallback } from 'react'
+import useTouchDrag from '../../hooks/useTouchDrag'
 
 /**
  * WordMatch — kéo từ cột trái thả vào slot cột phải để nối cặp.
@@ -22,11 +23,7 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
     dragFrom.current = from
   }
 
-  function handleDropOnSlot(slotIndex) {
-    const item = dragItem.current
-    const from = dragFrom.current
-    if (!item) return
-
+  function dropOnSlot(item, from, slotIndex) {
     const nextSlots = [...slots]
     const displaced = nextSlots[slotIndex]
     nextSlots[slotIndex] = item
@@ -38,6 +35,21 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
 
     setSlots(nextSlots)
     setPool(nextPool)
+  }
+
+  function dropOnPool(item, from) {
+    if (typeof from !== 'number') return
+    const nextSlots = [...slots]
+    nextSlots[from] = null
+    setSlots(nextSlots)
+    setPool(prev => [...prev, item])
+  }
+
+  function handleDropOnSlot(slotIndex) {
+    const item = dragItem.current
+    const from = dragFrom.current
+    if (!item) return
+    dropOnSlot(item, from, slotIndex)
     dragItem.current = null
     dragFrom.current = null
   }
@@ -46,14 +58,22 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
     const item = dragItem.current
     const fromSlot = dragFrom.current
     if (!item || typeof fromSlot !== 'number') return
-
-    const nextSlots = [...slots]
-    nextSlots[fromSlot] = null
-    setSlots(nextSlots)
-    setPool(prev => [...prev, item])
+    dropOnPool(item, fromSlot)
     dragItem.current = null
     dragFrom.current = null
   }
+
+  // Touch drag handler
+  const handleTouchDrop = useCallback((item, from, zoneId) => {
+    if (zoneId === 'pool') {
+      dropOnPool(item, from)
+    } else if (zoneId.startsWith('slot-')) {
+      const slotIndex = parseInt(zoneId.split('-')[1], 10)
+      dropOnSlot(item, from, slotIndex)
+    }
+  }, [slots, pool])
+
+  const { touchStart } = useTouchDrag({ onDrop: handleTouchDrop, disabled: showFeedback })
 
   function handleSubmit() {
     if (slots.some(s => s === null)) return
@@ -80,6 +100,7 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
             <span className="text-gray-400 text-xl font-bold">↔</span>
             {/* Right: drop slot */}
             <div
+              data-drop-zone={`slot-${i}`}
               className={`flex-1 min-h-[48px] rounded-xl border-dashed flex items-center justify-center font-extrabold text-base transition-all cursor-pointer ${slotColor(slots[i], i)}`}
               style={{ borderWidth: 3 }}
               onDragOver={e => { e.preventDefault(); e.currentTarget.classList.add('drag-over') }}
@@ -90,6 +111,7 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
                 <span
                   draggable={!showFeedback}
                   onDragStart={() => handleDragStart(slots[i], i)}
+                  onTouchStart={e => touchStart(e, slots[i], i)}
                   className="cursor-grab select-none"
                 >
                   {slots[i]}
@@ -106,6 +128,7 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
       {!showFeedback && (
         <div
           className="flex gap-2 flex-wrap justify-center p-3 bg-gray-100 rounded-2xl min-h-[52px]"
+          data-drop-zone="pool"
           onDragOver={e => e.preventDefault()}
           onDrop={handleDropOnPool}
         >
@@ -114,6 +137,7 @@ export default function WordMatch({ question, onAnswer, showFeedback, selectedAn
               key={`pool-${word}-${i}`}
               draggable
               onDragStart={() => handleDragStart(word, 'pool')}
+              onTouchStart={e => touchStart(e, word, 'pool')}
               className="drag-item bg-white border-2 border-purple-300 rounded-xl px-4 py-2
                 font-extrabold text-base text-purple-700 shadow-sm hover:shadow cursor-grab select-none"
             >
